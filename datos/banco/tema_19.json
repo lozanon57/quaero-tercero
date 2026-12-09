@@ -23,14 +23,10 @@
    {
     "id": "D",
     "text": "Una única lesión con riesgo vital inmediato en cualquier región"
-   },
-   {
-    "id": "E",
-    "text": "Ingreso en UCI tras un traumatismo de cualquier mecanismo"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La definición de politraumatismo combina dos requisitos: varias lesiones graves en regiones distintas y que al menos una amenace la vida o la función de un órgano. Ejemplos de la clase son los hematomas subdurales o epidurales, el hemoneumotórax, las roturas de bazo, las laceraciones hepáticas y las fracturas de pelvis. Opción A: varias fracturas en una misma extremidad no cumplen el requisito de afectar a distintas regiones corporales ni implican por sí mismas riesgo vital. Opción B: es correcta; la clase define al politraumatizado como el paciente con dos o más lesiones traumáticas graves en distintas regiones del cuerpo, donde al menos una puede causar la muerte o la pérdida de la función de un órgano. Opción C: el mecanismo de alta energía obliga a sospechar lesiones graves, pero no basta para definir al paciente como politraumatizado. Opción D: una sola lesión, aunque sea grave, no cumple el criterio de dos o más lesiones en regiones distintas. Opción E: el ingreso en UCI es una consecuencia frecuente, no un criterio de definición. Punto de enseñanza: Politraumatizado: dos o más lesiones graves en distintas regiones, al menos una con potencial de causar la muerte o la pérdida de función de un órgano.",
+  "explanation": "La definición de politraumatismo combina dos requisitos: varias lesiones graves en regiones distintas y que al menos una amenace la vida o la función de un órgano. Ejemplos de la clase son los hematomas subdurales o epidurales, el hemoneumotórax, las roturas de bazo, las laceraciones hepáticas y las fracturas de pelvis. Opción A: varias fracturas en una misma extremidad no cumplen el requisito de afectar a distintas regiones corporales ni implican por sí mismas riesgo vital. Opción B: es correcta; la clase define al politraumatizado como el paciente con dos o más lesiones traumáticas graves en distintas regiones del cuerpo, donde al menos una puede causar la muerte o la pérdida de la función de un órgano. Opción C: el mecanismo de alta energía obliga a sospechar lesiones graves, pero no basta para definir al paciente como politraumatizado. Opción D: una sola lesión, aunque sea grave, no cumple el criterio de dos o más lesiones en regiones distintas. Punto de enseñanza: Politraumatizado: dos o más lesiones graves en distintas regiones, al menos una con potencial de causar la muerte o la pérdida de función de un órgano.",
   "teaching_point": "Politraumatizado: dos o más lesiones graves en distintas regiones, al menos una con potencial de causar la muerte o la pérdida de función de un órgano.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -63,19 +59,15 @@
    },
    {
     "id": "C",
-    "text": "Las muertes por complicaciones durante la rehabilitación"
-   },
-   {
-    "id": "D",
     "text": "Las muertes precoces, en las primeras horas tras la lesión"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Las muertes evitables solo con campañas de prevención primaria"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "La distribución trimodal de la mortalidad traumática distingue muertes inmediatas, precoces (primeras horas) y tardías (semanas). Cada pico se combate con estrategias distintas: prevención, atención inicial sistematizada y cuidados intensivos. Opción A: las muertes inmediatas se deben a lesiones que matan antes de que llegue la asistencia; solo la prevención las reduce. Opción B: el tercer pico, semanas después, depende sobre todo de los cuidados intensivos y del tratamiento de complicaciones, no de la evaluación inicial. Opción C: no es uno de los tres picos de la curva; además la rehabilitación no es el ámbito del ATLS. Opción D: es correcta; la clase rodea en la gráfica el segundo pico (early deaths), en las primeras horas, que es la «hora de oro» sobre la que actúa la evaluación inicial ATLS. Opción E: la prevención primaria actúa sobre todo sobre el primer pico; el ATLS es un método de atención inicial, no de prevención. Punto de enseñanza: El ATLS actúa sobre el segundo pico de mortalidad (muertes precoces de las primeras horas): la «hora de oro».",
+  "correct_answer": "C",
+  "explanation": "La distribución trimodal de la mortalidad traumática distingue muertes inmediatas, precoces (primeras horas) y tardías (semanas). Cada pico se combate con estrategias distintas: prevención, atención inicial sistematizada y cuidados intensivos. Opción A: las muertes inmediatas se deben a lesiones que matan antes de que llegue la asistencia; solo la prevención las reduce. Opción B: el tercer pico, semanas después, depende sobre todo de los cuidados intensivos y del tratamiento de complicaciones, no de la evaluación inicial. Opción C: es correcta; la clase rodea en la gráfica el segundo pico (early deaths), en las primeras horas, que es la «hora de oro» sobre la que actúa la evaluación inicial ATLS. Opción D: la prevención primaria actúa sobre todo sobre el primer pico; el ATLS es un método de atención inicial, no de prevención. Punto de enseñanza: El ATLS actúa sobre el segundo pico de mortalidad (muertes precoces de las primeras horas): la «hora de oro».",
   "teaching_point": "El ATLS actúa sobre el segundo pico de mortalidad (muertes precoces de las primeras horas): la «hora de oro».",
   "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -113,14 +105,10 @@
    {
     "id": "D",
     "text": "Canalizar dos vías periféricas e iniciar fluidos"
-   },
-   {
-    "id": "E",
-    "text": "Calcular la puntuación de la escala de Glasgow"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La clase ordena las amenazas según lo que mata primero al politraumatizado: hemorragia externa exanguinante, pérdida de la vía aérea, de la ventilación, de la sangre circulante y déficit neurológico. De ahí la secuencia XABCDE. Opción A: es correcta; la X, control de la hemorragia externa exanguinante, precede a la vía aérea, y la clase ilustra el torniquete proximal a la herida como forma de detenerla. Opción B: el paciente habla, por lo que no hay compromiso inmediato de la vía aérea; además la hemorragia exanguinante va antes que la A. Opción C: el oxígeno es obligado en la B, pero no antes de detener un sangrado arterial que puede vaciar al paciente en minutos. Opción D: reponer la volemia es parte de la C; sin cerrar antes el grifo del sangrado externo, los fluidos no corrigen el problema. Opción E: la valoración neurológica es la D y va después de controlar las amenazas más inmediatas. Punto de enseñanza: La hemorragia externa exanguinante es lo primero que mata y lo primero que se trata (X), antes incluso de la vía aérea.",
+  "explanation": "La clase ordena las amenazas según lo que mata primero al politraumatizado: hemorragia externa exanguinante, pérdida de la vía aérea, de la ventilación, de la sangre circulante y déficit neurológico. De ahí la secuencia XABCDE. Opción A: es correcta; la X, control de la hemorragia externa exanguinante, precede a la vía aérea, y la clase ilustra el torniquete proximal a la herida como forma de detenerla. Opción B: el paciente habla, por lo que no hay compromiso inmediato de la vía aérea; además la hemorragia exanguinante va antes que la A. Opción C: el oxígeno es obligado en la B, pero no antes de detener un sangrado arterial que puede vaciar al paciente en minutos. Opción D: reponer la volemia es parte de la C; sin cerrar antes el grifo del sangrado externo, los fluidos no corrigen el problema. Punto de enseñanza: La hemorragia externa exanguinante es lo primero que mata y lo primero que se trata (X), antes incluso de la vía aérea.",
   "teaching_point": "La hemorragia externa exanguinante es lo primero que mata y lo primero que se trata (X), antes incluso de la vía aérea.",
   "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -157,15 +145,11 @@
    },
    {
     "id": "D",
-    "text": "Colocar al paciente en posición lateral de seguridad"
-   },
-   {
-    "id": "E",
     "text": "Intubación orotraqueal como vía aérea definitiva"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "El manejo de la vía aérea es escalonado: comprobar si habla, aspirar y retirar cuerpos extraños, elevar la mandíbula protegiendo la columna cervical, cánula orofaríngea en el inconsciente y vía aérea definitiva cuando el TCE es grave con Glasgow de 8 o menos. Opción A: la cánula es una medida transitoria para el inconsciente; con Glasgow 7 y TCE grave está indicada la vía aérea definitiva. Opción B: la elevación mandibular abre la vía aérea, pero no la protege de forma definitiva frente a la aspiración en un paciente en coma. Opción C: la cricotiroidotomía queda para los casos en que no se puede intubar, y la clase subraya que su necesidad es muy infrecuente. Opción D: la posición lateral no protege la columna cervical y no es una vía aérea definitiva. Opción E: es correcta; la clase indica que, ante un TCE grave con Glasgow de 8 o menos, debe establecerse una vía aérea definitiva mediante intubación orotraqueal. Punto de enseñanza: TCE grave con Glasgow de 8 o menos = vía aérea definitiva (intubación orotraqueal) con control cervical.",
+  "correct_answer": "D",
+  "explanation": "El manejo de la vía aérea es escalonado: comprobar si habla, aspirar y retirar cuerpos extraños, elevar la mandíbula protegiendo la columna cervical, cánula orofaríngea en el inconsciente y vía aérea definitiva cuando el TCE es grave con Glasgow de 8 o menos. Opción A: la cánula es una medida transitoria para el inconsciente; con Glasgow 7 y TCE grave está indicada la vía aérea definitiva. Opción B: la elevación mandibular abre la vía aérea, pero no la protege de forma definitiva frente a la aspiración en un paciente en coma. Opción C: la cricotiroidotomía queda para los casos en que no se puede intubar, y la clase subraya que su necesidad es muy infrecuente. Opción D: es correcta; la clase indica que, ante un TCE grave con Glasgow de 8 o menos, debe establecerse una vía aérea definitiva mediante intubación orotraqueal. Punto de enseñanza: TCE grave con Glasgow de 8 o menos = vía aérea definitiva (intubación orotraqueal) con control cervical.",
   "teaching_point": "TCE grave con Glasgow de 8 o menos = vía aérea definitiva (intubación orotraqueal) con control cervical.",
   "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -194,23 +178,19 @@
    },
    {
     "id": "B",
-    "text": "Que puede omitirse la exploración de la ventilación"
-   },
-   {
-    "id": "C",
     "text": "Que no suele haber compromiso inmediato de la vía aérea"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Que el paciente está hemodinámicamente estable"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Que la puntuación de Glasgow es necesariamente de 15"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "Preguntar el nombre y lo ocurrido es la forma más rápida de valorar a la vez la vía aérea, la ventilación y el nivel de conciencia en el primer contacto con el paciente. Opción A: el control de la columna cervical forma parte de la A y se mantiene aunque el paciente hable; hablar no descarta lesión cervical. Opción B: la respuesta verbal no sustituye la inspección, palpación y auscultación del tórax en la B. Opción C: es correcta; la clase indica que si el paciente puede hablar no suele haber compromiso inmediato de la vía aérea. Opción D: hablar con claridad no informa de la situación hemodinámica, que se valora en la C. Opción E: una respuesta coherente sugiere buen nivel de conciencia, pero la puntuación de Glasgow se calcula formalmente en la D y puede no ser 15. Punto de enseñanza: Si el paciente habla, no suele haber compromiso inmediato de la vía aérea; aun así se mantiene el control cervical y se completa el ABCDE.",
+  "correct_answer": "B",
+  "explanation": "Preguntar el nombre y lo ocurrido es la forma más rápida de valorar a la vez la vía aérea, la ventilación y el nivel de conciencia en el primer contacto con el paciente. Opción A: el control de la columna cervical forma parte de la A y se mantiene aunque el paciente hable; hablar no descarta lesión cervical. Opción B: es correcta; la clase indica que si el paciente puede hablar no suele haber compromiso inmediato de la vía aérea. Opción C: hablar con claridad no informa de la situación hemodinámica, que se valora en la C. Opción D: una respuesta coherente sugiere buen nivel de conciencia, pero la puntuación de Glasgow se calcula formalmente en la D y puede no ser 15. Punto de enseñanza: Si el paciente habla, no suele haber compromiso inmediato de la vía aérea; aun así se mantiene el control cervical y se completa el ABCDE.",
   "teaching_point": "Si el paciente habla, no suele haber compromiso inmediato de la vía aérea; aun así se mantiene el control cervical y se completa el ABCDE.",
   "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -248,14 +228,10 @@
    {
     "id": "D",
     "text": "Cricotiroidotomía urgente antes de cualquier otra maniobra"
-   },
-   {
-    "id": "E",
-    "text": "Colocación en decúbito prono para drenar secreciones"
    }
   ],
   "correct_answer": "C",
-  "explanation": "En el politraumatizado toda maniobra sobre la vía aérea debe hacerse protegiendo la columna cervical, porque una lesión cervical inadvertida puede agravarse con la movilización del cuello. Opción A: la hiperextensión cervical está contraindicada en el traumatizado por el riesgo de lesión medular. Opción B: retirar la inmovilización cervical sin control manual expone a lesionar la médula; la A incluye siempre el control de la columna cervical. Opción C: es correcta; tras aspirar y retirar cuerpos extraños, la clase indica la elevación de la mandíbula con protección de la columna cervical, y después la cánula orofaríngea en el inconsciente. Opción D: la cricotiroidotomía es el último escalón y su necesidad es muy infrecuente. Opción E: el decúbito prono impide controlar la vía aérea y la columna y no forma parte de la secuencia. Punto de enseñanza: Vía aérea en el trauma: aspirar, elevar la mandíbula con protección cervical, cánula orofaríngea, intubación si Glasgow ≤ 8 y cricotiroidotomía excepcional.",
+  "explanation": "En el politraumatizado toda maniobra sobre la vía aérea debe hacerse protegiendo la columna cervical, porque una lesión cervical inadvertida puede agravarse con la movilización del cuello. Opción A: la hiperextensión cervical está contraindicada en el traumatizado por el riesgo de lesión medular. Opción B: retirar la inmovilización cervical sin control manual expone a lesionar la médula; la A incluye siempre el control de la columna cervical. Opción C: es correcta; tras aspirar y retirar cuerpos extraños, la clase indica la elevación de la mandíbula con protección de la columna cervical, y después la cánula orofaríngea en el inconsciente. Opción D: la cricotiroidotomía es el último escalón y su necesidad es muy infrecuente. Punto de enseñanza: Vía aérea en el trauma: aspirar, elevar la mandíbula con protección cervical, cánula orofaríngea, intubación si Glasgow ≤ 8 y cricotiroidotomía excepcional.",
   "teaching_point": "Vía aérea en el trauma: aspirar, elevar la mandíbula con protección cervical, cánula orofaríngea, intubación si Glasgow ≤ 8 y cricotiroidotomía excepcional.",
   "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -292,15 +268,11 @@
    },
    {
     "id": "D",
-    "text": "Todo traumatizado debe llevar un drenaje torácico profiláctico"
-   },
-   {
-    "id": "E",
     "text": "Todo traumatizado debe recibir ventilación con presión positiva"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La ventilación depende de la función adecuada de los pulmones, la pared torácica y el diafragma, y se valora inspeccionando, palpando y auscultando el tórax. Opción A: es correcta; la clase lo destaca de forma expresa: todo traumatizado debe recibir oxígeno suplementario, con mascarilla de no recirculación. Opción B: la intubación se reserva para indicaciones concretas, como el TCE grave con Glasgow de 8 o menos. Opción C: la radiografía de tórax es un complemento del reconocimiento primario; la exploración clínica no se retrasa por ella. Opción D: el drenaje torácico tiene indicaciones específicas (neumotórax, hemotórax), no es profiláctico. Opción E: la ventilación con presión positiva se emplea en casos concretos, no en todos los traumatizados. Punto de enseñanza: En la B, todo traumatizado recibe oxígeno suplementario y se explora el tórax: inspeccionar, palpar y auscultar.",
+  "explanation": "La ventilación depende de la función adecuada de los pulmones, la pared torácica y el diafragma, y se valora inspeccionando, palpando y auscultando el tórax. Opción A: es correcta; la clase lo destaca de forma expresa: todo traumatizado debe recibir oxígeno suplementario, con mascarilla de no recirculación. Opción B: la intubación se reserva para indicaciones concretas, como el TCE grave con Glasgow de 8 o menos. Opción C: la radiografía de tórax es un complemento del reconocimiento primario; la exploración clínica no se retrasa por ella. Opción D: la ventilación con presión positiva se emplea en casos concretos, no en todos los traumatizados. Punto de enseñanza: En la B, todo traumatizado recibe oxígeno suplementario y se explora el tórax: inspeccionar, palpar y auscultar.",
   "teaching_point": "En la B, todo traumatizado recibe oxígeno suplementario y se explora el tórax: inspeccionar, palpar y auscultar.",
   "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -333,19 +305,15 @@
    },
    {
     "id": "C",
-    "text": "Vasovagal por el dolor y la ansiedad del accidente"
-   },
-   {
-    "id": "D",
     "text": "Hemorrágico mientras no se demuestre lo contrario"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Séptico por perforación de víscera hueca"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "En la C, la clase establece que la taquicardia y la hipotensión después de un traumatismo tienen origen hemorrágico hasta que se demuestre lo contrario, y que la respuesta es doble: detener la hemorragia y reponer la volemia. Opción A: el shock neurogénico existe, pero cursa típicamente con bradicardia y piel caliente; además, presumirlo retrasaría la búsqueda del sangrado. Opción B: la contusión miocárdica es posible en un impacto frontal, pero no es la presunción inicial ante taquicardia e hipotensión. Opción C: atribuir la hipotensión al dolor o a la ansiedad es un error peligroso en el traumatizado. Opción D: es correcta; ante taquicardia e hipotensión tras un traumatismo se asume origen hemorrágico y se buscan los focos (tórax, abdomen, pelvis-retroperitoneo, huesos largos y sangrado externo). Opción E: la sepsis por perforación tarda horas en desarrollarse y no explica un shock en la fase inicial. Punto de enseñanza: Taquicardia e hipotensión tras un trauma = shock hemorrágico hasta que se demuestre lo contrario: detener la hemorragia y reponer la volemia.",
+  "correct_answer": "C",
+  "explanation": "En la C, la clase establece que la taquicardia y la hipotensión después de un traumatismo tienen origen hemorrágico hasta que se demuestre lo contrario, y que la respuesta es doble: detener la hemorragia y reponer la volemia. Opción A: el shock neurogénico existe, pero cursa típicamente con bradicardia y piel caliente; además, presumirlo retrasaría la búsqueda del sangrado. Opción B: la contusión miocárdica es posible en un impacto frontal, pero no es la presunción inicial ante taquicardia e hipotensión. Opción C: es correcta; ante taquicardia e hipotensión tras un traumatismo se asume origen hemorrágico y se buscan los focos (tórax, abdomen, pelvis-retroperitoneo, huesos largos y sangrado externo). Opción D: la sepsis por perforación tarda horas en desarrollarse y no explica un shock en la fase inicial. Punto de enseñanza: Taquicardia e hipotensión tras un trauma = shock hemorrágico hasta que se demuestre lo contrario: detener la hemorragia y reponer la volemia.",
   "teaching_point": "Taquicardia e hipotensión tras un trauma = shock hemorrágico hasta que se demuestre lo contrario: detener la hemorragia y reponer la volemia.",
   "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -382,15 +350,11 @@
    },
    {
     "id": "D",
-    "text": "Una vía venosa en el miembro con la fractura abierta"
-   },
-   {
-    "id": "E",
     "text": "Un catéter central de inserción periférica o PICC"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El flujo que permite un catéter aumenta con el calibre y disminuye con la longitud, por eso para una reposición rápida se prefieren catéteres periféricos cortos y gruesos. Al canalizarlos se extraen muestras para grupo y pruebas cruzadas, hemograma, coagulación, gases, láctico, bioquímica y prueba de embarazo. Opción A: un catéter central largo y de luces finas ofrece menos flujo y su colocación consume tiempo en plena reanimación. Opción B: es correcta; la clase indica establecer dos vías venosas periféricas con catéteres cortos y de grueso calibre. Opción C: una sola vía y de calibre fino no permite una reposición rápida; la longitud además reduce el flujo. Opción D: un miembro lesionado no es un acceso fiable; el líquido puede extravasarse en el foco de fractura. Opción E: el PICC es largo y estrecho, pensado para tratamientos prolongados, no para la reanimación del shock. Punto de enseñanza: Reposición de volemia en el trauma: dos vías periféricas cortas y de grueso calibre, con extracción de analítica completa y pruebas cruzadas.",
+  "explanation": "El flujo que permite un catéter aumenta con el calibre y disminuye con la longitud, por eso para una reposición rápida se prefieren catéteres periféricos cortos y gruesos. Al canalizarlos se extraen muestras para grupo y pruebas cruzadas, hemograma, coagulación, gases, láctico, bioquímica y prueba de embarazo. Opción A: un catéter central largo y de luces finas ofrece menos flujo y su colocación consume tiempo en plena reanimación. Opción B: es correcta; la clase indica establecer dos vías venosas periféricas con catéteres cortos y de grueso calibre. Opción C: una sola vía y de calibre fino no permite una reposición rápida; la longitud además reduce el flujo. Opción D: el PICC es largo y estrecho, pensado para tratamientos prolongados, no para la reanimación del shock. Punto de enseñanza: Reposición de volemia en el trauma: dos vías periféricas cortas y de grueso calibre, con extracción de analítica completa y pruebas cruzadas.",
   "teaching_point": "Reposición de volemia en el trauma: dos vías periféricas cortas y de grueso calibre, con extracción de analítica completa y pruebas cruzadas.",
   "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -415,27 +379,23 @@
   "options": [
    {
     "id": "A",
-    "text": "6 puntos"
-   },
-   {
-    "id": "B",
     "text": "7 puntos"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "8 puntos"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "10 puntos"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "9 puntos"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La escala de Glasgow suma tres respuestas: ocular (1-4), verbal (1-5) y motora (1-6), con un rango de 3 a 15. La valoración neurológica de la D combina Glasgow y pupilas. Opción A: infravalora la respuesta; solo sería 6 si la respuesta motora fuera de extensión o no hubiera respuesta verbal. Opción B: resultaría de confundir la retirada en flexión (4) con la flexión anormal o decorticación (3). Opción C: subestima un punto; se obtendría si la respuesta verbal fuera de sonidos incomprensibles (2) en lugar de palabras inapropiadas (3). Opción D: sobrestima la respuesta; requeriría, por ejemplo, apertura ocular a la orden verbal (3) con el resto igual. Opción E: es correcta; apertura ocular al dolor (2) + palabras inapropiadas (3) + flexión o retirada al dolor (4) = 9 puntos. Punto de enseñanza: Glasgow = ocular (4) + verbal (5) + motora (6); distinguir retirada (4) de decorticación (3) y palabras inapropiadas (3) de sonidos incomprensibles (2).",
+  "correct_answer": "D",
+  "explanation": "La escala de Glasgow suma tres respuestas: ocular (1-4), verbal (1-5) y motora (1-6), con un rango de 3 a 15. La valoración neurológica de la D combina Glasgow y pupilas. Opción A: resultaría de confundir la retirada en flexión (4) con la flexión anormal o decorticación (3). Opción B: subestima un punto; se obtendría si la respuesta verbal fuera de sonidos incomprensibles (2) en lugar de palabras inapropiadas (3). Opción C: sobrestima la respuesta; requeriría, por ejemplo, apertura ocular a la orden verbal (3) con el resto igual. Opción D: es correcta; apertura ocular al dolor (2) + palabras inapropiadas (3) + flexión o retirada al dolor (4) = 9 puntos. Punto de enseñanza: Glasgow = ocular (4) + verbal (5) + motora (6); distinguir retirada (4) de decorticación (3) y palabras inapropiadas (3) de sonidos incomprensibles (2).",
   "teaching_point": "Glasgow = ocular (4) + verbal (5) + motora (6); distinguir retirada (4) de decorticación (3) y palabras inapropiadas (3) de sonidos incomprensibles (2).",
   "guideline_ref": "Teasdale G, Jennett B. Assessment of coma and impaired consciousness. Lancet 1974;2:81-84",
   "fuente_clase": {
@@ -468,19 +428,15 @@
    },
    {
     "id": "C",
-    "text": "La hipotermia leve es protectora y debe inducirse en el politraumatizado"
-   },
-   {
-    "id": "D",
     "text": "El recalentamiento se pospone hasta el ingreso en la UCI"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Prevenir la hipotermia es tan importante como el resto del reconocimiento primario"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "Desvestir al paciente permite un reconocimiento completo, pero lo expone a perder calor; por eso la clase vincula la E con el control de la hipotermia desde el primer momento. Opción A: la clase no fija un umbral tardío; la prevención empieza en cuanto se expone al paciente. Opción B: la clase indica cubrir al paciente después de explorarlo para evitar la hipotermia, no dejarlo descubierto. Opción C: la clase no recomienda inducir hipotermia en el politraumatizado; la trata como una amenaza a prevenir. Opción D: posponer el recalentamiento contradice la idea de que forma parte de la reanimación inicial. Opción E: es correcta; la diapositiva afirma que los esfuerzos para recalentar al paciente y prevenir la hipotermia deben considerarse tan importantes como los demás componentes del reconocimiento primario y la reanimación. Punto de enseñanza: Exposición: desvestir para explorar todo el cuerpo y cubrir después; prevenir la hipotermia es tan importante como el resto del ABCDE.",
+  "correct_answer": "D",
+  "explanation": "Desvestir al paciente permite un reconocimiento completo, pero lo expone a perder calor; por eso la clase vincula la E con el control de la hipotermia desde el primer momento. Opción A: la clase no fija un umbral tardío; la prevención empieza en cuanto se expone al paciente. Opción B: la clase indica cubrir al paciente después de explorarlo para evitar la hipotermia, no dejarlo descubierto. Opción C: posponer el recalentamiento contradice la idea de que forma parte de la reanimación inicial. Opción D: es correcta; la diapositiva afirma que los esfuerzos para recalentar al paciente y prevenir la hipotermia deben considerarse tan importantes como los demás componentes del reconocimiento primario y la reanimación. Punto de enseñanza: Exposición: desvestir para explorar todo el cuerpo y cubrir después; prevenir la hipotermia es tan importante como el resto del ABCDE.",
   "teaching_point": "Exposición: desvestir para explorar todo el cuerpo y cubrir después; prevenir la hipotermia es tan importante como el resto del ABCDE.",
   "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -518,14 +474,10 @@
    {
     "id": "D",
     "text": "No debe colocarse ninguna sonda gástrica en este paciente"
-   },
-   {
-    "id": "E",
-    "text": "Por vía nasal, lubricando la sonda con anestésico local"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La sonda gástrica reduce la distensión gástrica y el riesgo de broncoaspiración, por eso forma parte de los complementos del reconocimiento primario; la vía de inserción depende de la sospecha de fractura de la base del cráneo. Opción A: la vía nasal está desaconsejada si se sospecha fractura de la base del cráneo, por el riesgo de introducir la sonda en el cráneo. Opción B: es correcta; los ojos de mapache y la rinorrea de líquido claro sugieren fractura de la base del cráneo, y la clase indica insertar la sonda gástrica por vía oral en ese caso. Opción C: la comprobación radiológica no evita el riesgo de paso intracraneal; el problema es la vía elegida. Opción D: la sonda sigue estando indicada para evitar la distensión y la broncoaspiración; solo cambia la vía. Opción E: lubricar la sonda no modifica el riesgo de atravesar una base de cráneo fracturada. Punto de enseñanza: Sonda gástrica en el politraumatizado: reduce distensión y broncoaspiración; por vía oral si se sospecha fractura de la base del cráneo.",
+  "explanation": "La sonda gástrica reduce la distensión gástrica y el riesgo de broncoaspiración, por eso forma parte de los complementos del reconocimiento primario; la vía de inserción depende de la sospecha de fractura de la base del cráneo. Opción A: la vía nasal está desaconsejada si se sospecha fractura de la base del cráneo, por el riesgo de introducir la sonda en el cráneo. Opción B: es correcta; los ojos de mapache y la rinorrea de líquido claro sugieren fractura de la base del cráneo, y la clase indica insertar la sonda gástrica por vía oral en ese caso. Opción C: la comprobación radiológica no evita el riesgo de paso intracraneal; el problema es la vía elegida. Opción D: la sonda sigue estando indicada para evitar la distensión y la broncoaspiración; solo cambia la vía. Punto de enseñanza: Sonda gástrica en el politraumatizado: reduce distensión y broncoaspiración; por vía oral si se sospecha fractura de la base del cráneo.",
   "teaching_point": "Sonda gástrica en el politraumatizado: reduce distensión y broncoaspiración; por vía oral si se sospecha fractura de la base del cráneo.",
   "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -558,19 +510,15 @@
    },
    {
     "id": "C",
-    "text": "Sondar con una sonda rígida para vencer la resistencia"
-   },
-   {
-    "id": "D",
     "text": "Sondar inmediatamente para monitorizar la diuresis"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Sondar tras aplicar compresión sobre el periné"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La sonda vesical es un complemento del reconocimiento primario que permite medir la diuresis, pero en el contexto de fractura de pelvis los signos de lesión uretral obligan a replantear la vía. Opción A: es correcta; el hematoma escrotal y perineal y la sangre en el meato sugieren rotura uretral, y el sondaje uretral a ciegas puede completar la lesión, por lo que debe descartarse antes de sondar. Opción B: reducir el calibre no elimina el riesgo de convertir una rotura parcial en completa. Opción C: una sonda rígida aumenta todavía más el riesgo de falsa vía y de agravar la lesión. Opción D: monitorizar la diuresis es importante, pero no justifica un sondaje uretral con signos de lesión uretral. Opción E: la compresión perineal no tiene ningún papel y no hace seguro el sondaje. Punto de enseñanza: Hematoma escrotal o perineal y sangre en el meato tras una fractura de pelvis: sospechar lesión uretral y no sondar por vía uretral hasta descartarla.",
+  "explanation": "La sonda vesical es un complemento del reconocimiento primario que permite medir la diuresis, pero en el contexto de fractura de pelvis los signos de lesión uretral obligan a replantear la vía. Opción A: es correcta; el hematoma escrotal y perineal y la sangre en el meato sugieren rotura uretral, y el sondaje uretral a ciegas puede completar la lesión, por lo que debe descartarse antes de sondar. Opción B: reducir el calibre no elimina el riesgo de convertir una rotura parcial en completa. Opción C: monitorizar la diuresis es importante, pero no justifica un sondaje uretral con signos de lesión uretral. Opción D: la compresión perineal no tiene ningún papel y no hace seguro el sondaje. Punto de enseñanza: Hematoma escrotal o perineal y sangre en el meato tras una fractura de pelvis: sospechar lesión uretral y no sondar por vía uretral hasta descartarla.",
   "teaching_point": "Hematoma escrotal o perineal y sangre en el meato tras una fractura de pelvis: sospechar lesión uretral y no sondar por vía uretral hasta descartarla.",
   "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -608,14 +556,10 @@
    {
     "id": "D",
     "text": "Radiografía de tórax, de pelvis y eco FAST en la sala de reanimación"
-   },
-   {
-    "id": "E",
-    "text": "Angiografía diagnóstica para localizar el punto de sangrado"
    }
   ],
   "correct_answer": "D",
-  "explanation": "Los estudios complementarios del reconocimiento primario son la radiografía de tórax, la de pelvis y la eco FAST, que se hacen a pie de cama. Los estudios especiales, como la TC o la angiografía, requieren estabilidad hemodinámica. Opción A: la TC es un estudio especial que exige estabilidad hemodinámica; trasladar a una paciente en shock al escáner es peligroso. Opción B: la clase advierte expresamente: no omitir las radiografías esenciales en pacientes embarazadas; la mejor protección del feto es reanimar a la madre. Opción C: la resonancia es lenta, aleja a la paciente de la reanimación y no forma parte de la evaluación inicial del trauma inestable. Opción D: es correcta; radiografía de tórax, radiografía de pelvis y eco FAST son los estudios del reconocimiento primario y no deben omitirse en la embarazada. Opción E: la angiografía es un estudio especial que también requiere estabilidad hemodinámica. Punto de enseñanza: En el paciente inestable: radiografía de tórax, de pelvis y eco FAST a pie de cama; sin omitir las radiografías esenciales en la embarazada. TC y angiografía, solo con estabilidad.",
+  "explanation": "Los estudios complementarios del reconocimiento primario son la radiografía de tórax, la de pelvis y la eco FAST, que se hacen a pie de cama. Los estudios especiales, como la TC o la angiografía, requieren estabilidad hemodinámica. Opción A: la TC es un estudio especial que exige estabilidad hemodinámica; trasladar a una paciente en shock al escáner es peligroso. Opción B: la clase advierte expresamente: no omitir las radiografías esenciales en pacientes embarazadas; la mejor protección del feto es reanimar a la madre. Opción C: la resonancia es lenta, aleja a la paciente de la reanimación y no forma parte de la evaluación inicial del trauma inestable. Opción D: es correcta; radiografía de tórax, radiografía de pelvis y eco FAST son los estudios del reconocimiento primario y no deben omitirse en la embarazada. Punto de enseñanza: En el paciente inestable: radiografía de tórax, de pelvis y eco FAST a pie de cama; sin omitir las radiografías esenciales en la embarazada. TC y angiografía, solo con estabilidad.",
   "teaching_point": "En el paciente inestable: radiografía de tórax, de pelvis y eco FAST a pie de cama; sin omitir las radiografías esenciales en la embarazada. TC y angiografía, solo con estabilidad.",
   "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -653,14 +597,10 @@
    {
     "id": "D",
     "text": "Negra, muerto o no recuperable"
-   },
-   {
-    "id": "E",
-    "text": "Amarilla, tras reevaluar la ventilación"
    }
   ],
   "correct_answer": "C",
-  "explanation": "En un incidente con múltiples víctimas hay una desproporción inicial entre recursos y necesidades, y la estrategia fundamental es clasificar bien a las víctimas para maximizar los resultados en el mayor número posible. El algoritmo START valora por pasos la marcha, la ventilación, la perfusión y el estado mental. Opción A: el verde se asigna a las víctimas que pueden andar, y esta no puede. Opción B: el amarillo correspondería si, con ventilación y perfusión adecuadas, siguiera órdenes sencillas; esta víctima no las sigue. Opción C: es correcta; con frecuencia respiratoria menor de 30 y relleno capilar menor de 2 segundos se pasa al estado mental, y no obedecer órdenes sencillas la clasifica como roja. Opción D: el negro se reserva para quien no respira tras abrir la vía aérea. Opción E: la ventilación ya es adecuada (menos de 30 rpm); el paso decisivo es el estado mental, que la sitúa en rojo. Punto de enseñanza: START: anda = verde; no respira tras abrir la vía aérea = negro; FR > 30, relleno > 2 s o no obedece órdenes = rojo; obedece = amarillo.",
+  "explanation": "En un incidente con múltiples víctimas hay una desproporción inicial entre recursos y necesidades, y la estrategia fundamental es clasificar bien a las víctimas para maximizar los resultados en el mayor número posible. El algoritmo START valora por pasos la marcha, la ventilación, la perfusión y el estado mental. Opción A: el verde se asigna a las víctimas que pueden andar, y esta no puede. Opción B: el amarillo correspondería si, con ventilación y perfusión adecuadas, siguiera órdenes sencillas; esta víctima no las sigue. Opción C: es correcta; con frecuencia respiratoria menor de 30 y relleno capilar menor de 2 segundos se pasa al estado mental, y no obedecer órdenes sencillas la clasifica como roja. Opción D: el negro se reserva para quien no respira tras abrir la vía aérea. Punto de enseñanza: START: anda = verde; no respira tras abrir la vía aérea = negro; FR > 30, relleno > 2 s o no obedece órdenes = rojo; obedece = amarillo.",
   "teaching_point": "START: anda = verde; no respira tras abrir la vía aérea = negro; FR > 30, relleno > 2 s o no obedece órdenes = rojo; obedece = amarillo.",
   "guideline_ref": "Benson M, Koenig KL, Schultz CH. Disaster triage: START, then SAVE. Prehosp Disaster Med 1996;11:117-124",
   "fuente_clase": {
@@ -673,5 +613,231 @@
    "múltiples víctimas"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T19-C001",
+  "tema": 19,
+  "bloque": "trauma",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Según la clase, ¿qué caracteriza en sus inicios a un incidente con múltiples víctimas y cuál es su estrategia fundamental? Responda en un máximo de veinte palabras.",
+  "respuesta_canonica": "Desproporción inicial entre recursos disponibles y necesidades; estrategia fundamental: la correcta clasificación de las víctimas (triaje).",
+  "aceptadas": [
+   "La desproporción entre recursos y necesidades; la estrategia es clasificar correctamente a las víctimas",
+   "Necesidades mayores que los recursos disponibles; estrategia: triaje o clasificación de las víctimas",
+   "Desproporción entre los recursos disponibles y las necesidades; clasificación de víctimas para adecuar los recursos",
+   "Hay más necesidades que recursos al inicio; la clave es la correcta clasificación de las víctimas"
+  ],
+  "conceptos_clave": [
+   "desproporción",
+   "recursos",
+   "clasificación"
+  ],
+  "max_palabras": 20,
+  "explanation": "Un incidente con múltiples víctimas se define por la situación inicial, no por un número fijo de heridos: en sus primeros momentos existe una desproporción entre los recursos disponibles y las necesidades asistenciales. En esas condiciones cambia el objetivo de la atención, que ya no es dar el máximo a cada paciente, sino maximizar los resultados para el mayor número posible de víctimas con los recursos disponibles. Para lograrlo, la estrategia fundamental es la correcta clasificación de las víctimas según su prioridad, el triaje, que permite adecuar la utilización de los recursos. La clase lo ilustra con los atentados del 11 de marzo de 2004 en Madrid. Se considera acertada la respuesta que recoja la desproporción entre recursos y necesidades y la clasificación de las víctimas como estrategia.",
+  "teaching_point": "Un IMV es una desproporción inicial entre recursos y necesidades; su estrategia fundamental es la correcta clasificación (triaje) de las víctimas.",
+  "guideline_ref": "Benson M, Koenig KL, Schultz CH. Disaster triage: START, then SAVE. Prehosp Disaster Med 1996;11:117-124",
+  "fuente_clase": {
+   "archivo": "Politraumatismo 2026.pdf",
+   "pagina": 54
+  },
+  "tags": [
+   "múltiples víctimas",
+   "triaje"
+  ]
+ },
+ {
+  "id": "T19-C002",
+  "tema": 19,
+  "bloque": "trauma",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "¿Qué institución desarrolló el curso ATLS y cuál es, según la clase, su rasgo distintivo? Responda en un máximo de veinte palabras.",
+  "respuesta_canonica": "El Comité de Trauma del Colegio Americano de Cirujanos; su abordaje conciso y sistemático del tratamiento precoz del politraumatizado.",
+  "aceptadas": [
+   "El Colegio Americano de Cirujanos (ACS-COT); un abordaje conciso y sistemático del politraumatizado",
+   "Comité de Trauma del Colegio Americano de Cirujanos; enfoque sistemático y conciso en el tratamiento precoz",
+   "El ACS, Colegio Americano de Cirujanos; abordaje sistemático y conciso de la atención inicial al traumatizado",
+   "Colegio Americano de Cirujanos; sistematización concisa del manejo precoz del politraumatizado"
+  ],
+  "conceptos_clave": [
+   "Colegio Americano",
+   "conciso",
+   "sistemático"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase recuerda su origen con la reflexión de James Styner en 1977: si él había podido dar sobre el terreno, con medios limitados, mejor atención que la que recibieron él y sus hijos a la entrada de urgencias, algo fallaba en el sistema y debía cambiarse. El curso lo desarrolló el Comité de Trauma del Colegio Americano de Cirujanos, y su rasgo distintivo es el abordaje conciso y sistemático del tratamiento precoz del politraumatizado. Esa sistematización es la que lo ha convertido en el estándar aceptado para el cuidado en la primera hora, tanto en áreas rurales aisladas como en centros de trauma, y la que proporciona un lenguaje común a todo el equipo. Se considera acertada la respuesta que recoja el Colegio Americano de Cirujanos y el carácter conciso y sistemático del método.",
+  "teaching_point": "El ATLS, del Comité de Trauma del Colegio Americano de Cirujanos, se distingue por un abordaje conciso y sistemático del tratamiento precoz del politraumatizado.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Politraumatismo 2026.pdf",
+   "pagina": 8
+  },
+  "tags": [
+   "ATLS",
+   "historia"
+  ]
+ },
+ {
+  "id": "T19-C003",
+  "tema": 19,
+  "bloque": "trauma",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Al canalizar las dos vías venosas periféricas en la fase de circulación del politraumatizado se extrae sangre. Según la clase, ¿qué determinaciones deben solicitarse? Responda en un máximo de veinte palabras.",
+  "respuesta_canonica": "Grupo y pruebas cruzadas, hemograma, coagulación, gases, láctico, bioquímica y prueba de embarazo.",
+  "aceptadas": [
+   "Grupo sanguíneo y pruebas cruzadas, hemograma, coagulación, gasometría, lactato, bioquímica y test de embarazo",
+   "Pruebas cruzadas con grupo, hemograma, estudio de coagulación, gases, ácido láctico, bioquímica y embarazo",
+   "Grupo y pruebas cruzadas, hemograma, coagulación, gases y láctico, bioquímica y prueba de embarazo en la mujer",
+   "Hemograma, bioquímica, coagulación, gasometría con láctico, grupo y pruebas cruzadas y prueba de embarazo"
+  ],
+  "conceptos_clave": [
+   "pruebas cruzadas",
+   "hemograma",
+   "coagulación",
+   "láctico",
+   "embarazo"
+  ],
+  "max_palabras": 20,
+  "explanation": "La extracción se hace en el mismo momento en que se canalizan las vías, para no retrasar la reanimación con nuevas punciones. Cada determinación tiene un propósito: el grupo y las pruebas cruzadas permiten preparar la transfusión, que en un shock hemorrágico puede ser inminente; el hemograma y la coagulación informan de la pérdida de sangre y de la coagulopatía asociada al traumatismo; los gases y el láctico miden la hipoperfusión tisular y la acidosis, indicadores de la gravedad del shock; y la bioquímica completa el estudio basal. La prueba de embarazo es obligada en la mujer en edad fértil, porque cambia la interpretación de las constantes y las decisiones sobre la imagen. Se considera acertada la respuesta que recoja las pruebas cruzadas, el hemograma, la coagulación, el láctico y la prueba de embarazo.",
+  "teaching_point": "Con las vías se extrae sangre para grupo y pruebas cruzadas, hemograma, coagulación, gases, láctico, bioquímica y prueba de embarazo.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Politraumatismo 2026.pdf",
+   "pagina": 32
+  },
+  "tags": [
+   "circulación",
+   "analítica"
+  ]
+ },
+ {
+  "id": "T19-C004",
+  "tema": 19,
+  "bloque": "trauma",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "El curso ATLS está dirigido a cualquier médico que atienda a traumatizados en cualquier lugar y medio. Enumere, en un máximo de veinte palabras, los objetivos que la clase atribuye al método en la atención inicial.",
+  "respuesta_canonica": "Evaluar rápido y con precisión, reanimar y estabilizar por prioridades, decidir si se exceden recursos, organizar traslado, tratamiento óptimo.",
+  "aceptadas": [
+   "Evaluar, reanimar y estabilizar por prioridades, ver si se exceden los recursos, organizar el traslado y tratar óptimamente",
+   "Evaluación rápida y precisa, reanimación por prioridades, valorar si faltan recursos, traslado apropiado y tratamiento óptimo",
+   "Evaluar rápidamente, reanimar según prioridades, decidir si exceden los recursos del centro, organizar el traslado",
+   "Evaluar con precisión, reanimar y estabilizar, determinar si se superan los recursos y organizar el traslado"
+  ],
+  "conceptos_clave": [
+   "evaluar",
+   "reanimar",
+   "recursos",
+   "traslado"
+  ],
+  "max_palabras": 20,
+  "explanation": "El ATLS no es solo una secuencia de exploración, sino un método de trabajo pensado para cualquier médico y en cualquier medio, también en un hospital pequeño. Por eso sus objetivos incluyen, además de evaluar al paciente de forma rápida y precisa y de reanimarlo y estabilizarlo según las prioridades, dos decisiones organizativas: determinar si las necesidades del paciente exceden los recursos del centro y, en ese caso, organizar de manera apropiada el traslado a otro centro, decidiendo qué, quién, cuándo y cómo. Todo ello con el fin de asegurar un tratamiento óptimo en todo momento. Olvidar la decisión de traslado es el error típico. Se considera acertada la respuesta que recoja evaluar, reanimar, valorar si se exceden los recursos y organizar el traslado.",
+  "teaching_point": "El ATLS enseña a evaluar, reanimar y estabilizar, decidir si las necesidades superan los recursos del centro y organizar el traslado.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Politraumatismo 2026.pdf",
+   "pagina": 9
+  },
+  "tags": [
+   "ATLS",
+   "traslado"
+  ]
+ },
+ {
+  "id": "T19-L001",
+  "tema": 19,
+  "bloque": "trauma",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 38 años atropellada por un turismo que llega al box de reanimación confusa, taquipneica, con TA 85/50 mmHg y FC 130 lpm. Exponga, en un máximo de 350 palabras, el reconocimiento primario y la reanimación según el método ATLS: el orden de prioridades y su fundamento, las actuaciones en cada paso de la secuencia XABCDE y los complementos del reconocimiento primario.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Fundamenta el orden de prioridades: hora de oro, lesiones que matan en tiempos reproducibles y orden en que matan",
+    "puntos": 0.5,
+    "claves": [
+     "hora de oro",
+     "reproducibles",
+     "exanguinante"
+    ]
+   },
+   {
+    "elemento": "X y A: control de la hemorragia externa y secuencia de la vía aérea con control cervical hasta la intubación si Glasgow ≤ 8",
+    "puntos": 0.5,
+    "claves": [
+     "torniquete",
+     "columna cervical",
+     "cánula orofaríngea",
+     "Glasgow de 8"
+    ]
+   },
+   {
+    "elemento": "B: oxígeno suplementario a todo traumatizado y exploración del tórax",
+    "puntos": 0.25,
+    "claves": [
+     "oxígeno suplementario",
+     "ausculta"
+    ]
+   },
+   {
+    "elemento": "C: shock hemorrágico hasta demostrar lo contrario, dos vías cortas de grueso calibre, pruebas cruzadas y focos de sangrado",
+    "puntos": 0.75,
+    "claves": [
+     "hemorrágico",
+     "dos vías",
+     "grueso calibre",
+     "pruebas cruzadas",
+     "pelvis"
+    ]
+   },
+   {
+    "elemento": "D: pupilas y escala de Glasgow",
+    "puntos": 0.25,
+    "claves": [
+     "pupilas",
+     "Glasgow"
+    ]
+   },
+   {
+    "elemento": "E: desvestir y prevenir la hipotermia",
+    "puntos": 0.25,
+    "claves": [
+     "desviste",
+     "hipotermia"
+    ]
+   },
+   {
+    "elemento": "Complementos: monitorización, sondas, radiografías de tórax y pelvis y eco FAST; estudios especiales solo con estabilidad",
+    "puntos": 0.5,
+    "claves": [
+     "pulsioximetría",
+     "sonda gástrica",
+     "eco FAST",
+     "estable"
+    ]
+   }
+  ],
+  "respuesta_modelo": "El método ATLS es el estándar para la atención en la primera hora, la «hora de oro», en la que se concentra el segundo pico de mortalidad. Parte de que las lesiones con compromiso vital matan en periodos de tiempo reproducibles, y por eso se tratan en el orden en que matan: hemorragia externa exanguinante, pérdida de la vía aérea, de la capacidad ventilatoria, de sangre circulante y déficit neurológico. De ahí la secuencia XABCDE, que además proporciona un lenguaje común al equipo. X: control de la hemorragia externa exanguinante, con compresión o torniquete. A: vía aérea con control de la columna cervical. Si la paciente habla con claridad no suele haber compromiso inmediato; si no, se aspiran secreciones y se buscan cuerpos extraños, se eleva la mandíbula protegiendo la columna cervical, se coloca una cánula orofaríngea si está inconsciente y se intuba si hay TCE grave con Glasgow de 8 o menos; la cricotiroidotomía es muy infrecuente. B: ventilación. Todo traumatizado recibe oxígeno suplementario, y se inspecciona, palpa y ausculta el tórax, porque ventilar exige una función adecuada de pulmones, pared torácica y diafragma. C: circulación. La taquicardia y la hipotensión de esta paciente son de origen hemorrágico hasta que se demuestre lo contrario: hay que detener la hemorragia y reponer la volemia con dos vías periféricas cortas y de grueso calibre, extrayendo sangre para grupo y pruebas cruzadas, y buscar el sangrado en tórax, abdomen, pelvis-retroperitoneo y huesos largos. D: déficit neurológico, valorando pupilas y escala de Glasgow. E: exposición. Se desviste por completo a la paciente para explorarla y después se la cubre; prevenir la hipotermia es tan importante como el resto del reconocimiento primario. Los complementos incluyen monitorización electrocardiográfica, constantes vitales y pulsioximetría, sonda gástrica, por vía oral si se sospecha fractura de base de cráneo, sonda vesical, y radiografía de tórax, radiografía de pelvis y eco FAST en la sala, que no deben omitirse ni siquiera en la embarazada. Los estudios diagnósticos especiales, como la TC, se reservan para cuando la paciente esté hemodinámicamente estable.",
+  "explanation": "La pregunta evalúa el núcleo de la clase de politraumatismo: la secuencia XABCDE con su fundamento y sus complementos. El error más frecuente es recitar las letras sin explicar por qué se ordenan así; el alumno debe relacionar el orden con lo que mata primero al politraumatizado y con la hora de oro. Es habitual olvidar la X, el control de la hemorragia externa exanguinante, que precede a la vía aérea, y omitir el control de la columna cervical en la A. En la C se penaliza no afirmar que el shock del traumatizado es hemorrágico mientras no se demuestre lo contrario, y confundir el acceso adecuado con una vía central. Otro fallo habitual es tratar la exposición solo como desvestir al paciente, sin mencionar la prevención de la hipotermia. Finalmente, se valora que el alumno sitúe la TC después del reconocimiento primario y solo en el paciente estable.",
+  "teaching_point": "El reconocimiento primario sigue el orden de lo que mata primero (XABCDE), con oxígeno para todos, shock hemorrágico hasta demostrar lo contrario y prevención de la hipotermia.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Politraumatismo 2026.pdf",
+   "pagina": 14
+  },
+  "tags": [
+   "XABCDE",
+   "reconocimiento primario",
+   "ATLS",
+   "shock",
+   "hora de oro"
+  ]
  }
 ]

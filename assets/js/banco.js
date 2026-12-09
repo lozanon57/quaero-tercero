@@ -194,8 +194,8 @@ export async function seleccionar({ temas, formato, n, vistas = new Set(), regim
 
 /**
  * Simulacro completo con la estructura del examen real (CONFIG.examen),
- * repartido por todo el temario. En 3.º son 100 de test y ninguna corta ni
- * larga; los formatos con n = 0 no se piden.
+ * repartido por todo el temario: 70 test, 15 cortas y 5 largas. Un formato
+ * con n = 0 no se pide.
  */
 export async function simulacroCompleto(temasDisponibles) {
   const { test, corta, larga } = CONFIG.examen

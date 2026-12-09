@@ -176,7 +176,7 @@ export function vistaQuiz(destino, quizInicial, { alTerminar, registrar }) {
       ? `<button class="primario" id="siguiente">${Q.haySiguiente(q) ? 'Siguiente' : 'Ver resultado'}</button>`
       : esExamen
         ? `<button id="atras" ${q.indice === 0 ? 'disabled' : ''}>Anterior</button>
-           ${CONFIG.examen.test.fallo < 0 ? '<button id="blanco">Dejar en blanco</button>' : ''}
+           <button id="blanco">Dejar en blanco</button>
            <button class="primario" id="siguiente">${Q.haySiguiente(q) ? 'Siguiente' : 'Terminar'}</button>`
         : `<button class="primario" id="comprobar">Comprobar</button>`
 
@@ -354,29 +354,6 @@ const dec = (x, d) => Number(x).toLocaleString('es-ES', { minimumFractionDigits:
 const conSigno = (x, d) => (x > 0 ? '+' : x < 0 ? '−' : '') + dec(Math.abs(x), d)
 const unoVarios = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`
 
-/**
- * Marcador de un examen sin penalización (3.º): aciertos, y su equivalencia
- * sobre 100 frente al nivel aceptable de resultados (NAR). Sin «suspenso» en
- * rojo: el NAR es una referencia del tribunal, no la nota de esta tanda.
- */
-function resumenSinPenalizacion(t) {
-  const { nar } = CONFIG.examen
-  const respondidas = t.aciertos + t.fallos
-  const sobre100 = t.n ? Math.round((t.aciertos / t.n) * 100) : 0
-  const comparacion =
-    t.n < 20
-      ? 'Con tan pocas preguntas la proyección sobre 100 es orientativa.'
-      : sobre100 >= nar.medio
-        ? `Está por encima del NAR medio (${nar.medio}).`
-        : `El NAR medio de los últimos años es ${nar.medio} (entre ${nar.minimo} y ${nar.maximo}).`
-  return `<div class="aviso-caja">
-      <strong>Con las reglas del examen:</strong> ${unoVarios(t.aciertos, 'acierto', 'aciertos')} de
-      ${t.n}${respondidas < t.n ? ` (${t.n - respondidas} sin responder)` : ''}; los fallos no restan.
-      Sobre 100 preguntas serían unos <strong>${sobre100} aciertos</strong>. ${comparacion}
-      Como fallar no descuenta, en el examen no dejes ninguna en blanco.
-    </div>`
-}
-
 export function vistaResultado(destino, q, res, { alVolver, alRepasar }) {
   nuevaVista(destino)
   const m = res.marcador
@@ -386,18 +363,14 @@ export function vistaResultado(destino, q, res, { alVolver, alRepasar }) {
     <section class="tarjeta">
       <h1>Resultado</h1>
       <div class="rejilla tres" style="margin:1.2rem 0">
-        <div class="metrica"><div class="valor">${
-          CONFIG.examen.test.fallo === 0 ? pct(m.test.n ? m.test.aciertos / m.test.n : 0) : dec(m.total, 2)
-        }</div><div class="etiqueta">${CONFIG.examen.test.fallo === 0 ? 'de aciertos' : 'puntos obtenidos'}</div></div>
+        <div class="metrica"><div class="valor">${dec(m.total, 2)}</div><div class="etiqueta">puntos obtenidos</div></div>
         <div class="metrica"><div class="valor">${m.test.aciertos}/${m.test.n}</div><div class="etiqueta">test acertados</div></div>
         <div class="metrica"><div class="valor">${res.minutos}</div><div class="etiqueta">${res.minutos === 1 ? 'minuto' : 'minutos'}</div></div>
         <div class="metrica"><div class="valor">${res.segundosMedianosTest ?? '—'}</div><div class="etiqueta">segundos por pregunta</div></div>
       </div>
 
-      ${crudo(m.test.n && CONFIG.examen.test.fallo === 0 ? resumenSinPenalizacion(m.test) : '')}
-
       ${crudo(
-        m.test.n && CONFIG.examen.test.fallo < 0
+        m.test.n
           ? `<div class="aviso-caja ${m.test.fallos > m.test.enBlanco * 3 ? 'atencion' : ''}">
               <strong>Con las reglas del examen:</strong> ${unoVarios(m.test.aciertos, 'acierto', 'aciertos')}
               (${conSigno(m.test.aciertos, 0)}), ${unoVarios(m.test.fallos, 'fallo', 'fallos')}

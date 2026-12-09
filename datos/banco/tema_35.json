@@ -18,19 +18,15 @@
    },
    {
     "id": "C",
-    "text": "Al anestesiólogo"
-   },
-   {
-    "id": "D",
     "text": "Al primer ayudante"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Al cirujano principal"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La clase presenta el quirófano como un equipo en el que cada miembro tiene una tarea concreta: el cirujano dirige y decide, los ayudantes exponen el campo, el anestesiólogo se ocupa de la vía aérea, la instrumentista del instrumental y el recuento, y la circulante hace de enlace con el exterior. Opción A: es correcta; el instrumental y el recuento son la función propia de la instrumentista. Opción B: la circulante es el enlace con fuera del campo estéril, trae material y comunica con el exterior, pero el recuento no es su función definida en la diapositiva. Opción C: el anestesiólogo se responsabiliza de la vía aérea y del estado del paciente dormido, no del material. Opción D: los ayudantes exponen el campo para que el cirujano vea. Opción E: el cirujano dirige y decide, pero delega el control del instrumental. La diapositiva insiste además en que lo que más falla no es la técnica, sino la comunicación. Punto de enseñanza: Cirujano decide, ayudantes exponen, anestesiólogo lleva la vía aérea, instrumentista instrumental y recuento, circulante enlace con fuera; lo que más falla es la comunicación.",
+  "explanation": "La clase presenta el quirófano como un equipo en el que cada miembro tiene una tarea concreta: el cirujano dirige y decide, los ayudantes exponen el campo, el anestesiólogo se ocupa de la vía aérea, la instrumentista del instrumental y el recuento, y la circulante hace de enlace con el exterior. Opción A: es correcta; el instrumental y el recuento son la función propia de la instrumentista. Opción B: la circulante es el enlace con fuera del campo estéril, trae material y comunica con el exterior, pero el recuento no es su función definida en la diapositiva. Opción C: los ayudantes exponen el campo para que el cirujano vea. Opción D: el cirujano dirige y decide, pero delega el control del instrumental. La diapositiva insiste además en que lo que más falla no es la técnica, sino la comunicación. Punto de enseñanza: Cirujano decide, ayudantes exponen, anestesiólogo lleva la vía aérea, instrumentista instrumental y recuento, circulante enlace con fuera; lo que más falla es la comunicación.",
   "teaching_point": "Cirujano decide, ayudantes exponen, anestesiólogo lleva la vía aérea, instrumentista instrumental y recuento, circulante enlace con fuera; lo que más falla es la comunicación.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -67,15 +63,11 @@
    },
    {
     "id": "D",
-    "text": "Asegura la vía aérea mediante intubación sin necesidad de hipnosis"
-   },
-   {
-    "id": "E",
     "text": "Suma hipnosis, analgesia y relajación con menor dosis de fármacos"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La clase distingue tres tipos de anestesia: local (una zona, paciente despierto que conserva sus reflejos), regional (un territorio, mediante epidural o bloqueo, en la que el paciente conserva la respiración) y general (todo el organismo, con inconsciencia, que obliga a controlar la vía aérea). Opción A: la inconsciencia es propia de la anestesia general, no de la regional. Opción B: describe la anestesia local, que actúa sobre una zona y no sobre un territorio como el inguinal bajo epidural. Opción C: es correcta; la regional anestesia un territorio y conserva la respiración, lo que evita manipular la vía aérea de un paciente con EPOC. Opción D: la intubación y el control de la vía aérea son obligados en la general, no en la regional. Opción E: hipnosis, analgesia y relajación son los tres componentes de la anestesia general. Punto de enseñanza: Local: zona y reflejos conservados; regional: territorio y respiración conservada; general: inconsciencia y obligación de controlar la vía aérea.",
+  "explanation": "La clase distingue tres tipos de anestesia: local (una zona, paciente despierto que conserva sus reflejos), regional (un territorio, mediante epidural o bloqueo, en la que el paciente conserva la respiración) y general (todo el organismo, con inconsciencia, que obliga a controlar la vía aérea). Opción A: la inconsciencia es propia de la anestesia general, no de la regional. Opción B: describe la anestesia local, que actúa sobre una zona y no sobre un territorio como el inguinal bajo epidural. Opción C: es correcta; la regional anestesia un territorio y conserva la respiración, lo que evita manipular la vía aérea de un paciente con EPOC. Opción D: hipnosis, analgesia y relajación son los tres componentes de la anestesia general. Punto de enseñanza: Local: zona y reflejos conservados; regional: territorio y respiración conservada; general: inconsciencia y obligación de controlar la vía aérea.",
   "teaching_point": "Local: zona y reflejos conservados; regional: territorio y respiración conservada; general: inconsciencia y obligación de controlar la vía aérea.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -100,27 +92,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Hipotermia inducida por los gases anestésicos"
-   },
-   {
-    "id": "B",
     "text": "Despertar intraoperatorio en curso"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Fallo de la pulsioximetría por mala colocación"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Bloqueo neuromuscular insuficiente"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Intubación esofágica del tubo endotraqueal"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La capnografía forma parte de la monitorización básica de todo paciente anestesiado y la clase la destaca porque detecta en segundos que el tubo no está en la tráquea: si el tubo se va al esófago no hay curva de capnografía. La saturación puede mantenerse normal durante unos minutos gracias a la preoxigenación, por eso no tranquiliza. Opción A: la hipotermia no hace desaparecer el CO2 espirado. Opción B: el despertar intraoperatorio no se manifiesta como ausencia de curva. Opción C: la pulsioximetría marca 98 % y no explica la falta de CO2. Opción D: un bloqueo insuficiente produce movimientos o tos, no la ausencia total de capnografía. Opción E: es correcta; sin curva de capnografía tras intubar hay que sospechar intubación esofágica. La diapositiva recuerda que, sin capnografía, se produce el 74 % de las muertes por vía aérea. Punto de enseñanza: Sin curva de capnografía tras intubar, el tubo está en el esófago hasta que se demuestre lo contrario; la capnografía lo dice en segundos.",
+  "correct_answer": "D",
+  "explanation": "La capnografía forma parte de la monitorización básica de todo paciente anestesiado y la clase la destaca porque detecta en segundos que el tubo no está en la tráquea: si el tubo se va al esófago no hay curva de capnografía. La saturación puede mantenerse normal durante unos minutos gracias a la preoxigenación, por eso no tranquiliza. Opción A: el despertar intraoperatorio no se manifiesta como ausencia de curva. Opción B: la pulsioximetría marca 98 % y no explica la falta de CO2. Opción C: un bloqueo insuficiente produce movimientos o tos, no la ausencia total de capnografía. Opción D: es correcta; sin curva de capnografía tras intubar hay que sospechar intubación esofágica. La diapositiva recuerda que, sin capnografía, se produce el 74 % de las muertes por vía aérea. Punto de enseñanza: Sin curva de capnografía tras intubar, el tubo está en el esófago hasta que se demuestre lo contrario; la capnografía lo dice en segundos.",
   "teaching_point": "Sin curva de capnografía tras intubar, el tubo está en el esófago hasta que se demuestre lo contrario; la capnografía lo dice en segundos.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -153,19 +141,15 @@
    },
    {
     "id": "C",
-    "text": "Catéter venoso central"
-   },
-   {
-    "id": "D",
     "text": "Línea arterial"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Monitorización del bloqueo neuromuscular"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La clase separa la monitorización en dos grupos. La básica se aplica en todos los pacientes e incluye electrocardiograma, presión arterial, pulsioximetría, capnografía y temperatura. La avanzada se añade si hace falta e incluye línea arterial, catéter venoso central, índice biespectral y monitorización del bloqueo neuromuscular. Opción A: el BIS se incluye en la monitorización avanzada, no en la básica. Opción B: es correcta; la temperatura forma parte de la monitorización básica, coherente con la importancia que la clase da a evitar la hipotermia. Opción C: el catéter venoso central es monitorización avanzada. Opción D: la línea arterial es invasiva y avanzada; la presión arterial básica es no invasiva. Opción E: la monitorización del bloqueo neuromuscular también pertenece al grupo avanzado. Punto de enseñanza: Monitorización básica en todos: ECG, presión arterial, pulsioximetría, capnografía y temperatura; el resto se añade según necesidad.",
+  "explanation": "La clase separa la monitorización en dos grupos. La básica se aplica en todos los pacientes e incluye electrocardiograma, presión arterial, pulsioximetría, capnografía y temperatura. La avanzada se añade si hace falta e incluye línea arterial, catéter venoso central, índice biespectral y monitorización del bloqueo neuromuscular. Opción A: el BIS se incluye en la monitorización avanzada, no en la básica. Opción B: es correcta; la temperatura forma parte de la monitorización básica, coherente con la importancia que la clase da a evitar la hipotermia. Opción C: la línea arterial es invasiva y avanzada; la presión arterial básica es no invasiva. Opción D: la monitorización del bloqueo neuromuscular también pertenece al grupo avanzado. Punto de enseñanza: Monitorización básica en todos: ECG, presión arterial, pulsioximetría, capnografía y temperatura; el resto se añade según necesidad.",
   "teaching_point": "Monitorización básica en todos: ECG, presión arterial, pulsioximetría, capnografía y temperatura; el resto se añade según necesidad.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -203,14 +187,10 @@
    {
     "id": "D",
     "text": "El relajante quita al paciente la capacidad de moverse y avisar"
-   },
-   {
-    "id": "E",
-    "text": "El relajante solo se usa en cesáreas, que tienen más despertares"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La diapositiva muestra la incidencia de despertar intraoperatorio: global 1:19.600, con relajante 1:8.200, sin relajante 1:135.900 y en la cesárea 1:670. La explicación es que, sin relajante, el paciente que empieza a despertar se mueve y el equipo lo ve; el relajante no despierta a nadie, sino que le quita la forma de avisar. Opción A: la clase no atribuye al relajante ninguna interacción farmacológica con los hipnóticos. Opción B: el relajante no modifica el metabolismo cerebral ni la profundidad anestésica. Opción C: el gas espirado puede vigilarse igual con relajante; de hecho la clase dice que el BIS no previene el despertar mejor que vigilar el gas espirado. Opción D: es correcta; el problema es la pérdida de la señal de alarma, el movimiento. Opción E: la cesárea es un grupo de riesgo propio, pero el relajante se usa en muchas otras cirugías. Punto de enseñanza: El relajante no causa el despertar: elimina el movimiento que lo delataría; el BIS no lo previene mejor que vigilar el gas espirado.",
+  "explanation": "La diapositiva muestra la incidencia de despertar intraoperatorio: global 1:19.600, con relajante 1:8.200, sin relajante 1:135.900 y en la cesárea 1:670. La explicación es que, sin relajante, el paciente que empieza a despertar se mueve y el equipo lo ve; el relajante no despierta a nadie, sino que le quita la forma de avisar. Opción A: la clase no atribuye al relajante ninguna interacción farmacológica con los hipnóticos. Opción B: el relajante no modifica el metabolismo cerebral ni la profundidad anestésica. Opción C: el gas espirado puede vigilarse igual con relajante; de hecho la clase dice que el BIS no previene el despertar mejor que vigilar el gas espirado. Opción D: es correcta; el problema es la pérdida de la señal de alarma, el movimiento. Punto de enseñanza: El relajante no causa el despertar: elimina el movimiento que lo delataría; el BIS no lo previene mejor que vigilar el gas espirado.",
   "teaching_point": "El relajante no causa el despertar: elimina el movimiento que lo delataría; el BIS no lo previene mejor que vigilar el gas espirado.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -247,15 +227,11 @@
    },
    {
     "id": "D",
-    "text": "Puede tomar líquidos claros hasta las 1:00"
-   },
-   {
-    "id": "E",
     "text": "Puede beber hasta una hora antes de entrar en quirófano"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La clase resume el ayuno preoperatorio con la regla 2-6-8: dos horas para líquidos claros, cuatro para leche materna, seis para fórmula infantil y comida ligera, y ocho para comida grasa o carne. Insiste en que «nada por boca desde medianoche» es un error y en que, en la práctica real, los pacientes ayunan más de 14 horas de comida y más de 9 de bebida. Opción A: es correcta; con la cirugía a las 9:00, los líquidos claros se permiten hasta las 7:00. Opción B: es exactamente la práctica que la clase califica de error. Opción C: seis horas es el plazo de comida ligera, no el de líquidos claros. Opción D: ocho horas corresponde a comida grasa o carne. Opción E: una hora es menos de lo establecido para líquidos claros y no respeta la regla. Punto de enseñanza: Regla 2-6-8: líquidos claros hasta 2 h antes; el «nada por boca desde medianoche» prolonga el ayuno sin beneficio.",
+  "explanation": "La clase resume el ayuno preoperatorio con la regla 2-6-8: dos horas para líquidos claros, cuatro para leche materna, seis para fórmula infantil y comida ligera, y ocho para comida grasa o carne. Insiste en que «nada por boca desde medianoche» es un error y en que, en la práctica real, los pacientes ayunan más de 14 horas de comida y más de 9 de bebida. Opción A: es correcta; con la cirugía a las 9:00, los líquidos claros se permiten hasta las 7:00. Opción B: es exactamente la práctica que la clase califica de error. Opción C: seis horas es el plazo de comida ligera, no el de líquidos claros. Opción D: una hora es menos de lo establecido para líquidos claros y no respeta la regla. Punto de enseñanza: Regla 2-6-8: líquidos claros hasta 2 h antes; el «nada por boca desde medianoche» prolonga el ayuno sin beneficio.",
   "teaching_point": "Regla 2-6-8: líquidos claros hasta 2 h antes; el «nada por boca desde medianoche» prolonga el ayuno sin beneficio.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -293,14 +269,10 @@
    {
     "id": "D",
     "text": "8 horas, igual que una comida completa"
-   },
-   {
-    "id": "E",
-    "text": "12 horas, por la inmadurez del vaciamiento gástrico"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La tabla de ayuno de la clase diferencia cinco tipos de ingesta: líquidos claros 2 horas, leche materna 4 horas, fórmula infantil 6 horas, comida ligera 6 horas y comida grasa o carne 8 horas. El matiz que separa al alumno de matrícula es que la leche materna tiene un plazo propio, más corto que la fórmula infantil. Opción A: dos horas es el plazo de los líquidos claros, y la leche materna no lo es. Opción B: seis horas corresponde a la fórmula infantil, no a la leche materna. Opción C: es correcta; la leche materna exige cuatro horas de ayuno. Opción D: ocho horas es el plazo de la comida grasa o con carne. Opción E: la clase no recoge un plazo de doce horas para ningún alimento; además advierte que alargar el ayuno sin motivo es un error. La clase añade que la semaglutida retrasa el vaciamiento gástrico. Punto de enseñanza: Leche materna 4 h y fórmula infantil 6 h: no son equivalentes en la tabla de ayuno.",
+  "explanation": "La tabla de ayuno de la clase diferencia cinco tipos de ingesta: líquidos claros 2 horas, leche materna 4 horas, fórmula infantil 6 horas, comida ligera 6 horas y comida grasa o carne 8 horas. El matiz que separa al alumno de matrícula es que la leche materna tiene un plazo propio, más corto que la fórmula infantil. Opción A: dos horas es el plazo de los líquidos claros, y la leche materna no lo es. Opción B: seis horas corresponde a la fórmula infantil, no a la leche materna. Opción C: es correcta; la leche materna exige cuatro horas de ayuno. Opción D: ocho horas es el plazo de la comida grasa o con carne. Punto de enseñanza: Leche materna 4 h y fórmula infantil 6 h: no son equivalentes en la tabla de ayuno.",
   "teaching_point": "Leche materna 4 h y fórmula infantil 6 h: no son equivalentes en la tabla de ayuno.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -333,19 +305,15 @@
    },
    {
     "id": "C",
-    "text": "Aumenta la mortalidad cardíaca a 30 días al 19 %"
-   },
-   {
-    "id": "D",
     "text": "Reduce la hemorragia por vasoconstricción periférica"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "No modifica la infección de herida, pero retrasa el despertar"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La diapositiva sobre la temperatura muestra que los pacientes que se enfrían (34,7 °C) presentan un 19 % de infección de herida, frente a un 6 % en los que se mantienen a 36,6 °C: el triple de infecciones. El mensaje de la clase es que mantener al paciente caliente reduce las infecciones de herida a la tercera parte, y en el resumen final añade que el frío además hace que se sangre más. Opción A: la clase no habla de la estancia en reanimación y sí demuestra un efecto sobre la infección. Opción B: es correcta; la hipotermia triplica la infección de herida. Opción C: las cifras de evento cardíaco que da la clase (9,9 % y 9,6 %) proceden de otra comparación y no se refieren a la hipotermia. Opción D: el frío aumenta el sangrado, no lo reduce. Opción E: contradice el dato central de la diapositiva. Punto de enseñanza: La hipotermia intraoperatoria triplica la infección de herida y aumenta el sangrado; mantener la normotermia es una medida de prevención de primer orden.",
+  "explanation": "La diapositiva sobre la temperatura muestra que los pacientes que se enfrían (34,7 °C) presentan un 19 % de infección de herida, frente a un 6 % en los que se mantienen a 36,6 °C: el triple de infecciones. El mensaje de la clase es que mantener al paciente caliente reduce las infecciones de herida a la tercera parte, y en el resumen final añade que el frío además hace que se sangre más. Opción A: la clase no habla de la estancia en reanimación y sí demuestra un efecto sobre la infección. Opción B: es correcta; la hipotermia triplica la infección de herida. Opción C: el frío aumenta el sangrado, no lo reduce. Opción D: contradice el dato central de la diapositiva. Punto de enseñanza: La hipotermia intraoperatoria triplica la infección de herida y aumenta el sangrado; mantener la normotermia es una medida de prevención de primer orden.",
   "teaching_point": "La hipotermia intraoperatoria triplica la infección de herida y aumenta el sangrado; mantener la normotermia es una medida de prevención de primer orden.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -382,15 +350,11 @@
    },
    {
     "id": "D",
-    "text": "Un aumento claro de la mortalidad a 30 días por hipertermia"
-   },
-   {
-    "id": "E",
     "text": "Ningún beneficio añadido en eventos cardíacos o muerte a 30 días"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La diapositiva de la temperatura tiene dos mitades. La primera muestra que el enfriamiento triplica la infección de herida. La segunda, «pero sin pasarse», compara pacientes calentados a 37,1 °C con otros a 35,6 °C: el evento cardíaco o la muerte a 30 días fue del 9,9 % frente al 9,6 %, de modo que calentar más no añade nada. Opción A: la reducción a la tercera parte se refiere a la infección de herida al evitar la hipotermia, no a los eventos cardíacos por calentar más. Opción B: la clase no atribuye ese efecto al calentamiento. Opción C: la clase no muestra ningún beneficio adicional sobre la infección por encima de la normotermia. Opción D: tampoco hay un aumento claro de la mortalidad; las cifras son prácticamente iguales. Opción E: es correcta; calentar más allá no aporta beneficio en el resultado cardíaco. Punto de enseñanza: Hay que evitar la hipotermia, pero calentar por encima de la normotermia no añade beneficio cardíaco ni de supervivencia.",
+  "correct_answer": "D",
+  "explanation": "La diapositiva de la temperatura tiene dos mitades. La primera muestra que el enfriamiento triplica la infección de herida. La segunda, «pero sin pasarse», compara pacientes calentados a 37,1 °C con otros a 35,6 °C: el evento cardíaco o la muerte a 30 días fue del 9,9 % frente al 9,6 %, de modo que calentar más no añade nada. Opción A: la reducción a la tercera parte se refiere a la infección de herida al evitar la hipotermia, no a los eventos cardíacos por calentar más. Opción B: la clase no atribuye ese efecto al calentamiento. Opción C: la clase no muestra ningún beneficio adicional sobre la infección por encima de la normotermia. Opción D: es correcta; calentar más allá no aporta beneficio en el resultado cardíaco. Punto de enseñanza: Hay que evitar la hipotermia, pero calentar por encima de la normotermia no añade beneficio cardíaco ni de supervivencia.",
   "teaching_point": "Hay que evitar la hipotermia, pero calentar por encima de la normotermia no añade beneficio cardíaco ni de supervivencia.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -423,19 +387,15 @@
    },
    {
     "id": "C",
-    "text": "El drenaje profiláctico colocado en el tejido subcutáneo"
-   },
-   {
-    "id": "D",
     "text": "La antisepsia de la piel con clorhexidina alcohólica"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "El protector de herida en la laparotomía"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "El gráfico de la clase sitúa cada medida respecto a la línea de no efecto. A la izquierda, con menos infección, quedan la clorhexidina alcohólica y el antibiótico oral en cirugía de recto. Sobre la línea, sin efecto demostrado, la ducha con clorhexidina, la maquinilla frente a no retirar el vello, el protector de herida y el drenaje profiláctico. A la derecha, con más infección, el paño adhesivo y la cuchilla de afeitar. Opción A: la ducha con clorhexidina cruza la línea de no efecto. Opción B: el paño adhesivo aumenta la infección. Opción C: el drenaje profiláctico no la reduce. Opción D: es correcta; la clorhexidina alcohólica reduce de forma clara la infección de sitio quirúrgico. Opción E: el protector de herida tampoco muestra beneficio en el gráfico de la clase. Punto de enseñanza: Reducen la infección la clorhexidina alcohólica y el antibiótico oral en recto; la ducha, el protector y el drenaje no; el paño adhesivo y la cuchilla la aumentan.",
+  "correct_answer": "C",
+  "explanation": "El gráfico de la clase sitúa cada medida respecto a la línea de no efecto. A la izquierda, con menos infección, quedan la clorhexidina alcohólica y el antibiótico oral en cirugía de recto. Sobre la línea, sin efecto demostrado, la ducha con clorhexidina, la maquinilla frente a no retirar el vello, el protector de herida y el drenaje profiláctico. A la derecha, con más infección, el paño adhesivo y la cuchilla de afeitar. Opción A: la ducha con clorhexidina cruza la línea de no efecto. Opción B: el paño adhesivo aumenta la infección. Opción C: es correcta; la clorhexidina alcohólica reduce de forma clara la infección de sitio quirúrgico. Opción D: el protector de herida tampoco muestra beneficio en el gráfico de la clase. Punto de enseñanza: Reducen la infección la clorhexidina alcohólica y el antibiótico oral en recto; la ducha, el protector y el drenaje no; el paño adhesivo y la cuchilla la aumentan.",
   "teaching_point": "Reducen la infección la clorhexidina alcohólica y el antibiótico oral en recto; la ducha, el protector y el drenaje no; el paño adhesivo y la cuchilla la aumentan.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -464,23 +424,19 @@
    },
    {
     "id": "B",
-    "text": "La noche anterior y suspenderlo al alta"
-   },
-   {
-    "id": "C",
     "text": "En la hora previa a la incisión y suspenderlo al cerrar"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Tras la incisión, cuando se abre el intestino, y mantenerlo 48 horas"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "En la hora previa a la incisión y mantenerlo cinco días"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "La clase representa una línea temporal: se pone el antibiótico, se corta la piel y se cierra la herida. El antibiótico se pone menos de una hora antes de la incisión, porque debe estar ya en el tejido cuando se corta la piel, que es cuando entran las bacterias. Y se suspende al cerrar, porque prolongarlo solo crea resistencias. Opción A: administrarlo al terminar es tarde; las bacterias entraron con la incisión. Opción B: la noche anterior queda muy lejos del momento crítico y no tiene sentido mantenerlo hasta el alta. Opción C: es correcta; en la hora previa a la incisión y se suspende al cerrar. Opción D: administrarlo después de la incisión llega tarde y prolongarlo no aporta beneficio. Opción E: el momento de inicio es adecuado, pero mantenerlo varios días solo favorece las resistencias. Punto de enseñanza: Profilaxis antibiótica: en la hora previa a la incisión, para que esté en el tejido al cortar, y se suspende al cerrar.",
+  "correct_answer": "B",
+  "explanation": "La clase representa una línea temporal: se pone el antibiótico, se corta la piel y se cierra la herida. El antibiótico se pone menos de una hora antes de la incisión, porque debe estar ya en el tejido cuando se corta la piel, que es cuando entran las bacterias. Y se suspende al cerrar, porque prolongarlo solo crea resistencias. Opción A: administrarlo al terminar es tarde; las bacterias entraron con la incisión. Opción B: es correcta; en la hora previa a la incisión y se suspende al cerrar. Opción C: administrarlo después de la incisión llega tarde y prolongarlo no aporta beneficio. Opción D: el momento de inicio es adecuado, pero mantenerlo varios días solo favorece las resistencias. Punto de enseñanza: Profilaxis antibiótica: en la hora previa a la incisión, para que esté en el tejido al cortar, y se suspende al cerrar.",
   "teaching_point": "Profilaxis antibiótica: en la hora previa a la incisión, para que esté en el tejido al cortar, y se suspende al cerrar.",
   "guideline_ref": "Guía de profilaxis antibiótica quirúrgica, CDC 2017",
   "fuente_clase": {
@@ -517,15 +473,11 @@
    },
    {
     "id": "D",
-    "text": "Colocarla en litotomía en lugar de decúbito supino"
-   },
-   {
-    "id": "E",
     "text": "Mantener el brazo en abducción por debajo de 90 grados"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La clase enumera lo que se hace siempre al colocar al paciente, sea cual sea la postura (boca arriba, boca abajo, de lado o en litotomía): acolchar talones, sacro y demás huesos que apoyan; proteger los ojos porque el paciente no parpadea y la córnea se seca; fijarlo a la mesa porque la mesa se va a inclinar; y mantener el brazo a menos de 90 grados, porque si no se estira el plexo braquial. Opción A: acolchar previene lesiones por presión en los puntos de apoyo, no una lesión de todo el brazo. Opción B: proteger los ojos evita la lesión corneal. Opción C: fijar evita caídas o desplazamientos al inclinar la mesa. Opción D: la litotomía es un tipo de postura, no una medida de protección. Opción E: es correcta; la abducción por encima de 90 grados estira el plexo braquial. La clase recalca que, si el paciente sale con una lesión de colocación, es culpa nuestra. Punto de enseñanza: Brazo a menos de 90 grados para no estirar el plexo braquial; además acolchar, proteger los ojos y fijar al paciente siempre.",
+  "correct_answer": "D",
+  "explanation": "La clase enumera lo que se hace siempre al colocar al paciente, sea cual sea la postura (boca arriba, boca abajo, de lado o en litotomía): acolchar talones, sacro y demás huesos que apoyan; proteger los ojos porque el paciente no parpadea y la córnea se seca; fijarlo a la mesa porque la mesa se va a inclinar; y mantener el brazo a menos de 90 grados, porque si no se estira el plexo braquial. Opción A: acolchar previene lesiones por presión en los puntos de apoyo, no una lesión de todo el brazo. Opción B: proteger los ojos evita la lesión corneal. Opción C: fijar evita caídas o desplazamientos al inclinar la mesa. Opción D: es correcta; la abducción por encima de 90 grados estira el plexo braquial. La clase recalca que, si el paciente sale con una lesión de colocación, es culpa nuestra. Punto de enseñanza: Brazo a menos de 90 grados para no estirar el plexo braquial; además acolchar, proteger los ojos y fijar al paciente siempre.",
   "teaching_point": "Brazo a menos de 90 grados para no estirar el plexo braquial; además acolchar, proteger los ojos y fijar al paciente siempre.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -562,15 +514,11 @@
    },
    {
     "id": "D",
-    "text": "Deja una cicatriz externa de mayor tamaño"
-   },
-   {
-    "id": "E",
     "text": "Ofrece una visibilidad inferior a la de la vía transorificial"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La diapositiva sobre las vías de abordaje presenta las ventajas y los inconvenientes de cada una. La cirugía abierta ofrece máxima visibilidad y tacto directo, a cambio de más dolor y una recuperación larga. La endoscópica consigue menos dolor y menos estancia, pero es difícil de aprender y no permite el tacto. La transorificial no deja cicatriz externa, pero sirve para muy pocos casos. Opción A: más dolor y recuperación larga son el precio de la vía abierta. Opción B: es correcta; la curva de aprendizaje y la pérdida del tacto son el precio de la endoscópica. Opción C: aplicable a muy pocos casos es el inconveniente de la vía transorificial. Opción D: la endoscopia no deja una cicatriz mayor; la ausencia de cicatriz externa es la ventaja de la transorificial. Opción E: la clase no compara así la visibilidad; la máxima visibilidad se asocia a la vía abierta. Punto de enseñanza: Abierta: visibilidad y tacto, pero más dolor; endoscópica: menos dolor y estancia, pero difícil y sin tacto; transorificial: sin cicatriz, para muy pocos casos.",
+  "explanation": "La diapositiva sobre las vías de abordaje presenta las ventajas y los inconvenientes de cada una. La cirugía abierta ofrece máxima visibilidad y tacto directo, a cambio de más dolor y una recuperación larga. La endoscópica consigue menos dolor y menos estancia, pero es difícil de aprender y no permite el tacto. La transorificial no deja cicatriz externa, pero sirve para muy pocos casos. Opción A: más dolor y recuperación larga son el precio de la vía abierta. Opción B: es correcta; la curva de aprendizaje y la pérdida del tacto son el precio de la endoscópica. Opción C: aplicable a muy pocos casos es el inconveniente de la vía transorificial. Opción D: la clase no compara así la visibilidad; la máxima visibilidad se asocia a la vía abierta. Punto de enseñanza: Abierta: visibilidad y tacto, pero más dolor; endoscópica: menos dolor y estancia, pero difícil y sin tacto; transorificial: sin cicatriz, para muy pocos casos.",
   "teaching_point": "Abierta: visibilidad y tacto, pero más dolor; endoscópica: menos dolor y estancia, pero difícil y sin tacto; transorificial: sin cicatriz, para muy pocos casos.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -595,27 +543,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Puntos sueltos grandes y separados, con relación hebra/herida 2:1"
-   },
-   {
-    "id": "B",
     "text": "Sutura continua con puntos grandes y separados, con relación 2:1"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Puntos sueltos pequeños y juntos, con relación hebra/herida de 1:1"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Sutura continua con puntos pequeños y juntos, con relación hebra/herida 4:1"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Cierre por planos con puntos totales y relación hebra/herida 3:1"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "La clase compara dos maneras de cerrar la pared abdominal. Con puntos grandes y separados la relación entre la longitud de la hebra y la de la herida es 2:1 y la tasa de hernias al año alcanza el 21 %. Con puntos pequeños y juntos la relación es 4:1 y la tasa baja al 13 %. La diapositiva siguiente concreta la técnica: sutura continua, puntos pequeños y muy juntos, y la hebra cuatro veces más larga que la herida. Opción A: corresponde a la técnica con más hernias. Opción B: la sutura continua es correcta, pero los puntos grandes y la relación 2:1 no. Opción C: la relación 1:1 no aparece en la clase y es insuficiente. Opción D: es correcta; sutura continua, puntos pequeños y juntos, relación 4:1. Opción E: no es una técnica presentada en la clase. Punto de enseñanza: Cierre de laparotomía: sutura continua, puntos pequeños y juntos, hebra cuatro veces la longitud de la herida (13 % frente a 21 % de hernias).",
+  "correct_answer": "C",
+  "explanation": "La clase compara dos maneras de cerrar la pared abdominal. Con puntos grandes y separados la relación entre la longitud de la hebra y la de la herida es 2:1 y la tasa de hernias al año alcanza el 21 %. Con puntos pequeños y juntos la relación es 4:1 y la tasa baja al 13 %. La diapositiva siguiente concreta la técnica: sutura continua, puntos pequeños y muy juntos, y la hebra cuatro veces más larga que la herida. Opción A: la sutura continua es correcta, pero los puntos grandes y la relación 2:1 no. Opción B: la relación 1:1 no aparece en la clase y es insuficiente. Opción C: es correcta; sutura continua, puntos pequeños y juntos, relación 4:1. Opción D: no es una técnica presentada en la clase. Punto de enseñanza: Cierre de laparotomía: sutura continua, puntos pequeños y juntos, hebra cuatro veces la longitud de la herida (13 % frente a 21 % de hernias).",
   "teaching_point": "Cierre de laparotomía: sutura continua, puntos pequeños y juntos, hebra cuatro veces la longitud de la herida (13 % frente a 21 % de hernias).",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -644,23 +588,19 @@
    },
    {
     "id": "B",
-    "text": "Es un requisito de cortesía exigido por el consentimiento informado"
-   },
-   {
-    "id": "C",
     "text": "Permite comprobar que el paciente, la operación y el lado son correctos"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Sirve para registrar quién realiza el recuento final de gasas"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Sustituye a la confirmación del etiquetado de las muestras"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La clase presenta los tres momentos de la lista de verificación: antes de dormir al paciente se confirma que paciente, operación y lado son correctos; antes de cortar todos se presentan y se dice qué se va a hacer; y antes de irse se hace el recuento de gasas y el etiquetado de muestras. La pausa del medio es la que de verdad cambia las cosas, porque presentarse por el nombre no es cortesía: hace que la enfermera se atreva a decir que algo no cuadra. Opción A: es correcta; el objetivo es abrir la comunicación del equipo. Opción B: no tiene relación con el consentimiento informado. Opción C: la identidad, la operación y el lado se comprueban antes de la inducción. Opción D: el recuento se hace antes de salir del quirófano. Opción E: el etiquetado de muestras pertenece también al tercer momento. Punto de enseñanza: La pausa antes de cortar es la que cambia las cosas: presentarse por el nombre permite que cualquiera avise si algo no cuadra.",
+  "explanation": "La clase presenta los tres momentos de la lista de verificación: antes de dormir al paciente se confirma que paciente, operación y lado son correctos; antes de cortar todos se presentan y se dice qué se va a hacer; y antes de irse se hace el recuento de gasas y el etiquetado de muestras. La pausa del medio es la que de verdad cambia las cosas, porque presentarse por el nombre no es cortesía: hace que la enfermera se atreva a decir que algo no cuadra. Opción A: es correcta; el objetivo es abrir la comunicación del equipo. Opción B: la identidad, la operación y el lado se comprueban antes de la inducción. Opción C: el recuento se hace antes de salir del quirófano. Opción D: el etiquetado de muestras pertenece también al tercer momento. Punto de enseñanza: La pausa antes de cortar es la que cambia las cosas: presentarse por el nombre permite que cualquiera avise si algo no cuadra.",
   "teaching_point": "La pausa antes de cortar es la que cambia las cosas: presentarse por el nombre permite que cualquiera avise si algo no cuadra.",
   "guideline_ref": "Lista OMS de verificación de la seguridad de la cirugía (2009)",
   "fuente_clase": {
@@ -673,5 +613,221 @@
    "comunicación"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T35-C001",
+  "tema": 35,
+  "bloque": "proceso",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La anestesia general lleva al paciente a la inconsciencia y la clase la descompone en tres componentes que se administran y se vigilan por separado. Enumere, en un máximo de veinte palabras, esos tres componentes y el objetivo de cada uno.",
+  "respuesta_canonica": "Hipnosis, analgesia y relajación: que no se entere, que no le duela y que se pueda operar",
+  "aceptadas": [
+   "Hipnosis o inconsciencia, analgesia o ausencia de dolor y relajación muscular para operar",
+   "Hipnosis: que no se entere. Analgesia: que no le duela. Relajación: que el cirujano pueda operar",
+   "Sueño (hipnosis), control del dolor (analgesia) y relajación muscular que permite trabajar al cirujano",
+   "Hipnosis, analgesia y relajación neuromuscular"
+  ],
+  "conceptos_clave": [
+   "hipnosis",
+   "analgesia",
+   "relajacion"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase distingue tres tipos de anestesia según su extensión: la local anestesia una zona y el paciente sigue despierto y conserva sus reflejos; la regional, epidural o mediante bloqueo, anestesia un territorio y el paciente conserva la respiración; y la general alcanza a todo el organismo y produce inconsciencia. La general se entiende mejor separando sus tres componentes, porque cada uno se consigue con fármacos distintos y se vigila de forma distinta: la hipnosis, para que el paciente no se entere; la analgesia, para que no le duela; y la relajación, para que el cirujano pueda operar. Lo crítico de la general es que se pierden los reflejos que protegen la vía aérea, lo que obliga a controlarla. Se considera acertada la respuesta que recoja la hipnosis, la analgesia y la relajación, aunque la finalidad de cada componente se exprese con otras palabras.",
+  "teaching_point": "Anestesia general = hipnosis (que no se entere) + analgesia (que no le duela) + relajación (que se pueda operar); obliga a controlar la vía aérea.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 39 - Intraoperatorio (alumnos).pdf",
+   "pagina": 4
+  },
+  "tags": [
+   "anestesia general",
+   "componentes de la anestesia"
+  ]
+ },
+ {
+  "id": "T35-C002",
+  "tema": 35,
+  "bloque": "proceso",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La lista de verificación quirúrgica se organiza en tres paradas breves que el equipo hace en momentos fijos de la intervención. Indique, en un máximo de veinte palabras, cuáles son esos tres momentos.",
+  "respuesta_canonica": "Antes de dormirle (entrada), antes de cortar (pausa quirúrgica) y antes de irse del quirófano (salida)",
+  "aceptadas": [
+   "Entrada antes de la inducción, pausa antes de la incisión y salida antes de abandonar el quirófano",
+   "Antes de la anestesia, antes de la incisión cutánea y antes de salir del quirófano",
+   "Entrada, pausa quirúrgica o time-out y salida",
+   "Antes de dormir al paciente, antes de cortar la piel y antes de que se vaya del quirófano"
+  ],
+  "conceptos_clave": [
+   "antes de dormir",
+   "antes de cortar",
+   "antes de irse"
+  ],
+  "max_palabras": 20,
+  "explanation": "La lista de verificación no es un formulario que se firma, sino tres paradas de alrededor de un minuto en las que el equipo habla en voz alta. Antes de dormir al paciente se comprueba que el paciente, la operación y el lado son los correctos. Antes de cortar, todos los miembros del equipo se presentan por su nombre y se dice en voz alta qué se va a hacer; la clase subraya que esta parada central es la que de verdad cambia las cosas, porque hace que cualquiera, por ejemplo la enfermera, se atreva a decir que algo no cuadra. Antes de irse se comprueban el recuento de gasas y el etiquetado de las muestras. Se considera acertada la respuesta que sitúe las tres paradas antes de la inducción, antes de la incisión y antes de que el paciente salga del quirófano, con estas u otras palabras equivalentes.",
+  "teaching_point": "Tres paradas: antes de dormirle (paciente, operación y lado), antes de cortar (presentación y plan) y antes de irse (gasas y muestras).",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27); OMS, WHO Guidelines for Safe Surgery 2009: Safe Surgery Saves Lives",
+  "fuente_clase": {
+   "archivo": "Tema 39 - Intraoperatorio (alumnos).pdf",
+   "pagina": 17
+  },
+  "tags": [
+   "lista de verificación",
+   "seguridad"
+  ]
+ },
+ {
+  "id": "T35-C003",
+  "tema": 35,
+  "bloque": "proceso",
+  "formato": "corta",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "Al preparar el campo quirúrgico se plantea qué hacer con el vello de la zona de la incisión. Según los datos de la clase sobre el riesgo de infección, ¿cuál es la conducta correcta? Responda en un máximo de veinte palabras.",
+  "respuesta_canonica": "Dejar el vello; si estorba, cortarlo con maquinilla el mismo día. La cuchilla aumenta la infección",
+  "aceptadas": [
+   "Retirarlo solo si estorba, con maquinilla y el mismo día; rasurar con cuchilla aumenta la infección",
+   "Dejar el vello; si molesta, maquinilla eléctrica el día de la cirugía, porque la cuchilla aumenta las infecciones",
+   "No rasurar; si hace falta, cortapelos el mismo día. La cuchilla empeora la infección del sitio quirúrgico"
+  ],
+  "conceptos_clave": [
+   "maquinilla",
+   "mismo dia",
+   "cuchilla",
+   "aumenta"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase presenta un gráfico de bosque con el efecto de distintas medidas de preparación sobre el riesgo de infección del sitio quirúrgico. La maquinilla comparada con no retirar el vello no cambia el riesgo, pero el rasurado con cuchilla de afeitar lo aumenta de forma clara, porque produce microerosiones de la piel que se colonizan antes de la incisión. Por eso la idea que hay que llevarse es doble: lo mejor es no quitar el vello y, si estorba para operar o para colocar los apósitos, se corta con maquinilla y el mismo día de la cirugía, nunca la noche anterior. Rasurar con cuchilla no solo no ayuda, sino que empeora el resultado. Se considera acertada la respuesta que recoja la maquinilla el mismo día como alternativa y que la cuchilla aumenta la infección.",
+  "teaching_point": "No quitar el vello; si estorba, maquinilla el mismo día. La cuchilla aumenta la infección del sitio quirúrgico.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27); OMS, Global guidelines for the prevention of surgical site infection, 2.ª ed., 2018",
+  "fuente_clase": {
+   "archivo": "Tema 39 - Intraoperatorio (alumnos).pdf",
+   "pagina": 9
+  },
+  "tags": [
+   "preparación de la piel",
+   "infección del sitio quirúrgico"
+  ]
+ },
+ {
+  "id": "T35-C004",
+  "tema": 35,
+  "bloque": "proceso",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "La clase recuerda que no hay una vía de abordaje mejor que las demás, sino una mejor para cada caso, y que cada una tiene su precio. Indique, en un máximo de veinte palabras, la ventaja y el inconveniente principales de la cirugía abierta.",
+  "respuesta_canonica": "Ventaja: máxima visibilidad y tacto directo. Inconveniente: más dolor y una recuperación más larga",
+  "aceptadas": [
+   "Se ve mejor que con otras vías y se palpa directamente, pero duele más y se recupera peor",
+   "Máxima visión y tacto directo a cambio de más dolor postoperatorio y recuperación más lenta",
+   "Ventaja la visibilidad y el tacto; inconveniente el dolor y la convalecencia prolongada"
+  ],
+  "conceptos_clave": [
+   "visibilidad",
+   "tacto",
+   "dolor",
+   "recuperacion"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase compara las tres grandes vías de abordaje. La cirugía abierta ofrece la máxima visibilidad y el tacto directo de los tejidos, lo que la hace la vía más versátil cuando la anatomía es difícil o el hallazgo es imprevisto; su precio es un mayor dolor postoperatorio y una recuperación más larga. La endoscópica reduce el dolor y la estancia, pero es difícil de aprender y se pierde el tacto. La transorificial evita la cicatriz externa, pero solo sirve para muy pocos casos. El mensaje es que la elección no responde a una jerarquía fija, sino al paciente y a la enfermedad concretos. Se considera acertada la respuesta que recoja la visibilidad y el tacto directo como ventajas y el dolor y la recuperación más larga como inconvenientes, aunque se formulen con otras palabras.",
+  "teaching_point": "Abierta: máxima visibilidad y tacto, a cambio de más dolor y recuperación larga. No hay vía mejor, sino una mejor para cada caso.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 39 - Intraoperatorio (alumnos).pdf",
+   "pagina": 12
+  },
+  "tags": [
+   "vías de abordaje",
+   "cirugía abierta"
+  ]
+ },
+ {
+  "id": "T35-L001",
+  "tema": 35,
+  "bloque": "proceso",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 58 años, sin otros antecedentes, programado para una hemicolectomía derecha por vía abierta a las 9:00. Exponga, en un máximo de 350 palabras, cómo debe prepararse al paciente durante el periodo intraoperatorio para que la operación sea segura y se reduzca la infección del sitio quirúrgico: el ayuno previo, el control de la temperatura, la preparación de la piel y del vello, las medidas que no aportan beneficio, la profilaxis antibiótica y la lista de verificación.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Aplica la regla de ayuno 2-6-8 y rechaza el ayuno desde medianoche",
+    "puntos": 0.5,
+    "claves": [
+     "2 horas",
+     "6 horas",
+     "8 horas",
+     "medianoche"
+    ]
+   },
+   {
+    "elemento": "Justifica la normotermia con el triple de infecciones y el mayor sangrado del paciente frío, sin calentar de más",
+    "puntos": 0.5,
+    "claves": [
+     "normotermia",
+     "triple",
+     "sangra",
+     "calentar"
+    ]
+   },
+   {
+    "elemento": "Prepara la piel con clorhexidina alcohólica y maneja el vello sin cuchilla",
+    "puntos": 0.5,
+    "claves": [
+     "clorhexidina alcoholica",
+     "maquinilla",
+     "cuchilla"
+    ]
+   },
+   {
+    "elemento": "Identifica medidas sin beneficio (ducha, protector de herida, drenaje) y el paño adhesivo como perjudicial",
+    "puntos": 0.5,
+    "claves": [
+     "ducha",
+     "protector de herida",
+     "drenaje",
+     "paño adhesivo"
+    ]
+   },
+   {
+    "elemento": "Administra el antibiótico en la hora previa a la incisión y lo suspende al cerrar",
+    "puntos": 0.5,
+    "claves": [
+     "menos de 1 hora",
+     "incision",
+     "suspende",
+     "resistencias"
+    ]
+   },
+   {
+    "elemento": "Describe los tres momentos de la lista de verificación y el valor de la presentación del equipo",
+    "puntos": 0.5,
+    "claves": [
+     "antes de dormir",
+     "antes de cortar",
+     "antes de irse",
+     "presenta"
+    ]
+   }
+  ],
+  "respuesta_modelo": "La preparación empieza por el ayuno. La clase aplica la regla 2-6-8: líquidos claros hasta 2 horas antes, comida ligera hasta 6 horas y comida grasa o carne hasta 8 horas. Con la operación a las 9:00, el paciente puede beber líquidos claros hasta las 7:00. La indicación de nada por boca desde medianoche es un error, y en la práctica los pacientes llegan con más de 14 horas de ayuno de comida. En el quirófano hay que mantener la normotermia. Los pacientes que terminan la cirugía a 34,7 °C tienen el triple de infecciones de herida que los mantenidos a 36,6 °C, 19 % frente a 6 %, y además el paciente frío sangra más. Ahora bien, calentar por encima de la normotermia, hasta 37,1 °C, no reduce los eventos cardíacos ni la mortalidad a 30 días. La piel se prepara con clorhexidina alcohólica, que reduce claramente la infección del sitio quirúrgico. Lo mejor es no quitar el vello; si estorba, se corta con maquinilla el mismo día, porque el rasurado con cuchilla aumenta la infección. Hay medidas que tienen toda la lógica y no aportan beneficio demostrado: la ducha con clorhexidina, el protector de herida y el drenaje profiláctico. El paño adhesivo sobre la piel incluso se asocia a más infección. El antibiótico profiláctico se administra en menos de 1 hora antes de la incisión, porque tiene que estar ya en el tejido cuando se corta la piel, que es cuando entran las bacterias. Se suspende al cerrar, ya que prolongarlo solo crea resistencias. Por último, la lista de verificación organiza tres paradas de un minuto: antes de dormir al paciente se confirman el paciente, la operación y el lado; antes de cortar, todos se presentan por su nombre y se dice en voz alta qué se va a hacer; y antes de irse se revisan el recuento de gasas y el etiquetado de las muestras. La parada central es la que más cambia las cosas, porque permite que cualquiera avise si algo no cuadra.",
+  "explanation": "La pregunta integra en un único caso las decisiones de preparación que la clase presenta por separado y que, en conjunto, determinan el riesgo de infección y de error en quirófano. Se valora que el alumno aplique las cifras concretas de la clase al caso, por ejemplo traduciendo la regla de las 2 horas a la hora límite de las 7:00, y que no se limite a enumerar recomendaciones. Los errores típicos son mantener el ayuno desde medianoche, confundir la normotermia con calentar de más, citar la ducha con clorhexidina o el drenaje como medidas eficaces, situar el antibiótico después de la incisión o prolongarlo durante 24 horas, y describir la lista de verificación como un trámite administrativo en lugar de un instrumento para obligar al equipo a comunicarse. El hilo conductor que debe aparecer es que en cirugía muchas medidas lógicas no sirven y que solo se sabe midiéndolas.",
+  "teaching_point": "Ayuno 2-6-8, normotermia, clorhexidina alcohólica, vello sin cuchilla, antibiótico antes de cortar y suspendido al cerrar, y lista de verificación hablada.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27); OMS, Global guidelines for the prevention of surgical site infection, 2.ª ed., 2018",
+  "fuente_clase": {
+   "archivo": "Tema 39 - Intraoperatorio (alumnos).pdf",
+   "pagina": 18
+  },
+  "tags": [
+   "preparación intraoperatoria",
+   "infección del sitio quirúrgico",
+   "lista de verificación"
+  ]
  }
 ]

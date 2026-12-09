@@ -23,14 +23,10 @@
    {
     "id": "D",
     "text": "La equidad"
-   },
-   {
-    "id": "E",
-    "text": "La acreditación"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La clase define tres conceptos clave de la gestión. La eficacia es la capacidad de lograr el efecto que se desea o se espera en condiciones ideales. La efectividad es la capacidad de lograr ese efecto en condiciones reales, evaluando el impacto en la población. La eficiencia es la capacidad de lograr los resultados deseados con el mínimo posible de recursos. Opción A: la eficacia es lo que mide el ensayo en condiciones ideales, no el registro en la práctica habitual. Opción B: la eficiencia relaciona resultados y recursos, y el enunciado no habla de costes. Opción C: es correcta; medir el resultado en condiciones reales y en la población es medir la efectividad. Opción D: la equidad no forma parte de las tres definiciones de la diapositiva. Opción E: la acreditación es un modelo de gestión de la calidad, no una medida de resultado. Punto de enseñanza: Eficacia: condiciones ideales; efectividad: condiciones reales y en la población; eficiencia: el resultado con el mínimo de recursos.",
+  "explanation": "La clase define tres conceptos clave de la gestión. La eficacia es la capacidad de lograr el efecto que se desea o se espera en condiciones ideales. La efectividad es la capacidad de lograr ese efecto en condiciones reales, evaluando el impacto en la población. La eficiencia es la capacidad de lograr los resultados deseados con el mínimo posible de recursos. Opción A: la eficacia es lo que mide el ensayo en condiciones ideales, no el registro en la práctica habitual. Opción B: la eficiencia relaciona resultados y recursos, y el enunciado no habla de costes. Opción C: es correcta; medir el resultado en condiciones reales y en la población es medir la efectividad. Opción D: la equidad no forma parte de las tres definiciones de la diapositiva. Punto de enseñanza: Eficacia: condiciones ideales; efectividad: condiciones reales y en la población; eficiencia: el resultado con el mínimo de recursos.",
   "teaching_point": "Eficacia: condiciones ideales; efectividad: condiciones reales y en la población; eficiencia: el resultado con el mínimo de recursos.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -68,14 +64,10 @@
    {
     "id": "D",
     "text": "Prioridad 2, en general en menos de 30 días"
-   },
-   {
-    "id": "E",
-    "text": "Por orden de llegada, como el resto de pacientes"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La clase explica que la lista de espera quirúrgica no se ordena por orden de llegada, sino según la gravedad, el riesgo y el impacto del retraso en la salud y la calidad de vida. La prioridad 1 agrupa patologías que requieren cirugía en un plazo muy corto, en general menos de 30 días, como el cáncer operable o la isquemia crítica. La prioridad 2 permite una demora, en general de menos de 90 a 180 días, aunque el retraso puede deteriorar la función o complicar la cirugía, como las hernias complejas. La prioridad 3 incluye procesos que pueden esperar más de 180 días, como los juanetes o las varices leves. Opción A: es correcta; el cáncer operable es prioridad 1. Opción B: es el plazo de la prioridad 2. Opción C: es el de la prioridad 3. Opción D: mezcla el nivel 2 con el plazo del nivel 1. Opción E: la clase rechaza expresamente el orden de llegada. Punto de enseñanza: Prioridad 1 (menos de 30 días): cáncer operable o isquemia crítica; prioridad 2: hernias complejas; prioridad 3: juanetes o varices leves.",
+  "explanation": "La clase explica que la lista de espera quirúrgica no se ordena por orden de llegada, sino según la gravedad, el riesgo y el impacto del retraso en la salud y la calidad de vida. La prioridad 1 agrupa patologías que requieren cirugía en un plazo muy corto, en general menos de 30 días, como el cáncer operable o la isquemia crítica. La prioridad 2 permite una demora, en general de menos de 90 a 180 días, aunque el retraso puede deteriorar la función o complicar la cirugía, como las hernias complejas. La prioridad 3 incluye procesos que pueden esperar más de 180 días, como los juanetes o las varices leves. Opción A: es correcta; el cáncer operable es prioridad 1. Opción B: es el plazo de la prioridad 2. Opción C: es el de la prioridad 3. Opción D: mezcla el nivel 2 con el plazo del nivel 1. Punto de enseñanza: Prioridad 1 (menos de 30 días): cáncer operable o isquemia crítica; prioridad 2: hernias complejas; prioridad 3: juanetes o varices leves.",
   "teaching_point": "Prioridad 1 (menos de 30 días): cáncer operable o isquemia crítica; prioridad 2: hernias complejas; prioridad 3: juanetes o varices leves.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -112,15 +104,11 @@
    },
    {
     "id": "D",
-    "text": "Se mide únicamente con el número de intervenciones realizadas"
-   },
-   {
-    "id": "E",
     "text": "Es relativa, sin nivel mínimo, y hay que lograr que su nivel crezca"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La clase recoge la definición de la Real Academia Española, que presenta la calidad como un conjunto de propiedades que permiten juzgar el valor de algo comparándolo con los de su especie, es decir, un concepto relativo. Desde la mejora continua añade que es un término relativo, que no hay un nivel mínimo para hablar de calidad y que hay que encontrar fórmulas para que ese nivel crezca, comparando, midiendo y definiendo indicadores que aporten valor y objetividad. Opción A: la calidad es un concepto relativo, no absoluto. Opción B: fijar un nivel mínimo es propio del modelo de acreditación, no de la idea de mejora continua. Opción C: la satisfacción es un componente subjetivo, pero la clase pide además medir con indicadores objetivos. Opción D: el volumen de actividad no basta para medir la calidad. Opción E: es correcta; recoge literalmente las tres ideas de la diapositiva. Punto de enseñanza: La calidad es relativa: no hay un nivel mínimo y se trata de hacerla crecer midiendo con indicadores y comparando con estándares.",
+  "correct_answer": "D",
+  "explanation": "La clase recoge la definición de la Real Academia Española, que presenta la calidad como un conjunto de propiedades que permiten juzgar el valor de algo comparándolo con los de su especie, es decir, un concepto relativo. Desde la mejora continua añade que es un término relativo, que no hay un nivel mínimo para hablar de calidad y que hay que encontrar fórmulas para que ese nivel crezca, comparando, midiendo y definiendo indicadores que aporten valor y objetividad. Opción A: la calidad es un concepto relativo, no absoluto. Opción B: fijar un nivel mínimo es propio del modelo de acreditación, no de la idea de mejora continua. Opción C: la satisfacción es un componente subjetivo, pero la clase pide además medir con indicadores objetivos. Opción D: es correcta; recoge literalmente las tres ideas de la diapositiva. Punto de enseñanza: La calidad es relativa: no hay un nivel mínimo y se trata de hacerla crecer midiendo con indicadores y comparando con estándares.",
   "teaching_point": "La calidad es relativa: no hay un nivel mínimo y se trata de hacerla crecer midiendo con indicadores y comparando con estándares.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -158,14 +146,10 @@
    {
     "id": "D",
     "text": "No darle el alta, porque no cumple el criterio de ausencia de sangrado"
-   },
-   {
-    "id": "E",
-    "text": "No darle el alta, porque la hernia no es una patología de CMA"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La cirugía mayor ambulatoria permite el alta el mismo día sin pernoctar, pero exige cumplir los criterios de alta que recoge la clase: signos vitales estables, dolor controlable y ausencia de sangrado. Además, entre los requisitos de selección figuran la ausencia de contraindicaciones mayores, la autonomía para caminar y alimentarse y un entorno familiar y social adecuado. Opción A: los criterios de alta no se cumplen por mayoría; el sangrado activo impide el alta. Opción B: el sangrado debe valorarse antes de que la paciente se vaya, no una semana después. Opción C: el entorno familiar es un requisito de selección, pero no compensa un criterio de alta no cumplido. Opción D: es correcta; la ausencia de sangrado es un criterio de alta y no se cumple. Opción E: la hernia inguinal es un procedimiento habitual en cirugía mayor ambulatoria y la paciente cumple los criterios de selección. Punto de enseñanza: Para el alta en CMA hacen falta signos vitales estables, dolor controlable y ausencia de sangrado; basta que falle uno para no darla.",
+  "explanation": "La cirugía mayor ambulatoria permite el alta el mismo día sin pernoctar, pero exige cumplir los criterios de alta que recoge la clase: signos vitales estables, dolor controlable y ausencia de sangrado. Además, entre los requisitos de selección figuran la ausencia de contraindicaciones mayores, la autonomía para caminar y alimentarse y un entorno familiar y social adecuado. Opción A: los criterios de alta no se cumplen por mayoría; el sangrado activo impide el alta. Opción B: el sangrado debe valorarse antes de que la paciente se vaya, no una semana después. Opción C: el entorno familiar es un requisito de selección, pero no compensa un criterio de alta no cumplido. Opción D: es correcta; la ausencia de sangrado es un criterio de alta y no se cumple. Punto de enseñanza: Para el alta en CMA hacen falta signos vitales estables, dolor controlable y ausencia de sangrado; basta que falle uno para no darla.",
   "teaching_point": "Para el alta en CMA hacen falta signos vitales estables, dolor controlable y ausencia de sangrado; basta que falle uno para no darla.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -198,19 +182,15 @@
    },
    {
     "id": "C",
-    "text": "La distancia al hospital, que es demasiado corta"
-   },
-   {
-    "id": "D",
     "text": "El tipo de hernia, que exige siempre hospitalización"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La convivencia con su pareja, que no garantiza la vigilancia"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La clase enumera los requisitos de selección de pacientes para cirugía mayor ambulatoria: ausencia de contraindicaciones mayores, entre las que cita las coagulopatías y las alteraciones psiquiátricas graves; ser autónomo para caminar y alimentarse; contar con un entorno familiar y social adecuado; y cumplir después los criterios de alta. El caso está construido para que todos los demás requisitos se cumplan, de modo que el único obstáculo es la hemofilia, una coagulopatía. Opción A: la juventud no es una contraindicación en la clase. Opción B: es correcta; la coagulopatía es una contraindicación mayor para la cirugía mayor ambulatoria. Opción C: vivir cerca del hospital no es un problema. Opción D: la clase no excluye la hernia umbilical de la ambulatoria. Opción E: la convivencia con su pareja es precisamente un entorno familiar adecuado. Punto de enseñanza: Contraindicaciones mayores para CMA: coagulopatías y alteraciones psiquiátricas graves, aunque el resto de requisitos se cumplan.",
+  "explanation": "La clase enumera los requisitos de selección de pacientes para cirugía mayor ambulatoria: ausencia de contraindicaciones mayores, entre las que cita las coagulopatías y las alteraciones psiquiátricas graves; ser autónomo para caminar y alimentarse; contar con un entorno familiar y social adecuado; y cumplir después los criterios de alta. El caso está construido para que todos los demás requisitos se cumplan, de modo que el único obstáculo es la hemofilia, una coagulopatía. Opción A: la juventud no es una contraindicación en la clase. Opción B: es correcta; la coagulopatía es una contraindicación mayor para la cirugía mayor ambulatoria. Opción C: la clase no excluye la hernia umbilical de la ambulatoria. Opción D: la convivencia con su pareja es precisamente un entorno familiar adecuado. Punto de enseñanza: Contraindicaciones mayores para CMA: coagulopatías y alteraciones psiquiátricas graves, aunque el resto de requisitos se cumplan.",
   "teaching_point": "Contraindicaciones mayores para CMA: coagulopatías y alteraciones psiquiátricas graves, aunque el resto de requisitos se cumplan.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -248,14 +228,10 @@
    {
     "id": "D",
     "text": "En los programas de calidad y mejora del área estratégica"
-   },
-   {
-    "id": "E",
-    "text": "En el proceso de atención de enfermería, como actividad asistencial"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La clase define proceso como una secuencia organizada y sistemática de actividades que se realizan para lograr un objetivo médico o asistencial, a menudo centrada en el paciente y con varios profesionales implicados. Distingue tres tipos. Los asistenciales incluyen el proceso de atención de enfermería, el de hospitalización y el quirúrgico. Los de apoyo o soporte incluyen la gestión de citas y admisiones, la farmacia y el laboratorio. Los estratégicos incluyen la planificación estratégica y los programas de calidad y mejora. Opción A: el proceso quirúrgico es asistencial, pero la farmacia no. Opción B: es correcta; la farmacia es un proceso de apoyo o soporte. Opción C: la planificación estratégica es otro grupo. Opción D: los programas de calidad y mejora son procesos estratégicos. Opción E: la atención de enfermería es un proceso asistencial. Punto de enseñanza: Asistenciales: enfermería, hospitalización y quirúrgico; de apoyo: citas, farmacia y laboratorio; estratégicos: planificación y calidad.",
+  "explanation": "La clase define proceso como una secuencia organizada y sistemática de actividades que se realizan para lograr un objetivo médico o asistencial, a menudo centrada en el paciente y con varios profesionales implicados. Distingue tres tipos. Los asistenciales incluyen el proceso de atención de enfermería, el de hospitalización y el quirúrgico. Los de apoyo o soporte incluyen la gestión de citas y admisiones, la farmacia y el laboratorio. Los estratégicos incluyen la planificación estratégica y los programas de calidad y mejora. Opción A: el proceso quirúrgico es asistencial, pero la farmacia no. Opción B: es correcta; la farmacia es un proceso de apoyo o soporte. Opción C: la planificación estratégica es otro grupo. Opción D: los programas de calidad y mejora son procesos estratégicos. Punto de enseñanza: Asistenciales: enfermería, hospitalización y quirúrgico; de apoyo: citas, farmacia y laboratorio; estratégicos: planificación y calidad.",
   "teaching_point": "Asistenciales: enfermería, hospitalización y quirúrgico; de apoyo: citas, farmacia y laboratorio; estratégicos: planificación y calidad.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -292,15 +268,11 @@
    },
    {
     "id": "D",
-    "text": "El diagrama de causa y efecto"
-   },
-   {
-    "id": "E",
     "text": "La acreditación"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La clase contrapone dos modelos de gestión de la calidad. La mejora continua parte de la idea de que todo lo que hacemos se puede mejorar y evalúa la forma en que las organizaciones gestionan sus procesos. La acreditación parte de un nivel de calidad mínimo establecido, define la estructura óptima de acuerdo con ese nivel e introduce métodos de medida y control dentro de la unidad para ver el grado de cumplimiento, como las acreditaciones de la Asociación Española de Cirujanos o de Coloproctología que muestra la clase. Opción A: la mejora continua no parte de un nivel mínimo fijado. Opción B: la gestión por procesos es la estructura horizontal del modelo de calidad, no la comprobación frente a un mínimo. Opción C: las normas son documentos voluntarios aprobados por un organismo de normalización. Opción D: el diagrama de Ishikawa es una herramienta de análisis de causas. Opción E: es correcta. Punto de enseñanza: Mejora continua: todo se puede mejorar; acreditación: un nivel mínimo fijado, la estructura acorde y medidas para comprobar su cumplimiento.",
+  "correct_answer": "D",
+  "explanation": "La clase contrapone dos modelos de gestión de la calidad. La mejora continua parte de la idea de que todo lo que hacemos se puede mejorar y evalúa la forma en que las organizaciones gestionan sus procesos. La acreditación parte de un nivel de calidad mínimo establecido, define la estructura óptima de acuerdo con ese nivel e introduce métodos de medida y control dentro de la unidad para ver el grado de cumplimiento, como las acreditaciones de la Asociación Española de Cirujanos o de Coloproctología que muestra la clase. Opción A: la mejora continua no parte de un nivel mínimo fijado. Opción B: la gestión por procesos es la estructura horizontal del modelo de calidad, no la comprobación frente a un mínimo. Opción C: las normas son documentos voluntarios aprobados por un organismo de normalización. Opción D: es correcta. Punto de enseñanza: Mejora continua: todo se puede mejorar; acreditación: un nivel mínimo fijado, la estructura acorde y medidas para comprobar su cumplimiento.",
   "teaching_point": "Mejora continua: todo se puede mejorar; acreditación: un nivel mínimo fijado, la estructura acorde y medidas para comprobar su cumplimiento.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -333,19 +305,15 @@
    },
    {
     "id": "C",
-    "text": "Las redacta cada servicio clínico a partir de su propia experiencia acumulada"
-   },
-   {
-    "id": "D",
     "text": "Fijan un nivel mínimo de calidad definido por una sociedad científica"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Las aprueba el Ministerio de Sanidad mediante un real decreto de calidad"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La clase define la norma como un documento de aplicación voluntaria que contiene especificaciones técnicas basadas en los resultados de la experiencia y del desarrollo tecnológico. Las normas son el fruto del consenso entre todas las partes interesadas e involucradas en la actividad y las aprueba un organismo de normalización reconocido, como AENOR. Sobre ellas se certifica un sistema de calidad, que se articula en manual de calidad, procedimientos generales, instrucciones de trabajo y registros. Opción A: es correcta; recoge los tres rasgos de la diapositiva. Opción B: el matiz clave es que la norma es voluntaria, no de obligado cumplimiento. Opción C: no las redacta cada servicio, sino que surgen del consenso de las partes. Opción D: el nivel mínimo fijado por una sociedad científica es propio de la acreditación. Opción E: no las aprueba el ministerio por decreto, sino un organismo de normalización. Punto de enseñanza: Las normas (ISO) son voluntarias, consensuadas y aprobadas por un organismo de normalización como AENOR; sobre ellas se certifica un sistema de calidad.",
+  "explanation": "La clase define la norma como un documento de aplicación voluntaria que contiene especificaciones técnicas basadas en los resultados de la experiencia y del desarrollo tecnológico. Las normas son el fruto del consenso entre todas las partes interesadas e involucradas en la actividad y las aprueba un organismo de normalización reconocido, como AENOR. Sobre ellas se certifica un sistema de calidad, que se articula en manual de calidad, procedimientos generales, instrucciones de trabajo y registros. Opción A: es correcta; recoge los tres rasgos de la diapositiva. Opción B: el matiz clave es que la norma es voluntaria, no de obligado cumplimiento. Opción C: el nivel mínimo fijado por una sociedad científica es propio de la acreditación. Opción D: no las aprueba el ministerio por decreto, sino un organismo de normalización. Punto de enseñanza: Las normas (ISO) son voluntarias, consensuadas y aprobadas por un organismo de normalización como AENOR; sobre ellas se certifica un sistema de calidad.",
   "teaching_point": "Las normas (ISO) son voluntarias, consensuadas y aprobadas por un organismo de normalización como AENOR; sobre ellas se certifica un sistema de calidad.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -382,15 +350,11 @@
    },
    {
     "id": "D",
-    "text": "Uno elegido por orden alfabético dentro de la cartera de servicios del centro"
-   },
-   {
-    "id": "E",
     "text": "Uno que dependa de otro hospital y que no se pueda modificar"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La clase describe las etapas de la gestión por procesos: selección, definición, análisis, evaluación y mejora. En la selección hay que priorizar los procesos más importantes de la cartera de servicios según estos criterios: frecuencia elevada, variabilidad conocida, impacto en los resultados, impacto en los costes y posibilidades reales de mejora. Opción A: un proceso poco frecuente aporta poco beneficio global al mejorarlo. Opción B: si no hay variabilidad y los resultados ya son excelentes, el margen de mejora es mínimo. Opción C: es correcta; reúne todos los criterios de selección de la clase. Opción D: el orden alfabético no es un criterio de priorización. Opción E: sin posibilidades reales de mejora no tiene sentido empezar por ese proceso. Una vez elegido el proceso, se crea un grupo de trabajo interdisciplinar para definirlo. Punto de enseñanza: Se seleccionan primero los procesos frecuentes, variables, con impacto en resultados y costes y con posibilidades reales de mejora.",
+  "explanation": "La clase describe las etapas de la gestión por procesos: selección, definición, análisis, evaluación y mejora. En la selección hay que priorizar los procesos más importantes de la cartera de servicios según estos criterios: frecuencia elevada, variabilidad conocida, impacto en los resultados, impacto en los costes y posibilidades reales de mejora. Opción A: un proceso poco frecuente aporta poco beneficio global al mejorarlo. Opción B: si no hay variabilidad y los resultados ya son excelentes, el margen de mejora es mínimo. Opción C: es correcta; reúne todos los criterios de selección de la clase. Opción D: sin posibilidades reales de mejora no tiene sentido empezar por ese proceso. Una vez elegido el proceso, se crea un grupo de trabajo interdisciplinar para definirlo. Punto de enseñanza: Se seleccionan primero los procesos frecuentes, variables, con impacto en resultados y costes y con posibilidades reales de mejora.",
   "teaching_point": "Se seleccionan primero los procesos frecuentes, variables, con impacto en resultados y costes y con posibilidades reales de mejora.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -428,14 +392,10 @@
    {
     "id": "D",
     "text": "Comprobar (check)"
-   },
-   {
-    "id": "E",
-    "text": "Seleccionar el proceso"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La clase presenta el ciclo PDCA como herramienta de evaluación del proceso. En planificar se identifican los problemas, se formulan los objetivos y se planifican las acciones correctoras tras analizar las causas. En hacer se implantan las acciones correctoras y se miden los resultados. En comprobar se comparan los resultados con los objetivos, se da feedback y se analizan las causas de no cumplimiento. En actuar se modifican o eliminan las causas de las desviaciones y se vuelve a planificar. Opción A: planificar es la fase previa a la implantación. Opción B: hacer es implantar las acciones y medir, no compararlas con los objetivos. Opción C: actuar viene después y consiste en corregir las desviaciones y replanificar. Opción D: es correcta; comparar resultados y objetivos y analizar el incumplimiento es comprobar. Opción E: la selección del proceso es una etapa de la gestión por procesos, no del ciclo PDCA. Punto de enseñanza: PDCA: planificar (problema, objetivos, acciones), hacer (implantar y medir), comprobar (comparar con objetivos) y actuar (corregir y replanificar).",
+  "explanation": "La clase presenta el ciclo PDCA como herramienta de evaluación del proceso. En planificar se identifican los problemas, se formulan los objetivos y se planifican las acciones correctoras tras analizar las causas. En hacer se implantan las acciones correctoras y se miden los resultados. En comprobar se comparan los resultados con los objetivos, se da feedback y se analizan las causas de no cumplimiento. En actuar se modifican o eliminan las causas de las desviaciones y se vuelve a planificar. Opción A: planificar es la fase previa a la implantación. Opción B: hacer es implantar las acciones y medir, no compararlas con los objetivos. Opción C: actuar viene después y consiste en corregir las desviaciones y replanificar. Opción D: es correcta; comparar resultados y objetivos y analizar el incumplimiento es comprobar. Punto de enseñanza: PDCA: planificar (problema, objetivos, acciones), hacer (implantar y medir), comprobar (comparar con objetivos) y actuar (corregir y replanificar).",
   "teaching_point": "PDCA: planificar (problema, objetivos, acciones), hacer (implantar y medir), comprobar (comparar con objetivos) y actuar (corregir y replanificar).",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -473,14 +433,10 @@
    {
     "id": "D",
     "text": "La matriz de gravedad por frecuencia"
-   },
-   {
-    "id": "E",
-    "text": "La ficha de proceso"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La clase explica que, en la evaluación del proceso, primero se detectan problemas concretos, después se priorizan según su magnitud, severidad, eficacia de la solución y factibilidad, y por último se analizan sus causas con el diagrama de causa y efecto o de Ishikawa, la técnica del grupo nominal o la tormenta de ideas. El ejemplo de la clase es precisamente un diagrama de Ishikawa sobre errores en la medicación de alto riesgo, con espinas de selección y adquisición, prescripción, transcripción y validación, dispensación, administración y monitorización. Opción A: el diagrama de Pareto se usa para ordenar y priorizar problemas, no para desglosar sus causas. Opción B: es correcta. Opción C: el PDCA es el ciclo de evaluación y mejora, no una herramienta de análisis de causas. Opción D: la matriz sirve para evaluar el riesgo. Opción E: la ficha de proceso sirve para definirlo. Punto de enseñanza: Pareto para priorizar problemas; Ishikawa (causa y efecto), grupo nominal o tormenta de ideas para analizar sus causas.",
+  "explanation": "La clase explica que, en la evaluación del proceso, primero se detectan problemas concretos, después se priorizan según su magnitud, severidad, eficacia de la solución y factibilidad, y por último se analizan sus causas con el diagrama de causa y efecto o de Ishikawa, la técnica del grupo nominal o la tormenta de ideas. El ejemplo de la clase es precisamente un diagrama de Ishikawa sobre errores en la medicación de alto riesgo, con espinas de selección y adquisición, prescripción, transcripción y validación, dispensación, administración y monitorización. Opción A: el diagrama de Pareto se usa para ordenar y priorizar problemas, no para desglosar sus causas. Opción B: es correcta. Opción C: el PDCA es el ciclo de evaluación y mejora, no una herramienta de análisis de causas. Opción D: la matriz sirve para evaluar el riesgo. Punto de enseñanza: Pareto para priorizar problemas; Ishikawa (causa y efecto), grupo nominal o tormenta de ideas para analizar sus causas.",
   "teaching_point": "Pareto para priorizar problemas; Ishikawa (causa y efecto), grupo nominal o tormenta de ideas para analizar sus causas.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -505,27 +461,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Bajo, porque el IPR es inferior a 50"
-   },
-   {
-    "id": "B",
     "text": "Medio, porque está entre 5 y 50"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Muy alto, porque la gravedad es grave"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Medio, porque la frecuencia es moderada"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Alto, porque está entre 25 y 64"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La matriz de la clase cruza la gravedad, de muy bajo a muy grave, con la frecuencia, de muy baja a muy alta, y asigna un índice de prioridad del riesgo. La tabla de niveles es: de 1 a 4 bajo, de 5 a 20 medio, de 25 a 64 alto y de 75 a 125 muy alto. Un riesgo grave con frecuencia moderada vale 48 y queda dentro del intervalo de 25 a 64, es decir, riesgo alto. Opción A: el nivel bajo solo incluye valores de 1 a 4. Opción B: el intervalo medio termina en 20, no en 50. Opción C: el nivel no depende solo de la gravedad; un riesgo grave con frecuencia muy alta (80) sí sería muy alto, pero con frecuencia moderada no. Opción D: tampoco depende solo de la frecuencia. Opción E: es correcta; 48 está entre 25 y 64. Tras evaluar el riesgo se implantan medidas correctoras. Punto de enseñanza: IPR: 1-4 bajo, 5-20 medio, 25-64 alto, 75-125 muy alto; el nivel sale del cruce de gravedad y frecuencia, no de uno solo.",
+  "correct_answer": "D",
+  "explanation": "La matriz de la clase cruza la gravedad, de muy bajo a muy grave, con la frecuencia, de muy baja a muy alta, y asigna un índice de prioridad del riesgo. La tabla de niveles es: de 1 a 4 bajo, de 5 a 20 medio, de 25 a 64 alto y de 75 a 125 muy alto. Un riesgo grave con frecuencia moderada vale 48 y queda dentro del intervalo de 25 a 64, es decir, riesgo alto. Opción A: el intervalo medio termina en 20, no en 50. Opción B: el nivel no depende solo de la gravedad; un riesgo grave con frecuencia muy alta (80) sí sería muy alto, pero con frecuencia moderada no. Opción C: tampoco depende solo de la frecuencia. Opción D: es correcta; 48 está entre 25 y 64. Tras evaluar el riesgo se implantan medidas correctoras. Punto de enseñanza: IPR: 1-4 bajo, 5-20 medio, 25-64 alto, 75-125 muy alto; el nivel sale del cruce de gravedad y frecuencia, no de uno solo.",
   "teaching_point": "IPR: 1-4 bajo, 5-20 medio, 25-64 alto, 75-125 muy alto; el nivel sale del cruce de gravedad y frecuencia, no de uno solo.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -558,19 +510,15 @@
    },
    {
     "id": "C",
-    "text": "La agenda diaria de sesiones quirúrgicas asignada a cada cirujano del servicio"
-   },
-   {
-    "id": "D",
     "text": "El registro de pacientes con cirugía programada indicada y pendientes de fecha en un centro público"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "El registro de pacientes ya operados que están pendientes de la revisión postoperatoria"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "La clase define la lista de espera quirúrgica como el registro formal y estructurado de todos los pacientes a los que, tras ser evaluados por un especialista, se les ha indicado una intervención quirúrgica programada y están pendientes de fecha para operarse en un centro sanitario público. Su objetivo es gestionar de forma transparente, equitativa y eficiente la demanda de cirugías no urgentes con los recursos disponibles. Opción A: los pacientes que esperan una primera consulta todavía no tienen una indicación quirúrgica. Opción B: la LEQ se refiere a la cirugía programada, no urgente. Opción C: la agenda de quirófano es una herramienta de programación, no la lista. Opción D: es correcta; recoge los elementos de la definición: indicación por especialista, cirugía programada, pendiente de fecha y centro público. Opción E: los pacientes ya operados han salido de la lista. Punto de enseñanza: La LEQ es el registro formal de pacientes con indicación de cirugía programada, pendientes de fecha en un centro público, gestionado con transparencia, equidad y eficiencia.",
+  "correct_answer": "C",
+  "explanation": "La clase define la lista de espera quirúrgica como el registro formal y estructurado de todos los pacientes a los que, tras ser evaluados por un especialista, se les ha indicado una intervención quirúrgica programada y están pendientes de fecha para operarse en un centro sanitario público. Su objetivo es gestionar de forma transparente, equitativa y eficiente la demanda de cirugías no urgentes con los recursos disponibles. Opción A: los pacientes que esperan una primera consulta todavía no tienen una indicación quirúrgica. Opción B: la LEQ se refiere a la cirugía programada, no urgente. Opción C: es correcta; recoge los elementos de la definición: indicación por especialista, cirugía programada, pendiente de fecha y centro público. Opción D: los pacientes ya operados han salido de la lista. Punto de enseñanza: La LEQ es el registro formal de pacientes con indicación de cirugía programada, pendientes de fecha en un centro público, gestionado con transparencia, equidad y eficiencia.",
   "teaching_point": "La LEQ es el registro formal de pacientes con indicación de cirugía programada, pendientes de fecha en un centro público, gestionado con transparencia, equidad y eficiencia.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -599,23 +547,19 @@
    },
    {
     "id": "B",
-    "text": "La paciente pasa automáticamente a prioridad 3 por haber esperado ya demasiado"
-   },
-   {
-    "id": "C",
     "text": "Puede tener derecho a operarse en un centro concertado o privado a cargo del sistema público"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "La paciente debe abonar la cirugía en un centro privado y reclamar después el reembolso"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La paciente sale de la lista y deja de computar en los datos de espera publicados"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "La clase explica que la lista de espera quirúrgica se rige por normativa estatal y autonómica. Existen decretos de garantías de plazos que establecen tiempos máximos de espera para ciertas patologías, y su incumplimiento puede dar derecho al paciente a ser operado en un centro concertado o privado con cargo al sistema público. Además, los servicios de salud autonómicos están obligados a publicar periódicamente sus datos de lista de espera, y los pacientes que se acercan al límite legal pueden ser priorizados administrativamente. Opción A: la clase no contempla reiniciar el proceso. Opción B: acercarse al límite hace subir la prioridad administrativa, no bajarla. Opción C: es correcta. Opción D: la cirugía se realiza con cargo al sistema público. Opción E: sacar a la paciente para mejorar las cifras sería contrario a la transparencia que exige la normativa. Punto de enseñanza: Superar el plazo garantizado puede dar derecho a operarse en un centro concertado o privado a cargo del sistema público.",
+  "correct_answer": "B",
+  "explanation": "La clase explica que la lista de espera quirúrgica se rige por normativa estatal y autonómica. Existen decretos de garantías de plazos que establecen tiempos máximos de espera para ciertas patologías, y su incumplimiento puede dar derecho al paciente a ser operado en un centro concertado o privado con cargo al sistema público. Además, los servicios de salud autonómicos están obligados a publicar periódicamente sus datos de lista de espera, y los pacientes que se acercan al límite legal pueden ser priorizados administrativamente. Opción A: la clase no contempla reiniciar el proceso. Opción B: es correcta. Opción C: la cirugía se realiza con cargo al sistema público. Opción D: sacar a la paciente para mejorar las cifras sería contrario a la transparencia que exige la normativa. Punto de enseñanza: Superar el plazo garantizado puede dar derecho a operarse en un centro concertado o privado a cargo del sistema público.",
   "teaching_point": "Superar el plazo garantizado puede dar derecho a operarse en un centro concertado o privado a cargo del sistema público.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -652,15 +596,11 @@
    },
    {
     "id": "D",
-    "text": "El paciente es operado en un centro privado concertado con el sistema"
-   },
-   {
-    "id": "E",
     "text": "Se limita a procedimientos menores de piel con anestesia local"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La clase define la cirugía mayor ambulatoria como un modelo de atención en el que se realizan intervenciones que, por su naturaleza, requieren cuidados postoperatorios poco intensivos y de corta duración, de modo que el paciente es dado de alta el mismo día de la operación, sin necesidad de pernoctar en el hospital. Usa técnicas quirúrgicas y anestésicas avanzadas que permiten una recuperación rápida, humaniza la asistencia con la recuperación en el domicilio y es eficiente: contribuye a reducir las listas de espera, disminuye las estancias y optimiza los costes. Opción A: es correcta. Opción B: la clase habla de técnicas anestésicas avanzadas, no de prescindir del anestesiólogo. Opción C: pasar la noche en el hospital es justo lo que se evita. Opción D: la CMA es un modelo asistencial, no un tipo de centro. Opción E: es cirugía mayor, no limitada a procedimientos menores. Punto de enseñanza: CMA: cirugía con cuidados postoperatorios poco intensivos y cortos, alta el mismo día sin pernoctar; reduce listas, estancias y costes.",
+  "explanation": "La clase define la cirugía mayor ambulatoria como un modelo de atención en el que se realizan intervenciones que, por su naturaleza, requieren cuidados postoperatorios poco intensivos y de corta duración, de modo que el paciente es dado de alta el mismo día de la operación, sin necesidad de pernoctar en el hospital. Usa técnicas quirúrgicas y anestésicas avanzadas que permiten una recuperación rápida, humaniza la asistencia con la recuperación en el domicilio y es eficiente: contribuye a reducir las listas de espera, disminuye las estancias y optimiza los costes. Opción A: es correcta. Opción B: la clase habla de técnicas anestésicas avanzadas, no de prescindir del anestesiólogo. Opción C: pasar la noche en el hospital es justo lo que se evita. Opción D: es cirugía mayor, no limitada a procedimientos menores. Punto de enseñanza: CMA: cirugía con cuidados postoperatorios poco intensivos y cortos, alta el mismo día sin pernoctar; reduce listas, estancias y costes.",
   "teaching_point": "CMA: cirugía con cuidados postoperatorios poco intensivos y cortos, alta el mismo día sin pernoctar; reduce listas, estancias y costes.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -673,5 +613,227 @@
    "eficiencia"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T37-C001",
+  "tema": 37,
+  "bloque": "proceso",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La clase define tres conceptos que suelen confundirse al hablar de gestión: eficacia, efectividad y eficiencia. Defina, en un máximo de veinte palabras, qué se entiende por eficiencia.",
+  "respuesta_canonica": "Capacidad de lograr los resultados deseados con el mínimo posible de recursos",
+  "aceptadas": [
+   "Conseguir el resultado que se busca gastando los menos recursos posibles",
+   "Obtener los resultados esperados con el menor consumo de recursos",
+   "Lograr el efecto deseado con el mínimo coste o consumo de recursos"
+  ],
+  "conceptos_clave": [
+   "resultados",
+   "minimo",
+   "recursos"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase define gestionar como el proceso de planificación, organización, dirección y control de los recursos, servicios y políticas con el objetivo de mejorar la eficiencia y la efectividad del sistema. Distingue tres conceptos. La eficacia es la capacidad de lograr el efecto que se desea o se espera en condiciones ideales, como las de un ensayo clínico. La efectividad es la capacidad de lograr ese efecto en condiciones reales, evaluando el impacto en la población. La eficiencia añade la dimensión del coste: es la capacidad de lograr los resultados deseados con el mínimo posible de recursos. Una intervención puede ser eficaz y efectiva y, sin embargo, poco eficiente si consume más recursos de los necesarios. Se considera acertada la respuesta que relacione el logro de los resultados con el mínimo consumo de recursos; definir la eficiencia como simple capacidad de conseguir un efecto la confunde con la eficacia.",
+  "teaching_point": "Eficacia: condiciones ideales. Efectividad: condiciones reales. Eficiencia: los resultados deseados con el mínimo de recursos.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Gestion y calidad del proceso quirúrgico.pdf",
+   "pagina": 5
+  },
+  "tags": [
+   "eficiencia",
+   "conceptos de gestión"
+  ]
+ },
+ {
+  "id": "T37-C002",
+  "tema": 37,
+  "bloque": "proceso",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "En la etapa de evaluación de la gestión por procesos, la clase utiliza el ciclo PDCA de mejora continua. Enumere, en un máximo de veinte palabras y en su orden, las cuatro fases de ese ciclo.",
+  "respuesta_canonica": "Planificar, hacer, comprobar y actuar (plan, do, check, act)",
+  "aceptadas": [
+   "Plan, do, check, act",
+   "Planificar, ejecutar, verificar y actuar",
+   "Planificar, hacer, comprobar los resultados y actuar corrigiendo las desviaciones"
+  ],
+  "conceptos_clave": [
+   "planificar",
+   "hacer",
+   "comprobar",
+   "actuar"
+  ],
+  "max_palabras": 20,
+  "explanation": "El ciclo PDCA es la herramienta de mejora continua que la clase sitúa en la evaluación del proceso, y su lógica es circular: el final de una vuelta es el comienzo de la siguiente. En la fase de planificar se identifican los problemas, se formulan los objetivos, se analizan las causas y se planifican las acciones correctoras. En la de hacer se implantan esas acciones y se miden los resultados. En la de comprobar se comparan los resultados con los objetivos, se recoge el feedback y se analizan las causas de no cumplimiento. En la de actuar se modifican o eliminan las causas de las desviaciones y se vuelve a planificar. El ciclo traduce la idea fundamental de la mejora continua: todo lo que hacemos se puede mejorar. Se considera acertada la respuesta que recoja las cuatro fases en orden, en castellano o con sus nombres en inglés.",
+  "teaching_point": "PDCA: planificar, hacer, comprobar y actuar, en ciclo continuo; todo lo que hacemos se puede mejorar.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27); Deming WE. Out of the Crisis. Cambridge (MA): MIT Press; 1986",
+  "fuente_clase": {
+   "archivo": "Gestion y calidad del proceso quirúrgico.pdf",
+   "pagina": 35
+  },
+  "tags": [
+   "ciclo PDCA",
+   "mejora continua"
+  ]
+ },
+ {
+  "id": "T37-C003",
+  "tema": 37,
+  "bloque": "proceso",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Para la etapa de definición del proceso, la clase recomienda crear un grupo de trabajo con unas características concretas. Indique, en un máximo de veinte palabras, cuántas personas debe tener, cómo debe estar compuesto y quién lo dirige.",
+  "respuesta_canonica": "Entre 3 y 7 personas, interdisciplinar, dirigido por un coordinador",
+  "aceptadas": [
+   "De tres a siete miembros de distintas disciplinas, con un coordinador",
+   "Grupo interdisciplinar de 3 a 7 personas con coordinador",
+   "Tres a siete profesionales de varias disciplinas y un coordinador que lo dirige"
+  ],
+  "conceptos_clave": [
+   "3",
+   "7",
+   "coordinador"
+  ],
+  "max_palabras": 20,
+  "explanation": "La definición del proceso es la segunda etapa de la gestión por procesos, después de la selección y antes del análisis, la evaluación y la mejora. Para abordarla la clase recomienda crear un grupo de trabajo de entre tres y siete personas, de carácter interdisciplinar, porque el proceso atraviesa varios servicios y profesiones y nadie lo conoce entero desde un solo puesto. El grupo necesita una metodología: un coordinador, una referencia escrita de las reuniones, una periodicidad y duración definidas y un reparto de tareas. Su producto es la ficha de proceso y el diagrama de flujos, que describen las entradas, las actividades y las salidas. Un grupo demasiado pequeño pierde perspectivas y uno demasiado grande se vuelve inoperante. Se considera acertada la respuesta que recoja el tamaño de tres a siete personas y la figura del coordinador; la composición interdisciplinar completa la respuesta.",
+  "teaching_point": "Grupo de trabajo: 3-7 personas, interdisciplinar, con coordinador; produce la ficha de proceso y el diagrama de flujos.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Gestion y calidad del proceso quirúrgico.pdf",
+   "pagina": 33
+  },
+  "tags": [
+   "gestión por procesos",
+   "grupo de trabajo"
+  ]
+ },
+ {
+  "id": "T37-C004",
+  "tema": 37,
+  "bloque": "proceso",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "La cirugía mayor ambulatoria se presenta en la clase como un modelo que mejora la eficiencia del proceso quirúrgico. Indique, en un máximo de veinte palabras, las tres contribuciones concretas a la eficiencia que se le atribuyen.",
+  "respuesta_canonica": "Contribuye a reducir las listas de espera, disminuye las estancias hospitalarias y optimiza los costes",
+  "aceptadas": [
+   "Reduce la lista de espera quirúrgica, acorta las estancias en el hospital y abarata costes",
+   "Menos lista de espera, menos estancias hospitalarias y optimización de costes",
+   "Disminuye listas de espera, estancias y costes"
+  ],
+  "conceptos_clave": [
+   "listas de espera",
+   "estancias",
+   "costes"
+  ],
+  "max_palabras": 20,
+  "explanation": "La cirugía mayor ambulatoria es un modelo de atención en el que se realizan intervenciones que, por su naturaleza, requieren cuidados postoperatorios poco intensivos y de corta duración, de modo que el paciente es dado de alta el mismo día sin pernoctar en el hospital. La clase destaca tres rasgos: es mínimamente invasiva, porque usa técnicas quirúrgicas y anestésicas avanzadas que permiten una recuperación rápida; humaniza la asistencia, porque la recuperación se hace en el domicilio; y es eficiente. Esa eficiencia se concreta en que contribuye a reducir las listas de espera quirúrgica, disminuye las estancias hospitalarias y optimiza los costes. Por eso la clase la cita también entre los factores de gestión de la lista de espera. Se considera acertada la respuesta que recoja la reducción de la lista de espera, de las estancias y de los costes.",
+  "teaching_point": "La CMA es eficiente: reduce listas de espera, disminuye estancias hospitalarias y optimiza costes.",
+  "guideline_ref": "Ministerio de Sanidad y Consumo. Unidad de cirugía mayor ambulatoria: estándares y recomendaciones. Madrid; 2008",
+  "fuente_clase": {
+   "archivo": "Gestion y calidad del proceso quirúrgico.pdf",
+   "pagina": 49
+  },
+  "tags": [
+   "cirugía mayor ambulatoria",
+   "eficiencia"
+  ]
+ },
+ {
+  "id": "T37-L001",
+  "tema": 37,
+  "bloque": "proceso",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "El servicio de cirugía de un hospital comprueba que la colecistectomía programada, su intervención más frecuente, presenta estancias y tasas de complicaciones muy distintas según el cirujano. La dirección propone mejorar el proceso. Exponga, en un máximo de 350 palabras, cómo se aplicaría la gestión por procesos: su concepto, las etapas, los criterios para seleccionar el proceso, la definición y el análisis del proceso, las herramientas de evaluación y la sistematización y monitorización final.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Define la gestión por procesos como estructura horizontal que transforma entradas en salidas con valor añadido",
+    "puntos": 0.5,
+    "claves": [
+     "horizontal",
+     "entradas",
+     "salidas",
+     "valor añadido"
+    ]
+   },
+   {
+    "elemento": "Enumera las cinco etapas en orden",
+    "puntos": 0.5,
+    "claves": [
+     "seleccion",
+     "definicion",
+     "analisis",
+     "evaluacion",
+     "mejora"
+    ]
+   },
+   {
+    "elemento": "Justifica la selección con los criterios de la clase",
+    "puntos": 0.5,
+    "claves": [
+     "frecuencia",
+     "variabilidad",
+     "impacto",
+     "costes"
+    ]
+   },
+   {
+    "elemento": "Describe el grupo de trabajo interdisciplinar, la ficha de proceso y el diagrama de flujos",
+    "puntos": 0.25,
+    "claves": [
+     "interdisciplinar",
+     "ficha de proceso",
+     "diagrama de flujos"
+    ]
+   },
+   {
+    "elemento": "Expone los aspectos del análisis del proceso",
+    "puntos": 0.5,
+    "claves": [
+     "calidad tecnica",
+     "efectividad clinica",
+     "satisfaccion",
+     "tiempos"
+    ]
+   },
+   {
+    "elemento": "Aplica las herramientas de evaluación: PDCA, Pareto, Ishikawa y evaluación de riesgos",
+    "puntos": 0.5,
+    "claves": [
+     "PDCA",
+     "Pareto",
+     "Ishikawa",
+     "riesgo"
+    ]
+   },
+   {
+    "elemento": "Cierra con la sistematización (protocolos, vías clínicas) y la monitorización con indicadores",
+    "puntos": 0.25,
+    "claves": [
+     "vias clinicas",
+     "indicadores"
+    ]
+   }
+  ],
+  "respuesta_modelo": "La gestión por procesos es un modelo de calidad con una estructura de funcionamiento horizontal. Un proceso es un conjunto de actividades relacionadas y secuenciales que transforman unas entradas en resultados o salidas, con unos recursos humanos y materiales, aportando un valor añadido en forma de mayor calidad o reducción de costes. Se desarrolla en cinco etapas: selección, definición, análisis, evaluación y mejora del proceso. En la selección se priorizan los procesos más importantes de la cartera de servicios según su frecuencia elevada, su variabilidad conocida, su impacto en los resultados, su impacto en los costes y las posibilidades reales de mejora. La colecistectomía programada los cumple todos: es la intervención más frecuente, varía según el cirujano y repercute en estancias, complicaciones y gasto. Para la definición se crea un grupo de trabajo de tres a siete personas, interdisciplinar, con un coordinador, actas de las reuniones, periodicidad fijada y reparto de tareas. El grupo elabora la ficha de proceso y el diagrama de flujos. El análisis revisa la calidad técnica, es decir, si la práctica se corresponde con la evidencia científica; la efectividad clínica, medida con indicadores; la satisfacción del paciente y la calidad percibida, mediante cuestionarios, entrevistas y reclamaciones; los tiempos o plazos; y el consumo de recursos. La evaluación se organiza con el ciclo PDCA: planificar, hacer, comprobar y actuar. Se detectan problemas concretos y se priorizan, por ejemplo con el diagrama de Pareto, según magnitud, severidad, eficacia de la solución y factibilidad. Las causas se analizan con el diagrama de causa y efecto de Ishikawa, la técnica del grupo nominal o el brainstorming, y se hace una evaluación de riesgo que cruza gravedad y frecuencia en un índice de prioridad. Después se implantan medidas correctoras. Por último, se sistematiza y rediseña el proceso con las nuevas medidas: se rehace el diagrama de flujos y se usan protocolos, guías de práctica clínica, vías clínicas y procedimientos normalizados. El proceso se monitoriza de forma continua mediante indicadores, que permiten comparar los resultados con los objetivos y reiniciar el ciclo de mejora.",
+  "explanation": "La pregunta evalúa si el alumno entiende la gestión por procesos como una secuencia ordenada y no como una colección de herramientas sueltas. El caso está construido para que el alumno justifique la selección del proceso con los criterios de la clase, frecuencia, variabilidad, impacto en resultados y costes y posibilidades de mejora, en lugar de limitarse a enumerarlos. Los errores típicos son confundir el orden de las etapas, situar el ciclo PDCA como sinónimo de toda la gestión por procesos, atribuir al diagrama de Pareto el análisis de causas que corresponde al de Ishikawa, olvidar el grupo de trabajo interdisciplinar y la ficha de proceso, y terminar la respuesta en la implantación de medidas sin mencionar la sistematización con vías clínicas y la monitorización con indicadores, que es lo que cierra el ciclo y permite la mejora continua.",
+  "teaching_point": "Gestión por procesos: seleccionar, definir, analizar, evaluar (PDCA, Pareto, Ishikawa, riesgos) y mejorar, con sistematización y monitorización por indicadores.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27); Deming WE. Out of the Crisis. Cambridge (MA): MIT Press; 1986",
+  "fuente_clase": {
+   "archivo": "Gestion y calidad del proceso quirúrgico.pdf",
+   "pagina": 31
+  },
+  "tags": [
+   "gestión por procesos",
+   "ciclo PDCA",
+   "calidad asistencial"
+  ]
  }
 ]

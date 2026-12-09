@@ -10,27 +10,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Células, inmunosupresión y donante HLA compatible"
-   },
-   {
-    "id": "B",
     "text": "Células, andamios (scaffolds) y factores de crecimiento"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Andamios, vector viral y linfodepleción"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Factores de crecimiento, acondicionamiento y aféresis"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Células embrionarias, edición CRISPR y criopreservación"
    }
   ],
-  "correct_answer": "B",
-  "explanation": "La ingeniería tisular combina tres componentes que, juntos, permiten construir un tejido: las células, el soporte físico donde se organizan y las señales que dirigen su crecimiento. Opción A: la inmunosupresión y la compatibilidad HLA son conceptos del trasplante alogénico, no componentes de la ingeniería tisular. Opción B: es correcta; la tríada une células en general autólogas, andamios de colágeno, fibras sintéticas o matrices acelulares, y factores como VEGF, PDGF o TGF-β. Opción C: el vector viral y la linfodepleción pertenecen a la fabricación y administración de las células CAR-T. Opción D: el acondicionamiento y la aféresis son pasos del trasplante de médula ósea, no de la construcción de un tejido. Opción E: son herramientas de terapia celular avanzada o de conservación, pero no la tríada clásica de la ingeniería tisular. Punto de enseñanza: Ingeniería tisular = células + andamios (scaffolds) + factores de crecimiento; ejemplos: piel en grandes quemados y cartílago autólogo (MACI).",
+  "correct_answer": "A",
+  "explanation": "La ingeniería tisular combina tres componentes que, juntos, permiten construir un tejido: las células, el soporte físico donde se organizan y las señales que dirigen su crecimiento. Opción A: es correcta; la tríada une células en general autólogas, andamios de colágeno, fibras sintéticas o matrices acelulares, y factores como VEGF, PDGF o TGF-β. Opción B: el vector viral y la linfodepleción pertenecen a la fabricación y administración de las células CAR-T. Opción C: el acondicionamiento y la aféresis son pasos del trasplante de médula ósea, no de la construcción de un tejido. Opción D: son herramientas de terapia celular avanzada o de conservación, pero no la tríada clásica de la ingeniería tisular. Punto de enseñanza: Ingeniería tisular = células + andamios (scaffolds) + factores de crecimiento; ejemplos: piel en grandes quemados y cartílago autólogo (MACI).",
   "teaching_point": "Ingeniería tisular = células + andamios (scaffolds) + factores de crecimiento; ejemplos: piel en grandes quemados y cartílago autólogo (MACI).",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -68,14 +64,10 @@
    {
     "id": "D",
     "text": "Células madre mesenquimales alogénicas (Alofisel®)"
-   },
-   {
-    "id": "E",
-    "text": "Islotes pancreáticos aislados"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La clase enumera aplicaciones quirúrgicas actuales de las células madre: úlceras crónicas, regeneración ósea con injertos y fístulas perianales de la enfermedad de Crohn, mientras que el hígado sigue en investigación. Opción A: las CAR-T se indican en neoplasias hematológicas refractarias o en recaída, no en la enfermedad fistulizante perianal. Opción B: el trasplante hematopoyético se indica en leucemias, linfomas, aplasia y otras hemopatías, no en las fístulas perianales. Opción C: los condrocitos autólogos se emplean para reparar defectos de cartílago, no para el cierre de fístulas. Opción D: es correcta; la clase cita las células mesenquimales alogénicas comercializadas como Alofisel® para las fístulas perianales de la enfermedad de Crohn. Opción E: los islotes se trasplantan en la diabetes tipo 1 y no tienen aplicación en la patología perianal. Punto de enseñanza: Fístula perianal compleja en Crohn: células madre mesenquimales alogénicas (Alofisel®), aplicación quirúrgica actual de la terapia celular.",
+  "explanation": "La clase enumera aplicaciones quirúrgicas actuales de las células madre: úlceras crónicas, regeneración ósea con injertos y fístulas perianales de la enfermedad de Crohn, mientras que el hígado sigue en investigación. Opción A: las CAR-T se indican en neoplasias hematológicas refractarias o en recaída, no en la enfermedad fistulizante perianal. Opción B: el trasplante hematopoyético se indica en leucemias, linfomas, aplasia y otras hemopatías, no en las fístulas perianales. Opción C: los condrocitos autólogos se emplean para reparar defectos de cartílago, no para el cierre de fístulas. Opción D: es correcta; la clase cita las células mesenquimales alogénicas comercializadas como Alofisel® para las fístulas perianales de la enfermedad de Crohn. Punto de enseñanza: Fístula perianal compleja en Crohn: células madre mesenquimales alogénicas (Alofisel®), aplicación quirúrgica actual de la terapia celular.",
   "teaching_point": "Fístula perianal compleja en Crohn: células madre mesenquimales alogénicas (Alofisel®), aplicación quirúrgica actual de la terapia celular.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -113,14 +105,10 @@
    {
     "id": "D",
     "text": "Cartílago articular adulto"
-   },
-   {
-    "id": "E",
-    "text": "Tejido cicatricial dérmico"
    }
   ],
   "correct_answer": "A",
-  "explanation": "No todos los tejidos responden igual al daño: unos recuperan su arquitectura original y otros la sustituyen por tejido fibroso, con pérdida de función. Opción A: es correcta; el hígado, junto con el epitelio intestinal y la piel, es el ejemplo de regeneración verdadera que recoge la clase. Opción B: el corazón responde al daño con reparación por fibrosis, como ocurre en la cicatriz tras un infarto. Opción C: el SNC es el otro ejemplo de reparación por fibrosis que menciona la clase, no de regeneración. Opción D: no figura en la clase como tejido con regeneración verdadera; precisamente por eso se recurre a condrocitos autólogos. Opción E: la cicatriz es el resultado de la reparación con fibrosis, no un ejemplo de regeneración verdadera. Punto de enseñanza: Regeneración verdadera: hígado, epitelio intestinal y piel. Reparación con fibrosis: corazón y sistema nervioso central.",
+  "explanation": "No todos los tejidos responden igual al daño: unos recuperan su arquitectura original y otros la sustituyen por tejido fibroso, con pérdida de función. Opción A: es correcta; el hígado, junto con el epitelio intestinal y la piel, es el ejemplo de regeneración verdadera que recoge la clase. Opción B: el corazón responde al daño con reparación por fibrosis, como ocurre en la cicatriz tras un infarto. Opción C: el SNC es el otro ejemplo de reparación por fibrosis que menciona la clase, no de regeneración. Opción D: no figura en la clase como tejido con regeneración verdadera; precisamente por eso se recurre a condrocitos autólogos. Punto de enseñanza: Regeneración verdadera: hígado, epitelio intestinal y piel. Reparación con fibrosis: corazón y sistema nervioso central.",
   "teaching_point": "Regeneración verdadera: hígado, epitelio intestinal y piel. Reparación con fibrosis: corazón y sistema nervioso central.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -157,15 +145,11 @@
    },
    {
     "id": "D",
-    "text": "Rechazo hiperagudo: plasmaféresis urgente"
-   },
-   {
-    "id": "E",
     "text": "Aplasia postrasplante: aislamiento y profilaxis antimicrobiana"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "Tras el acondicionamiento y la infusión de progenitores hay un periodo en el que la médula enferma ya se ha eliminado y la nueva todavía no produce células. Opción A: el acondicionamiento se realiza antes de la infusión para eliminar la médula enferma; a los diez días de la infusión ya ha terminado. Opción B: la movilización con G-CSF se aplica al donante antes de la aféresis, no a la receptora en el postrasplante. Opción C: la migración de los progenitores a la médula es espontánea y una neutropenia a los diez días es lo esperable, no un fallo del injerto. Opción D: el rechazo hiperagudo es un concepto del trasplante de órganos sólidos; aquí la neutropenia es consecuencia esperada del acondicionamiento. Opción E: es correcta; la aplasia dura 7-21 días tras la infusión, el paciente carece de neutrófilos y precisa aislamiento, profilaxis antibiótica, antiviral y antifúngica y soporte transfusional. Punto de enseñanza: Aplasia postrasplante: 7-21 días sin neutrófilos tras la infusión; riesgo extremo de infección, con aislamiento, profilaxis y transfusiones de soporte.",
+  "correct_answer": "D",
+  "explanation": "Tras el acondicionamiento y la infusión de progenitores hay un periodo en el que la médula enferma ya se ha eliminado y la nueva todavía no produce células. Opción A: el acondicionamiento se realiza antes de la infusión para eliminar la médula enferma; a los diez días de la infusión ya ha terminado. Opción B: la movilización con G-CSF se aplica al donante antes de la aféresis, no a la receptora en el postrasplante. Opción C: la migración de los progenitores a la médula es espontánea y una neutropenia a los diez días es lo esperable, no un fallo del injerto. Opción D: es correcta; la aplasia dura 7-21 días tras la infusión, el paciente carece de neutrófilos y precisa aislamiento, profilaxis antibiótica, antiviral y antifúngica y soporte transfusional. Punto de enseñanza: Aplasia postrasplante: 7-21 días sin neutrófilos tras la infusión; riesgo extremo de infección, con aislamiento, profilaxis y transfusiones de soporte.",
   "teaching_point": "Aplasia postrasplante: 7-21 días sin neutrófilos tras la infusión; riesgo extremo de infección, con aislamiento, profilaxis y transfusiones de soporte.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -203,14 +187,10 @@
    {
     "id": "D",
     "text": "Los progenitores deben inyectarse en la médula porque no migran"
-   },
-   {
-    "id": "E",
-    "text": "El donante recibe quimioterapia a dosis altas antes de la aféresis"
    }
   ],
   "correct_answer": "C",
-  "explanation": "En el trasplante alogénico las células proceden de un donante HLA compatible; la clase describe cómo se movilizan, cómo se recogen y cómo llegan a la médula del receptor. Opción A: la criopreservación es lo propio del trasplante autólogo; en el alogénico la mayoría de las veces se infunden frescas. Opción B: la infusión se realiza por un catéter venoso central y dura entre 30 y 60 minutos. Opción C: es correcta; la clase indica movilización con G-CSF, aféresis con separación de los progenitores CD34+ e infusión sin criopreservación en la mayoría de los casos. Opción D: la clase destaca que los progenitores migran solos a la médula ósea por homing, donde se implantan. Opción E: el acondicionamiento se aplica al receptor para eliminar su médula enferma, nunca al donante sano. Punto de enseñanza: Alogénico: donante HLA compatible, G-CSF, aféresis de CD34+, infusión fresca por vía central; los progenitores llegan a la médula por homing.",
+  "explanation": "En el trasplante alogénico las células proceden de un donante HLA compatible; la clase describe cómo se movilizan, cómo se recogen y cómo llegan a la médula del receptor. Opción A: la criopreservación es lo propio del trasplante autólogo; en el alogénico la mayoría de las veces se infunden frescas. Opción B: la infusión se realiza por un catéter venoso central y dura entre 30 y 60 minutos. Opción C: es correcta; la clase indica movilización con G-CSF, aféresis con separación de los progenitores CD34+ e infusión sin criopreservación en la mayoría de los casos. Opción D: la clase destaca que los progenitores migran solos a la médula ósea por homing, donde se implantan. Punto de enseñanza: Alogénico: donante HLA compatible, G-CSF, aféresis de CD34+, infusión fresca por vía central; los progenitores llegan a la médula por homing.",
   "teaching_point": "Alogénico: donante HLA compatible, G-CSF, aféresis de CD34+, infusión fresca por vía central; los progenitores llegan a la médula por homing.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -247,15 +227,11 @@
    },
    {
     "id": "D",
-    "text": "Dominio externo que reconoce α-Gal y dominio intracelular con CD34"
-   },
-   {
-    "id": "E",
     "text": "Dominio externo con factores de crecimiento y dominio intracelular con STAT3"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El receptor quimérico une en una sola molécula la capacidad de reconocer un antígeno tumoral y la maquinaria que activa al linfocito T. Opción A: el receptor quimérico no incorpora moléculas HLA; el receptor de IL-2 es la diana del basiliximab en el trasplante. Opción B: es correcta; el dominio externo reconoce antígenos como CD19 o BCMA y el intracelular activa el linfocito mediante CD3ζ junto con CD28 o 4-1BB. Opción C: la calcineurina es la diana de los inmunosupresores en el trasplante, no un componente del receptor quimérico. Opción D: el α-Gal es el antígeno del xenotrasplante y CD34 es el marcador de los progenitores hematopoyéticos. Opción E: VEGF, PDGF y STAT3 pertenecen a la ingeniería tisular y a la regeneración hepática, no al diseño del receptor quimérico. Punto de enseñanza: El CAR tiene un dominio externo que reconoce el antígeno tumoral (CD19, BCMA) y uno intracelular que activa el linfocito (CD3ζ más CD28 o 4-1BB).",
+  "explanation": "El receptor quimérico une en una sola molécula la capacidad de reconocer un antígeno tumoral y la maquinaria que activa al linfocito T. Opción A: el receptor quimérico no incorpora moléculas HLA; el receptor de IL-2 es la diana del basiliximab en el trasplante. Opción B: es correcta; el dominio externo reconoce antígenos como CD19 o BCMA y el intracelular activa el linfocito mediante CD3ζ junto con CD28 o 4-1BB. Opción C: la calcineurina es la diana de los inmunosupresores en el trasplante, no un componente del receptor quimérico. Opción D: VEGF, PDGF y STAT3 pertenecen a la ingeniería tisular y a la regeneración hepática, no al diseño del receptor quimérico. Punto de enseñanza: El CAR tiene un dominio externo que reconoce el antígeno tumoral (CD19, BCMA) y uno intracelular que activa el linfocito (CD3ζ más CD28 o 4-1BB).",
   "teaching_point": "El CAR tiene un dominio externo que reconoce el antígeno tumoral (CD19, BCMA) y uno intracelular que activa el linfocito (CD3ζ más CD28 o 4-1BB).",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -293,14 +269,10 @@
    {
     "id": "D",
     "text": "Inmunosupresión con calcineurínicos, para evitar el rechazo del producto celular"
-   },
-   {
-    "id": "E",
-    "text": "Plasmaféresis, para eliminar los anticuerpos preformados anti-CD19"
    }
   ],
   "correct_answer": "A",
-  "explanation": "El proceso de las CAR-T incluye leucaféresis, modificación genética, expansión en el laboratorio y, justo antes de la infusión, un paso previo en el receptor. Opción A: es correcta; la clase indica que antes de la infusión se administra un tratamiento que reduce los linfocitos T del paciente y facilita la expansión de las CAR-T. Opción B: el G-CSF se emplea en la donación de progenitores hematopoyéticos, no antes de infundir las CAR-T. Opción C: la irradiación forma parte del acondicionamiento del trasplante de médula ósea, no del procedimiento con CAR-T. Opción D: las CAR-T proceden del propio paciente, de modo que no hay rechazo que prevenir con inmunosupresores. Opción E: la plasmaféresis es una medida del rechazo humoral en trasplante de órganos y no forma parte de este proceso. Punto de enseñanza: Antes de infundir las CAR-T se hace linfodepleción, para que las células modificadas se expandan y se establezcan mejor.",
+  "explanation": "El proceso de las CAR-T incluye leucaféresis, modificación genética, expansión en el laboratorio y, justo antes de la infusión, un paso previo en el receptor. Opción A: es correcta; la clase indica que antes de la infusión se administra un tratamiento que reduce los linfocitos T del paciente y facilita la expansión de las CAR-T. Opción B: el G-CSF se emplea en la donación de progenitores hematopoyéticos, no antes de infundir las CAR-T. Opción C: la irradiación forma parte del acondicionamiento del trasplante de médula ósea, no del procedimiento con CAR-T. Opción D: las CAR-T proceden del propio paciente, de modo que no hay rechazo que prevenir con inmunosupresores. Punto de enseñanza: Antes de infundir las CAR-T se hace linfodepleción, para que las células modificadas se expandan y se establezcan mejor.",
   "teaching_point": "Antes de infundir las CAR-T se hace linfodepleción, para que las células modificadas se expandan y se establezcan mejor.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -329,23 +301,19 @@
    },
    {
     "id": "B",
-    "text": "Progenitores hematopoyéticos y mesenquimales autólogas cutáneas"
-   },
-   {
-    "id": "C",
     "text": "CAR-T, iPSC reprogramadas y células editadas con CRISPR"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Mesenquimales autólogas de médula ósea y células editadas con CRISPR"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Queratinocitos para quemados y progenitores hematopoyéticos"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "La terapia celular no modificada emplea células tal como se obtienen del paciente o del donante; la avanzada implica manipulación genética o expansión en el laboratorio. Opción A: ambas son ejemplos de terapia celular no modificada: células utilizadas tal como se obtienen del paciente o del donante. Opción B: corresponden también a la categoría no modificada, sin manipulación genética ni expansión previa. Opción C: es correcta; los tres son ejemplos de terapia celular modificada o avanzada, con manipulación genética o expansión en el laboratorio. Opción D: mezcla un ejemplo no modificado, las mesenquimales autólogas, con otro avanzado, las células editadas. Opción E: son células somáticas o progenitores empleados sin modificación genética, propios de la terapia no modificada. Punto de enseñanza: Terapia celular no modificada: células tal cual (mesenquimales, progenitores hematopoyéticos). Avanzada: CAR-T, iPSC reprogramadas, edición con CRISPR.",
+  "correct_answer": "B",
+  "explanation": "La terapia celular no modificada emplea células tal como se obtienen del paciente o del donante; la avanzada implica manipulación genética o expansión en el laboratorio. Opción A: ambas son ejemplos de terapia celular no modificada: células utilizadas tal como se obtienen del paciente o del donante. Opción B: es correcta; los tres son ejemplos de terapia celular modificada o avanzada, con manipulación genética o expansión en el laboratorio. Opción C: mezcla un ejemplo no modificado, las mesenquimales autólogas, con otro avanzado, las células editadas. Opción D: son células somáticas o progenitores empleados sin modificación genética, propios de la terapia no modificada. Punto de enseñanza: Terapia celular no modificada: células tal cual (mesenquimales, progenitores hematopoyéticos). Avanzada: CAR-T, iPSC reprogramadas, edición con CRISPR.",
   "teaching_point": "Terapia celular no modificada: células tal cual (mesenquimales, progenitores hematopoyéticos). Avanzada: CAR-T, iPSC reprogramadas, edición con CRISPR.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -374,23 +342,19 @@
    },
    {
     "id": "B",
-    "text": "Células madre hematopoyéticas"
-   },
-   {
-    "id": "C",
     "text": "Células madre embrionarias (ESC)"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Células pluripotentes inducidas (iPSC)"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Condrocitos autólogos de cartílago (técnica MACI)"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La terapia celular no se limita a las células madre: también emplea células ya diferenciadas que se cultivan o modifican para restaurar una función concreta. Opción A: son células madre adultas, no células somáticas diferenciadas, aunque se usen ampliamente en terapia celular. Opción B: son células madre responsables de repoblar la médula ósea, no células diferenciadas. Opción C: son pluripotentes de origen embrionario y figuran en la clase dentro del grupo de las células madre. Opción D: son células reprogramadas a un estado pluripotente, de modo que se clasifican como células madre. Opción E: es correcta; los condrocitos autólogos son células somáticas diferenciadas, como los queratinocitos para piel, los fibroblastos dérmicos y los islotes pancreáticos. Punto de enseñanza: Células madre: MSC, hematopoyéticas, ESC e iPSC. Somáticas diferenciadas: queratinocitos, condrocitos (MACI), fibroblastos, CAR-T e islotes pancreáticos.",
+  "correct_answer": "D",
+  "explanation": "La terapia celular no se limita a las células madre: también emplea células ya diferenciadas que se cultivan o modifican para restaurar una función concreta. Opción A: son células madre adultas, no células somáticas diferenciadas, aunque se usen ampliamente en terapia celular. Opción B: son pluripotentes de origen embrionario y figuran en la clase dentro del grupo de las células madre. Opción C: son células reprogramadas a un estado pluripotente, de modo que se clasifican como células madre. Opción D: es correcta; los condrocitos autólogos son células somáticas diferenciadas, como los queratinocitos para piel, los fibroblastos dérmicos y los islotes pancreáticos. Punto de enseñanza: Células madre: MSC, hematopoyéticas, ESC e iPSC. Somáticas diferenciadas: queratinocitos, condrocitos (MACI), fibroblastos, CAR-T e islotes pancreáticos.",
   "teaching_point": "Células madre: MSC, hematopoyéticas, ESC e iPSC. Somáticas diferenciadas: queratinocitos, condrocitos (MACI), fibroblastos, CAR-T e islotes pancreáticos.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -428,14 +392,10 @@
    {
     "id": "D",
     "text": "Inflamación mínima, hialuronano alto y predominio de FGF y TGF-β3"
-   },
-   {
-    "id": "E",
-    "text": "Ausencia de factores de crecimiento y proliferación de fibroblastos"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La cicatrización fetal se diferencia de la del adulto por el grado de inflamación y por el equilibrio entre las distintas isoformas de los factores de crecimiento. Opción A: invierte los tres rasgos: la clase describe inflamación mínima, hialuronano alto y predominio de TGF-β3. Opción B: acierta solo en la inflamación mínima; el hialuronano es alto y el que predomina es el TGF-β3. Opción C: el perfil de factores es el correcto, pero la inflamación fetal es mínima, no intensa. Opción D: es correcta; la clase atribuye la regeneración casi perfecta del feto a inflamación mínima, alta expresión de hialuronano y predominio de FGF y TGF-β3 sobre TGF-β1. Opción E: ni la ausencia de factores ni la proliferación de fibroblastos figuran como base de la cicatrización fetal, que es rica en señales reguladoras. Punto de enseñanza: Cicatrización fetal (<24 semanas): inflamación mínima, hialuronano alto y predominio de FGF y TGF-β3 sobre TGF-β1, con regeneración casi sin cicatriz.",
+  "explanation": "La cicatrización fetal se diferencia de la del adulto por el grado de inflamación y por el equilibrio entre las distintas isoformas de los factores de crecimiento. Opción A: invierte los tres rasgos: la clase describe inflamación mínima, hialuronano alto y predominio de TGF-β3. Opción B: acierta solo en la inflamación mínima; el hialuronano es alto y el que predomina es el TGF-β3. Opción C: el perfil de factores es el correcto, pero la inflamación fetal es mínima, no intensa. Opción D: es correcta; la clase atribuye la regeneración casi perfecta del feto a inflamación mínima, alta expresión de hialuronano y predominio de FGF y TGF-β3 sobre TGF-β1. Punto de enseñanza: Cicatrización fetal (<24 semanas): inflamación mínima, hialuronano alto y predominio de FGF y TGF-β3 sobre TGF-β1, con regeneración casi sin cicatriz.",
   "teaching_point": "Cicatrización fetal (<24 semanas): inflamación mínima, hialuronano alto y predominio de FGF y TGF-β3 sobre TGF-β1, con regeneración casi sin cicatriz.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -473,14 +433,10 @@
    {
     "id": "D",
     "text": "Infusión intrauterina de células madre mesenquimales alogénicas"
-   },
-   {
-    "id": "E",
-    "text": "Colocación de un andamio de colágeno sobre el defecto diafragmático"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La cirugía fetal corrige defectos antes del nacimiento; la clase enumera tres indicaciones, cada una con una técnica propia. Opción A: describe la reparación del mielomeningocele, otra indicación de cirugía fetal, pero distinta de la hernia diafragmática. Opción B: es el tratamiento del síndrome de transfusión feto-fetal, no de la hernia diafragmática. Opción C: es correcta; la clase indica el balón traqueal o FETO para la hernia diafragmática congénita, porque la oclusión favorece el desarrollo pulmonar. Opción D: las mesenquimales alogénicas se emplean en las fístulas perianales de Crohn, no en la cirugía fetal. Opción E: los andamios pertenecen a la ingeniería tisular y la clase no los propone como cirugía fetal. Punto de enseñanza: Cirugía fetal: hernia diafragmática con balón traqueal (FETO), mielomeningocele con corrección intrauterina y transfusión feto-fetal con láser.",
+  "explanation": "La cirugía fetal corrige defectos antes del nacimiento; la clase enumera tres indicaciones, cada una con una técnica propia. Conviene asociar cada indicación con su técnica, porque los distractores mezclan técnicas de cirugía fetal con aplicaciones de la terapia celular. Opción A: describe la reparación del mielomeningocele, otra indicación de cirugía fetal, pero distinta de la hernia diafragmática. Opción B: es el tratamiento del síndrome de transfusión feto-fetal, no de la hernia diafragmática. Opción C: es correcta; la clase indica el balón traqueal o FETO para la hernia diafragmática congénita, porque la oclusión favorece el desarrollo pulmonar. Opción D: las mesenquimales alogénicas se emplean en las fístulas perianales de Crohn, no en la cirugía fetal. Punto de enseñanza: Cirugía fetal: hernia diafragmática con balón traqueal (FETO), mielomeningocele con corrección intrauterina y transfusión feto-fetal con láser.",
   "teaching_point": "Cirugía fetal: hernia diafragmática con balón traqueal (FETO), mielomeningocele con corrección intrauterina y transfusión feto-fetal con láser.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -517,15 +473,11 @@
    },
    {
     "id": "D",
-    "text": "VEGF y PDGF; después TGF-β3; por último STAT3"
-   },
-   {
-    "id": "E",
     "text": "EGF y TGF-α; después TGF-β; por último IL-6"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La regeneración hepática pasa por una fase de iniciación en las primeras horas, una proliferativa entre las 24 y las 72 horas y una de terminación que evita el sobrecrecimiento. Opción A: es correcta; la clase resume la secuencia como TNF/IL-6 de las células de Kupffer, seguida de HGF, EGF y TGF-α en la proliferación, y TGF-β en la terminación. Opción B: invierte el orden: TNF-α e IL-6 son los mediadores de la iniciación, no de la fase proliferativa. Opción C: coloca en primer lugar el TGF-β, que es precisamente el factor de la fase de terminación. Opción D: mezcla factores de la ingeniería tisular y de la cicatrización fetal con una vía de señalización de la iniciación. Opción E: desordena las tres fases y relega la IL-6 al final, cuando pertenece a la activación inicial de los hepatocitos. Punto de enseñanza: Regeneración hepática: TNF-α e IL-6 (iniciación, con STAT3 y NF-κB), HGF, EGF, TGF-α y VEGF (proliferación) y TGF-β (terminación).",
+  "explanation": "La regeneración hepática pasa por una fase de iniciación en las primeras horas, una proliferativa entre las 24 y las 72 horas y una de terminación que evita el sobrecrecimiento. Opción A: es correcta; la clase resume la secuencia como TNF/IL-6 de las células de Kupffer, seguida de HGF, EGF y TGF-α en la proliferación, y TGF-β en la terminación. Opción B: invierte el orden: TNF-α e IL-6 son los mediadores de la iniciación, no de la fase proliferativa. Opción C: coloca en primer lugar el TGF-β, que es precisamente el factor de la fase de terminación. Opción D: desordena las tres fases y relega la IL-6 al final, cuando pertenece a la activación inicial de los hepatocitos. Punto de enseñanza: Regeneración hepática: TNF-α e IL-6 (iniciación, con STAT3 y NF-κB), HGF, EGF, TGF-α y VEGF (proliferación) y TGF-β (terminación).",
   "teaching_point": "Regeneración hepática: TNF-α e IL-6 (iniciación, con STAT3 y NF-κB), HGF, EGF, TGF-α y VEGF (proliferación) y TGF-β (terminación).",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de hígado",
   "fuente_clase": {
@@ -562,15 +514,11 @@
    },
    {
     "id": "D",
-    "text": "Al menos un 20 % en ambos casos, porque el hígado regenera por completo"
-   },
-   {
-    "id": "E",
     "text": "Al menos un 30 % en este paciente y un 15 % si el hígado fuese sano"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El volumen del remanente hepático funcional (FLR) es el principal determinante de la insuficiencia hepática postoperatoria y su umbral depende de la calidad del parénquima. Opción A: invierte los umbrales: el hígado enfermo exige más remanente que el sano, no menos. Opción B: es correcta; la clase exige un remanente de al menos 25-30 % en hígado sano y de al menos 40 % cuando hay esteatosis, consumo de alcohol o esteatohepatitis. Opción C: sobrestima ambos umbrales respecto a las cifras que recoge la clase. Opción D: ignora que el parénquima dañado regenera peor y que el umbral se eleva en estos pacientes. Opción E: rebaja el límite del hígado sano muy por debajo del 25-30 % que señala la clase. Punto de enseñanza: Volumen remanente mínimo: 25-30 % en hígado sano y al menos 40 % si hay esteatosis, alcohol o esteatohepatitis.",
+  "explanation": "El volumen del remanente hepático funcional (FLR) es el principal determinante de la insuficiencia hepática postoperatoria y su umbral depende de la calidad del parénquima. Opción A: invierte los umbrales: el hígado enfermo exige más remanente que el sano, no menos. Opción B: es correcta; la clase exige un remanente de al menos 25-30 % en hígado sano y de al menos 40 % cuando hay esteatosis, consumo de alcohol o esteatohepatitis. Opción C: sobrestima ambos umbrales respecto a las cifras que recoge la clase. Opción D: rebaja el límite del hígado sano muy por debajo del 25-30 % que señala la clase. Punto de enseñanza: Volumen remanente mínimo: 25-30 % en hígado sano y al menos 40 % si hay esteatosis, alcohol o esteatohepatitis.",
   "teaching_point": "Volumen remanente mínimo: 25-30 % en hígado sano y al menos 40 % si hay esteatosis, alcohol o esteatohepatitis.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de hígado",
   "fuente_clase": {
@@ -603,19 +551,15 @@
    },
    {
     "id": "C",
-    "text": "A Roy Calne, en 1978"
-   },
-   {
-    "id": "D",
     "text": "A Claude Couinaud, en 1957"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "A Joseph Murray, en 1954"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "La planificación de una hepatectomía se apoya en una división del hígado en segmentos con vascularización y drenaje propios, representada en la clase mediante un esquema clásico. Opción A: Starzl realizó el primer trasplante hepático humano, pero no es el autor de la segmentación anatómica del hígado. Opción B: Ton That Tung aparece en la misma diapositiva, pero asociado a 1937 y no a la segmentación de 1957. Opción C: Calne inició los ensayos clínicos de ciclosporina, un hito de inmunosupresión ajeno a la anatomía segmentaria. Opción D: es correcta; la diapositiva atribuye la segmentación hepática a Couinaud en 1957, junto al esquema con los segmentos numerados en cifras romanas. Opción E: Murray realizó el primer trasplante renal con éxito duradero entre gemelos idénticos, no la segmentación hepática. Punto de enseñanza: La segmentación hepática en ocho segmentos se atribuye a Claude Couinaud (1957), base de la planificación de las resecciones.",
+  "correct_answer": "C",
+  "explanation": "La planificación de una hepatectomía se apoya en una división del hígado en segmentos con vascularización y drenaje propios, representada en la clase mediante un esquema clásico. Opción A: Starzl realizó el primer trasplante hepático humano, pero no es el autor de la segmentación anatómica del hígado. Opción B: Ton That Tung aparece en la misma diapositiva, pero asociado a 1937 y no a la segmentación de 1957. Opción C: es correcta; la diapositiva atribuye la segmentación hepática a Couinaud en 1957, junto al esquema con los segmentos numerados en cifras romanas. Opción D: Murray realizó el primer trasplante renal con éxito duradero entre gemelos idénticos, no la segmentación hepática. Punto de enseñanza: La segmentación hepática en ocho segmentos se atribuye a Claude Couinaud (1957), base de la planificación de las resecciones.",
   "teaching_point": "La segmentación hepática en ocho segmentos se atribuye a Claude Couinaud (1957), base de la planificación de las resecciones.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -652,15 +596,11 @@
    },
    {
     "id": "D",
-    "text": "Información sobre opciones reproductivas únicamente, por tratarse de una mujer joven"
-   },
-   {
-    "id": "E",
     "text": "Historia familiar de tres generaciones, análisis molecular e información del riesgo"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "El consejo genético está indicado en patologías hereditarias con riesgo quirúrgico u oncológico, como el síndrome de Lynch, la poliposis adenomatosa familiar, las MEN 1-2 y la enfermedad poliquística hepática. Opción A: la clase sitúa la historia familiar de tres generaciones como primer componente del consejo genético. Opción B: reduce la historia familiar a una generación y prescinde del análisis molecular, que la clase incluye expresamente. Opción C: APC y RET corresponden a otros síndromes y la cirugía profiláctica no es un componente del consejo genético. Opción D: es solo una parte del último componente y deja fuera la historia familiar y el estudio molecular. Opción E: es correcta; son los tres componentes que recoge la clase para el consejo genético. Punto de enseñanza: Consejo genético: historia familiar de tres generaciones, análisis molecular (MMR, APC, RET) e información sobre riesgo, prevención y opciones reproductivas.",
+  "correct_answer": "D",
+  "explanation": "El consejo genético está indicado en patologías hereditarias con riesgo quirúrgico u oncológico, como el síndrome de Lynch, la poliposis adenomatosa familiar, las MEN 1-2 y la enfermedad poliquística hepática. Opción A: la clase sitúa la historia familiar de tres generaciones como primer componente del consejo genético. Opción B: reduce la historia familiar a una generación y prescinde del análisis molecular, que la clase incluye expresamente. Opción C: APC y RET corresponden a otros síndromes y la cirugía profiláctica no es un componente del consejo genético. Opción D: es correcta; son los tres componentes que recoge la clase para el consejo genético. Punto de enseñanza: Consejo genético: historia familiar de tres generaciones, análisis molecular (MMR, APC, RET) e información sobre riesgo, prevención y opciones reproductivas.",
   "teaching_point": "Consejo genético: historia familiar de tres generaciones, análisis molecular (MMR, APC, RET) e información sobre riesgo, prevención y opciones reproductivas.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -673,5 +613,219 @@
    "historia familiar"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T32-C001",
+  "tema": 32,
+  "bloque": "trasplante",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La clase define la terapia celular antes de clasificar los tipos de células que emplea. Defina, en un máximo de veinte palabras, qué es la terapia celular.",
+  "respuesta_canonica": "Uso terapéutico de células vivas sometidas a procesos complejos para restaurar, reemplazar o mejorar funciones tisulares dañadas.",
+  "aceptadas": [
+   "Utilización terapéutica de células vivas, cultivadas o modificadas, para restaurar o reemplazar funciones tisulares dañadas",
+   "Empleo de células vivas procesadas en laboratorio para restaurar, reemplazar o mejorar funciones tisulares dañadas a largo plazo",
+   "Tratamiento con células vivas sometidas a cultivo o modificación genética para reparar funciones tisulares dañadas",
+   "Usar células vivas manipuladas para restaurar, sustituir o mejorar funciones tisulares dañadas"
+  ],
+  "conceptos_clave": [
+   "células vivas",
+   "funciones tisulares"
+  ],
+  "max_palabras": 20,
+  "explanation": "La definición de la clase descansa en tres elementos. El primero es que el agente terapéutico son células vivas, no fármacos ni tejidos inertes. El segundo es que esas células se someten a procesos complejos, como el cultivo o la modificación genética, antes de administrarse. El tercero es la finalidad: restaurar, reemplazar o mejorar funciones tisulares dañadas, con un efecto que se busca a largo plazo. A partir de ahí la clase distingue las células madre, como las mesenquimales, las hematopoyéticas, las embrionarias y las pluripotentes inducidas, de las células somáticas diferenciadas, como queratinocitos, condrocitos o linfocitos T modificados. El error típico es confundir la definición con la de ingeniería tisular, que añade andamios y factores de crecimiento. Se considera acertada la respuesta que recoja el uso terapéutico de células vivas para restaurar funciones tisulares dañadas.",
+  "teaching_point": "Terapia celular: células vivas, procesadas en el laboratorio, para restaurar, reemplazar o mejorar funciones tisulares dañadas.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "33.- Terapia celular.pdf",
+   "pagina": 4
+  },
+  "tags": [
+   "terapia celular",
+   "definición"
+  ]
+ },
+ {
+  "id": "T32-C002",
+  "tema": 32,
+  "bloque": "trasplante",
+  "formato": "corta",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "La clase clasifica las células madre según su origen en autólogas, alogénicas y obtenidas por ingeniería genética. Enumere, en un máximo de veinte palabras, las tres fuentes de células madre autólogas que recoge.",
+  "respuesta_canonica": "Médula ósea, grasa (células madre derivadas del tejido adiposo) y sangre periférica.",
+  "aceptadas": [
+   "Médula ósea, tejido graso y sangre periférica",
+   "Médula ósea (MSC), grasa (ADSC) y sangre periférica",
+   "La médula ósea, la grasa del propio paciente y la sangre periférica",
+   "Sangre periférica, médula ósea y tejido adiposo o grasa"
+  ],
+  "conceptos_clave": [
+   "médula ósea",
+   "grasa",
+   "sangre periférica"
+  ],
+  "max_palabras": 20,
+  "explanation": "Las células madre autólogas proceden del propio paciente, lo que evita el problema inmunológico del rechazo. La clase recoge tres fuentes: la médula ósea, de la que se obtienen células madre mesenquimales; la grasa, de la que se obtienen las células madre derivadas del tejido adiposo, conocidas como ADSC; y la sangre periférica. Frente a ellas, las alogénicas proceden de un donante compatible en el sistema HLA o de los bancos de cordón umbilical, y las obtenidas por ingeniería genética son las células pluripotentes inducidas, reprogramadas con vistas a una terapia personalizada. El error habitual es incluir el cordón umbilical entre las fuentes autólogas, cuando la clase lo sitúa entre las alogénicas. Se considera acertada la respuesta que recoja la médula ósea, la grasa y la sangre periférica.",
+  "teaching_point": "Células madre autólogas: médula ósea, grasa (ADSC) y sangre periférica; alogénicas: donante HLA compatible y cordón umbilical.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "33.- Terapia celular.pdf",
+   "pagina": 6
+  },
+  "tags": [
+   "células madre",
+   "autólogas",
+   "fuentes"
+  ]
+ },
+ {
+  "id": "T32-C003",
+  "tema": 32,
+  "bloque": "trasplante",
+  "formato": "corta",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "Varón de 60 años con metástasis hepáticas en el que la volumetría muestra un remanente hepático futuro insuficiente para una hepatectomía mayor. Enumere, en un máximo de veinte palabras, los métodos que recoge la clase para aumentar el volumen del remanente.",
+  "respuesta_canonica": "Embolización portal, embolización portal más embolización de venas hepáticas y ALPPS o split hepático.",
+  "aceptadas": [
+   "Embolización portal, embolización portal y de venas hepáticas, y ALPPS",
+   "Embolización de la vena porta, sola o con embolización de venas hepáticas, y ALPPS",
+   "PVE, PVE más embolización de venas hepáticas y ALPPS (split hepático)",
+   "Embolización portal con o sin embolización venosa hepática y técnica ALPPS para hipertrofia rápida"
+  ],
+  "conceptos_clave": [
+   "embolización portal",
+   "ALPPS"
+  ],
+  "max_palabras": 20,
+  "explanation": "Cuando el volumen de hígado que quedaría tras la resección no alcanza el mínimo seguro, que la clase sitúa en el 25-30 % en el hígado sano y en el 40 % en el hígado con esteatosis, alcohol o esteatohepatitis, se puede inducir antes la hipertrofia del remanente aprovechando la capacidad regenerativa del hígado. La clase recoge tres métodos: la embolización portal; la embolización portal combinada con la embolización de las venas hepáticas; y el ALPPS o split hepático, que consigue una hipertrofia rápida. Todos ellos se apoyan en la regeneración hepática, que recupera volumen y función tras la agresión. El error frecuente es responder con la volumetría, que mide el remanente pero no lo aumenta. Se considera acertada la respuesta que recoja la embolización portal y el ALPPS.",
+  "teaching_point": "Para aumentar el remanente hepático: embolización portal, embolización portal más venas hepáticas y ALPPS, que da hipertrofia rápida.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de hígado",
+  "fuente_clase": {
+   "archivo": "33.- Terapia celular.pdf",
+   "pagina": 12
+  },
+  "tags": [
+   "regeneración hepática",
+   "remanente hepático",
+   "embolización portal"
+  ]
+ },
+ {
+  "id": "T32-C004",
+  "tema": 32,
+  "bloque": "trasplante",
+  "formato": "corta",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "Las células CAR-T son linfocitos T del paciente modificados en el laboratorio para reconocer un antígeno tumoral. Indique, en un máximo de veinte palabras, en qué situación clínica están indicadas y qué enfermedades recoge la clase.",
+  "respuesta_canonica": "Enfermedad hematológica refractaria o en recaída: LLA B, linfoma B difuso, linfoma mediastínico primario y mieloma múltiple.",
+  "aceptadas": [
+   "Neoplasias hematológicas refractarias o en recaída como LLA B, linfoma B difuso, linfoma primario mediastínico y mieloma",
+   "Enfermedad hematológica en recaída o refractaria: leucemia linfoblástica B, linfomas B y mieloma múltiple",
+   "Leucemia linfoblástica aguda B, linfomas B y mieloma múltiple refractarios o en recaída",
+   "Hemopatías malignas refractarias o en recaída, como linfoma B difuso, LLA B y mieloma múltiple"
+  ],
+  "conceptos_clave": [
+   "refractaria",
+   "recaída",
+   "linfoma"
+  ],
+  "max_palabras": 20,
+  "explanation": "Las CAR-T no son un tratamiento de primera línea: la clase las indica en la enfermedad hematológica refractaria o en recaída, es decir, cuando las terapias convencionales han fracasado. Las enfermedades que recoge son la leucemia linfoblástica aguda B, el linfoma B difuso de célula grande, el linfoma primario mediastínico y el mieloma múltiple, este último con CAR-T dirigidas contra BCMA. El receptor quimérico reconoce un antígeno tumoral, por ejemplo CD19 o BCMA. La lógica es la de la terapia celular modificada: se extraen los linfocitos T del paciente por aféresis, se les añade en el laboratorio el gen del receptor quimérico y, tras una linfodepleción, se reinfunden para que destruyan las células tumorales. El error típico es citar tumores sólidos o omitir la condición de enfermedad refractaria. Se considera acertada la respuesta que recoja la enfermedad hematológica refractaria o en recaída y cite el linfoma B entre las indicaciones.",
+  "teaching_point": "CAR-T: enfermedad hematológica refractaria o en recaída (LLA B, linfoma B difuso, linfoma mediastínico primario, mieloma múltiple).",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "33.- Terapia celular.pdf",
+   "pagina": 8
+  },
+  "tags": [
+   "CAR-T",
+   "indicaciones",
+   "terapia celular modificada"
+  ]
+ },
+ {
+  "id": "T32-L001",
+  "tema": 32,
+  "bloque": "trasplante",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 38 años con leucemia mieloide aguda que va a recibir un trasplante alogénico de progenitores hematopoyéticos de su hermano, HLA compatible. Exponga, en un máximo de 350 palabras, las indicaciones del trasplante de médula ósea, los tipos de donación, cómo se obtienen los progenitores del donante, en qué consiste el acondicionamiento, cómo se realiza la infusión y qué ocurre durante la aplasia postrasplante y cómo se maneja.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Enumera las indicaciones: leucemias agudas, linfoma refractario, aplasia medular, mielofibrosis y síndromes mielodisplásicos",
+    "puntos": 0.5,
+    "claves": [
+     "leucemias agudas",
+     "linfoma refractario",
+     "aplasia medular",
+     "mielodisplásicos"
+    ]
+   },
+   {
+    "elemento": "Distingue el trasplante autólogo, con criopreservación, del alogénico de donante HLA compatible",
+    "puntos": 0.5,
+    "claves": [
+     "autólogo",
+     "criopreservación",
+     "alogénico",
+     "HLA"
+    ]
+   },
+   {
+    "elemento": "Describe la obtención en el alogénico: movilización con G-CSF, aféresis de células CD34+ e infusión en fresco",
+    "puntos": 0.5,
+    "claves": [
+     "G-CSF",
+     "aféresis",
+     "CD34"
+    ]
+   },
+   {
+    "elemento": "Explica el acondicionamiento con quimioterapia a dosis altas y, en ocasiones, irradiación corporal total",
+    "puntos": 0.5,
+    "claves": [
+     "acondicionamiento",
+     "quimioterapia",
+     "irradiación corporal total"
+    ]
+   },
+   {
+    "elemento": "Describe la infusión por catéter venoso central y el homing de los progenitores",
+    "puntos": 0.5,
+    "claves": [
+     "catéter venoso central",
+     "homing"
+    ]
+   },
+   {
+    "elemento": "Describe la aplasia postrasplante de 7 a 21 días, la neutropenia y el soporte con aislamiento y profilaxis antimicrobiana",
+    "puntos": 0.5,
+    "claves": [
+     "aplasia",
+     "neutrófilos",
+     "aislamiento",
+     "profilácticos"
+    ]
+   }
+  ],
+  "respuesta_modelo": "El trasplante de médula ósea, o de progenitores hematopoyéticos, sustituye una médula enferma o insuficiente por progenitores sanos. Sus indicaciones son las leucemias agudas, linfoblástica y mieloide, el linfoma refractario, la aplasia medular, la mielofibrosis y los síndromes mielodisplásicos; la leucemia mieloide aguda de esta paciente es, por tanto, una indicación clásica. Según el origen de las células, el trasplante es autólogo cuando proceden del propio paciente, que se recogen y se conservan mediante criopreservación hasta la infusión, o alogénico cuando proceden de un donante HLA compatible, como el hermano de la paciente. En el alogénico se moviliza primero al donante con G-CSF para que los progenitores pasen a la sangre periférica; después, mediante aféresis, se recoge su sangre y se separan las células CD34+, que son los progenitores hematopoyéticos. En la mayoría de los casos estas células se infunden frescas, sin criopreservación. Antes de la infusión la receptora recibe el acondicionamiento, cuyo objetivo es eliminar la médula enferma mediante quimioterapia a dosis altas, asociada en ocasiones a irradiación corporal total. A continuación se infunden los progenitores por un catéter venoso central, en un procedimiento que dura entre 30 y 60 minutos: los progenitores migran solos a la médula ósea, fenómeno conocido como homing, y allí se implantan, de modo que no hace falta inyectarlos en el hueso. Sigue la fase de aplasia postrasplante, que dura entre 7 y 21 días tras la infusión. Durante ella la paciente carece de neutrófilos y tiene un riesgo extremo de infección, de modo que se mantiene en aislamiento protector, con antibióticos, antivirales y antifúngicos profilácticos y con transfusiones de soporte.",
+  "explanation": "La pregunta evalúa si el alumno conoce la secuencia completa del trasplante de médula ósea tal como la ordena la clase, desde la indicación hasta la recuperación, y si entiende la lógica de cada paso. Los errores más frecuentes son tres. El primero es confundir la movilización con G-CSF, que se aplica al donante, con el acondicionamiento, que se aplica al receptor para eliminar su médula enferma. El segundo es creer que los progenitores se inyectan directamente en el hueso, cuando se infunden por un catéter venoso central y migran solos a la médula por homing. El tercero es afirmar que las células alogénicas se criopreservan siempre, cuando la clase indica que en la mayoría de los casos se infunden frescas. Se valora además que el alumno relacione la aplasia con el riesgo extremo de infección y enumere las medidas de soporte.",
+  "teaching_point": "Trasplante alogénico: G-CSF y aféresis de CD34+ en el donante, acondicionamiento en el receptor, infusión venosa con homing y aplasia de 7-21 días con soporte.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "33.- Terapia celular.pdf",
+   "pagina": 7
+  },
+  "tags": [
+   "trasplante de médula ósea",
+   "progenitores hematopoyéticos",
+   "aplasia"
+  ]
  }
 ]

@@ -23,14 +23,10 @@
    {
     "id": "D",
     "text": "Su fuente propia de conocimiento es la pieza quirúrgica y su método, el estudio histológico"
-   },
-   {
-    "id": "E",
-    "text": "Su fuente propia de conocimiento es la literatura y su método, la revisión sistemática"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La clase define la Fisiopatología Quirúrgica por su objeto (las alteraciones funcionales durante el proceso patológico) y, sobre todo, por su fuente de conocimiento y su método, que la separan de la clínica y de la anatomía patológica. Opción A: confunde la fisiopatología con la clínica, cuya fuente de conocimiento es el hombre enfermo según la división de Casas. Opción B: describe la anatomía patológica, que trabaja sobre el cadáver y ofrece «fotos fijas» de la enfermedad, no la función. Opción C: es correcta; la definición literal de la diapositiva señala el animal de experimentación como fuente propia y el método experimental como método fundamental. Opción D: la pieza quirúrgica y la histología pertenecen al terreno de la anatomía patológica, no al estudio funcional del proceso. Opción E: la revisión de la literatura es una herramienta general de cualquier disciplina y no define a la fisiopatología en la clase. Punto de enseñanza: La Fisiopatología Quirúrgica estudia la función alterada y tiene como fuente propia el animal de experimentación y como método el experimental.",
+  "explanation": "La clase define la Fisiopatología Quirúrgica por su objeto (las alteraciones funcionales durante el proceso patológico) y, sobre todo, por su fuente de conocimiento y su método, que la separan de la clínica y de la anatomía patológica. Opción A: confunde la fisiopatología con la clínica, cuya fuente de conocimiento es el hombre enfermo según la división de Casas. Opción B: describe la anatomía patológica, que trabaja sobre el cadáver y ofrece «fotos fijas» de la enfermedad, no la función. Opción C: es correcta; la definición literal de la diapositiva señala el animal de experimentación como fuente propia y el método experimental como método fundamental. Opción D: la pieza quirúrgica y la histología pertenecen al terreno de la anatomía patológica, no al estudio funcional del proceso. Punto de enseñanza: La Fisiopatología Quirúrgica estudia la función alterada y tiene como fuente propia el animal de experimentación y como método el experimental.",
   "teaching_point": "La Fisiopatología Quirúrgica estudia la función alterada y tiene como fuente propia el animal de experimentación y como método el experimental.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -68,14 +64,10 @@
    {
     "id": "D",
     "text": "Fisiopatología y cadáver"
-   },
-   {
-    "id": "E",
-    "text": "Clínica y pieza de autopsia"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La división de Casas (Patología General de Balcells, Carmena y Casas) asigna a cada rama de la Patología una fuente de conocimiento distinta: la clínica estudia al hombre enfermo, la anatomía patológica el cadáver y la fisiopatología el animal de experimentación. Opción A: es correcta; la anatomía patológica obtiene su conocimiento del cadáver, como figura en la diapositiva de la aproximación conceptual. Opción B: el animal de experimentación es la fuente de la fisiopatología; la clínica se basa en el hombre enfermo. Opción C: invierte los términos: el hombre enfermo es la fuente de la clínica, no de la fisiopatología. Opción D: el cadáver corresponde a la anatomía patológica; la fisiopatología necesita estudiar la función en el ser vivo. Opción E: la autopsia es material de la anatomía patológica; la clínica se ocupa del enfermo vivo. Punto de enseñanza: Casas: clínica, hombre enfermo; anatomía patológica, cadáver; fisiopatología, animal de experimentación.",
+  "explanation": "La división de Casas (Patología General de Balcells, Carmena y Casas) asigna a cada rama de la Patología una fuente de conocimiento distinta: la clínica estudia al hombre enfermo, la anatomía patológica el cadáver y la fisiopatología el animal de experimentación. Opción A: es correcta; la anatomía patológica obtiene su conocimiento del cadáver, como figura en la diapositiva de la aproximación conceptual. Opción B: el animal de experimentación es la fuente de la fisiopatología; la clínica se basa en el hombre enfermo. Opción C: invierte los términos: el hombre enfermo es la fuente de la clínica, no de la fisiopatología. Opción D: el cadáver corresponde a la anatomía patológica; la fisiopatología necesita estudiar la función en el ser vivo. Punto de enseñanza: Casas: clínica, hombre enfermo; anatomía patológica, cadáver; fisiopatología, animal de experimentación.",
   "teaching_point": "Casas: clínica, hombre enfermo; anatomía patológica, cadáver; fisiopatología, animal de experimentación.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -112,15 +104,11 @@
    },
    {
     "id": "D",
-    "text": "Santo Tomás, defensor de la lógica escolástica medieval"
-   },
-   {
-    "id": "E",
     "text": "Francis Bacon, padre del empirismo y del método inductivo"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "En el siglo XVII se pone en duda la lógica aristotélica y se buscan criterios de verdad: Descartes consagra la razón y Bacon la experiencia como fuente principal del conocimiento. Opción A: Descartes escribió el «Discurso del método» (1637) y consagra la razón, no la experiencia; es el padre del método deductivo. Opción B: Popper vivió en el siglo XX y precisamente critica el razonamiento inductivo que defiende el autor del enunciado. Opción C: Aristóteles es la base de la escolástica medieval y del silogismo, que el siglo XVII empieza a cuestionar. Opción D: Santo Tomás pertenece a la escolástica del siglo XIII, no al empirismo del siglo XVII. Opción E: es correcta; Francis Bacon publicó «Novum Organum» en 1620, consagra la experiencia y es el padre del empirismo y del método inductivo. Punto de enseñanza: Bacon: experiencia, empirismo, inducción; Descartes: razón, racionalismo, deducción.",
+  "correct_answer": "D",
+  "explanation": "En el siglo XVII se pone en duda la lógica aristotélica y se buscan criterios de verdad: Descartes consagra la razón y Bacon la experiencia como fuente principal del conocimiento. Opción A: Descartes escribió el «Discurso del método» (1637) y consagra la razón, no la experiencia; es el padre del método deductivo. Opción B: Popper vivió en el siglo XX y precisamente critica el razonamiento inductivo que defiende el autor del enunciado. Opción C: Aristóteles es la base de la escolástica medieval y del silogismo, que el siglo XVII empieza a cuestionar. Opción D: es correcta; Francis Bacon publicó «Novum Organum» en 1620, consagra la experiencia y es el padre del empirismo y del método inductivo. Punto de enseñanza: Bacon: experiencia, empirismo, inducción; Descartes: razón, racionalismo, deducción.",
   "teaching_point": "Bacon: experiencia, empirismo, inducción; Descartes: razón, racionalismo, deducción.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -153,19 +141,15 @@
    },
    {
     "id": "C",
-    "text": "El autoclave, que permitió esterilizar el material de transfusión"
-   },
-   {
-    "id": "D",
     "text": "La penicilina, descubierta por Alexander Fleming en 1928"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Las pinzas hemostáticas diseñadas tras la cauterización medieval"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La lucha contra la hemorragia tiene dos frentes en la clase: la hemostasia (ligaduras, pinzas) y la reposición de sangre mediante transfusión, que solo fue segura al conocerse la compatibilidad de grupos. Opción A: la ligadura de Paré es un hito de la hemostasia, pero no tiene relación con la transfusión de sangre. Opción B: es correcta; la transfusión se puso a punto con el descubrimiento de los grupos ABO por Karl Landsteiner en 1901. Opción C: el autoclave pertenece a la lucha contra la infección y no resolvió el problema de la incompatibilidad sanguínea. Opción D: la penicilina es un hito de la batalla contra la infección y es posterior al inicio de la transfusión. Opción E: las pinzas hemostáticas se diseñaron en la época de Paré y sirven para controlar el sangrado, no para transfundir. Punto de enseñanza: La transfusión sanguínea se hizo posible con el descubrimiento de los grupos ABO por Landsteiner en 1901.",
+  "explanation": "La lucha contra la hemorragia tiene dos frentes en la clase: la hemostasia (ligaduras, pinzas) y la reposición de sangre mediante transfusión, que solo fue segura al conocerse la compatibilidad de grupos. Opción A: la ligadura de Paré es un hito de la hemostasia, pero no tiene relación con la transfusión de sangre. Opción B: es correcta; la transfusión se puso a punto con el descubrimiento de los grupos ABO por Karl Landsteiner en 1901. Opción C: la penicilina es un hito de la batalla contra la infección y es posterior al inicio de la transfusión. Opción D: las pinzas hemostáticas se diseñaron en la época de Paré y sirven para controlar el sangrado, no para transfundir. Punto de enseñanza: La transfusión sanguínea se hizo posible con el descubrimiento de los grupos ABO por Landsteiner en 1901.",
   "teaching_point": "La transfusión sanguínea se hizo posible con el descubrimiento de los grupos ABO por Landsteiner en 1901.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -198,19 +182,15 @@
    },
    {
     "id": "C",
-    "text": "La administración de penicilina a todas las puérperas"
-   },
-   {
-    "id": "D",
     "text": "El lavado de manos con una sustancia clorada"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La separación de los flujos limpio y sucio del paritorio"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "La batalla contra la infección empieza antes de conocerse los gérmenes: Semmelweis, en 1847, relacionó la fiebre puerperal con las manos de quienes atendían los partos y actuó sobre ellas. Opción A: la pulverización con ácido carbólico es la propuesta de Joseph Lister, inspirada en Pasteur y posterior a 1847. Opción B: el efecto de los chorros de vapor sobre bacterias y esporas lo describió Robert Koch, base del autoclave. Opción C: la penicilina no se descubrió hasta 1928, por Alexander Fleming, ochenta años después. Opción D: es correcta; Semmelweis implantó en 1847 el lavado de manos con una sustancia clorada y la fiebre puerperal bajó del 12,34 % al 3,04 %. Opción E: la separación de flujos limpio-sucio es una idea del siglo XX atribuida a Paul Nelson, ligada al quirófano moderno. Punto de enseñanza: Semmelweis (1847): lavado de manos con sustancia clorada y caída de la fiebre puerperal del 12,34 % al 3,04 %.",
+  "correct_answer": "C",
+  "explanation": "La batalla contra la infección empieza antes de conocerse los gérmenes: Semmelweis, en 1847, relacionó la fiebre puerperal con las manos de quienes atendían los partos y actuó sobre ellas. Opción A: la pulverización con ácido carbólico es la propuesta de Joseph Lister, inspirada en Pasteur y posterior a 1847. Opción B: el efecto de los chorros de vapor sobre bacterias y esporas lo describió Robert Koch, base del autoclave. Opción C: es correcta; Semmelweis implantó en 1847 el lavado de manos con una sustancia clorada y la fiebre puerperal bajó del 12,34 % al 3,04 %. Opción D: la separación de flujos limpio-sucio es una idea del siglo XX atribuida a Paul Nelson, ligada al quirófano moderno. Punto de enseñanza: Semmelweis (1847): lavado de manos con sustancia clorada y caída de la fiebre puerperal del 12,34 % al 3,04 %.",
   "teaching_point": "Semmelweis (1847): lavado de manos con sustancia clorada y caída de la fiebre puerperal del 12,34 % al 3,04 %.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -243,19 +223,15 @@
    },
    {
     "id": "C",
-    "text": "Halotano"
-   },
-   {
-    "id": "D",
     "text": "Cloroformo"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Éter clorhídrico"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La verdadera anestesia nace en el siglo XIX con el descubrimiento de los gases, y la clase distingue a dos dentistas pioneros: Horace Wells en 1844 y William Morton en 1846. Opción A: el éter sulfúrico fue el agente de Morton en 1846 y el usado en la primera cirugía del Hospital General de Massachusetts. Opción B: es correcta; se atribuye a Horace Wells, dentista de Connecticut, el primer uso de óxido nitroso para extraer piezas dentarias en 1844. Opción C: el halotano es un agente inhalatorio de mediados del siglo XX, después sustituido por el enflurano. Opción D: el cloroformo no figura en la secuencia histórica que expone la clase y no se asocia a Wells. Opción E: el éter clorhídrico lo probó Morton antes de pasar al sulfúrico, ya en 1846. Punto de enseñanza: Wells (1844): óxido nitroso en extracciones dentales; Morton (1846): éter, primera cirugía en el Massachusetts General.",
+  "explanation": "La verdadera anestesia nace en el siglo XIX con el descubrimiento de los gases, y la clase distingue a dos dentistas pioneros: Horace Wells en 1844 y William Morton en 1846. Opción A: el éter sulfúrico fue el agente de Morton en 1846 y el usado en la primera cirugía del Hospital General de Massachusetts. Opción B: es correcta; se atribuye a Horace Wells, dentista de Connecticut, el primer uso de óxido nitroso para extraer piezas dentarias en 1844. Opción C: el cloroformo no figura en la secuencia histórica que expone la clase y no se asocia a Wells. Opción D: el éter clorhídrico lo probó Morton antes de pasar al sulfúrico, ya en 1846. Punto de enseñanza: Wells (1844): óxido nitroso en extracciones dentales; Morton (1846): éter, primera cirugía en el Massachusetts General.",
   "teaching_point": "Wells (1844): óxido nitroso en extracciones dentales; Morton (1846): éter, primera cirugía en el Massachusetts General.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -284,23 +260,19 @@
    },
    {
     "id": "B",
-    "text": "Barbital"
-   },
-   {
-    "id": "C",
     "text": "Desflurano"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Sevoflurano"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Propofol"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La clase traza dos líneas paralelas en la historia de la anestesia: los agentes inhalatorios (éter, halotano, enflurano, sevoflurano y desflurano) y los intravenosos (barbitúricos, tiopental y propofol). Opción A: el fenobarbital es uno de los barbitúricos de principios del siglo XX, hoy sin papel en la inducción anestésica. Opción B: el barbital, como el fenobarbital, pertenece a los primeros barbitúricos y fue superado por el tiopental. Opción C: el desflurano es un agente inhalatorio actual, no intravenoso, aunque también se use hoy. Opción D: el sevoflurano es inhalatorio; sustituyó al enflurano, no al tiopental. Opción E: es correcta; el propofol sustituyó al tiopental (pentotal sódico, 1934) y es el agente intravenoso más utilizado en la actualidad. Punto de enseñanza: Intravenosos: barbitúricos, tiopental (1934) y hoy propofol; inhalatorios: halotano, enflurano y hoy sevoflurano y desflurano.",
+  "correct_answer": "D",
+  "explanation": "La clase traza dos líneas paralelas en la historia de la anestesia: los agentes inhalatorios (éter, halotano, enflurano, sevoflurano y desflurano) y los intravenosos (barbitúricos, tiopental y propofol). El enunciado pide expresamente un agente intravenoso, lo que deja fuera a los inhalatorios. Opción A: el fenobarbital es uno de los barbitúricos de principios del siglo XX, hoy sin papel en la inducción anestésica. Opción B: el desflurano es un agente inhalatorio actual, no intravenoso, aunque también se use hoy. Opción C: el sevoflurano es inhalatorio; sustituyó al enflurano, no al tiopental. Opción D: es correcta; el propofol sustituyó al tiopental (pentotal sódico, 1934) y es el agente intravenoso más utilizado en la actualidad. Punto de enseñanza: Intravenosos: barbitúricos, tiopental (1934) y hoy propofol; inhalatorios: halotano, enflurano y hoy sevoflurano y desflurano.",
   "teaching_point": "Intravenosos: barbitúricos, tiopental (1934) y hoy propofol; inhalatorios: halotano, enflurano y hoy sevoflurano y desflurano.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -333,19 +305,15 @@
    },
    {
     "id": "C",
-    "text": "La compresión con vendaje de cal"
-   },
-   {
-    "id": "D",
     "text": "El taponamiento con ácido carbólico"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La aplicación de frío intenso local"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La lucha contra la hemorragia avanza desde las ligaduras de los griegos y el «hombre hemostático» egipcio hasta Paré, que en el Renacimiento defendió la ligadura frente a la cauterización. Opción A: es correcta; Paré postuló la ligadura vascular frente a la cauterización, y a raíz de ello se diseñaron nuevas pinzas hemostáticas. Opción B: la transfusión no fue posible hasta el siglo XX, con el descubrimiento de los grupos ABO por Landsteiner. Opción C: la cal clorada se asocia al lavado de manos de Semmelweis en el siglo XIX, no a la hemostasia. Opción D: el ácido carbólico es el antiséptico de Lister, introducido en el siglo XIX contra la infección. Opción E: el frío se usó desde la antigüedad para aliviar el dolor, no como método de hemostasia de Paré. Punto de enseñanza: Paré sustituyó la cauterización por la ligadura vascular, impulsando el diseño de pinzas hemostáticas.",
+  "explanation": "La lucha contra la hemorragia avanza desde las ligaduras de los griegos y el «hombre hemostático» egipcio hasta Paré, que en el Renacimiento defendió la ligadura frente a la cauterización. Opción A: es correcta; Paré postuló la ligadura vascular frente a la cauterización, y a raíz de ello se diseñaron nuevas pinzas hemostáticas. Opción B: la transfusión no fue posible hasta el siglo XX, con el descubrimiento de los grupos ABO por Landsteiner. Opción C: el ácido carbólico es el antiséptico de Lister, introducido en el siglo XIX contra la infección. Opción D: el frío se usó desde la antigüedad para aliviar el dolor, no como método de hemostasia de Paré. Punto de enseñanza: Paré sustituyó la cauterización por la ligadura vascular, impulsando el diseño de pinzas hemostáticas.",
   "teaching_point": "Paré sustituyó la cauterización por la ligadura vascular, impulsando el diseño de pinzas hemostáticas.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -382,15 +350,11 @@
    },
    {
     "id": "D",
-    "text": "Es falsa, porque toda conclusión obtenida en animales carece de validez"
-   },
-   {
-    "id": "E",
     "text": "Es válida solo si se deduce de una premisa mayor universal previa"
    }
   ],
   "correct_answer": "C",
-  "explanation": "Popper critica el razonamiento inductivo: no hay justificación lógica para pasar de muchos casos particulares a un enunciado universal, pero basta un caso contrario para refutarlo. Opción A: contradice a Popper; para aceptar un enunciado universal no basta con que lo confirmen muchos casos particulares. Opción B: describe el criterio de Bacon, «solo es cierto aquello que se repite sistemáticamente», que Popper critica. Opción C: es correcta; toda hipótesis se tiene por válida mientras la experiencia no la contradiga, y un solo caso contrario basta para refutarla; el conocimiento es probable, no cierto. Opción D: el problema no es el modelo animal, que es la fuente propia de la fisiopatología, sino el salto inductivo. Opción E: apela al silogismo aristotélico, que precisamente se pone en duda desde el siglo XVII. Punto de enseñanza: Popper: el conocimiento científico es probable, no cierto; un solo caso contrario refuta un enunciado universal.",
+  "explanation": "Popper critica el razonamiento inductivo: no hay justificación lógica para pasar de muchos casos particulares a un enunciado universal, pero basta un caso contrario para refutarlo. Opción A: contradice a Popper; para aceptar un enunciado universal no basta con que lo confirmen muchos casos particulares. Opción B: describe el criterio de Bacon, «solo es cierto aquello que se repite sistemáticamente», que Popper critica. Opción C: es correcta; toda hipótesis se tiene por válida mientras la experiencia no la contradiga, y un solo caso contrario basta para refutarla; el conocimiento es probable, no cierto. Opción D: apela al silogismo aristotélico, que precisamente se pone en duda desde el siglo XVII. Punto de enseñanza: Popper: el conocimiento científico es probable, no cierto; un solo caso contrario refuta un enunciado universal.",
   "teaching_point": "Popper: el conocimiento científico es probable, no cierto; un solo caso contrario refuta un enunciado universal.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -419,23 +383,19 @@
    },
    {
     "id": "B",
-    "text": "En unificar varias leyes mediante una teoría general"
-   },
-   {
-    "id": "C",
     "text": "En observar un problema no resuelto por el saber disponible"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "En deducir de las hipótesis consecuencias contrastables por la experiencia"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "En someter las consecuencias a verificación y falsación experimental"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "La clase enumera seis pasos del método hipotético-deductivo: problema, hipótesis, deducción de consecuencias contrastables, contrastación experimental, aceptación como ley y unificación en una teoría. Opción A: la aceptación como ley es el quinto paso, posterior a la contrastación. Opción B: la unificación en una teoría general es el sexto y último paso. Opción C: la detección del problema mediante observación o experimentación es el punto de partida, el primer paso. Opción D: es correcta; el tercer paso, deducir de las hipótesis consecuencias que puedan contrastarse, es lo que la diapositiva llama el momento deductivo. Opción E: la contrastación mediante verificación y falsación es el cuarto paso, que sigue a la deducción de consecuencias. Punto de enseñanza: Paso 3 del método hipotético-deductivo: deducir consecuencias contrastables; es el momento deductivo de la ciencia empírica.",
+  "correct_answer": "C",
+  "explanation": "La clase enumera seis pasos del método hipotético-deductivo: problema, hipótesis, deducción de consecuencias contrastables, contrastación experimental, aceptación como ley y unificación en una teoría. El enunciado sitúa la pregunta justo después de formular las hipótesis. Opción A: la aceptación como ley es el quinto paso, posterior a la contrastación. Opción B: la detección del problema mediante observación o experimentación es el punto de partida, el primer paso. Opción C: es correcta; el tercer paso, deducir de las hipótesis consecuencias que puedan contrastarse, es lo que la diapositiva llama el momento deductivo. Opción D: la contrastación mediante verificación y falsación es el cuarto paso, que sigue a la deducción de consecuencias. Punto de enseñanza: Paso 3 del método hipotético-deductivo: deducir consecuencias contrastables; es el momento deductivo de la ciencia empírica.",
   "teaching_point": "Paso 3 del método hipotético-deductivo: deducir consecuencias contrastables; es el momento deductivo de la ciencia empírica.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -468,19 +428,15 @@
    },
    {
     "id": "C",
-    "text": "A Robert Koch, que describe el efecto del vapor sobre las esporas"
-   },
-   {
-    "id": "D",
     "text": "A Ignaz Semmelweis, que propone el lavado de manos clorado"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "A Louis Pasteur, que demuestra el origen microbiano de la putrefacción y la infección"
    }
   ],
   "correct_answer": "A",
-  "explanation": "El quirófano moderno es el último gran hito antes de la cirugía actual: el espacio quirúrgico se diseña al detalle para que sea «a prueba de gérmenes». Opción A: es correcta; en el siglo XX Paul Nelson propone la separación de flujos limpio-sucio y el quirófano a prueba de gérmenes adquiere carácter técnico. Opción B: Lister actuó sobre el ambiente y las heridas con antisépticos, no sobre el diseño arquitectónico de circulaciones. Opción C: Koch aportó la base física de la esterilización por vapor, no el diseño del bloque quirúrgico. Opción D: Semmelweis actuó sobre las manos del personal, no sobre la organización del espacio. Opción E: Pasteur inspiró a Lister, pero la clase no le atribuye ningún principio de diseño del quirófano. Punto de enseñanza: Quirófano moderno: Paul Nelson y la separación de flujos limpio-sucio en el siglo XX.",
+  "explanation": "El quirófano moderno es el último gran hito antes de la cirugía actual: el espacio quirúrgico se diseña al detalle para que sea «a prueba de gérmenes». Opción A: es correcta; en el siglo XX Paul Nelson propone la separación de flujos limpio-sucio y el quirófano a prueba de gérmenes adquiere carácter técnico. Opción B: Lister actuó sobre el ambiente y las heridas con antisépticos, no sobre el diseño arquitectónico de circulaciones. Opción C: Semmelweis actuó sobre las manos del personal, no sobre la organización del espacio. Opción D: Pasteur inspiró a Lister, pero la clase no le atribuye ningún principio de diseño del quirófano. Punto de enseñanza: Quirófano moderno: Paul Nelson y la separación de flujos limpio-sucio en el siglo XX.",
   "teaching_point": "Quirófano moderno: Paul Nelson y la separación de flujos limpio-sucio en el siglo XX.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -518,14 +474,10 @@
    {
     "id": "D",
     "text": "Fisiopatología quirúrgica, conocimiento traslacional; propedéutica, habilidad traslacional"
-   },
-   {
-    "id": "E",
-    "text": "Fisiopatología quirúrgica, anatomía funcional; propedéutica, técnica operatoria"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La asignatura se sitúa entre las ciencias básicas preclínicas y el ciclo clínico; la clase lo expresa con dos fórmulas paralelas para sus dos componentes. Opción A: invierte los términos; la habilidad corresponde a la propedéutica, que desarrolla metodología y destrezas clínicas e instrumentales. Opción B: la fisiopatología no se presenta como investigación básica pura, sino como nexo entre ciencias básicas y clínica quirúrgica. Opción C: las ciencias formales son la lógica y las matemáticas, que usan sobre todo el método deductivo; nada tienen que ver aquí. Opción D: es correcta; la fisiopatología quirúrgica es «conocimiento traslacional» y la propedéutica quirúrgica es «habilidad traslacional». Opción E: no son las fórmulas de la clase; la propedéutica abarca habilidades clínicas e instrumentales, no solo la técnica operatoria. Punto de enseñanza: Fisiopatología quirúrgica, conocimiento traslacional; propedéutica quirúrgica, habilidad traslacional.",
+  "explanation": "La asignatura se sitúa entre las ciencias básicas preclínicas y el ciclo clínico; la clase lo expresa con dos fórmulas paralelas para sus dos componentes. Ambas fórmulas parafrasean el tópico de la investigación traslacional. Opción A: invierte los términos; la habilidad corresponde a la propedéutica, que desarrolla metodología y destrezas clínicas e instrumentales. Opción B: la fisiopatología no se presenta como investigación básica pura, sino como nexo entre ciencias básicas y clínica quirúrgica. Opción C: las ciencias formales son la lógica y las matemáticas, que usan sobre todo el método deductivo; nada tienen que ver aquí. Opción D: es correcta; la fisiopatología quirúrgica es «conocimiento traslacional» y la propedéutica quirúrgica es «habilidad traslacional». Punto de enseñanza: Fisiopatología quirúrgica, conocimiento traslacional; propedéutica quirúrgica, habilidad traslacional.",
   "teaching_point": "Fisiopatología quirúrgica, conocimiento traslacional; propedéutica quirúrgica, habilidad traslacional.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -563,14 +515,10 @@
    {
     "id": "D",
     "text": "Los médicos árabes practicaron de forma documentada disecciones humanas sistemáticas"
-   },
-   {
-    "id": "E",
-    "text": "Leonardo da Vinci realizó las primeras disecciones humanas de la historia"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El avance de la cirugía va ligado a la posibilidad de diseccionar cadáveres, y la clase recorre esa historia desde Grecia hasta el Renacimiento con varios matices que se prestan a confusión. Opción A: la ley romana prohibía la disección y la autopsia humanas; por eso Galeno diseccionó macacos y otros primates. Opción B: es correcta; la clase sitúa las primeras disecciones humanas en médicos griegos a principios del siglo III antes de Cristo. Opción C: la clase afirma lo contrario: la Europa cristiana no ejerció una prohibición universal y se disecaba regularmente al menos desde el siglo XIII. Opción D: la clase dice que no se sabe si los médicos árabes disecaban; solo que eruditos como Al-Ghazali apoyaban la práctica. Opción E: Leonardo destaca entre los primeros anatomistas del Renacimiento, muy posterior a las disecciones griegas. Punto de enseñanza: Primeras disecciones humanas: médicos griegos, siglo III a. C.; Roma las prohibió (Galeno disecó primates) y la Europa cristiana no las prohibió universalmente.",
+  "explanation": "El avance de la cirugía va ligado a la posibilidad de diseccionar cadáveres, y la clase recorre esa historia desde Grecia hasta el Renacimiento con varios matices que se prestan a confusión. Opción A: la ley romana prohibía la disección y la autopsia humanas; por eso Galeno diseccionó macacos y otros primates. Opción B: es correcta; la clase sitúa las primeras disecciones humanas en médicos griegos a principios del siglo III antes de Cristo. Opción C: la clase afirma lo contrario: la Europa cristiana no ejerció una prohibición universal y se disecaba regularmente al menos desde el siglo XIII. Opción D: la clase dice que no se sabe si los médicos árabes disecaban; solo que eruditos como Al-Ghazali apoyaban la práctica. Punto de enseñanza: Primeras disecciones humanas: médicos griegos, siglo III a. C.; Roma las prohibió (Galeno disecó primates) y la Europa cristiana no las prohibió universalmente.",
   "teaching_point": "Primeras disecciones humanas: médicos griegos, siglo III a. C.; Roma las prohibió (Galeno disecó primates) y la Europa cristiana no las prohibió universalmente.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -607,15 +555,11 @@
    },
    {
     "id": "D",
-    "text": "Ambas arterias pasan a contraerse con el enfriamiento"
-   },
-   {
-    "id": "E",
     "text": "Se conserva la relajación aórtica y desaparece la contracción renal"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La clase ilustra el método experimental con un estudio en baño de órganos con registro de tensión isométrica: la respuesta al frío difiere entre arterias y depende de mecanismos distintos. Opción A: la depleción de calcio intracelular no inhibió la relajación de la aorta; solo afectó a la arteria renal. Opción B: la contracción de la arteria renal desapareció por completo tras el BAPTA, con diferencia significativa. Opción C: invierte el resultado: es la respuesta aórtica la que persiste y la renal la que se suprime. Opción D: ninguna gráfica muestra que la aorta pase a contraerse; su respuesta al frío sigue siendo la relajación. Opción E: es correcta; la depleción del calcio intracelular no inhibió la relajación aórtica y abolió por completo la contracción de la arteria renal de cerdo. Punto de enseñanza: La contracción por frío de la arteria renal depende del calcio intracelular; la relajación aórtica no, y se atribuye a su componente elástico.",
+  "correct_answer": "D",
+  "explanation": "La clase ilustra el método experimental con un estudio en baño de órganos con registro de tensión isométrica: la respuesta al frío difiere entre arterias y depende de mecanismos distintos. Opción A: la depleción de calcio intracelular no inhibió la relajación de la aorta; solo afectó a la arteria renal. Opción B: la contracción de la arteria renal desapareció por completo tras el BAPTA, con diferencia significativa. Opción C: invierte el resultado: es la respuesta aórtica la que persiste y la renal la que se suprime. Opción D: es correcta; la depleción del calcio intracelular no inhibió la relajación aórtica y abolió por completo la contracción de la arteria renal de cerdo. Punto de enseñanza: La contracción por frío de la arteria renal depende del calcio intracelular; la relajación aórtica no, y se atribuye a su componente elástico.",
   "teaching_point": "La contracción por frío de la arteria renal depende del calcio intracelular; la relajación aórtica no, y se atribuye a su componente elástico.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27), diapositivas de investigación experimental en hipotermia",
   "fuente_clase": {
@@ -653,14 +597,10 @@
    {
     "id": "D",
     "text": "A Ignaz Semmelweis"
-   },
-   {
-    "id": "E",
-    "text": "A Alexander Fleming"
    }
   ],
   "correct_answer": "C",
-  "explanation": "En la diapositiva sobre asepsia y antisepsia se encadenan cinco aportaciones: el lavado clorado de Semmelweis, los hallazgos de Pasteur, la antisepsia de Lister, el vapor de Koch con el autoclave y la penicilina de Fleming. Opción A: los hallazgos de Pasteur inspiraron a Lister, pero la clase no le atribuye el efecto del vapor. Opción B: Lister propuso pulverizar el espacio quirúrgico con ácido carbólico y fenólico, un método químico y no físico. Opción C: es correcta; Robert Koch descubrió el efecto destructor de los chorros de vapor sobre bacterias y esporas, base del autoclave. Opción D: Semmelweis introdujo el lavado de manos con sustancia clorada en 1847. Opción E: Fleming descubrió la penicilina en 1928, un antibiótico, no un método de esterilización. Punto de enseñanza: Koch: vapor contra bacterias y esporas (autoclave); Lister: antisepsia con ácido carbólico; Fleming: penicilina (1928).",
+  "explanation": "En la diapositiva sobre asepsia y antisepsia se encadenan cinco aportaciones: el lavado clorado de Semmelweis, los hallazgos de Pasteur, la antisepsia de Lister, el vapor de Koch con el autoclave y la penicilina de Fleming. Opción A: los hallazgos de Pasteur inspiraron a Lister, pero la clase no le atribuye el efecto del vapor. Opción B: Lister propuso pulverizar el espacio quirúrgico con ácido carbólico y fenólico, un método químico y no físico. Opción C: es correcta; Robert Koch descubrió el efecto destructor de los chorros de vapor sobre bacterias y esporas, base del autoclave. Opción D: Semmelweis introdujo el lavado de manos con sustancia clorada en 1847. Punto de enseñanza: Koch: vapor contra bacterias y esporas (autoclave); Lister: antisepsia con ácido carbólico; Fleming: penicilina (1928).",
   "teaching_point": "Koch: vapor contra bacterias y esporas (autoclave); Lister: antisepsia con ácido carbólico; Fleming: penicilina (1928).",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -673,5 +613,215 @@
    "asepsia"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-C001",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La clase presenta la historia de la cirugía como una sucesión de grandes conquistas que hicieron posible la cirugía moderna. Enumere, en un máximo de veinte palabras, los hitos en el desarrollo de la cirugía que recoge la clase.",
+  "respuesta_canonica": "Conocimiento de la anatomía, batalla contra el dolor, contra las infecciones y contra la hemorragia, quirófano moderno y cirugía actual",
+  "aceptadas": [
+   "anatomía, dolor (anestesia), infección (asepsia y antisepsia), hemorragia (hemostasia y transfusión), quirófano moderno y cirugía actual",
+   "la anatomía, la anestesia contra el dolor, la lucha contra las infecciones y la hemorragia y el quirófano moderno",
+   "conocimiento anatómico, control del dolor, de la infección y de la hemorragia, quirófano moderno y cirugía laparoscópica y robótica"
+  ],
+  "conceptos_clave": [
+   "anatomía",
+   "dolor",
+   "infecciones",
+   "hemorragia",
+   "quirófano"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase ordena la historia de la cirugía en seis hitos. El primero es el conocimiento de la anatomía del cuerpo humano, ligado a la posibilidad de diseccionar cadáveres. Después vienen las tres grandes batallas que convirtieron la operación en un acto seguro: la batalla contra el dolor, ganada con la anestesia por gases en el siglo XIX; la batalla contra las infecciones, con la asepsia y la antisepsia de Semmelweis, Lister, Pasteur y Koch; y la lucha contra la hemorragia, con la ligadura vascular y la transfusión. El quinto hito es el quirófano moderno, diseñado a prueba de gérmenes con flujos limpio y sucio separados, y el sexto la cirugía actual: laparoscópica, asistida por imagen y robótica. Se considera acertada la respuesta que recoja la anatomía y las batallas contra el dolor, la infección y la hemorragia, además del quirófano moderno.",
+  "teaching_point": "Seis hitos: anatomía, dolor, infección, hemorragia, quirófano moderno y cirugía actual; los tres centrales son las batallas que hicieron segura la operación.",
+  "guideline_ref": "Arias J, Aller MA, Arias JI, Lorente L. Fisiopatología Quirúrgica. Madrid: Tébar; 1999.",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 14
+  },
+  "tags": [
+   "historia de la cirugía",
+   "hitos"
+  ]
+ },
+ {
+  "id": "T01-C002",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Antes de definir la Fisiopatología Quirúrgica, la clase delimita qué se entiende por Ciencia Quirúrgica o Patología Quirúrgica. Defina, en un máximo de veinte palabras, la Patología Quirúrgica según la clase.",
+  "respuesta_canonica": "Parte de la Patología que estudia las enfermedades cuyo tratamiento fundamental es quirúrgico",
+  "aceptadas": [
+   "la parte de la Patología que se ocupa de las enfermedades cuyo tratamiento principal es la cirugía",
+   "rama de la Patología dedicada a las enfermedades que se tratan fundamentalmente con cirugía",
+   "estudio de las enfermedades cuyo tratamiento fundamental es quirúrgico, dentro de la Patología"
+  ],
+  "conceptos_clave": [
+   "patología",
+   "tratamiento fundamental",
+   "quirúrgico"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase distingue dos acepciones. Cirugía, en sentido técnico, son las técnicas de tratamiento de ciertas enfermedades que se realizan por acción directa de la mano o con prolongaciones instrumentales de ella. Ciencia Quirúrgica, en cambio, equivale a Patología Quirúrgica: la parte de la Patología que se encarga del estudio de las enfermedades cuyo tratamiento fundamental es quirúrgico. El criterio que delimita el campo no es la técnica ni el órgano afectado, sino que la cirugía sea el tratamiento principal de la enfermedad. Por eso la clase deja abierta la pregunta de dónde encuadrar las técnicas intervencionistas, que tratan con instrumentos sin ser una operación clásica. Sobre esta base se construye después la definición de Fisiopatología Quirúrgica como parte de la Patología Quirúrgica. Se considera acertada la respuesta que sitúe la Patología Quirúrgica dentro de la Patología y la defina por el tratamiento fundamentalmente quirúrgico de las enfermedades que estudia.",
+  "teaching_point": "Patología Quirúrgica: parte de la Patología que estudia las enfermedades cuyo tratamiento fundamental es quirúrgico.",
+  "guideline_ref": "Arias J, Aller MA, Arias JI, Lorente L. Fisiopatología Quirúrgica. Madrid: Tébar; 1999.",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 13
+  },
+  "tags": [
+   "concepto de cirugía",
+   "patología quirúrgica"
+  ]
+ },
+ {
+  "id": "T01-C003",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Las ciencias naturales se han servido principalmente de la demostración inductiva, y la clase distingue la inducción completa de la incompleta. Explique, en un máximo de veinte palabras, en qué consiste la inducción incompleta y qué valor tiene su conclusión.",
+  "respuesta_canonica": "Generaliza a partir de casos singulares que no abarcan todos los posibles; su conclusión es probable, no cierta",
+  "aceptadas": [
+   "parte de algunos casos individuales, no de todos, y obtiene una conclusión general solo probable",
+   "conclusión general obtenida de una serie incompleta de casos; es probable, más cuantos más casos se comprueben",
+   "razonamiento desde casos que no cubren la totalidad; la conclusión no es cierta sino probable"
+  ],
+  "conceptos_clave": [
+   "casos",
+   "probable"
+  ],
+  "max_palabras": 20,
+  "explanation": "La inducción es el razonamiento que obtiene una conclusión general a partir de una serie de casos singulares conocidos por la experiencia. En la inducción completa se conocen individualmente todos los casos de un ámbito, de modo que la conclusión no añade nada que no se haya comprobado. La inducción incompleta, que es la que de verdad usan las ciencias experimentales, se apoya en una serie de casos que no abarcan la totalidad de los posibles. Por eso su conclusión no es cierta, sino probable, y esa probabilidad será mayor o menor según la cantidad de casos comprobados. Esta limitación lógica es la que aprovecha Popper para criticar la inducción y proponer la falsación. Se considera acertada la respuesta que indique que la inducción incompleta generaliza desde casos que no son todos los posibles y que su conclusión es solo probable.",
+  "teaching_point": "La inducción incompleta generaliza desde una parte de los casos: su conclusión es probable, tanto más cuantos más casos se comprueben.",
+  "guideline_ref": "Popper KR. La lógica de la investigación científica. Madrid: Tecnos; 1962.",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 34
+  },
+  "tags": [
+   "método científico",
+   "inducción"
+  ]
+ },
+ {
+  "id": "T01-C004",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En el cuarto paso del método hipotético-deductivo las consecuencias deducidas de la hipótesis se someten a contrastación experimental, que puede terminar en verificación o en falsación. Defina, en un máximo de veinte palabras, ambos resultados.",
+  "respuesta_canonica": "Verificación: los hechos observados concuerdan con los deducidos de la hipótesis; falsación: no concuerdan y la hipótesis se refuta",
+  "aceptadas": [
+   "verificación si los hechos coinciden con lo deducido de la hipótesis; falsación si no coinciden y se refuta",
+   "se verifica cuando lo observado concuerda con lo predicho y se falsa o refuta cuando lo contradice",
+   "verificar es comprobar que los hechos concuerdan con la hipótesis; falsar es refutarla porque no concuerdan"
+  ],
+  "conceptos_clave": [
+   "concuerdan",
+   "refuta"
+  ],
+  "max_palabras": 20,
+  "explanation": "Tras detectar un problema, formular hipótesis y deducir de ellas consecuencias contrastables, el método hipotético-deductivo somete esas consecuencias a contrastación mediante la experimentación. Si los hechos observados concuerdan con los hechos deducidos de la hipótesis, se habla de verificación y la hipótesis se tiene por verdadera. Si los hechos no concuerdan con lo deducido, la hipótesis se refuta o «falsa». La asimetría entre ambos resultados es la base del falsacionismo de Popper: muchos casos concordantes no bastan para aceptar definitivamente un enunciado universal, mientras que un solo caso contrario basta para refutarlo, de modo que el conocimiento científico es probable, pero no cierto. Solo después, comprobada en un cierto número de casos, la hipótesis se acepta como ley. Se considera acertada la respuesta que defina la verificación como concordancia entre lo observado y lo deducido y la falsación como discordancia que refuta la hipótesis.",
+  "teaching_point": "Verificar es que los hechos concuerden con lo deducido de la hipótesis; falsar es que no concuerden, y entonces la hipótesis se refuta.",
+  "guideline_ref": "Popper KR. La lógica de la investigación científica. Madrid: Tecnos; 1962.",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 36
+  },
+  "tags": [
+   "método hipotético-deductivo",
+   "falsación"
+  ]
+ },
+ {
+  "id": "T01-L001",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "larga",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Un residente comprueba en el animalario que una nueva técnica de anastomosis no presenta fugas en veinte cerdos consecutivos y propone publicar que la técnica es segura. Exponga, en un máximo de 350 palabras, las bases del método experimental: el origen histórico del método científico (escolástica, Descartes y Bacon), la inducción y su valor, la crítica de Popper, los pasos del método hipotético-deductivo y cómo se aplica todo ello a la conclusión del residente.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Sitúa la escolástica y el silogismo como base medieval y su crisis en el siglo XVII",
+    "puntos": 0.25,
+    "claves": [
+     "escolástica",
+     "silogismo",
+     "premisa mayor"
+    ]
+   },
+   {
+    "elemento": "Contrapone a Descartes (razón, racionalismo, deducción) y Bacon (experiencia, empirismo, inducción)",
+    "puntos": 0.5,
+    "claves": [
+     "Descartes",
+     "racionalismo",
+     "Bacon",
+     "empirismo"
+    ]
+   },
+   {
+    "elemento": "Define la inducción, distingue la completa de la incompleta y explica que su conclusión es probable",
+    "puntos": 0.5,
+    "claves": [
+     "inducción",
+     "incompleta",
+     "probable"
+    ]
+   },
+   {
+    "elemento": "Expone el falsacionismo de Popper: un caso contrario basta para refutar y el conocimiento es probable, no cierto",
+    "puntos": 0.5,
+    "claves": [
+     "Popper",
+     "refutar",
+     "caso contrario"
+    ]
+   },
+   {
+    "elemento": "Enumera en orden los pasos del método hipotético-deductivo, de la observación del problema a la teoría general",
+    "puntos": 0.75,
+    "claves": [
+     "hipótesis",
+     "momento deductivo",
+     "contrastación",
+     "ley",
+     "teoría general"
+    ]
+   },
+   {
+    "elemento": "Aplica el razonamiento al caso: la serie favorable no demuestra la seguridad y una fuga bastaría para refutar la hipótesis",
+    "puntos": 0.5,
+    "claves": [
+     "veinte animales",
+     "provisionalmente",
+     "fuga"
+    ]
+   }
+  ],
+  "respuesta_modelo": "El método experimental, propio de la Fisiopatología, nace de la crisis de la lógica escolástica. En la Edad Media el conocimiento se apoyaba en Aristóteles y Santo Tomás mediante el silogismo, que parte de una premisa mayor, una premisa menor y una conclusión; sin premisa mayor no hay silogismo. En el siglo XVII se buscan nuevos criterios de verdad. Descartes, en el «Discurso del método», consagra la razón como fuente principal del conocimiento, emplea la duda metódica y es el padre del racionalismo y del método deductivo. Bacon, en el «Novum Organum», consagra la experiencia, sostiene que solo es cierto lo que se repite sistemáticamente y es el padre del empirismo y del método inductivo. La inducción obtiene una conclusión general a partir de casos singulares. La inducción completa conoce todos los casos; la incompleta se apoya solo en una parte, por lo que su conclusión es probable y no cierta, tanto más probable cuantos más casos se comprueben. Popper critica el razonamiento inductivo: no hay justificación lógica para pasar de lo particular a lo universal. Para refutar un enunciado universal basta un caso contrario, y para aceptarlo no bastan muchos casos que lo confirmen. Toda hipótesis es válida mientras la experiencia no la contradiga, y el conocimiento científico es probable, pero no cierto. Las ciencias naturales utilizan el método hipotético-deductivo. Primero se detecta, por observación o experimentación, un problema no resuelto. Segundo, se formulan una o varias hipótesis explicativas. Tercero, se deducen de ellas consecuencias contrastables, que es el momento deductivo. Cuarto, se someten a contrastación experimental: verificación si los hechos concuerdan y falsación si no concuerdan. Quinto, la hipótesis comprobada en cierto número de casos se acepta como ley. Sexto, varias leyes se unifican en una teoría general. En el caso del residente, la ausencia de fugas en sus veinte animales no demuestra que la técnica sea infalible: la hipótesis queda provisionalmente aceptada y un solo caso de fuga bien documentado bastaría para refutarla.",
+  "explanation": "La pregunta evalúa si el alumno entiende el método experimental como un razonamiento y no como una lista de nombres. Se espera un recorrido ordenado desde el silogismo escolástico hasta el método hipotético-deductivo, con los criterios de verdad del siglo XVII bien asignados. El error más frecuente es intercambiar a Descartes y a Bacon, atribuyendo la inducción al primero y la razón al segundo. Otro error típico es presentar la inducción como una vía de certeza, olvidando que la incompleta solo da conclusiones probables, o describir a Popper como un defensor de la verificación cuando su aportación es precisamente la asimetría entre confirmar y refutar. Muchos alumnos desordenan los pasos del método o confunden el momento deductivo, que es deducir consecuencias contrastables, con la propia contrastación. Por último, la pregunta exige aplicar la teoría al caso: la serie favorable del residente solo sostiene provisionalmente la hipótesis.",
+  "teaching_point": "Ninguna serie de casos favorables convierte una hipótesis en verdad cierta: la inducción da probabilidad y un solo caso contrario basta para refutarla.",
+  "guideline_ref": "Popper KR. La lógica de la investigación científica. Madrid: Tecnos; 1962.",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 35
+  },
+  "tags": [
+   "método experimental",
+   "método hipotético-deductivo",
+   "Popper"
+  ]
  }
 ]

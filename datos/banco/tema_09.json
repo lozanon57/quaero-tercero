@@ -23,14 +23,10 @@
    {
     "id": "D",
     "text": "Digestivo y hepático"
-   },
-   {
-    "id": "E",
-    "text": "Psicológico y conductual"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La clase define la respuesta general a la agresión, sea una intervención quirúrgica, un traumatismo o una infección grave, como un intento de mantener la homeostasis y reparar las lesiones. Tiene dos componentes principales: el neurohormonal, iniciado sobre todo por la nocicepción, y el inmunológico, mediado por citoquinas; de ambos se deriva la respuesta metabólica. Opción A: es correcta; la respuesta general al estrés tiene un componente neurohormonal y otro inmunológico. Opción B: hemostasia y cicatrización forman parte de la respuesta local a la herida, no de los dos ejes generales. Opción C: riñón y pulmón sufren las consecuencias de la respuesta, como la oliguria, pero no son sus componentes principales. Opción D: el hígado responde con proteínas de fase aguda a las señales inmunitarias, pero no es uno de los dos componentes. Opción E: la postración y la anorexia son manifestaciones clínicas, no los componentes fisiopatológicos de la respuesta. Punto de enseñanza: Respuesta general a la agresión: dos componentes, neurohormonal e inmunológico, de los que deriva la metabólica.",
+  "explanation": "La clase define la respuesta general a la agresión, sea una intervención quirúrgica, un traumatismo o una infección grave, como un intento de mantener la homeostasis y reparar las lesiones. Tiene dos componentes principales: el neurohormonal, iniciado sobre todo por la nocicepción, y el inmunológico, mediado por citoquinas; de ambos se deriva la respuesta metabólica. Opción A: es correcta; la respuesta general al estrés tiene un componente neurohormonal y otro inmunológico. Opción B: hemostasia y cicatrización forman parte de la respuesta local a la herida, no de los dos ejes generales. Opción C: riñón y pulmón sufren las consecuencias de la respuesta, como la oliguria, pero no son sus componentes principales. Opción D: el hígado responde con proteínas de fase aguda a las señales inmunitarias, pero no es uno de los dos componentes. Punto de enseñanza: Respuesta general a la agresión: dos componentes, neurohormonal e inmunológico, de los que deriva la metabólica.",
   "teaching_point": "Respuesta general a la agresión: dos componentes, neurohormonal e inmunológico, de los que deriva la metabólica.",
   "guideline_ref": "Desborough JP. The stress response to trauma and surgery. Br J Anaesth 2000;85:109-17",
   "fuente_clase": {
@@ -55,27 +51,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Temperatura superior a 39,5 °C"
+    "text": "Saturación arterial de oxígeno inferior al 92 %"
    },
    {
     "id": "B",
-    "text": "Frecuencia respiratoria superior a 30 rpm"
+    "text": "Lactato sérico superior a 2 mmol/L"
    },
    {
     "id": "C",
-    "text": "Leucocitos superiores a 20.000/mm³"
-   },
-   {
-    "id": "D",
     "text": "Frecuencia cardiaca superior a 90 lpm"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Presión arterial sistólica inferior a 90 mmHg"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "El SIRS es la generalización de la respuesta inflamatoria a una agresión, inicialmente adaptativa, que puede causar daño endotelial, alteración microcirculatoria y disfunción orgánica si es excesiva. Se diagnostica con dos o más criterios: temperatura mayor de 38 °C o menor de 36 °C, frecuencia cardiaca mayor de 90 lpm, frecuencia respiratoria mayor de 20 rpm o PaCO₂ menor de 32 mmHg, y leucocitos mayores de 12.000 o menores de 4.000/mm³ o más del 10 % de formas inmaduras. Opción A: el umbral de temperatura es mayor de 38 °C o menor de 36 °C, no 39,5 °C. Opción B: el criterio respiratorio es mayor de 20 rpm o PaCO₂ menor de 32 mmHg, no 30 rpm. Opción C: el umbral de leucocitosis es 12.000/mm³; 20.000 no es el punto de corte. Opción D: es correcta; la frecuencia cardiaca superior a 90 lpm es uno de los cuatro criterios de SIRS. Opción E: la hipotensión no figura entre los criterios de SIRS de la tabla de la clase. Punto de enseñanza: SIRS (≥ 2): T > 38 o < 36 °C; FC > 90; FR > 20 o PaCO₂ < 32; leucocitos > 12.000, < 4.000 o > 10 % inmaduros.",
+  "correct_answer": "C",
+  "explanation": "El SIRS es la generalización de la respuesta inflamatoria a una agresión, inicialmente adaptativa, que puede causar daño endotelial, alteración microcirculatoria y disfunción orgánica si es excesiva. Se diagnostica con dos o más criterios: temperatura mayor de 38 °C o menor de 36 °C, frecuencia cardiaca mayor de 90 lpm, frecuencia respiratoria mayor de 20 rpm o PaCO₂ menor de 32 mmHg, y leucocitos mayores de 12.000 o menores de 4.000/mm³ o más del 10 % de formas inmaduras. Opción A: la hipoxemia no figura en la tabla; el criterio respiratorio es la frecuencia mayor de 20 rpm o la PaCO₂ menor de 32 mmHg, que traduce taquipnea e hiperventilación, no desaturación. Opción B: el lactato elevado indica hipoperfusión tisular y se usa para valorar el shock y la sepsis grave, pero no es uno de los cuatro criterios de SIRS; el criterio analítico de la tabla es el recuento leucocitario. Opción C: es correcta; la frecuencia cardiaca superior a 90 lpm es uno de los cuatro criterios de SIRS. Opción D: la hipotensión no figura entre los criterios de SIRS de la tabla de la clase. Punto de enseñanza: SIRS (≥ 2): T > 38 o < 36 °C; FC > 90; FR > 20 o PaCO₂ < 32; leucocitos > 12.000, < 4.000 o > 10 % inmaduros.",
   "teaching_point": "SIRS (≥ 2): T > 38 o < 36 °C; FC > 90; FR > 20 o PaCO₂ < 32; leucocitos > 12.000, < 4.000 o > 10 % inmaduros.",
   "guideline_ref": "Bone RC, et al. ACCP/SCCM Consensus Conference: definitions for sepsis and organ failure. Chest 1992;101:1644-55",
   "fuente_clase": {
@@ -113,14 +105,10 @@
    {
     "id": "D",
     "text": "Fase de CARS establecido"
-   },
-   {
-    "id": "E",
-    "text": "Fase de resolución completa"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La clase describe tres fases de la respuesta a la agresión. La fase de agresión, de 1 a 3 días, busca preservar los órganos vitales: hipoperfusión periférica, renal e intestinal con taquicardia, oliguria y atonía intestinal, descenso de la temperatura, del gasto cardiaco y del consumo de oxígeno, retención de agua y sodio, hiperglucemia, proteólisis y eosinopenia, en un paciente postrado y anoréxico. Opción A: la fase catabólica, de 4 a 8 días, se reconoce por la recuperación del interés, del peristaltismo y de la diuresis, y cursa con eosinofilia. Opción B: es correcta; el cuadro corresponde a la fase de agresión de los días 1 a 3 que describe la clase. Opción C: la anabólica dura 3-4 semanas y se caracteriza por normalización hormonal y balance nitrogenado positivo. Opción D: el CARS es la respuesta antiinflamatoria compensadora, no una de las tres fases clínicas de la clase. Opción E: no existe en la clase una «fase de resolución completa»; el cuadro es claramente agudo. Punto de enseñanza: Fase de agresión (días 1-3): hipoperfusión periférica, oliguria, íleo, hiperglucemia, eosinopenia y paciente postrado.",
+  "explanation": "La clase describe tres fases de la respuesta a la agresión. La fase de agresión, de 1 a 3 días, busca preservar los órganos vitales: hipoperfusión periférica, renal e intestinal con taquicardia, oliguria y atonía intestinal, descenso de la temperatura, del gasto cardiaco y del consumo de oxígeno, retención de agua y sodio, hiperglucemia, proteólisis y eosinopenia, en un paciente postrado y anoréxico. Opción A: la fase catabólica, de 4 a 8 días, se reconoce por la recuperación del interés, del peristaltismo y de la diuresis, y cursa con eosinofilia. Opción B: es correcta; el cuadro corresponde a la fase de agresión de los días 1 a 3 que describe la clase. Opción C: la anabólica dura 3-4 semanas y se caracteriza por normalización hormonal y balance nitrogenado positivo. Opción D: el CARS es la respuesta antiinflamatoria compensadora, no una de las tres fases clínicas de la clase. Punto de enseñanza: Fase de agresión (días 1-3): hipoperfusión periférica, oliguria, íleo, hiperglucemia, eosinopenia y paciente postrado.",
   "teaching_point": "Fase de agresión (días 1-3): hipoperfusión periférica, oliguria, íleo, hiperglucemia, eosinopenia y paciente postrado.",
   "guideline_ref": "Desborough JP. The stress response to trauma and surgery. Br J Anaesth 2000;85:109-17",
   "fuente_clase": {
@@ -157,15 +145,11 @@
    },
    {
     "id": "D",
-    "text": "Fase de hipoperfusión"
-   },
-   {
-    "id": "E",
     "text": "Fase de SIRS"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La fase catabólica, entre los días 4 y 8, supone el inicio de la reparación tisular y de la lucha contra la infección, con descenso de las hormonas de estrés. El paciente se interesa por lo que le rodea y desea moverse, vuelven el peristaltismo y el apetito, aumenta la diuresis al disminuir la ADH y el eje renina-aldosterona, y la frecuencia cardiaca se normaliza. Opción A: en la fase de agresión hay oliguria, íleo y un paciente postrado, justo lo contrario del cuadro. Opción B: la anabólica empieza después y dura 3-4 semanas, con balance nitrogenado positivo y fatiga persistente. Opción C: es correcta; el despertar del interés, el peristaltismo, el apetito y la diuresis marcan la fase catabólica de los días 4 a 8. Opción D: la hipoperfusión con vasoconstricción periférica, renal e intestinal es propia de la fase de agresión inicial. Opción E: el SIRS es una definición de inflamación sistémica por criterios, no una fase cronológica de la clase. Punto de enseñanza: Fase catabólica (días 4-8): descienden las hormonas de estrés; vuelven el interés, el peristaltismo, el apetito y la diuresis.",
+  "explanation": "La fase catabólica, entre los días 4 y 8, supone el inicio de la reparación tisular y de la lucha contra la infección, con descenso de las hormonas de estrés. El paciente se interesa por lo que le rodea y desea moverse, vuelven el peristaltismo y el apetito, aumenta la diuresis al disminuir la ADH y el eje renina-aldosterona, y la frecuencia cardiaca se normaliza. Opción A: en la fase de agresión hay oliguria, íleo y un paciente postrado, justo lo contrario del cuadro. Opción B: la anabólica empieza después y dura 3-4 semanas, con balance nitrogenado positivo y fatiga persistente. Opción C: es correcta; el despertar del interés, el peristaltismo, el apetito y la diuresis marcan la fase catabólica de los días 4 a 8. Opción D: el SIRS es una definición de inflamación sistémica por criterios, no una fase cronológica de la clase. Punto de enseñanza: Fase catabólica (días 4-8): descienden las hormonas de estrés; vuelven el interés, el peristaltismo, el apetito y la diuresis.",
   "teaching_point": "Fase catabólica (días 4-8): descienden las hormonas de estrés; vuelven el interés, el peristaltismo, el apetito y la diuresis.",
   "guideline_ref": "Desborough JP. The stress response to trauma and surgery. Br J Anaesth 2000;85:109-17",
   "fuente_clase": {
@@ -202,15 +186,11 @@
    },
    {
     "id": "D",
-    "text": "Ausencia de cambios proteicos hasta el inicio de la fase anabólica"
-   },
-   {
-    "id": "E",
     "text": "Aumento de PCR y fibrinógeno, descenso de albúmina y transferrina"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "Los macrófagos del foco quirúrgico liberan IL-1, IL-6, IL-8 y TNF-α y activan la inmunidad innata. La IL-6 es la principal estimuladora de la respuesta de fase aguda hepática: aumentan las proteínas positivas, como la PCR y el fibrinógeno, y disminuyen las negativas, como la albúmina y la transferrina. Opción A: invierte el sentido de los cambios: la PCR y el fibrinógeno suben y la albúmina baja. Opción B: la albúmina y la transferrina son reactantes negativos: descienden, no aumentan. Opción C: la PCR es el reactante positivo típico, sube con la IL-6, y la transferrina baja. Opción D: la respuesta de fase aguda empieza precozmente; su síntesis ya se inicia en la fase catabólica. Opción E: es correcta; la IL-6 aumenta la PCR y el fibrinógeno y disminuye la albúmina y la transferrina. Punto de enseñanza: IL-6 → fase aguda hepática: ↑ PCR y fibrinógeno, ↓ albúmina y transferrina.",
+  "correct_answer": "D",
+  "explanation": "Los macrófagos del foco quirúrgico liberan IL-1, IL-6, IL-8 y TNF-α y activan la inmunidad innata. La IL-6 es la principal estimuladora de la respuesta de fase aguda hepática: aumentan las proteínas positivas, como la PCR y el fibrinógeno, y disminuyen las negativas, como la albúmina y la transferrina. Opción A: invierte el sentido de los cambios: la PCR y el fibrinógeno suben y la albúmina baja. Opción B: la albúmina y la transferrina son reactantes negativos: descienden, no aumentan. Opción C: la PCR es el reactante positivo típico, sube con la IL-6, y la transferrina baja. Opción D: es correcta; la IL-6 aumenta la PCR y el fibrinógeno y disminuye la albúmina y la transferrina. Punto de enseñanza: IL-6 → fase aguda hepática: ↑ PCR y fibrinógeno, ↓ albúmina y transferrina.",
   "teaching_point": "IL-6 → fase aguda hepática: ↑ PCR y fibrinógeno, ↓ albúmina y transferrina.",
   "guideline_ref": "Desborough JP. The stress response to trauma and surgery. Br J Anaesth 2000;85:109-17",
   "fuente_clase": {
@@ -239,23 +219,19 @@
    },
    {
     "id": "B",
-    "text": "No modifican de forma relevante ni el glucagón ni la insulina plasmática"
-   },
-   {
-    "id": "C",
     "text": "Aumentan el glucagón y reducen insulina y testosterona: hiperglucemia"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Aumentan a la vez la insulina y la testosterona"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Disminuyen el glucagón y la insulina por igual, con normoglucemia"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "La nocicepción activa el eje simpático-adrenomedular, con liberación de adrenalina y noradrenalina, y el eje hipotálamo-hipófiso-adrenal, con aumento de ACTH, cortisol y ADH. Las catecolaminas y el cortisol aumentan el glucagón, disminuyen la insulina y la testosterona y producen hiperglucemia por glucogenólisis y neoglucogénesis. Opción A: la respuesta al estrés es hiperglucemiante; el glucagón sube y la insulina baja. Opción B: la clase señala cambios claros: aumento del glucagón y descenso de la insulina. Opción C: es correcta; sube el glucagón, bajan la insulina y la testosterona y aparece hiperglucemia. Opción D: la insulina y la testosterona disminuyen durante la respuesta al estrés. Opción E: el glucagón aumenta y la consecuencia es hiperglucemia, no normoglucemia. Punto de enseñanza: Catecolaminas y cortisol: ↑ glucagón, ↓ insulina y testosterona → hiperglucemia.",
+  "correct_answer": "B",
+  "explanation": "La nocicepción activa el eje simpático-adrenomedular, con liberación de adrenalina y noradrenalina, y el eje hipotálamo-hipófiso-adrenal, con aumento de ACTH, cortisol y ADH. Las catecolaminas y el cortisol aumentan el glucagón, disminuyen la insulina y la testosterona y producen hiperglucemia por glucogenólisis y neoglucogénesis. El eje simpático-adrenomedular produce además taquicardia, aumento de la presión arterial y redistribución del flujo sanguíneo, y activa el sistema renina-angiotensina-aldosterona, con retención de agua y sodio y oliguria. Opción A: la respuesta al estrés es hiperglucemiante; el glucagón sube y la insulina baja. Opción B: es correcta; sube el glucagón, bajan la insulina y la testosterona y aparece hiperglucemia. Opción C: la insulina y la testosterona disminuyen durante la respuesta al estrés. Opción D: el glucagón aumenta y la consecuencia es hiperglucemia, no normoglucemia. Punto de enseñanza: Catecolaminas y cortisol: ↑ glucagón, ↓ insulina y testosterona → hiperglucemia.",
   "teaching_point": "Catecolaminas y cortisol: ↑ glucagón, ↓ insulina y testosterona → hiperglucemia.",
   "guideline_ref": "Desborough JP. The stress response to trauma and surgery. Br J Anaesth 2000;85:109-17",
   "fuente_clase": {
@@ -292,15 +268,11 @@
    },
    {
     "id": "D",
-    "text": "Fiebre alta mantenida por IL-6"
-   },
-   {
-    "id": "E",
     "text": "Desplazamiento del equilibrio de Th2 hacia Th1"
    }
   ],
   "correct_answer": "B",
-  "explanation": "Tras la agresión se establece una respuesta inflamatoria inicial (SIRS) seguida de una respuesta antiinflamatoria compensadora (CARS). En esta predominan mecanismos antiinflamatorios con citoquinas como IL-4 e IL-10 y una disminución relativa de la inmunidad celular, con supresión de la respuesta Th1, predominio relativo de Th2 y aumento de linfocitos T reguladores. Opción A: IL-1 y TNF-α son proinflamatorias y propias de la fase de SIRS, no del CARS. Opción B: es correcta; el CARS se caracteriza por IL-4 e IL-10, supresión de Th1 y predominio relativo de Th2. Opción C: la inmunidad celular disminuye y los T reguladores aumentan; la opción lo invierte. Opción D: la fiebre por citoquinas pirógenas es una manifestación proinflamatoria, no compensadora. Opción E: el desplazamiento descrito en la clase es de Th1 hacia Th2, no al revés. Punto de enseñanza: CARS: IL-4 e IL-10, ↓ inmunidad celular, Th1 → Th2 y ↑ T reguladores; sigue al SIRS.",
+  "explanation": "Tras la agresión se establece una respuesta inflamatoria inicial (SIRS) seguida de una respuesta antiinflamatoria compensadora (CARS). En esta predominan mecanismos antiinflamatorios con citoquinas como IL-4 e IL-10 y una disminución relativa de la inmunidad celular, con supresión de la respuesta Th1, predominio relativo de Th2 y aumento de linfocitos T reguladores. Opción A: IL-1 y TNF-α son proinflamatorias y propias de la fase de SIRS, no del CARS. Opción B: es correcta; el CARS se caracteriza por IL-4 e IL-10, supresión de Th1 y predominio relativo de Th2. Opción C: la inmunidad celular disminuye y los T reguladores aumentan; la opción lo invierte. Opción D: el desplazamiento descrito en la clase es de Th1 hacia Th2, no al revés. Punto de enseñanza: CARS: IL-4 e IL-10, ↓ inmunidad celular, Th1 → Th2 y ↑ T reguladores; sigue al SIRS.",
   "teaching_point": "CARS: IL-4 e IL-10, ↓ inmunidad celular, Th1 → Th2 y ↑ T reguladores; sigue al SIRS.",
   "guideline_ref": "Desborough JP. The stress response to trauma and surgery. Br J Anaesth 2000;85:109-17",
   "fuente_clase": {
@@ -325,27 +297,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Los neutrófilos se transforman en macrófagos reparadores"
-   },
-   {
-    "id": "B",
     "text": "Aumenta la síntesis de leucotrienos proinflamatorios"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "La IL-10 estimula la producción de TNF-α e IL-6"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Los linfocitos T reguladores desaparecen del foco"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Los macrófagos pasan de fenotipo M1 a reparador M2"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La autolimitación de la inflamación es un proceso activo. Cambia el perfil de eicosanoides, de prostaglandinas y leucotrienos proinflamatorios a lipoxinas, resolvinas, protectinas y maresinas; la IL-10 inhibe TNF-α, IL-1 e IL-6 y el TGF-β promueve una reparación controlada; los neutrófilos sufren apoptosis, los macrófagos pasan de M1 a M2 y los T reguladores secretan IL-10. Opción A: los neutrófilos, tras cumplir su función, sufren apoptosis; no se transforman en macrófagos. Opción B: el cambio es el contrario: de leucotrienos proinflamatorios a mediadores lipídicos pro-resolutivos. Opción C: la IL-10 inhibe la producción de TNF-α, IL-1 e IL-6; no la estimula. Opción D: los linfocitos T reguladores participan activamente secretando IL-10 y controlando la inmunidad adaptativa. Opción E: es correcta; los macrófagos cambian de fenotipo proinflamatorio (M1) a reparador (M2). Punto de enseñanza: La resolución es activa: mediadores pro-resolutivos (lipoxinas, resolvinas), IL-10, apoptosis de neutrófilos y macrófagos M1 → M2.",
+  "correct_answer": "D",
+  "explanation": "La autolimitación de la inflamación es un proceso activo. Cambia el perfil de eicosanoides, de prostaglandinas y leucotrienos proinflamatorios a lipoxinas, resolvinas, protectinas y maresinas; la IL-10 inhibe TNF-α, IL-1 e IL-6 y el TGF-β promueve una reparación controlada; los neutrófilos sufren apoptosis, los macrófagos pasan de M1 a M2 y los T reguladores secretan IL-10. Opción A: el cambio es el contrario: de leucotrienos proinflamatorios a mediadores lipídicos pro-resolutivos. Opción B: la IL-10 inhibe la producción de TNF-α, IL-1 e IL-6; no la estimula. Opción C: los linfocitos T reguladores participan activamente secretando IL-10 y controlando la inmunidad adaptativa. Opción D: es correcta; los macrófagos cambian de fenotipo proinflamatorio (M1) a reparador (M2). Punto de enseñanza: La resolución es activa: mediadores pro-resolutivos (lipoxinas, resolvinas), IL-10, apoptosis de neutrófilos y macrófagos M1 → M2.",
   "teaching_point": "La resolución es activa: mediadores pro-resolutivos (lipoxinas, resolvinas), IL-10, apoptosis de neutrófilos y macrófagos M1 → M2.",
   "guideline_ref": "Serhan CN. Pro-resolving lipid mediators are leads for resolution physiology. Nature 2014;510:92-101",
   "fuente_clase": {
@@ -383,14 +351,10 @@
    {
     "id": "D",
     "text": "Hace innecesaria la analgesia multimodal postoperatoria"
-   },
-   {
-    "id": "E",
-    "text": "Retrasa la motilidad intestinal para proteger las anastomosis"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La anestesia general atenúa, pero no elimina, la respuesta neuroendocrina, y aún puede haber un pico de catecolaminas durante la intubación y la incisión. La anestesia regional bloquea la transmisión nociceptiva desde la zona quirúrgica e inhibe con más eficacia la respuesta simpática y endocrina; la epidural continua en cirugía abdominal mayor reduce la hiperglucemia y el catabolismo proteico y mejora la función pulmonar y la motilidad intestinal. Opción A: es correcta; la epidural continua reduce catecolaminas y cortisol frente a la anestesia general sola, con menos hiperglucemia y catabolismo. Opción B: el pico de catecolaminas de la intubación es un fenómeno de la anestesia general que la clase no atribuye a la epidural. Opción C: el objetivo es reducir el cortisol, no aumentarlo; el exceso de cortisol favorece la inmunosupresión. Opción D: la clase recomienda analgesia multimodal combinada, que reduce la necesidad de opioides sistémicos. Opción E: la clase atribuye a la epidural una mejor motilidad intestinal, no un retraso. Punto de enseñanza: La epidural bloquea la nocicepción: menos catecolaminas y cortisol, menos hiperglucemia y catabolismo, mejor pulmón e intestino.",
+  "explanation": "La anestesia general atenúa, pero no elimina, la respuesta neuroendocrina, y aún puede haber un pico de catecolaminas durante la intubación y la incisión. La anestesia regional bloquea la transmisión nociceptiva desde la zona quirúrgica e inhibe con más eficacia la respuesta simpática y endocrina; la epidural continua en cirugía abdominal mayor reduce la hiperglucemia y el catabolismo proteico y mejora la función pulmonar y la motilidad intestinal. Opción A: es correcta; la epidural continua reduce catecolaminas y cortisol frente a la anestesia general sola, con menos hiperglucemia y catabolismo. Opción B: el pico de catecolaminas de la intubación es un fenómeno de la anestesia general que la clase no atribuye a la epidural. Opción C: el objetivo es reducir el cortisol, no aumentarlo; el exceso de cortisol favorece la inmunosupresión. Opción D: la clase recomienda analgesia multimodal combinada, que reduce la necesidad de opioides sistémicos. Punto de enseñanza: La epidural bloquea la nocicepción: menos catecolaminas y cortisol, menos hiperglucemia y catabolismo, mejor pulmón e intestino.",
   "teaching_point": "La epidural bloquea la nocicepción: menos catecolaminas y cortisol, menos hiperglucemia y catabolismo, mejor pulmón e intestino.",
   "guideline_ref": "Ljungqvist O, Scott M, Fearon KC. Enhanced Recovery After Surgery: a review. JAMA Surg 2017;152:292-8",
   "fuente_clase": {
@@ -428,14 +392,10 @@
    {
     "id": "D",
     "text": "Inflamación sistémica moderada, con IL-6 y PCR más bajas, y recuperación más rápida"
-   },
-   {
-    "id": "E",
-    "text": "Inflamación sistémica mayor que en la cirugía robótica y recuperación más lenta que la abierta"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La magnitud de la respuesta al estrés depende de la agresión. La tabla de la clase muestra que la cirugía abierta produce daño tisular alto, inflamación local elevada y sistémica fuerte, con IL-6, PCR y cortisol altos y recuperación más lenta; la laparoscópica, daño moderado-bajo, inflamación local menor y sistémica moderada con IL-6 y PCR más bajas, y recuperación más rápida. Opción A: el daño tisular de la laparoscopia es moderado-bajo, menor que el de la cirugía abierta. Opción B: la inflamación sistémica fuerte con IL-6, PCR y cortisol elevados es propia de la cirugía abierta. Opción C: la tabla muestra una respuesta claramente menor con la vía laparoscópica. Opción D: es correcta; la laparoscopia induce inflamación sistémica moderada, IL-6 y PCR más bajas y recuperación más rápida. Opción E: la robótica es similar o menor que la laparoscópica, pero la recuperación laparoscópica es más rápida que la abierta, no más lenta. Punto de enseñanza: A menor agresión (abierta > laparoscópica ≥ robótica), menor IL-6, PCR y cortisol y recuperación más rápida.",
+  "explanation": "La magnitud de la respuesta al estrés depende de la agresión. La tabla de la clase muestra que la cirugía abierta produce daño tisular alto, inflamación local elevada y sistémica fuerte, con IL-6, PCR y cortisol altos y recuperación más lenta; la laparoscópica, daño moderado-bajo, inflamación local menor y sistémica moderada con IL-6 y PCR más bajas, y recuperación más rápida. Opción A: el daño tisular de la laparoscopia es moderado-bajo, menor que el de la cirugía abierta. Opción B: la inflamación sistémica fuerte con IL-6, PCR y cortisol elevados es propia de la cirugía abierta. Opción C: la tabla muestra una respuesta claramente menor con la vía laparoscópica. Opción D: es correcta; la laparoscopia induce inflamación sistémica moderada, IL-6 y PCR más bajas y recuperación más rápida. Punto de enseñanza: A menor agresión (abierta > laparoscópica ≥ robótica), menor IL-6, PCR y cortisol y recuperación más rápida.",
   "teaching_point": "A menor agresión (abierta > laparoscópica ≥ robótica), menor IL-6, PCR y cortisol y recuperación más rápida.",
   "guideline_ref": "Desborough JP. The stress response to trauma and surgery. Br J Anaesth 2000;85:109-17",
   "fuente_clase": {
@@ -473,14 +433,10 @@
    {
     "id": "D",
     "text": "50 mEq"
-   },
-   {
-    "id": "E",
-    "text": "100 mEq"
    }
   ],
   "correct_answer": "D",
-  "explanation": "El aporte básico de un adulto de 70 kg en las primeras 24 horas sustituye las pérdidas diarias, que la clase estima en 1200 cc de diuresis, 200 cc de deposición y 1000 cc de perspiración insensible. Incluye 1500 cc de glucosado al 5 % (75 g de glucosa), 1000 cc de salino (154 mEq de sodio) y 10 mEq de potasio por cada 500 cc, es decir, 50 mEq en total. Opción A: 10 mEq es la cantidad por cada 500 cc de sueroterapia, no el total diario. Opción B: 20 mEq corresponde a solo 1000 cc de sueroterapia, menos de la mitad del volumen pautado. Opción C: 30 mEq correspondería a 1500 cc, solo al glucosado, sin contar el salino. Opción D: es correcta; 2500 cc a razón de 10 mEq por 500 cc suman 50 mEq de potasio. Opción E: 100 mEq duplica el aporte indicado y no se corresponde con la pauta básica de la clase. Punto de enseñanza: Aporte básico (70 kg, 24 h): 1500 cc glucosado 5 % + 1000 cc salino + 10 mEq K/500 cc = 50 mEq de K.",
+  "explanation": "El aporte básico de un adulto de 70 kg en las primeras 24 horas sustituye las pérdidas diarias, que la clase estima en 1200 cc de diuresis, 200 cc de deposición y 1000 cc de perspiración insensible. Incluye 1500 cc de glucosado al 5 % (75 g de glucosa), 1000 cc de salino (154 mEq de sodio) y 10 mEq de potasio por cada 500 cc, es decir, 50 mEq en total. Opción A: 10 mEq es la cantidad por cada 500 cc de sueroterapia, no el total diario. Opción B: 20 mEq corresponde a solo 1000 cc de sueroterapia, menos de la mitad del volumen pautado. Opción C: 30 mEq correspondería a 1500 cc, solo al glucosado, sin contar el salino. Opción D: es correcta; 2500 cc a razón de 10 mEq por 500 cc suman 50 mEq de potasio. Punto de enseñanza: Aporte básico (70 kg, 24 h): 1500 cc glucosado 5 % + 1000 cc salino + 10 mEq K/500 cc = 50 mEq de K.",
   "teaching_point": "Aporte básico (70 kg, 24 h): 1500 cc glucosado 5 % + 1000 cc salino + 10 mEq K/500 cc = 50 mEq de K.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -517,15 +473,11 @@
    },
    {
     "id": "D",
-    "text": "De la experiencia del cirujano, la estación del año y el sexo"
-   },
-   {
-    "id": "E",
     "text": "De la edad, la talla y el grupo sanguíneo del paciente"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La respuesta general a la agresión pretende mantener la homeostasis y reparar las lesiones, tanto si la agresión es una intervención, un traumatismo o una infección grave. La clase señala que su intensidad y duración dependen de tres factores: la severidad de la agresión, el estado general del individuo (edad, nutrición, otras enfermedades) y la aparición de complicaciones. Opción A: es correcta; dependen de la severidad de la agresión, del estado general del paciente y de las complicaciones. Opción B: la anestesia modula la respuesta, pero la hora y el sexo no figuran entre los determinantes que señala la clase. Opción C: la duración influye a través de la severidad de la agresión, pero la talla y el grupo sanguíneo no son determinantes. Opción D: ni la experiencia del cirujano ni la estación del año aparecen como factores en la clase. Opción E: la edad forma parte del estado general, pero la talla y el grupo sanguíneo no; faltan la severidad y las complicaciones. Punto de enseñanza: La intensidad de la respuesta depende de la severidad de la agresión, el estado general y las complicaciones.",
+  "explanation": "La respuesta general a la agresión pretende mantener la homeostasis y reparar las lesiones, tanto si la agresión es una intervención, un traumatismo o una infección grave. La clase señala que su intensidad y duración dependen de tres factores: la severidad de la agresión, el estado general del individuo (edad, nutrición, otras enfermedades) y la aparición de complicaciones. Opción A: es correcta; dependen de la severidad de la agresión, del estado general del paciente y de las complicaciones. Opción B: la anestesia modula la respuesta, pero la hora y el sexo no figuran entre los determinantes que señala la clase. Opción C: la duración influye a través de la severidad de la agresión, pero la talla y el grupo sanguíneo no son determinantes. Opción D: la edad forma parte del estado general, pero la talla y el grupo sanguíneo no; faltan la severidad y las complicaciones. Punto de enseñanza: La intensidad de la respuesta depende de la severidad de la agresión, el estado general y las complicaciones.",
   "teaching_point": "La intensidad de la respuesta depende de la severidad de la agresión, el estado general y las complicaciones.",
   "guideline_ref": "Desborough JP. The stress response to trauma and surgery. Br J Anaesth 2000;85:109-17",
   "fuente_clase": {
@@ -563,14 +515,10 @@
    {
     "id": "D",
     "text": "Consumo de la albúmina como sustrato energético principal"
-   },
-   {
-    "id": "E",
-    "text": "Dilución por la retención de potasio en la fase de agresión"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La respuesta metabólica a la agresión incluye hiperglucemia con resistencia periférica a la glucosa, catabolismo proteico muscular, lipólisis con cuerpos cetónicos como sustrato y retención de sodio y agua por el sistema renina-angiotensina-aldosterona y la ADH. La hipoalbuminemia se explica por la extravasación de albúmina en el sitio quirúrgico y su paso al interior de las células para la proliferación y la matriz extracelular. Opción A: la clase no atribuye la hipoalbuminemia a pérdidas renales por lesión glomerular. Opción B: la IL-6 disminuye la albúmina, que es un reactante de fase aguda negativo. Opción C: es correcta; la albúmina se extravasa en el sitio quirúrgico por el aumento de permeabilidad y pasa al interior de las células. Opción D: el sustrato energético de estrés son la glucosa, los aminoácidos del músculo y los cuerpos cetónicos, no la albúmina. Opción E: en la fase de agresión el potasio se elimina; lo que se retiene son el sodio y el agua. Punto de enseñanza: Hipoalbuminemia postoperatoria: extravasación por mayor permeabilidad y paso de albúmina al interior celular.",
+  "explanation": "La respuesta metabólica a la agresión incluye hiperglucemia con resistencia periférica a la glucosa, catabolismo proteico muscular, lipólisis con cuerpos cetónicos como sustrato y retención de sodio y agua por el sistema renina-angiotensina-aldosterona y la ADH. La hipoalbuminemia se explica por la extravasación de albúmina en el sitio quirúrgico y su paso al interior de las células para la proliferación y la matriz extracelular. Opción A: la clase no atribuye la hipoalbuminemia a pérdidas renales por lesión glomerular. Opción B: la IL-6 disminuye la albúmina, que es un reactante de fase aguda negativo. Opción C: es correcta; la albúmina se extravasa en el sitio quirúrgico por el aumento de permeabilidad y pasa al interior de las células. Opción D: el sustrato energético de estrés son la glucosa, los aminoácidos del músculo y los cuerpos cetónicos, no la albúmina. Punto de enseñanza: Hipoalbuminemia postoperatoria: extravasación por mayor permeabilidad y paso de albúmina al interior celular.",
   "teaching_point": "Hipoalbuminemia postoperatoria: extravasación por mayor permeabilidad y paso de albúmina al interior celular.",
   "guideline_ref": "Desborough JP. The stress response to trauma and surgery. Br J Anaesth 2000;85:109-17",
   "fuente_clase": {
@@ -607,15 +555,11 @@
    },
    {
     "id": "D",
-    "text": "El catabolismo muscular depende sobre todo del glucagón"
-   },
-   {
-    "id": "E",
     "text": "PDGF, VEGF y TGF aparecen en las fases de reparación"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "Los tejidos lesionados liberan DAMP que detectan los receptores de reconocimiento de patrón de células epiteliales, dendríticas y macrófagos, con liberación de mediadores de efecto local y sistémico: IL-1, IL-6, TNF-α y eicosanoides, y en las fases de reparación factores de crecimiento como PDGF, VEGF y TGF. Sus efectos sistémicos son fiebre, proteínas de fase aguda y catabolismo muscular y óseo. Opción A: el tejido propio lesionado libera DAMP, no PAMP, y los detectan células de la inmunidad innata, no linfocitos B. Opción B: la clase atribuye la fiebre a IL-1 y TNF, no a los factores de crecimiento. Opción C: prostaglandinas y leucotrienos se liberan desde el inicio; los factores de crecimiento llegan después, en la reparación. Opción D: la clase atribuye el catabolismo muscular y óseo a las citoquinas y el cortisol. Opción E: es correcta; PDGF, VEGF y TGF aparecen en las fases de reparación, tras los mediadores proinflamatorios. Punto de enseñanza: La herida libera DAMP → IL-1, IL-6, TNF-α y eicosanoides; los factores de crecimiento llegan en la reparación.",
+  "correct_answer": "D",
+  "explanation": "Los tejidos lesionados liberan DAMP que detectan los receptores de reconocimiento de patrón de células epiteliales, dendríticas y macrófagos, con liberación de mediadores de efecto local y sistémico: IL-1, IL-6, TNF-α y eicosanoides, y en las fases de reparación factores de crecimiento como PDGF, VEGF y TGF. Sus efectos sistémicos son fiebre, proteínas de fase aguda y catabolismo muscular y óseo. Opción A: el tejido propio lesionado libera DAMP, no PAMP, y los detectan células de la inmunidad innata, no linfocitos B. Opción B: la clase atribuye la fiebre a IL-1 y TNF, no a los factores de crecimiento. Opción C: prostaglandinas y leucotrienos se liberan desde el inicio; los factores de crecimiento llegan después, en la reparación. Opción D: es correcta; PDGF, VEGF y TGF aparecen en las fases de reparación, tras los mediadores proinflamatorios. Punto de enseñanza: La herida libera DAMP → IL-1, IL-6, TNF-α y eicosanoides; los factores de crecimiento llegan en la reparación.",
   "teaching_point": "La herida libera DAMP → IL-1, IL-6, TNF-α y eicosanoides; los factores de crecimiento llegan en la reparación.",
   "guideline_ref": "Desborough JP. The stress response to trauma and surgery. Br J Anaesth 2000;85:109-17",
   "fuente_clase": {
@@ -653,14 +597,10 @@
    {
     "id": "D",
     "text": "Potasio en dosis doble sin otros cambios en la pauta"
-   },
-   {
-    "id": "E",
-    "text": "Nada, hasta que aparezcan signos de desnutrición"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La clase pauta un aporte básico en las primeras 24 horas y recomienda iniciar la tolerancia oral o enteral y la movilización lo antes posible. Si se prevé un ayuno de 7 días o más, deben administrarse soluciones comerciales de aminoácidos para cuidar el balance nitrogenado, y en ayunos más prolongados, nutrición parenteral total. Opción A: más glucosado aporta calorías, pero no proteínas, y no corrige el balance nitrogenado negativo del catabolismo. Opción B: es correcta; ante un ayuno previsto de 7 días o más se añaden soluciones comerciales de aminoácidos. Opción C: la albúmina intravenosa no es la medida que propone la clase para el ayuno prolongado. Opción D: el potasio forma parte del aporte básico, pero no resuelve el déficit proteico. Opción E: la clase recomienda anticiparse cuando el ayuno se prevé prolongado, no esperar a la desnutrición. Punto de enseñanza: Ayuno previsto ≥ 7 días: aminoácidos para el balance nitrogenado; más prolongado, nutrición parenteral total.",
+  "explanation": "La clase pauta un aporte básico en las primeras 24 horas y recomienda iniciar la tolerancia oral o enteral y la movilización lo antes posible. Si se prevé un ayuno de 7 días o más, deben administrarse soluciones comerciales de aminoácidos para cuidar el balance nitrogenado, y en ayunos más prolongados, nutrición parenteral total. Opción A: más glucosado aporta calorías, pero no proteínas, y no corrige el balance nitrogenado negativo del catabolismo. Opción B: es correcta; ante un ayuno previsto de 7 días o más se añaden soluciones comerciales de aminoácidos. Opción C: la albúmina intravenosa no es la medida que propone la clase para el ayuno prolongado. Opción D: el potasio forma parte del aporte básico, pero no resuelve el déficit proteico. Punto de enseñanza: Ayuno previsto ≥ 7 días: aminoácidos para el balance nitrogenado; más prolongado, nutrición parenteral total.",
   "teaching_point": "Ayuno previsto ≥ 7 días: aminoácidos para el balance nitrogenado; más prolongado, nutrición parenteral total.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -673,5 +613,223 @@
    "balance nitrogenado"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T09-C001",
+  "tema": 9,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "El síndrome de respuesta inflamatoria sistémica (SIRS) es la generalización de la respuesta inflamatoria a una agresión y se diagnostica con dos o más criterios de una tabla. ¿Qué cuatro parámetros recoge esa tabla? Responda en un máximo de veinte palabras.",
+  "respuesta_canonica": "Temperatura, frecuencia cardiaca, frecuencia respiratoria (o PaCO₂) y recuento de leucocitos",
+  "aceptadas": [
+   "Temperatura, frecuencia cardiaca, frecuencia respiratoria y leucocitos",
+   "Fiebre o hipotermia, taquicardia, taquipnea o PaCO2 baja y leucocitosis o leucopenia",
+   "Temperatura corporal, frecuencia cardíaca, frecuencia respiratoria o PaCO2 y cifra de leucocitos o formas inmaduras",
+   "Temperatura, pulso, respiraciones por minuto y leucocitos en sangre"
+  ],
+  "conceptos_clave": [
+   "temperatura",
+   "frecuencia cardiaca",
+   "frecuencia respiratoria",
+   "leucocitos"
+  ],
+  "max_palabras": 20,
+  "explanation": "El SIRS es la generalización de la respuesta inflamatoria a una agresión y se define por la presencia de dos o más criterios. Según la tabla de la clase, los criterios se refieren a cuatro parámetros: la temperatura, por encima de 38 °C o por debajo de 36 °C; la frecuencia cardiaca, por encima de 90 latidos por minuto; la frecuencia respiratoria, por encima de 20 respiraciones por minuto, o una PaCO₂ inferior a 32 mmHg; y los leucocitos, por encima de 12.000 o por debajo de 4.000 por mm³, o con más del 10 % de formas inmaduras. Inicialmente la respuesta puede ser adaptativa, pero cuando es excesiva o desregulada provoca daño endotelial, alteración microcirculatoria y disfunción orgánica. El error frecuente es incluir la presión arterial, que no forma parte de la tabla. Se considera acertada la respuesta que recoja los cuatro parámetros: temperatura, frecuencia cardiaca, frecuencia respiratoria y leucocitos.",
+  "teaching_point": "SIRS: dos o más criterios sobre temperatura, frecuencia cardiaca, frecuencia respiratoria (o PaCO₂) y leucocitos.",
+  "guideline_ref": "Bone RC, et al. ACCP/SCCM Consensus Conference: definitions for sepsis and organ failure. Chest 1992;101:1644-55",
+  "fuente_clase": {
+   "archivo": "23.- Respuesta general.pdf",
+   "pagina": 11
+  },
+  "tags": [
+   "SIRS",
+   "criterios",
+   "respuesta inflamatoria sistémica"
+  ]
+ },
+ {
+  "id": "T09-C002",
+  "tema": 9,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Los protocolos de recuperación mejorada (ERAS) buscan controlar el estrés quirúrgico, disminuir el catabolismo y favorecer la cicatrización. Según la clase, ¿qué tres elementos combinan estos protocolos? Responda en un máximo de veinte palabras.",
+  "respuesta_canonica": "Anestesia regional, analgesia multimodal y reducción del ayuno",
+  "aceptadas": [
+   "Anestesia regional, analgesia multimodal y ayuno corto",
+   "Bloqueo regional o epidural, analgesia multimodal y reducción del tiempo de ayuno",
+   "Combinan anestesia regional, analgesia multimodal y acortar el ayuno perioperatorio",
+   "Anestesia locorregional, analgesia multimodal con menos opioides y reducción del ayuno"
+  ],
+  "conceptos_clave": [
+   "anestesia regional",
+   "analgesia multimodal",
+   "ayuno"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase explica que la anestesia y la analgesia atenúan la respuesta al estrés quirúrgico: bloquean las aferencias dolorosas, reducen la liberación de catecolaminas y cortisol, disminuyen la hiperglucemia y el catabolismo y limitan la liberación de citoquinas proinflamatorias. Controlar el estrés quirúrgico se traduce en menos complicaciones, como hiperglucemia, inmunosupresión e infecciones. Los protocolos de recuperación mejorada, conocidos como ERAS, aplican esta idea combinando tres elementos: la anestesia regional, que bloquea la transmisión nociceptiva desde la zona quirúrgica; la analgesia multimodal, con AINE, paracetamol, opioides y bloqueos locales, que reduce la necesidad de opioides sistémicos; y la reducción del ayuno. El resultado es un menor catabolismo y una mejor cicatrización. El error típico es citar solo medidas anestésicas y olvidar el ayuno. Se considera acertada la respuesta que recoja la anestesia regional, la analgesia multimodal y la reducción del ayuno.",
+  "teaching_point": "ERAS: anestesia regional, analgesia multimodal y reducción del ayuno, para disminuir el catabolismo y favorecer la cicatrización.",
+  "guideline_ref": "Ljungqvist O, Scott M, Fearon KC. Enhanced Recovery After Surgery: a review. JAMA Surg 2017;152:292-8",
+  "fuente_clase": {
+   "archivo": "23.- Respuesta general.pdf",
+   "pagina": 15
+  },
+  "tags": [
+   "ERAS",
+   "anestesia",
+   "estrés quirúrgico"
+  ]
+ },
+ {
+  "id": "T09-C003",
+  "tema": 9,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "La inflamación no termina por agotamiento, sino por procesos activos de resolución en los que cambia el perfil de los eicosanoides. Según la clase, ¿de qué mediadores a qué mediadores se produce ese cambio? Responda en un máximo de veinte palabras.",
+  "respuesta_canonica": "De prostaglandinas y leucotrienos proinflamatorios a lipoxinas, resolvinas, protectinas y maresinas, antiinflamatorios y pro-resolutivos",
+  "aceptadas": [
+   "De prostaglandinas y leucotrienos a lipoxinas, resolvinas, protectinas y maresinas",
+   "Pasa de prostaglandinas y leucotrienos proinflamatorios a mediadores pro-resolutivos: lipoxinas, resolvinas, protectinas y maresinas",
+   "Prostaglandinas y leucotrienos se sustituyen por lipoxinas, resolvinas, protectinas y maresinas antiinflamatorias",
+   "De prostaglandinas y leucotrienos a lipoxinas y resolvinas"
+  ],
+  "conceptos_clave": [
+   "prostaglandinas",
+   "lipoxinas",
+   "resolvinas"
+  ],
+  "max_palabras": 20,
+  "explanation": "La inflamación es beneficiosa y necesaria para contener la agresión, destruir patógenos y reparar tejidos, pero debe ser autolimitada, porque si persiste o se descontrola conduce a daño tisular, fallo orgánico o cronicidad. La clase insiste en que no termina por agotamiento, sino por procesos activos de resolución en los que participan mediadores lipídicos específicos. El cambio clave es el del perfil de los eicosanoides: se pasa de prostaglandinas y leucotrienos proinflamatorios a lipoxinas, resolvinas, protectinas y maresinas, que son antiinflamatorios y pro-resolutivos. A ello se suman la IL-10, que inhibe la producción de TNF-α, IL-1 e IL-6, el TGF-β, que promueve la reparación, la apoptosis de los neutrófilos y el paso de los macrófagos de fenotipo M1 a M2. Se considera acertada la respuesta que recoja el paso de prostaglandinas y leucotrienos a lipoxinas y resolvinas, aunque no cite protectinas ni maresinas.",
+  "teaching_point": "Resolución activa de la inflamación: de prostaglandinas y leucotrienos a lipoxinas, resolvinas, protectinas y maresinas.",
+  "guideline_ref": "Serhan CN. Pro-resolving lipid mediators are leads for resolution physiology. Nature 2014;510:92-101",
+  "fuente_clase": {
+   "archivo": "23.- Respuesta general.pdf",
+   "pagina": 10
+  },
+  "tags": [
+   "resolución de la inflamación",
+   "eicosanoides",
+   "mediadores pro-resolutivos"
+  ]
+ },
+ {
+  "id": "T09-C004",
+  "tema": 9,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Para pautar la fluidoterapia postoperatoria de un adulto de 70 kg en dieta absoluta hay que conocer sus pérdidas hídricas diarias. Según la clase, ¿cuáles son esas pérdidas y su volumen aproximado? Responda en un máximo de veinte palabras.",
+  "respuesta_canonica": "Diuresis de unos 1200 cc, deposición de unos 200 cc y perspiración insensible de unos 1000 cc al día",
+  "aceptadas": [
+   "Diuresis 1200 cc, heces 200 cc y perspiración insensible 1000 cc",
+   "Orina unos 1200 ml, deposiciones 200 ml y pérdidas insensibles por perspiración unos 1000 ml diarios",
+   "Diuresis de 1,2 litros, deposición de 200 cc y perspiración insensible de 1 litro",
+   "Diuresis 1200, deposición 200 y perspiratio insensibilis 1000 cc"
+  ],
+  "conceptos_clave": [
+   "diuresis",
+   "perspiración"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase calcula el aporte básico de las primeras 24 horas de un adulto de 70 kg para que sea similar a sus pérdidas diarias. Esas pérdidas son la diuresis, de unos 1200 cc; la deposición, de unos 200 cc; y la perspiración insensible, de unos 1000 cc. Por eso el aporte básico se aproxima a 2500 cc: 1500 cc de suero glucosado al 5 %, con 75 g de glucosa, y 1000 cc de suero salino, con 154 mEq de sodio, añadiendo 10 mEq de potasio por cada 500 cc. Si se prevé un ayuno de siete días o más se añaden soluciones de aminoácidos, en ayunos más prolongados nutrición parenteral total, y siempre se intenta iniciar cuanto antes la tolerancia oral o enteral y la movilización. El error frecuente es olvidar la perspiración insensible, que supone casi la mitad de las pérdidas. Se considera acertada la respuesta que recoja la diuresis y la perspiración insensible con su orden de magnitud, mejor si añade la deposición.",
+  "teaching_point": "Pérdidas diarias del adulto: diuresis 1200 cc, deposición 200 cc y perspiración insensible 1000 cc; el aporte básico las iguala.",
+  "guideline_ref": "Desborough JP. The stress response to trauma and surgery. Br J Anaesth 2000;85:109-17",
+  "fuente_clase": {
+   "archivo": "23.- Respuesta general.pdf",
+   "pagina": 17
+  },
+  "tags": [
+   "fluidoterapia",
+   "pérdidas hídricas",
+   "postoperatorio"
+  ]
+ },
+ {
+  "id": "T09-L001",
+  "tema": 9,
+  "bloque": "agresion",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 66 años intervenida de una hemicolectomía derecha abierta. Exponga, en un máximo de 350 palabras, la evolución de su respuesta general a la agresión a lo largo del postoperatorio: de qué factores depende su intensidad y duración, las tres fases con su duración aproximada, las manifestaciones clínicas de cada una y los cambios hormonales y metabólicos que las caracterizan.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Cita los factores que determinan la intensidad y duración: severidad de la agresión, estado general y complicaciones",
+    "puntos": 0.25,
+    "claves": [
+     "severidad",
+     "estado general",
+     "complicaciones"
+    ]
+   },
+   {
+    "elemento": "Sitúa la fase de agresión (1-3 días) y su objetivo de preservar órganos vitales mediante vasoconstricción periférica, renal e intestinal",
+    "puntos": 0.5,
+    "claves": [
+     "fase de agresión",
+     "órganos vitales",
+     "vasoconstricción"
+    ]
+   },
+   {
+    "elemento": "Describe la clínica de la fase de agresión: taquicardia, oliguria, atonía intestinal y paciente postrado, adinámico y anoréxico",
+    "puntos": 0.5,
+    "claves": [
+     "oliguria",
+     "atonía intestinal",
+     "adinámico"
+    ]
+   },
+   {
+    "elemento": "Describe los cambios metabólicos de la fase de agresión: retención de agua y sodio, hiperglucemia, proteólisis y eosinopenia",
+    "puntos": 0.5,
+    "claves": [
+     "retención de agua",
+     "hiperglucemia",
+     "eosinopenia"
+    ]
+   },
+   {
+    "elemento": "Describe la fase catabólica (días 4-8): descenso de hormonas de estrés, recuperación clínica, catabolismo proteico, lipólisis, proteínas de fase aguda y eosinofilia",
+    "puntos": 0.75,
+    "claves": [
+     "fase catabólica",
+     "peristaltismo",
+     "diuresis",
+     "lipólisis",
+     "eosinofilia"
+    ]
+   },
+   {
+    "elemento": "Describe la fase anabólica (3-4 semanas): normalización hormonal, anabolismo, balance nitrogenado positivo y fatiga persistente",
+    "puntos": 0.5,
+    "claves": [
+     "fase anabólica",
+     "balance nitrogenado",
+     "fatiga"
+    ]
+   }
+  ],
+  "respuesta_modelo": "La hemicolectomía es una agresión que desencadena una respuesta local y general para mantener la homeostasis y reparar las lesiones. Tiene dos componentes, neurohormonal e inmunológico, y su intensidad y duración dependen de la severidad de la agresión, del estado general de la paciente (edad, estado nutricional, otras enfermedades) y de la aparición de complicaciones. Se distinguen tres fases.\n\nLa fase de agresión dura de 1 a 3 días y su objetivo es preservar los órganos vitales. Hay hipoperfusión tisular con vasoconstricción periférica, renal e intestinal, que se traduce en taquicardia, oliguria y atonía intestinal. Descienden la temperatura corporal, el gasto cardiaco, el consumo de oxígeno y el metabolismo basal. Se produce retención de agua y sodio con eliminación de potasio, que favorece la oliguria y los edemas, junto con hiperglucemia, proteólisis y eosinopenia. La paciente está postrada, adinámica y anoréxica.\n\nLa fase catabólica se extiende entre el cuarto y el octavo día y corresponde al inicio de la reparación tisular y de la lucha contra la infección. Descienden las hormonas de estrés: la paciente empieza a interesarse por lo que la rodea y desea moverse, retornan el peristaltismo intestinal y el apetito, aumenta la diuresis y se normaliza la frecuencia cardiaca. Persiste el catabolismo proteico, que aporta aminoácidos para la gluconeogénesis y la reparación, con hiperglucemia por resistencia a la insulina y lipólisis que proporciona ácidos grasos como fuente energética. Se inicia la síntesis de proteínas de fase aguda, como la PCR y el fibrinógeno, aparece eosinofilia y aumenta el consumo de oxígeno, mientras disminuyen la taquicardia y la vasoconstricción al bajar las catecolaminas, la ADH y el eje renina-aldosterona.\n\nLa fase anabólica dura de 3 a 4 semanas. Se normalizan las hormonas y se ajusta el medio interno: disminuye el catabolismo, aumenta progresivamente el anabolismo, con síntesis proteica y recuperación de la masa corporal, y el balance nitrogenado se hace positivo. Persiste la fatiga mientras se recuperan de forma progresiva las esferas cardiovascular, intelectual, psicomotora y funcional.",
+  "explanation": "La pregunta evalúa si el alumno conoce la cronología de la respuesta general a la agresión y sabe asociar a cada fase su objetivo, su clínica y su perfil hormonal y metabólico, tal como los presenta la clase. El error más frecuente es confundir la fase de agresión con la catabólica: en la primera predomina la hipoperfusión para preservar los órganos vitales, con oliguria, atonía intestinal, eosinopenia y una paciente postrada; en la segunda descienden las hormonas de estrés, vuelven el peristaltismo y el apetito, aumenta la diuresis y aparece eosinofilia, aunque continúe el catabolismo proteico. Otro error habitual es omitir la duración aproximada de cada fase o situar el balance nitrogenado positivo antes de la fase anabólica. También se penaliza enumerar cambios sin explicar su sentido, como la retención de agua y sodio o la hiperglucemia. Se valora que el alumno empiece por los factores que modulan la respuesta y que termine recordando que la fatiga persiste durante la fase anabólica.",
+  "teaching_point": "Tres fases: agresión (1-3 días, preservar órganos vitales), catabólica (días 4-8, inicio de la reparación) y anabólica (3-4 semanas, balance nitrogenado positivo).",
+  "guideline_ref": "Desborough JP. The stress response to trauma and surgery. Br J Anaesth 2000;85:109-17",
+  "fuente_clase": {
+   "archivo": "23.- Respuesta general.pdf",
+   "pagina": 8
+  },
+  "tags": [
+   "fases de la respuesta a la agresión",
+   "fase catabólica",
+   "fase anabólica",
+   "postoperatorio"
+  ]
  }
 ]

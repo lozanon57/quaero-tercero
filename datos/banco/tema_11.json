@@ -14,23 +14,19 @@
    },
    {
     "id": "B",
-    "text": "Presión arterial sistólica menor de 90 mmHg mantenida durante una hora"
-   },
-   {
-    "id": "C",
     "text": "Fracaso circulatorio periférico agudo por discrepancia continente-contenido, con hipotensión e hipoperfusión"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Pérdida aguda de más del 20 % de la volemia con caída del hematocrito"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Vasodilatación generalizada con gasto cardiaco elevado e hipoxia celular"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "La definición que se maneja en clase es fisiopatológica: el shock es un fracaso circulatorio periférico agudo, nacido de una discrepancia entre el continente y el contenido vascular, que cursa con hipotensión y déficit de irrigación tisular. Opción A: reduce el shock a un fallo de bomba; eso describe solo el shock cardiogénico y deja fuera el hipovolémico y el séptico. Opción B: la hipotensión aislada no es shock; la clase insiste en que hace falta además afectación celular. Opción C: es correcta; recoge los tres elementos de la definición de clase: fracaso periférico agudo, discrepancia continente-contenido e hipotensión con déficit de irrigación tisular. Opción D: describe el momento en que se manifiesta el shock hemorrágico, no la definición general de shock. Opción E: corresponde a algunos estados hiperdinámicos, como el séptico, pero no abarca los estados de shock por disminución del contenido. Punto de enseñanza: Shock: fracaso circulatorio periférico agudo por discrepancia entre continente y contenido vascular, con hipotensión y déficit de irrigación tisular.",
+  "correct_answer": "B",
+  "explanation": "La definición que se maneja en clase es fisiopatológica: el shock es un fracaso circulatorio periférico agudo, nacido de una discrepancia entre el continente y el contenido vascular, que cursa con hipotensión y déficit de irrigación tisular. Opción A: reduce el shock a un fallo de bomba; eso describe solo el shock cardiogénico y deja fuera el hipovolémico y el séptico. Opción B: es correcta; recoge los tres elementos de la definición de clase: fracaso periférico agudo, discrepancia continente-contenido e hipotensión con déficit de irrigación tisular. Opción C: describe el momento en que se manifiesta el shock hemorrágico, no la definición general de shock. Opción D: corresponde a algunos estados hiperdinámicos, como el séptico, pero no abarca los estados de shock por disminución del contenido. Punto de enseñanza: Shock: fracaso circulatorio periférico agudo por discrepancia entre continente y contenido vascular, con hipotensión y déficit de irrigación tisular.",
   "teaching_point": "Shock: fracaso circulatorio periférico agudo por discrepancia entre continente y contenido vascular, con hipotensión y déficit de irrigación tisular.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -68,14 +64,10 @@
    {
     "id": "D",
     "text": "Normotensión, porque la diastólica supera los 60 mmHg"
-   },
-   {
-    "id": "E",
-    "text": "Hipotensión solo si se acompaña de taquicardia"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La clase da dos criterios de hipotensión: presión sistólica inferior a 90 mmHg en un paciente previamente normotenso, o una caída de la sistólica de más de 40 mmHg en un paciente previamente hipertenso. Opción A: es correcta; en un hipertenso conocido, pasar de 170 a 125 mmHg de sistólica supone un descenso de 45 mmHg, que cumple el criterio de hipotensión. Opción B: el corte de 90 mmHg solo se aplica al paciente previamente normotenso; en el hipertenso cuenta la caída respecto a su cifra habitual. Opción C: la presión media de 50 mmHg no es el criterio que propone la clase. Opción D: la definición de clase se basa en la presión sistólica, no en la diastólica. Opción E: la taquicardia no forma parte de la definición de hipotensión; además, puede faltar, por ejemplo, en pacientes betabloqueados. Punto de enseñanza: Hipotensión: PAS < 90 mmHg en el normotenso o caída de la PAS > 40 mmHg en el hipertenso.",
+  "explanation": "La clase da dos criterios de hipotensión: presión sistólica inferior a 90 mmHg en un paciente previamente normotenso, o una caída de la sistólica de más de 40 mmHg en un paciente previamente hipertenso. Opción A: es correcta; en un hipertenso conocido, pasar de 170 a 125 mmHg de sistólica supone un descenso de 45 mmHg, que cumple el criterio de hipotensión. Opción B: el corte de 90 mmHg solo se aplica al paciente previamente normotenso; en el hipertenso cuenta la caída respecto a su cifra habitual. Opción C: la presión media de 50 mmHg no es el criterio que propone la clase. Opción D: la definición de clase se basa en la presión sistólica, no en la diastólica. Punto de enseñanza: Hipotensión: PAS < 90 mmHg en el normotenso o caída de la PAS > 40 mmHg en el hipertenso.",
   "teaching_point": "Hipotensión: PAS < 90 mmHg en el normotenso o caída de la PAS > 40 mmHg en el hipertenso.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -108,19 +100,15 @@
    },
    {
     "id": "C",
-    "text": "Prácticamente el 100 % de los capilares"
-   },
-   {
-    "id": "D",
     "text": "Alrededor del 30-35 % de los capilares"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Solo un 10-15 % de los capilares"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La microcirculación (arteriola, metaarteriola, esfínteres precapilares, capilares y vénula) funciona con una reserva enorme: en reposo, la mayor parte del lecho capilar está cerrada y se va alternando. Opción A: la mitad del lecho capilar perfundida a la vez está muy por encima de la cifra que da la clase. Opción B: el 75 % no se alcanza en reposo; si fuese así, el lecho capilar no tendría la reserva que explica su enorme capacidad potencial en el shock. Opción C: si todos los capilares estuvieran abiertos a la vez no existiría la rotación que describe la clase, y el lecho capilar secuestraría un volumen enorme de sangre. Opción D: el 30-35 % no es la cifra de la diapositiva y sobrestima la perfusión simultánea en reposo. Opción E: es correcta; la clase indica que en circunstancias normales solo se perfunde a la vez un 10-15 % de los capilares, con una rotación continuada. Punto de enseñanza: En reposo solo un 10-15 % de los capilares se perfunde a la vez; el resto constituye una reserva que, al abrirse en el shock, secuestra volumen.",
+  "correct_answer": "D",
+  "explanation": "La microcirculación (arteriola, metaarteriola, esfínteres precapilares, capilares y vénula) funciona con una reserva enorme: en reposo, la mayor parte del lecho capilar está cerrada y se va alternando. Opción A: la mitad del lecho capilar perfundida a la vez está muy por encima de la cifra que da la clase. Opción B: el 75 % no se alcanza en reposo; si fuese así, el lecho capilar no tendría la reserva que explica su enorme capacidad potencial en el shock. Opción C: el 30-35 % no es la cifra de la diapositiva y sobrestima la perfusión simultánea en reposo. Opción D: es correcta; la clase indica que en circunstancias normales solo se perfunde a la vez un 10-15 % de los capilares, con una rotación continuada. Punto de enseñanza: En reposo solo un 10-15 % de los capilares se perfunde a la vez; el resto constituye una reserva que, al abrirse en el shock, secuestra volumen.",
   "teaching_point": "En reposo solo un 10-15 % de los capilares se perfunde a la vez; el resto constituye una reserva que, al abrirse en el shock, secuestra volumen.",
   "guideline_ref": "Guyton y Hall. Tratado de fisiología médica, 14.ª ed., caps. de microcirculación y shock circulatorio",
   "fuente_clase": {
@@ -157,15 +145,11 @@
    },
    {
     "id": "D",
-    "text": "12 moles, frente a 38 por la vía aerobia"
-   },
-   {
-    "id": "E",
     "text": "2 moles, frente a 12 por la vía aerobia"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El fracaso energético es el núcleo del daño celular en el shock: sin oxígeno, la glucosa solo rinde una mínima parte de su energía y la célula no puede mantener sus funciones dependientes de ATP. Opción A: ninguna de las dos cifras coincide con las de la clase; la glucólisis anaerobia rinde 2 moles de ATP. Opción B: es correcta; en ausencia de oxígeno se generan 2 moles de ATP por mol de glucosa, en lugar de los 36 de la vía normal, con producción de lactato. Opción C: 8 moles de ATP sobrestiman el rendimiento anaerobio; la diapositiva habla de solo 2 moles. Opción D: 12 moles por la vía anaerobia es una cifra que no aparece en la clase y no corresponde a la glucólisis anaerobia. Opción E: el rendimiento anaerobio de 2 moles es correcto, pero la vía aerobia rinde 36 moles según la clase, no 12. Punto de enseñanza: La glucólisis anaerobia rinde solo 2 ATP por glucosa frente a 36 por la vía aerobia: fracaso energético y acidosis láctica.",
+  "explanation": "El fracaso energético es el núcleo del daño celular en el shock: sin oxígeno, la glucosa solo rinde una mínima parte de su energía y la célula no puede mantener sus funciones dependientes de ATP. Opción A: ninguna de las dos cifras coincide con las de la clase; la glucólisis anaerobia rinde 2 moles de ATP. Opción B: es correcta; en ausencia de oxígeno se generan 2 moles de ATP por mol de glucosa, en lugar de los 36 de la vía normal, con producción de lactato. Opción C: 8 moles de ATP sobrestiman el rendimiento anaerobio; la diapositiva habla de solo 2 moles. Opción D: el rendimiento anaerobio de 2 moles es correcto, pero la vía aerobia rinde 36 moles según la clase, no 12. Punto de enseñanza: La glucólisis anaerobia rinde solo 2 ATP por glucosa frente a 36 por la vía aerobia: fracaso energético y acidosis láctica.",
   "teaching_point": "La glucólisis anaerobia rinde solo 2 ATP por glucosa frente a 36 por la vía aerobia: fracaso energético y acidosis láctica.",
   "guideline_ref": "Guyton y Hall. Tratado de fisiología médica, 14.ª ed., caps. de microcirculación y shock circulatorio",
   "fuente_clase": {
@@ -203,14 +187,10 @@
    {
     "id": "D",
     "text": "Hipotensión sin shock"
-   },
-   {
-    "id": "E",
-    "text": "Shock séptico en fase inicial"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La clase separa la hipotensión del shock: la hipotensión aislada solo indica insuficiencia cardiovascular, y solo hablamos de shock cuando hay además afectación celular, como oliguria o acidosis láctica. Opción A: la bradicardia vagal es transitoria y no se acompaña de daño celular; no cumple la definición de shock. Opción B: el volumen de una extracción analítica es insignificante y no explica el cuadro. Opción C: aunque el mecanismo sea un reflejo vagal, la clase no lo considera shock porque no hay afectación celular. Opción D: es correcta; el síncope vagal es el ejemplo de la clase de hipotensión sin shock, ya que no produce daño celular significativo (diuresis y lactato normales). Opción E: no hay fiebre, foco infeccioso ni datos de hipoperfusión; nada apoya un shock séptico. Punto de enseñanza: Shock = hipotensión + afectación celular (oliguria, acidosis láctica); el síncope vagal es hipotensión sin shock.",
+  "explanation": "La clase separa la hipotensión del shock: la hipotensión aislada solo indica insuficiencia cardiovascular, y solo hablamos de shock cuando hay además afectación celular, como oliguria o acidosis láctica. Opción A: la bradicardia vagal es transitoria y no se acompaña de daño celular; no cumple la definición de shock. Opción B: el volumen de una extracción analítica es insignificante y no explica el cuadro. Opción C: aunque el mecanismo sea un reflejo vagal, la clase no lo considera shock porque no hay afectación celular. Opción D: es correcta; el síncope vagal es el ejemplo de la clase de hipotensión sin shock, ya que no produce daño celular significativo (diuresis y lactato normales). Punto de enseñanza: Shock = hipotensión + afectación celular (oliguria, acidosis láctica); el síncope vagal es hipotensión sin shock.",
   "teaching_point": "Shock = hipotensión + afectación celular (oliguria, acidosis láctica); el síncope vagal es hipotensión sin shock.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -247,15 +227,11 @@
    },
    {
     "id": "D",
-    "text": "El territorio esplácnico apenas almacena volumen y no actúa de reservorio"
-   },
-   {
-    "id": "E",
     "text": "Las arterias elásticas regulan la perfusión de cada territorio contrayéndose"
    }
   ],
   "correct_answer": "B",
-  "explanation": "En la macrocirculación, las arterias elásticas amortiguan el flujo, las musculares regulan presión y reparto, y las venas de capacidad almacenan la mayor parte de la sangre periférica, con un reservorio esplácnico importante. Opción A: confunde los papeles; son las arterias elásticas (aorta, pulmonar, carótida común, subclavia, ilíaca) las que convierten el flujo intermitente en continuo. Opción B: es correcta; las venas de capacidad, de pequeño calibre, contienen casi el 70 % de la sangre periférica, y entre un 20 y un 30 % de ese volumen está en el área esplácnica. Opción C: la clase sitúa los barorreceptores en la carótida común y el cayado aórtico, desde donde desencadenan la respuesta adrenérgica cuando baja la presión. Opción D: es lo contrario: el área venosa esplácnica funciona como un reservorio dinámico de sangre. Opción E: la regulación de la presión y de la perfusión de cada territorio corresponde a las arterias musculares, no a las elásticas. Punto de enseñanza: Las venas de capacidad contienen casi el 70 % de la sangre periférica (20-30 % en el reservorio esplácnico); los barorreceptores están en la carótida común y el cayado aórtico.",
+  "explanation": "En la macrocirculación, las arterias elásticas amortiguan el flujo, las musculares regulan presión y reparto, y las venas de capacidad almacenan la mayor parte de la sangre periférica, con un reservorio esplácnico importante. Opción A: confunde los papeles; son las arterias elásticas (aorta, pulmonar, carótida común, subclavia, ilíaca) las que convierten el flujo intermitente en continuo. Opción B: es correcta; las venas de capacidad, de pequeño calibre, contienen casi el 70 % de la sangre periférica, y entre un 20 y un 30 % de ese volumen está en el área esplácnica. Opción C: la clase sitúa los barorreceptores en la carótida común y el cayado aórtico, desde donde desencadenan la respuesta adrenérgica cuando baja la presión. Opción D: la regulación de la presión y de la perfusión de cada territorio corresponde a las arterias musculares, no a las elásticas. Punto de enseñanza: Las venas de capacidad contienen casi el 70 % de la sangre periférica (20-30 % en el reservorio esplácnico); los barorreceptores están en la carótida común y el cayado aórtico.",
   "teaching_point": "Las venas de capacidad contienen casi el 70 % de la sangre periférica (20-30 % en el reservorio esplácnico); los barorreceptores están en la carótida común y el cayado aórtico.",
   "guideline_ref": "Guyton y Hall. Tratado de fisiología médica, 14.ª ed., caps. de microcirculación y shock circulatorio",
   "fuente_clase": {
@@ -292,15 +268,11 @@
    },
    {
     "id": "D",
-    "text": "Arteriografía selectiva"
-   },
-   {
-    "id": "E",
     "text": "Ecografía FAST"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "En el paciente traumatizado inestable no se le lleva a las pruebas: las pruebas se hacen a pie de cama. El caso inaugural de la clase se resuelve con una ecografía FAST que muestra abundante líquido libre y lleva al paciente directamente al quirófano. Opción A: la tomografía es la prueba de elección en el paciente estable; trasladar a la sala de TC a un paciente con 70/40 mmHg que sigue sangrando es peligroso. Opción B: la radiografía simple de abdomen no detecta con fiabilidad el hemoperitoneo y no explora el pericardio. Opción C: el lavado peritoneal puede detectar hemoperitoneo, pero no informa sobre el pericardio ni el tórax, y es invasivo. Opción D: la arteriografía es una prueba diagnóstica y terapéutica para pacientes seleccionados, no una exploración inmediata a pie de cama. Opción E: es correcta; la FAST (Focused Abdominal Sonography for Trauma) explora cuatro puntos para determinar de inmediato si el shock se debe a hemoperitoneo, hemopericardio o hemo/neumotórax. Punto de enseñanza: La ecografía FAST, a pie de cama, dice de inmediato si el shock del traumatizado se debe a hemoperitoneo, hemopericardio o hemo/neumotórax.",
+  "correct_answer": "D",
+  "explanation": "En el paciente traumatizado inestable no se le lleva a las pruebas: las pruebas se hacen a pie de cama. El caso inaugural de la clase se resuelve con una ecografía FAST que muestra abundante líquido libre y lleva al paciente directamente al quirófano. Opción A: la tomografía es la prueba de elección en el paciente estable; trasladar a la sala de TC a un paciente con 70/40 mmHg que sigue sangrando es peligroso. Opción B: la radiografía simple de abdomen no detecta con fiabilidad el hemoperitoneo y no explora el pericardio. Opción C: el lavado peritoneal puede detectar hemoperitoneo, pero no informa sobre el pericardio ni el tórax, y es invasivo. Opción D: es correcta; la FAST (Focused Abdominal Sonography for Trauma) explora cuatro puntos para determinar de inmediato si el shock se debe a hemoperitoneo, hemopericardio o hemo/neumotórax. Punto de enseñanza: La ecografía FAST, a pie de cama, dice de inmediato si el shock del traumatizado se debe a hemoperitoneo, hemopericardio o hemo/neumotórax.",
   "teaching_point": "La ecografía FAST, a pie de cama, dice de inmediato si el shock del traumatizado se debe a hemoperitoneo, hemopericardio o hemo/neumotórax.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -333,19 +305,15 @@
    },
    {
     "id": "C",
-    "text": "Miosis y disminución de la frecuencia respiratoria"
-   },
-   {
-    "id": "D",
     "text": "Disminución de la contractilidad cardiaca"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Vasodilatación de la circulación renal"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La respuesta simpática redistribuye el flujo: cierra territorios que toleran la isquemia durante un tiempo (piel, intestino, riñón) y preserva los que no pueden prescindir de él. Opción A: es correcta; la clase indica que la descarga simpática produce vasodilatación del músculo esquelético y de las coronarias, mientras contrae otros territorios. Opción B: es lo contrario; la piel y el tracto gastrointestinal sufren vasoconstricción, de ahí la palidez y la isquemia esplácnica. Opción C: la estimulación simpática produce dilatación pupilar y aumenta la frecuencia y la profundidad de la respiración. Opción D: las catecolaminas aumentan la frecuencia y la contractilidad cardiacas, no las disminuyen. Opción E: el riñón es uno de los territorios en los que se produce vasoconstricción, lo que contribuye a la oliguria. Punto de enseñanza: La descarga simpática del shock contrae piel, intestino y riñón, dilata músculo esquelético y coronarias, y aumenta frecuencia, contractilidad y ventilación.",
+  "explanation": "La respuesta simpática redistribuye el flujo: cierra territorios que toleran la isquemia durante un tiempo (piel, intestino, riñón) y preserva los que no pueden prescindir de él. Opción A: es correcta; la clase indica que la descarga simpática produce vasodilatación del músculo esquelético y de las coronarias, mientras contrae otros territorios. Opción B: es lo contrario; la piel y el tracto gastrointestinal sufren vasoconstricción, de ahí la palidez y la isquemia esplácnica. Opción C: las catecolaminas aumentan la frecuencia y la contractilidad cardiacas, no las disminuyen. Opción D: el riñón es uno de los territorios en los que se produce vasoconstricción, lo que contribuye a la oliguria. Punto de enseñanza: La descarga simpática del shock contrae piel, intestino y riñón, dilata músculo esquelético y coronarias, y aumenta frecuencia, contractilidad y ventilación.",
   "teaching_point": "La descarga simpática del shock contrae piel, intestino y riñón, dilata músculo esquelético y coronarias, y aumenta frecuencia, contractilidad y ventilación.",
   "guideline_ref": "Guyton y Hall. Tratado de fisiología médica, 14.ª ed., caps. de microcirculación y shock circulatorio",
   "fuente_clase": {
@@ -383,14 +351,10 @@
    {
     "id": "D",
     "text": "El sistema renina-angiotensina produce una orina abundante y diluida"
-   },
-   {
-    "id": "E",
-    "text": "La ACTH inhibe la secreción de corticoides para ahorrar energía"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La respuesta hormonal complementa a la nerviosa: aumenta el tono vascular y, sobre todo, retiene agua y sodio para expandir el volumen circulante. Opción A: es lo contrario; el cortisol sensibiliza al músculo de la arteriola a los efectos de las catecolaminas. Opción B: la ADH produce vasoconstricción renal y retención de agua, con lo que disminuye la diuresis. Opción C: es correcta; el sistema renina-angiotensina-aldosterona retiene sodio y agua a expensas de excretar potasio, y aumenta el volumen circulante. Opción D: el resultado es justo el inverso: una orina escasa y concentrada, de mayor osmolaridad. Opción E: la hipófisis libera ACTH, que estimula, no inhibe, la secreción de corticoides. Punto de enseñanza: En la respuesta hormonal al shock, la aldosterona retiene sodio y agua (con pérdida de potasio), la ADH retiene agua y el cortisol potencia las catecolaminas: orina escasa y concentrada.",
+  "explanation": "La respuesta hormonal complementa a la nerviosa: aumenta el tono vascular y, sobre todo, retiene agua y sodio para expandir el volumen circulante. Opción A: es lo contrario; el cortisol sensibiliza al músculo de la arteriola a los efectos de las catecolaminas. Opción B: la ADH produce vasoconstricción renal y retención de agua, con lo que disminuye la diuresis. Opción C: es correcta; el sistema renina-angiotensina-aldosterona retiene sodio y agua a expensas de excretar potasio, y aumenta el volumen circulante. Opción D: el resultado es justo el inverso: una orina escasa y concentrada, de mayor osmolaridad. Punto de enseñanza: En la respuesta hormonal al shock, la aldosterona retiene sodio y agua (con pérdida de potasio), la ADH retiene agua y el cortisol potencia las catecolaminas: orina escasa y concentrada.",
   "teaching_point": "En la respuesta hormonal al shock, la aldosterona retiene sodio y agua (con pérdida de potasio), la ADH retiene agua y el cortisol potencia las catecolaminas: orina escasa y concentrada.",
   "guideline_ref": "Guyton y Hall. Tratado de fisiología médica, 14.ª ed., caps. de microcirculación y shock circulatorio",
   "fuente_clase": {
@@ -424,19 +388,15 @@
    },
    {
     "id": "C",
-    "text": "Unos 4,0 mEq/l"
-   },
-   {
-    "id": "D",
     "text": "Unos 5,2 mEq/l"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Unos 6,4 mEq/l"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "Entre los efectos metabólicos de la acidosis, la clase cuantifica la hiperpotasemia: el potasio sube unos 0,6 mEq/l por cada 0,10 unidades que desciende el pH, por salida de potasio de la célula. Opción A: la acidosis desplaza el potasio fuera de la célula y eleva la potasemia; un descenso de potasio va en la dirección contraria. Opción B: corresponde a un descenso del pH de solo 0,10 unidades; aquí el pH ha caído 0,20. Opción C: ignora el efecto de la acidosis sobre el potasio que se describe expresamente en clase. Opción D: es correcta; el pH ha caído 0,20 unidades, lo que según la regla supone dos incrementos de 0,6 mEq/l: 4,0 + 1,2 = 5,2 mEq/l. Opción E: sería el resultado de un descenso del pH de 0,40 unidades; sobrestima el efecto en este caso. Punto de enseñanza: En la acidosis, el potasio sube unos 0,6 mEq/l por cada 0,10 unidades de descenso del pH.",
+  "correct_answer": "C",
+  "explanation": "Entre los efectos metabólicos de la acidosis, la clase cuantifica la hiperpotasemia: el potasio sube unos 0,6 mEq/l por cada 0,10 unidades que desciende el pH, por salida de potasio de la célula. Opción A: la acidosis desplaza el potasio fuera de la célula y eleva la potasemia; un descenso de potasio va en la dirección contraria. Opción B: corresponde a un descenso del pH de solo 0,10 unidades; aquí el pH ha caído 0,20. Opción C: es correcta; el pH ha caído 0,20 unidades, lo que según la regla supone dos incrementos de 0,6 mEq/l: 4,0 + 1,2 = 5,2 mEq/l. Opción D: sería el resultado de un descenso del pH de 0,40 unidades; sobrestima el efecto en este caso. Punto de enseñanza: En la acidosis, el potasio sube unos 0,6 mEq/l por cada 0,10 unidades de descenso del pH.",
   "teaching_point": "En la acidosis, el potasio sube unos 0,6 mEq/l por cada 0,10 unidades de descenso del pH.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de shock, electrolitos y líquidos",
   "fuente_clase": {
@@ -473,15 +433,11 @@
    },
    {
     "id": "D",
-    "text": "Equilibrio exacto entre filtración y reabsorción capilar"
-   },
-   {
-    "id": "E",
     "text": "Hemoconcentración por pérdida de agua hacia el intersticio"
    }
   ],
   "correct_answer": "B",
-  "explanation": "Con la presión hidrostática capilar en cero y la presión oncótica intacta, se crea un gradiente de unos 30 mmHg hacia el interior del capilar que arrastra líquido del intersticio al vaso. Opción A: la salida de plasma con edema es propia de la fase tardía, cuando aumenta la permeabilidad capilar, no de la fase inicial de vasoconstricción. Opción B: es correcta; el líquido extracelular pasa al compartimento vascular, una deshidratación extracelular que la clase describe como una autotransfusión que aumenta la volemia y el retorno venoso. Opción C: es lo contrario: al vaciarse el intersticio se forma menos linfa y se acumulan localmente sustancias tóxicas, como las aminas vasoactivas. Opción D: el equilibrio entre filtración y reabsorción es la situación normal; en esta fase hay una ganancia neta de plasma. Opción E: la entrada de líquido intersticial en el vaso diluye la sangre (hemodilución), no la concentra. Punto de enseñanza: En la fase inicial del shock, el cierre de los esfínteres precapilares lleva líquido del intersticio al vaso: autotransfusión, menos linfa y acúmulo local de tóxicos.",
+  "explanation": "Con la presión hidrostática capilar en cero y la presión oncótica intacta, se crea un gradiente de unos 30 mmHg hacia el interior del capilar que arrastra líquido del intersticio al vaso. Opción A: la salida de plasma con edema es propia de la fase tardía, cuando aumenta la permeabilidad capilar, no de la fase inicial de vasoconstricción. Opción B: es correcta; el líquido extracelular pasa al compartimento vascular, una deshidratación extracelular que la clase describe como una autotransfusión que aumenta la volemia y el retorno venoso. Opción C: es lo contrario: al vaciarse el intersticio se forma menos linfa y se acumulan localmente sustancias tóxicas, como las aminas vasoactivas. Opción D: la entrada de líquido intersticial en el vaso diluye la sangre (hemodilución), no la concentra. Punto de enseñanza: En la fase inicial del shock, el cierre de los esfínteres precapilares lleva líquido del intersticio al vaso: autotransfusión, menos linfa y acúmulo local de tóxicos.",
   "teaching_point": "En la fase inicial del shock, el cierre de los esfínteres precapilares lleva líquido del intersticio al vaso: autotransfusión, menos linfa y acúmulo local de tóxicos.",
   "guideline_ref": "Guyton y Hall. Tratado de fisiología médica, 14.ª ed., caps. de microcirculación y shock circulatorio",
   "fuente_clase": {
@@ -518,15 +474,11 @@
    },
    {
     "id": "D",
-    "text": "La vasodilatación predomina en la piel y respeta el territorio esplácnico"
-   },
-   {
-    "id": "E",
     "text": "Los esfínteres se abren y el lecho capilar puede alojar hasta 30 litros"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La vasoconstricción inicial no se mantiene indefinidamente. Con la acidosis y el agotamiento energético, los esfínteres precapilares dejan de responder a las catecolaminas y se abren, y la sangre se estanca en el lecho capilar. Opción A: en la fase paralítica los esfínteres precapilares ya no responden a las catecolaminas y se abren; la contracción es propia de la fase inicial. Opción B: es lo contrario; la capacidad del lecho capilar, de unos 5 litros en condiciones normales, aumenta bruscamente. Opción C: en esta fase aumenta la producción de linfa, que transporta productos tóxicos a la circulación general y a órganos hasta entonces preservados. Opción D: la clase señala que la vasodilatación paralítica es especialmente intensa en el territorio esplácnico. Opción E: es correcta; al abrirse los esfínteres, la capacidad del lecho capilar pasa de unos 5 a hasta 30 litros, la reposición de volumen fracasa y el enfermo muere desangrado en sus propios vasos, según la frase de Mall. Punto de enseñanza: En la fase paralítica, los esfínteres precapilares se abren y el lecho capilar pasa de 5 a 30 litros: la reposición fracasa y el enfermo se desangra en sus propios vasos.",
+  "correct_answer": "D",
+  "explanation": "La vasoconstricción inicial no se mantiene indefinidamente. Con la acidosis y el agotamiento energético, los esfínteres precapilares dejan de responder a las catecolaminas y se abren, y la sangre se estanca en el lecho capilar. Opción A: en la fase paralítica los esfínteres precapilares ya no responden a las catecolaminas y se abren; la contracción es propia de la fase inicial. Opción B: es lo contrario; la capacidad del lecho capilar, de unos 5 litros en condiciones normales, aumenta bruscamente. Opción C: en esta fase aumenta la producción de linfa, que transporta productos tóxicos a la circulación general y a órganos hasta entonces preservados. Opción D: es correcta; al abrirse los esfínteres, la capacidad del lecho capilar pasa de unos 5 a hasta 30 litros, la reposición de volumen fracasa y el enfermo muere desangrado en sus propios vasos, según la frase de Mall. Punto de enseñanza: En la fase paralítica, los esfínteres precapilares se abren y el lecho capilar pasa de 5 a 30 litros: la reposición fracasa y el enfermo se desangra en sus propios vasos.",
   "teaching_point": "En la fase paralítica, los esfínteres precapilares se abren y el lecho capilar pasa de 5 a 30 litros: la reposición fracasa y el enfermo se desangra en sus propios vasos.",
   "guideline_ref": "Guyton y Hall. Tratado de fisiología médica, 14.ª ed., caps. de microcirculación y shock circulatorio",
   "fuente_clase": {
@@ -564,14 +516,10 @@
    {
     "id": "D",
     "text": "El hematocrito cae en los primeros minutos si la pérdida es real"
-   },
-   {
-    "id": "E",
-    "text": "El hematocrito solo varía si la pérdida supera el 40 % de la volemia"
    }
   ],
   "correct_answer": "A",
-  "explanation": "En la hemorragia aguda se pierde sangre completa, con hematíes y plasma en la misma proporción. El hematocrito solo baja cuando los mecanismos compensadores traen líquido intersticial al vaso, y la clase sitúa esa hemodilución entre 3 y 6 horas después del sangrado. Opción A: es correcta; el aumento del volumen plasmático y la caída del hematocrito por hemodilución aparecen 3-6 horas después del sangrado agudo, por lo que un hematocrito precoz normal no tranquiliza. Opción B: es el error que busca la pregunta; con taquicardia, palidez y sudoración, un hematocrito normal a los 30 minutos no descarta una pérdida importante. Opción C: la hemoconcentración aparece cuando se pierde volumen sin pérdida de eritrocitos (quemados, deshidratación), no en la hemorragia. Opción D: la hemodilución no es inmediata; necesita horas de entrada de líquido intersticial en el vaso. Opción E: la caída del hematocrito depende del tiempo transcurrido y de la reposición, no de superar un umbral del 40 % de pérdida. Punto de enseñanza: En la hemorragia aguda el hematocrito baja por hemodilución a las 3-6 horas: un hematocrito precoz normal no descarta una pérdida grave.",
+  "explanation": "En la hemorragia aguda se pierde sangre completa, con hematíes y plasma en la misma proporción. El hematocrito solo baja cuando los mecanismos compensadores traen líquido intersticial al vaso, y la clase sitúa esa hemodilución entre 3 y 6 horas después del sangrado. Opción A: es correcta; el aumento del volumen plasmático y la caída del hematocrito por hemodilución aparecen 3-6 horas después del sangrado agudo, por lo que un hematocrito precoz normal no tranquiliza. Opción B: es el error que busca la pregunta; con taquicardia, palidez y sudoración, un hematocrito normal a los 30 minutos no descarta una pérdida importante. Opción C: la hemoconcentración aparece cuando se pierde volumen sin pérdida de eritrocitos (quemados, deshidratación), no en la hemorragia. Opción D: la hemodilución no es inmediata; necesita horas de entrada de líquido intersticial en el vaso. Punto de enseñanza: En la hemorragia aguda el hematocrito baja por hemodilución a las 3-6 horas: un hematocrito precoz normal no descarta una pérdida grave.",
   "teaching_point": "En la hemorragia aguda el hematocrito baja por hemodilución a las 3-6 horas: un hematocrito precoz normal no descarta una pérdida grave.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -609,14 +557,10 @@
    {
     "id": "D",
     "text": "En la escala Gauge, el número indica décimas de milímetro"
-   },
-   {
-    "id": "E",
-    "text": "La escala French se usa sobre todo para agujas hipodérmicas"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La escala French o de Charrière expresa el calibre de sondas y catéteres, con la equivalencia Fr = diámetro en mm × 3. La escala Gauge se aplica sobre todo a agujas y cánulas, y su número corresponde a cuántos catéteres caben en un centímetro cuadrado. Opción A: confunde unidades; 18 Fr equivalen a 6 mm, porque el número French es el diámetro en milímetros multiplicado por 3. Opción B: es al revés; como el número Gauge indica cuántos catéteres caben en un centímetro cuadrado, a mayor número, menor calibre, y un 14 G es más grueso que un 20 G. Opción C: es correcta; aplicando Fr = diámetro en mm × 3, una sonda de 18 Fr mide 18/3 = 6 mm de diámetro. Opción D: la clase no define así el Gauge; el número corresponde a los catéteres que entran en un centímetro cuadrado, no a décimas de milímetro. Opción E: la escala que se usa principalmente para agujas hipodérmicas es la Gauge; la French se emplea para sondas y catéteres. Punto de enseñanza: French: Fr = diámetro en mm × 3 (18 Fr = 6 mm). Gauge: a mayor número, menor calibre.",
+  "explanation": "La escala French o de Charrière expresa el calibre de sondas y catéteres, con la equivalencia Fr = diámetro en mm × 3. La escala Gauge se aplica sobre todo a agujas y cánulas, y su número corresponde a cuántos catéteres caben en un centímetro cuadrado. Opción A: confunde unidades; 18 Fr equivalen a 6 mm, porque el número French es el diámetro en milímetros multiplicado por 3. Opción B: es al revés; como el número Gauge indica cuántos catéteres caben en un centímetro cuadrado, a mayor número, menor calibre, y un 14 G es más grueso que un 20 G. Opción C: es correcta; aplicando Fr = diámetro en mm × 3, una sonda de 18 Fr mide 18/3 = 6 mm de diámetro. Opción D: la clase no define así el Gauge; el número corresponde a los catéteres que entran en un centímetro cuadrado, no a décimas de milímetro. Punto de enseñanza: French: Fr = diámetro en mm × 3 (18 Fr = 6 mm). Gauge: a mayor número, menor calibre.",
   "teaching_point": "French: Fr = diámetro en mm × 3 (18 Fr = 6 mm). Gauge: a mayor número, menor calibre.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -645,23 +589,19 @@
    },
    {
     "id": "B",
-    "text": "Shock cardiogénico: estado hiperdinámico por vasodilatación generalizada"
-   },
-   {
-    "id": "C",
     "text": "Shock séptico: estado hipodinámico por pérdida brusca de volemia"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Shock séptico: mala distribución del flujo capilar y mal uso mitocondrial del O2"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Shock hipovolémico: caída del gasto por aumento primario de la poscarga"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "La pérdida brusca de volemia y la caída brusca del gasto son estados hipodinámicos (disminuye el contenido); la vasodilatación generalizada es un estado hiperdinámico (aumenta el continente). El shock séptico se define por un trastorno distributivo y celular. Opción A: el shock hipovolémico es el ejemplo de estado hipodinámico, por disminución del contenido. Opción B: la caída brusca del gasto del shock cardiogénico se incluye entre los estados hipodinámicos, no entre los hiperdinámicos. Opción C: el shock séptico se asocia a vasodilatación (aumento del continente), no a una pérdida primaria de volemia. Opción D: es correcta; la clase define el shock séptico como una inadecuada distribución del flujo en la microcirculación con alteración de la utilización del oxígeno en la mitocondria, inducidas por agentes infecciosos. Opción E: en el shock hipovolémico el gasto cae por disminución de la precarga; el aumento de la poscarga es un mecanismo del shock cardiogénico. Punto de enseñanza: Estados hipodinámicos: pérdida de volemia o caída del gasto; hiperdinámicos: vasodilatación. El shock séptico combina mala distribución microcirculatoria y mal uso mitocondrial del oxígeno.",
+  "correct_answer": "C",
+  "explanation": "La pérdida brusca de volemia y la caída brusca del gasto son estados hipodinámicos (disminuye el contenido); la vasodilatación generalizada es un estado hiperdinámico (aumenta el continente). El shock séptico se define por un trastorno distributivo y celular. Opción A: el shock hipovolémico es el ejemplo de estado hipodinámico, por disminución del contenido. Opción B: el shock séptico se asocia a vasodilatación (aumento del continente), no a una pérdida primaria de volemia. Opción C: es correcta; la clase define el shock séptico como una inadecuada distribución del flujo en la microcirculación con alteración de la utilización del oxígeno en la mitocondria, inducidas por agentes infecciosos. Opción D: en el shock hipovolémico el gasto cae por disminución de la precarga; el aumento de la poscarga es un mecanismo del shock cardiogénico. Punto de enseñanza: Estados hipodinámicos: pérdida de volemia o caída del gasto; hiperdinámicos: vasodilatación. El shock séptico combina mala distribución microcirculatoria y mal uso mitocondrial del oxígeno.",
   "teaching_point": "Estados hipodinámicos: pérdida de volemia o caída del gasto; hiperdinámicos: vasodilatación. El shock séptico combina mala distribución microcirculatoria y mal uso mitocondrial del oxígeno.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de shock, electrolitos y líquidos",
   "fuente_clase": {
@@ -674,5 +614,230 @@
    "estados hiperdinámicos"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T11-C001",
+  "tema": 11,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La clase insiste en que la hipotensión, por sí sola, solo es signo de insuficiencia cardiovascular y no equivale a shock. Indique, en un máximo de veinte palabras, qué debe acompañar a la hipotensión para hablar de shock, con un ejemplo.",
+  "respuesta_canonica": "Afectación celular, detectada como insuficiencia funcional de algún órgano o sistema, por ejemplo oliguria o acidosis láctica.",
+  "aceptadas": [
+   "Hipotensión más afectación celular: fallo de algún órgano, como oliguria o acidosis láctica.",
+   "Daño celular con insuficiencia funcional de un órgano o sistema, por ejemplo oliguria.",
+   "Que haya afectación celular con disfunción de algún órgano, como acidosis láctica u oliguria."
+  ],
+  "conceptos_clave": [
+   "celular",
+   "órgano"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase separa dos situaciones que el alumno tiende a confundir. La hipotensión, definida como una presión sistólica menor de 90 mmHg en el normotenso o un descenso de más de 40 mmHg en el hipertenso, indica insuficiencia cardiovascular, pero no siempre causa daño celular significativo: el síncope vagal o algunas formas de anafilaxis y de lesión medular pueden cursar con hipotensión sin shock. Solo cuando en un cuadro de hipotensión se detecta la insuficiencia funcional de algún órgano o sistema, como la oliguria o la acidosis láctica, se dice que la hipotensión ha causado shock. De ahí la fórmula de la clase: shock es hipotensión más afectación celular. Se considera acertada la respuesta que recoja la afectación celular manifestada como fallo de algún órgano o sistema, con cualquier ejemplo válido.",
+  "teaching_point": "Shock = hipotensión + afectación celular, detectada como fallo de algún órgano (oliguria, acidosis láctica).",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2023 Shock Generalidades.pdf",
+   "pagina": 22
+  },
+  "tags": [
+   "shock",
+   "hipotensión",
+   "definición"
+  ]
+ },
+ {
+  "id": "T11-C002",
+  "tema": 11,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "El corazón es el primero de los tres escalones del sistema cardiocirculatorio y su misión es mantener un volumen minuto adecuado. Indique, en un máximo de veinte palabras, de qué dos factores depende y su valor en reposo en un adulto de 70 kg.",
+  "respuesta_canonica": "Depende del volumen sistólico y de la frecuencia cardiaca; en reposo es de unos 5 l/min.",
+  "aceptadas": [
+   "Volumen sistólico por frecuencia cardiaca: unos 5 litros por minuto.",
+   "Del volumen sistólico (70-80 ml) y la frecuencia cardiaca (65-75 lpm); unos 5 l/min.",
+   "Volumen sistólico y frecuencia cardiaca, con un gasto de alrededor de cinco litros por minuto."
+  ],
+  "conceptos_clave": [
+   "volumen sistólico",
+   "frecuencia cardiaca",
+   "5"
+  ],
+  "max_palabras": 20,
+  "explanation": "El volumen minuto es el producto del volumen sistólico por la frecuencia cardiaca. La clase da las cifras de un adulto de 70 kg en reposo: un volumen sistólico de 70 a 80 ml y una frecuencia de 65 a 75 latidos por minuto, lo que da unos 5 litros por minuto. Para cumplir esa función el corazón necesita una repleción suficiente durante la diástole, que depende del retorno venoso, y un riego eficaz de su propia musculatura a través de las coronarias. Por eso la taquicardia es el primer mecanismo compensador cuando cae el volumen sistólico, y por eso la hipovolemia y la isquemia coronaria comprometen el gasto por vías distintas. Se considera acertada la respuesta que recoja el volumen sistólico y la frecuencia cardiaca como determinantes y un valor aproximado de 5 l/min.",
+  "teaching_point": "Volumen minuto = volumen sistólico × frecuencia cardiaca: unos 5 l/min en reposo en el adulto de 70 kg.",
+  "guideline_ref": "Guyton y Hall. Tratado de fisiología médica, 14.ª ed., caps. de microcirculación y shock circulatorio",
+  "fuente_clase": {
+   "archivo": "2023 Shock Generalidades.pdf",
+   "pagina": 26
+  },
+  "tags": [
+   "gasto cardiaco",
+   "volumen minuto",
+   "fisiología"
+  ]
+ },
+ {
+  "id": "T11-C003",
+  "tema": 11,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "La hipoxemia y la hipoxia celular del shock modifican el patrón respiratorio del paciente. Describa, en un máximo de veinte palabras, ese cambio y el trastorno ácido-base compensatorio que produce.",
+  "respuesta_canonica": "Aumentan la frecuencia y la profundidad de la respiración, lo que produce una alcalosis respiratoria compensatoria.",
+  "aceptadas": [
+   "Taquipnea con respiraciones más profundas, que causa alcalosis respiratoria compensatoria.",
+   "Aumento de la frecuencia y profundidad respiratorias con alcalosis respiratoria compensadora.",
+   "Hiperventilación, con más frecuencia y profundidad, y alcalosis respiratoria compensatoria de la acidosis metabólica."
+  ],
+  "conceptos_clave": [
+   "frecuencia",
+   "profundidad",
+   "alcalosis respiratoria"
+  ],
+  "max_palabras": 20,
+  "explanation": "En el shock, la hipoperfusión obliga a la célula al metabolismo anaerobio, que produce ácido láctico y conduce a una acidosis metabólica hiperlactacidémica. La hipoxemia y la hipoxia celular estimulan la respiración, que aumenta en frecuencia y en profundidad. Esa hiperventilación elimina CO2 y genera una alcalosis respiratoria que compensa en parte la acidosis metabólica. La clase añade una consecuencia clínica: la combinación de hipoxemia y alcalosis afecta negativamente al nivel de conciencia, lo que contribuye a la confusión del paciente en shock. Por eso la taquipnea es uno de los signos precoces que hay que valorar y no debe interpretarse como un problema respiratorio primario. Se considera acertada la respuesta que recoja el aumento de la frecuencia y de la profundidad de la respiración y la alcalosis respiratoria compensatoria.",
+  "teaching_point": "La hipoxia del shock aumenta frecuencia y profundidad respiratorias y produce una alcalosis respiratoria compensatoria.",
+  "guideline_ref": "Guyton y Hall. Tratado de fisiología médica, 14.ª ed., caps. de microcirculación y shock circulatorio",
+  "fuente_clase": {
+   "archivo": "2023 Shock Generalidades.pdf",
+   "pagina": 38
+  },
+  "tags": [
+   "acidosis",
+   "alcalosis respiratoria",
+   "cambios químicos"
+  ]
+ },
+ {
+  "id": "T11-C004",
+  "tema": 11,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En el shock hipovolémico por hemorragia aguda, el estado de shock no aparece con el primer mililitro perdido. Explique, en un máximo de veinte palabras, cuándo se pone de manifiesto y a partir de qué pérdida de volumen intravascular.",
+  "respuesta_canonica": "Cuando fracasan los mecanismos compensadores, lo que sucede con pérdidas de volumen intravascular superiores al 20 %.",
+  "aceptadas": [
+   "Al fallar los mecanismos compensadores, con pérdidas mayores del 20 % del volumen intravascular.",
+   "Cuando se agotan los mecanismos compensadores: pérdida de más del 20 % de la volemia.",
+   "Con más del 20 % de volumen intravascular perdido, al fracasar los mecanismos compensadores."
+  ],
+  "conceptos_clave": [
+   "mecanismos compensadores",
+   "20"
+  ],
+  "max_palabras": 20,
+  "explanation": "En el shock hipovolémico la caída del gasto cardiaco se debe a la disminución de la precarga. El organismo pone en marcha mecanismos compensadores: absorción de líquido del espacio intersticial al vascular, disminución de la excreción de agua libre y reabsorción de sodio en el túbulo proximal, además de la respuesta adrenérgica. Mientras funcionan, la presión arterial se mantiene y el paciente puede parecer estable. El estado de shock se pone de manifiesto cuando esos mecanismos fracasan, lo que en la hemorragia aguda sucede cuando la pérdida de volumen intravascular supera el 20 %. Esta cifra recuerda que una presión normal no excluye una pérdida importante, sobre todo en las primeras horas. Se considera acertada la respuesta que recoja el fracaso de los mecanismos compensadores y el umbral de una pérdida superior al 20 %.",
+  "teaching_point": "En la hemorragia aguda el shock aparece cuando fracasan los mecanismos compensadores, con pérdidas superiores al 20 %.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de shock, electrolitos y líquidos",
+  "fuente_clase": {
+   "archivo": "2023 Shock Generalidades.pdf",
+   "pagina": 50
+  },
+  "tags": [
+   "shock hipovolémico",
+   "mecanismos compensadores"
+  ]
+ },
+ {
+  "id": "T11-L001",
+  "tema": 11,
+  "bloque": "agresion",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 30 años con herida por arma blanca en el flanco derecho que sigue hipotenso (70/40 mmHg) pese a 2000 ml de cristaloides. Horas después, ya en quirófano, tiene un ácido láctico de 12,7 y sangra de forma difusa por la laparotomía, las fosas nasales y el tubo de tórax. Exponga, en un máximo de 350 palabras, los cambios de la microcirculación en el shock: la situación normal, el cierre de los esfínteres precapilares y sus consecuencias, la fase paralítica y sus causas, el aumento de la permeabilidad y de la capacidad del lecho capilar y la evolución hacia la coagulopatía.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Describe la microcirculación normal: perfusión rotatoria del 10-15 % de los capilares regulada por los esfínteres precapilares",
+    "puntos": 0.25,
+    "claves": [
+     "esfínteres precapilares",
+     "10",
+     "rotación"
+    ]
+   },
+   {
+    "elemento": "Explica el cierre de los esfínteres con caída de la presión capilar y autotransfusión",
+    "puntos": 0.5,
+    "claves": [
+     "presión capilar",
+     "autotransfusión",
+     "retorno venoso"
+    ]
+   },
+   {
+    "elemento": "Señala la menor formación de linfa y el acúmulo local de sustancias tóxicas",
+    "puntos": 0.25,
+    "claves": [
+     "menor formación de linfa",
+     "aminas vasoactivas"
+    ]
+   },
+   {
+    "elemento": "Describe la fase paralítica: apertura de esfínteres sin respuesta a catecolaminas y estancamiento",
+    "puntos": 0.5,
+    "claves": [
+     "fase paralítica",
+     "catecolaminas",
+     "estancamiento"
+    ]
+   },
+   {
+    "elemento": "Enumera las posibles causas del fracaso de los esfínteres precapilares",
+    "puntos": 0.5,
+    "claves": [
+     "acidosis local",
+     "ATP",
+     "endorfinas",
+     "prostaglandinas"
+    ]
+   },
+   {
+    "elemento": "Cita los mediadores del aumento de la permeabilidad capilar",
+    "puntos": 0.25,
+    "claves": [
+     "histamina",
+     "bradiquinina",
+     "radicales libres"
+    ]
+   },
+   {
+    "elemento": "Explica el aumento de capacidad del lecho capilar y el fracaso de la reposición de volemia",
+    "puntos": 0.5,
+    "claves": [
+     "5 litros",
+     "30 litros",
+     "esplácnico"
+    ]
+   },
+   {
+    "elemento": "Relaciona la linfa cargada de tóxicos y la estasis con la coagulopatía intravascular diseminada",
+    "puntos": 0.25,
+    "claves": [
+     "aumento en la producción de linfa",
+     "coagulopatía intravascular diseminada"
+    ]
+   }
+  ],
+  "respuesta_modelo": "En condiciones normales solo un 10-15 % de los capilares está perfundido simultáneamente, con una rotación continuada regulada por los esfínteres precapilares. Desde las arteriolas terminales la sangre puede seguir por los conductos arteriovenosos, por el canal preferencial o por los capilares, donde el intercambio con las células es óptimo.\n\nEn la fase inicial del shock, la descarga adrenérgica cierra los esfínteres precapilares y la presión capilar cae a 0. Se crea un gradiente de unos 30 mmHg hacia el interior del capilar y el líquido extracelular pasa al compartimento vascular: es una «autotransfusión» que aumenta la volemia y el retorno venoso a costa de una deshidratación extracelular. Hay menor formación de linfa y se acumulan sustancias tóxicas, como las aminas vasoactivas, que dañan localmente los capilares, mientras persiste la hipoxia tisular.\n\nLa vasoconstricción no se mantiene indefinidamente. En la fase paralítica los esfínteres precapilares se abren porque han dejado de responder a las catecolaminas, y se produce el estancamiento de la sangre en el lecho capilar. Las posibles causas de este fracaso son la acidosis local por acúmulo de ácido láctico, la falta de ATP en el propio esfínter, el aumento de endorfinas que bloquean la acción de las catecolaminas y la alteración del metabolismo de las prostaglandinas.\n\nA medida que progresa el shock se liberan mediadores que aumentan la permeabilidad capilar, como histamina, bradiquinina, factor activador plaquetario y citoquinas, y los radicales libres de los polimorfonucleares dañan directamente el capilar, con extravasación al intersticio.\n\nAl faltar la acción de los esfínteres, la capacidad del lecho capilar pasa de unos 5 litros a hasta 30 litros. Por eso fracasa la reposición de la volemia, sobre todo por la intensa vasodilatación del territorio esplácnico: «el enfermo muere desangrado en sus propios vasos» (Mall).\n\nFinalmente hay un aumento en la producción de linfa, que lleva a la circulación ácido láctico, eicosanoides, aminas vasoactivas, enzimas pancreáticas, tromboplastina y activadores del plasminógeno, que dañan órganos hasta entonces preservados. La agregación de los elementos formes y la estasis conducen a una coagulopatía intravascular diseminada, que explica el sangrado difuso de este paciente.",
+  "explanation": "La pregunta evalúa si el alumno entiende el shock como un trastorno de la microcirculación y no solo como una cifra de presión arterial, que es precisamente el enfoque de la definición de la clase. Debe distinguir dos fases con consecuencias opuestas: en la primera, el cierre de los esfínteres precapilares protege la volemia mediante la autotransfusión; en la segunda, la apertura paralítica la secuestra en un lecho capilar enormemente ampliado. Los errores típicos son atribuir la fase paralítica a un exceso de catecolaminas, cuando lo que ocurre es que los esfínteres dejan de responder a ellas, invertir el sentido del paso de líquido en la fase inicial y olvidar la linfa, que primero disminuye y después aumenta y arrastra tóxicos a la circulación general. Se valora que el alumno conecte el caso con la teoría: hipotensión refractaria a volumen, acidosis láctica y sangrado difuso por coagulopatía intravascular diseminada.",
+  "teaching_point": "Shock: primero cierre de esfínteres y autotransfusión; después fase paralítica, lecho capilar de hasta 30 litros y coagulopatía intravascular diseminada.",
+  "guideline_ref": "Guyton y Hall. Tratado de fisiología médica, 14.ª ed., caps. de microcirculación y shock circulatorio",
+  "fuente_clase": {
+   "archivo": "2023 Shock Generalidades.pdf",
+   "pagina": 44
+  },
+  "tags": [
+   "microcirculación",
+   "fase paralítica",
+   "coagulopatía intravascular diseminada"
+  ]
  }
 ]

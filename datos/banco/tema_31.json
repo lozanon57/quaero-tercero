@@ -23,14 +23,10 @@
    {
     "id": "D",
     "text": "Xenotrasplante"
-   },
-   {
-    "id": "E",
-    "text": "Trasplante heterotópico"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La clase clasifica los trasplantes según la relación genética entre donante y receptor: mismo individuo, gemelos idénticos, misma especie o especies distintas. Opción A: se reserva para el injerto procedente del mismo individuo, como ocurre con la piel o la vena safena, y aquí donante y receptor son personas distintas. Opción B: es el trasplante entre individuos distintos de la misma especie no idénticos; es el más frecuente en clínica, pero no corresponde a gemelos monocigóticos. Opción C: es correcta; el trasplante entre gemelos idénticos se denomina isotrasplante y, al ser genéticamente idénticos, no desencadena rechazo inmunológico. Opción D: designa el trasplante entre especies diferentes, por ejemplo de cerdo a humano, campo que hoy está en fase de investigación. Opción E: alude a la localización anatómica del injerto, no a la relación genética entre donante y receptor, así que no responde a la pregunta. Punto de enseñanza: Autotrasplante: mismo individuo; isotrasplante: gemelos idénticos; alotrasplante: misma especie; xenotrasplante: especies distintas.",
+  "explanation": "La clase clasifica los trasplantes según la relación genética entre donante y receptor: mismo individuo, gemelos idénticos, misma especie o especies distintas. Opción A: se reserva para el injerto procedente del mismo individuo, como ocurre con la piel o la vena safena, y aquí donante y receptor son personas distintas. Opción B: es el trasplante entre individuos distintos de la misma especie no idénticos; es el más frecuente en clínica, pero no corresponde a gemelos monocigóticos. Opción C: es correcta; el trasplante entre gemelos idénticos se denomina isotrasplante y, al ser genéticamente idénticos, no desencadena rechazo inmunológico. Opción D: designa el trasplante entre especies diferentes, por ejemplo de cerdo a humano, campo que hoy está en fase de investigación. Punto de enseñanza: Autotrasplante: mismo individuo; isotrasplante: gemelos idénticos; alotrasplante: misma especie; xenotrasplante: especies distintas.",
   "teaching_point": "Autotrasplante: mismo individuo; isotrasplante: gemelos idénticos; alotrasplante: misma especie; xenotrasplante: especies distintas.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -67,15 +63,11 @@
    },
    {
     "id": "D",
-    "text": "Rechazo hiperagudo mediado por anticuerpos anti-HLA"
-   },
-   {
-    "id": "E",
     "text": "Coagulopatía dilucional por transfusión masiva"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La clase distingue entre las reacciones transfusionales la hemolítica aguda, la sobrecarga circulatoria (TACO) y la lesión pulmonar aguda (TRALI), cada una con mecanismo y perfil de paciente propios. Opción A: es correcta; la sobrecarga de volumen produce edema pulmonar cardiogénico y es típica de ancianos con insuficiencia cardíaca, con ingurgitación yugular e hipertensión. Opción B: produce edema pulmonar no cardiogénico por anticuerpos antileucocitarios del donante; no se acompaña de sobrecarga de volumen ni de ingurgitación yugular. Opción C: cursaría con fiebre, dolor lumbar, hipotensión y hemoglobinuria por hemólisis intravascular, datos que aquí faltan. Opción D: es un concepto de trasplante de órganos sólidos, no de transfusión, y se manifiesta como trombosis del injerto tras la reperfusión. Opción E: aparece cuando se transfunden grandes volúmenes sin plasma ni plaquetas y se manifiesta por sangrado, no por edema pulmonar tras dos concentrados. Punto de enseñanza: TACO: edema pulmonar cardiogénico por sobrecarga de volumen en ancianos o cardiópatas; TRALI: edema no cardiogénico por anticuerpos del donante.",
+  "explanation": "La clase distingue entre las reacciones transfusionales la hemolítica aguda, la sobrecarga circulatoria (TACO) y la lesión pulmonar aguda (TRALI), cada una con mecanismo y perfil de paciente propios. Opción A: es correcta; la sobrecarga de volumen produce edema pulmonar cardiogénico y es típica de ancianos con insuficiencia cardíaca, con ingurgitación yugular e hipertensión. Opción B: produce edema pulmonar no cardiogénico por anticuerpos antileucocitarios del donante; no se acompaña de sobrecarga de volumen ni de ingurgitación yugular. Opción C: cursaría con fiebre, dolor lumbar, hipotensión y hemoglobinuria por hemólisis intravascular, datos que aquí faltan. Opción D: aparece cuando se transfunden grandes volúmenes sin plasma ni plaquetas y se manifiesta por sangrado, no por edema pulmonar tras dos concentrados. Punto de enseñanza: TACO: edema pulmonar cardiogénico por sobrecarga de volumen en ancianos o cardiópatas; TRALI: edema no cardiogénico por anticuerpos del donante.",
   "teaching_point": "TACO: edema pulmonar cardiogénico por sobrecarga de volumen en ancianos o cardiópatas; TRALI: edema no cardiogénico por anticuerpos del donante.",
   "guideline_ref": "Guía sobre la transfusión de componentes sanguíneos y derivados plasmáticos, SETS, 5.ª ed. (2015)",
   "fuente_clase": {
@@ -104,23 +96,19 @@
    },
    {
     "id": "B",
-    "text": "En 1967 Christiaan Barnard consiguió en Ciudad del Cabo el primer trasplante hepático con éxito"
-   },
-   {
-    "id": "C",
     "text": "Entre 1959 y 1962 los primeros alotrasplantes renales prolongados se lograron con ciclosporina y corticoides"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "En 1978 Roy Calne descubrió la ciclosporina en los laboratorios de Sandoz en Boston"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "En 1954 el primer trasplante renal con éxito duradero, entre gemelos idénticos, no precisó inmunosupresión"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La línea del tiempo de la clase muestra que la técnica quirúrgica precedió al control del rechazo, y que la ciclosporina convirtió el trasplante en tratamiento rutinario. Opción A: Starzl realizó ese año el primer intento de trasplante hepático, cuyos pacientes fallecieron precozmente; el primer cardiaco fue de Barnard en 1967. Opción B: Barnard realizó el primer trasplante cardiaco humano; los primeros hepáticos con supervivencia prolongada fueron de Starzl ese mismo año. Opción C: en ese periodo la inmunosupresión se basaba en azatioprina y corticoides; la ciclosporina no se identificó hasta 1971-1972. Opción D: la ciclosporina se identificó en Sandoz en 1971-1972; Calne inició en 1978, en Cambridge, los primeros ensayos clínicos en receptores de órganos. Opción E: es correcta; Murray y colaboradores lo realizaron en Boston y, al ser donante y receptor genéticamente idénticos, no hubo necesidad de inmunosuprimir. Punto de enseñanza: La cirugía hizo posible el trasplante (1954, gemelos, sin inmunosupresión); la ciclosporina (era moderna desde 1983) lo convirtió en tratamiento rutinario.",
+  "correct_answer": "D",
+  "explanation": "La línea del tiempo de la clase muestra que la técnica quirúrgica precedió al control del rechazo, y que la ciclosporina convirtió el trasplante en tratamiento rutinario. Opción A: Starzl realizó ese año el primer intento de trasplante hepático, cuyos pacientes fallecieron precozmente; el primer cardiaco fue de Barnard en 1967. Opción B: en ese periodo la inmunosupresión se basaba en azatioprina y corticoides; la ciclosporina no se identificó hasta 1971-1972. Opción C: la ciclosporina se identificó en Sandoz en 1971-1972; Calne inició en 1978, en Cambridge, los primeros ensayos clínicos en receptores de órganos. Opción D: es correcta; Murray y colaboradores lo realizaron en Boston y, al ser donante y receptor genéticamente idénticos, no hubo necesidad de inmunosuprimir. Punto de enseñanza: La cirugía hizo posible el trasplante (1954, gemelos, sin inmunosupresión); la ciclosporina (era moderna desde 1983) lo convirtió en tratamiento rutinario.",
   "teaching_point": "La cirugía hizo posible el trasplante (1954, gemelos, sin inmunosupresión); la ciclosporina (era moderna desde 1983) lo convirtió en tratamiento rutinario.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -157,15 +145,11 @@
    },
    {
     "id": "D",
-    "text": "Linfocitos T del receptor reconocen las moléculas HLA de clase I de los hematíes"
-   },
-   {
-    "id": "E",
     "text": "La sensibilización previa al antígeno D genera anticuerpos anti-D de aparición tardía"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La reacción hemolítica aguda es, según la clase, el equivalente transfusional del rechazo hiperagudo: se debe a anticuerpos preformados frente a antígenos ABO del donante. Opción A: es el mecanismo del TRALI, que produce edema pulmonar no cardiogénico y no hemólisis con hemoglobinuria ni dolor lumbar. Opción B: es correcta; los anticuerpos naturales anti-ABO del receptor fijan complemento sobre los hematíes transfundidos y provocan hemólisis intravascular con hemoglobinuria. Opción C: describe la sobrecarga circulatoria (TACO), que se manifiesta por edema pulmonar cardiogénico, no por fiebre ni hemoglobinuria. Opción D: la incompatibilidad que causa este cuadro es ABO y está mediada por anticuerpos; los antígenos HLA son los relevantes en el trasplante de órganos. Opción E: afecta a pacientes Rh negativos expuestos previamente y no explica una hemólisis inmediata por error de grupo ABO. Punto de enseñanza: Reacción hemolítica aguda: incompatibilidad ABO, IgM preformadas, complemento, hemólisis intravascular; se previene con determinación ABO/Rh y pruebas cruzadas estrictas.",
+  "explanation": "La reacción hemolítica aguda es, según la clase, el equivalente transfusional del rechazo hiperagudo: se debe a anticuerpos preformados frente a antígenos ABO del donante. Opción A: es el mecanismo del TRALI, que produce edema pulmonar no cardiogénico y no hemólisis con hemoglobinuria ni dolor lumbar. Opción B: es correcta; los anticuerpos naturales anti-ABO del receptor fijan complemento sobre los hematíes transfundidos y provocan hemólisis intravascular con hemoglobinuria. Opción C: describe la sobrecarga circulatoria (TACO), que se manifiesta por edema pulmonar cardiogénico, no por fiebre ni hemoglobinuria. Opción D: afecta a pacientes Rh negativos expuestos previamente y no explica una hemólisis inmediata por error de grupo ABO. Punto de enseñanza: Reacción hemolítica aguda: incompatibilidad ABO, IgM preformadas, complemento, hemólisis intravascular; se previene con determinación ABO/Rh y pruebas cruzadas estrictas.",
   "teaching_point": "Reacción hemolítica aguda: incompatibilidad ABO, IgM preformadas, complemento, hemólisis intravascular; se previene con determinación ABO/Rh y pruebas cruzadas estrictas.",
   "guideline_ref": "Guía sobre la transfusión de componentes sanguíneos y derivados plasmáticos, SETS, 5.ª ed. (2015)",
   "fuente_clase": {
@@ -203,14 +187,10 @@
    {
     "id": "D",
     "text": "O negativo"
-   },
-   {
-    "id": "E",
-    "text": "AB positivo"
    }
   ],
   "correct_answer": "D",
-  "explanation": "En urgencias, cuando no se puede esperar al tipaje, la clase indica una pauta de compatibilidad rápida que distingue según sexo y edad fértil para evitar la aloinmunización anti-D. Opción A: la clase lo admite en varones cuando no hay O negativo disponible, pero en una mujer en edad fértil expondría al antígeno D. Opción B: los hematíes AB llevan antígenos A y B y serían destruidos por los anticuerpos naturales de un receptor de grupo O, A o B. Opción C: solo sería seguro si la paciente fuese A o AB; sin conocer el grupo, un receptor O o B tiene anticuerpos anti-A preformados. Opción D: es correcta; en mujeres en edad fértil se emplea O negativo para no exponerlas al antígeno D y evitar que desarrollen anti-D con riesgo en futuros embarazos. Opción E: combina los antígenos A, B y D, de modo que es el concentrado con mayor riesgo de reacción hemolítica en un receptor desconocido. Punto de enseñanza: Transfusión urgente sin tipaje: O negativo en mujeres en edad fértil; O positivo aceptable en varones si no hay O negativo.",
+  "explanation": "En urgencias, cuando no se puede esperar al tipaje, la clase indica una pauta de compatibilidad rápida que distingue según sexo y edad fértil para evitar la aloinmunización anti-D. Opción A: la clase lo admite en varones cuando no hay O negativo disponible, pero en una mujer en edad fértil expondría al antígeno D. Opción B: los hematíes AB llevan antígenos A y B y serían destruidos por los anticuerpos naturales de un receptor de grupo O, A o B. Opción C: solo sería seguro si la paciente fuese A o AB; sin conocer el grupo, un receptor O o B tiene anticuerpos anti-A preformados. Opción D: es correcta; en mujeres en edad fértil se emplea O negativo para no exponerlas al antígeno D y evitar que desarrollen anti-D con riesgo en futuros embarazos. Punto de enseñanza: Transfusión urgente sin tipaje: O negativo en mujeres en edad fértil; O positivo aceptable en varones si no hay O negativo.",
   "teaching_point": "Transfusión urgente sin tipaje: O negativo en mujeres en edad fértil; O positivo aceptable en varones si no hay O negativo.",
   "guideline_ref": "Guía sobre la transfusión de componentes sanguíneos y derivados plasmáticos, SETS, 5.ª ed. (2015)",
   "fuente_clase": {
@@ -248,14 +228,10 @@
    {
     "id": "D",
     "text": "Ninguno"
-   },
-   {
-    "id": "E",
-    "text": "Anti-D natural"
    }
   ],
   "correct_answer": "A",
-  "explanation": "El plasma contiene anticuerpos naturales contra los antígenos ABO que faltan en la superficie de los propios eritrocitos; por eso el grupo determina qué anticuerpos circulan. Opción A: es correcta; el grupo O carece de antígenos A y B en sus hematíes y, por tanto, tiene en el plasma anticuerpos naturales contra ambos. Opción B: corresponde al grupo B, que tiene antígeno B en sus hematíes y anticuerpos contra el antígeno A que le falta. Opción C: corresponde al grupo A, que posee antígeno A y desarrolla anticuerpos naturales anti-B. Opción D: es lo propio del grupo AB, que tiene ambos antígenos en sus eritrocitos y no genera anticuerpos naturales anti-A ni anti-B. Opción E: el anti-D no es un anticuerpo natural: aparece en personas Rh negativas solo tras exposición previa al antígeno D. Punto de enseñanza: Grupo A: anti-B; grupo B: anti-A; grupo O: anti-A y anti-B; grupo AB: ninguno. El anti-D solo aparece tras exposición en Rh negativos.",
+  "explanation": "El plasma contiene anticuerpos naturales contra los antígenos ABO que faltan en la superficie de los propios eritrocitos; por eso el grupo determina qué anticuerpos circulan. Opción A: es correcta; el grupo O carece de antígenos A y B en sus hematíes y, por tanto, tiene en el plasma anticuerpos naturales contra ambos. Opción B: corresponde al grupo B, que tiene antígeno B en sus hematíes y anticuerpos contra el antígeno A que le falta. Opción C: corresponde al grupo A, que posee antígeno A y desarrolla anticuerpos naturales anti-B. Opción D: es lo propio del grupo AB, que tiene ambos antígenos en sus eritrocitos y no genera anticuerpos naturales anti-A ni anti-B. Punto de enseñanza: Grupo A: anti-B; grupo B: anti-A; grupo O: anti-A y anti-B; grupo AB: ninguno. El anti-D solo aparece tras exposición en Rh negativos.",
   "teaching_point": "Grupo A: anti-B; grupo B: anti-A; grupo O: anti-A y anti-B; grupo AB: ninguno. El anti-D solo aparece tras exposición en Rh negativos.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -292,15 +268,11 @@
    },
    {
     "id": "D",
-    "text": "1 concentrado de hematíes : 1 crioprecipitado, para mantener la volemia"
-   },
-   {
-    "id": "E",
     "text": "Plaquetas solo si el recuento baja de 10.000/µl, para evitar transfusiones innecesarias"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La transfusión masiva es una situación crítica (politrauma, cirugía hepática, trasplante) en la que reponer solo hematíes diluye los factores de coagulación y las plaquetas. Opción A: reponer solo hematíes es precisamente lo que provoca la coagulopatía dilucional que el protocolo pretende evitar. Opción B: no es la proporción de la clase y el déficit aislado de fibrinógeno se trata con crioprecipitado. Opción C: es correcta; la reposición equilibrada 1:1:1 evita que la sangre se diluya en factores de coagulación y plaquetas mientras se repone la masa eritrocitaria. Opción D: el crioprecipitado se indica en el déficit de fibrinógeno y no sirve para reponer volemia ni sustituye al plasma y las plaquetas. Opción E: ese umbral es el de la trombocitopenia sin sangrado; con sangrado o cirugía la clase eleva el umbral a 50.000, y en la masiva se transfunden de forma pautada. Punto de enseñanza: Transfusión masiva: protocolo 1:1:1 (hematíes : plasma : plaquetas) para prevenir la coagulopatía por dilución.",
+  "explanation": "La transfusión masiva es una situación crítica (politrauma, cirugía hepática, trasplante) en la que reponer solo hematíes diluye los factores de coagulación y las plaquetas. Opción A: reponer solo hematíes es precisamente lo que provoca la coagulopatía dilucional que el protocolo pretende evitar. Opción B: no es la proporción de la clase y el déficit aislado de fibrinógeno se trata con crioprecipitado. Opción C: es correcta; la reposición equilibrada 1:1:1 evita que la sangre se diluya en factores de coagulación y plaquetas mientras se repone la masa eritrocitaria. Opción D: ese umbral es el de la trombocitopenia sin sangrado; con sangrado o cirugía la clase eleva el umbral a 50.000, y en la masiva se transfunden de forma pautada. Punto de enseñanza: Transfusión masiva: protocolo 1:1:1 (hematíes : plasma : plaquetas) para prevenir la coagulopatía por dilución.",
   "teaching_point": "Transfusión masiva: protocolo 1:1:1 (hematíes : plasma : plaquetas) para prevenir la coagulopatía por dilución.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -329,23 +301,19 @@
    },
    {
     "id": "B",
-    "text": "Los protagonistas principales del rechazo son los linfocitos B, no los linfocitos T"
-   },
-   {
-    "id": "C",
     "text": "El sistema del complemento es el mediador característico del rechazo diferido"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "La presentación indirecta activa sobre todo a los linfocitos T citotóxicos CD8 del receptor"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "En la directa, las presentadoras del donante exponen su HLA a los linfocitos CD8 y CD4 del receptor"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "El reconocimiento del injerto se produce por dos vías: la presentación directa, protagonizada por células presentadoras del donante, y la indirecta, por células presentadoras del receptor. Opción A: en la vía indirecta son las células presentadoras del receptor las que procesan antígenos del donante y los presentan al linfocito T colaborador. Opción B: la clase señala que los linfocitos T, sobre todo los colaboradores, son los protagonistas; los linfocitos B y anticuerpos median el rechazo humoral. Opción C: el complemento se asocia al rechazo hiperagudo; los macrófagos son los que la clase relaciona con el rechazo diferido. Opción D: en la vía indirecta la clase solo menciona la presentación al linfocito T colaborador CD4, no al citotóxico. Opción E: es correcta; las células presentadoras que viajan con el injerto exponen sus propias moléculas HLA tanto a linfocitos T citotóxicos como a T colaboradores del receptor. Punto de enseñanza: Directa: células presentadoras del donante a CD8 y CD4 del receptor. Indirecta: células presentadoras del receptor a CD4. Los linfocitos T son los protagonistas.",
+  "correct_answer": "D",
+  "explanation": "El reconocimiento del injerto se produce por dos vías: la presentación directa, protagonizada por células presentadoras del donante, y la indirecta, por células presentadoras del receptor. Opción A: en la vía indirecta son las células presentadoras del receptor las que procesan antígenos del donante y los presentan al linfocito T colaborador. Opción B: el complemento se asocia al rechazo hiperagudo; los macrófagos son los que la clase relaciona con el rechazo diferido. Opción C: en la vía indirecta la clase solo menciona la presentación al linfocito T colaborador CD4, no al citotóxico. Opción D: es correcta; las células presentadoras que viajan con el injerto exponen sus propias moléculas HLA tanto a linfocitos T citotóxicos como a T colaboradores del receptor. Punto de enseñanza: Directa: células presentadoras del donante a CD8 y CD4 del receptor. Indirecta: células presentadoras del receptor a CD4. Los linfocitos T son los protagonistas.",
   "teaching_point": "Directa: células presentadoras del donante a CD8 y CD4 del receptor. Indirecta: células presentadoras del receptor a CD4. Los linfocitos T son los protagonistas.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de inmunología del trasplante",
   "fuente_clase": {
@@ -378,19 +346,15 @@
    },
    {
     "id": "C",
-    "text": "Basiliximab"
-   },
-   {
-    "id": "D",
     "text": "Sirolimus"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Belatacept"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El objetivo de la inmunosupresión es evitar el rechazo sin producir infecciones ni tumores; el esquema clásico combina inducción con anticuerpos y mantenimiento con triple terapia. Opción A: es un antimetabolito que bloquea la proliferación clonal de linfocitos T y B, no un inhibidor de la calcineurina. Opción B: es correcta; junto con la ciclosporina es un inhibidor de la calcineurina que bloquea la activación del linfocito T y forma parte de la triple terapia. Opción C: es un anticuerpo monoclonal anti-receptor de IL-2 que se utiliza en la inducción, no en el mantenimiento. Opción D: es un inhibidor de mTOR que la clase presenta como alternativa con baja nefrotoxicidad, con un mecanismo distinto de la calcineurina. Opción E: se une a CD80/86 para bloquear la coestimulación y se emplea precisamente para evitar la nefrotoxicidad de los calcineurínicos. Punto de enseñanza: Mantenimiento: calcineurínicos (tacrolimus, ciclosporina) + antimetabolitos (micofenolato, azatioprina) + corticoides; inducción con basiliximab o ATG.",
+  "explanation": "El objetivo de la inmunosupresión es evitar el rechazo sin producir infecciones ni tumores; el esquema clásico combina inducción con anticuerpos y mantenimiento con triple terapia. Opción A: es un antimetabolito que bloquea la proliferación clonal de linfocitos T y B, no un inhibidor de la calcineurina. Opción B: es correcta; junto con la ciclosporina es un inhibidor de la calcineurina que bloquea la activación del linfocito T y forma parte de la triple terapia. Opción C: es un inhibidor de mTOR que la clase presenta como alternativa con baja nefrotoxicidad, con un mecanismo distinto de la calcineurina. Opción D: se une a CD80/86 para bloquear la coestimulación y se emplea precisamente para evitar la nefrotoxicidad de los calcineurínicos. Punto de enseñanza: Mantenimiento: calcineurínicos (tacrolimus, ciclosporina) + antimetabolitos (micofenolato, azatioprina) + corticoides; inducción con basiliximab o ATG.",
   "teaching_point": "Mantenimiento: calcineurínicos (tacrolimus, ciclosporina) + antimetabolitos (micofenolato, azatioprina) + corticoides; inducción con basiliximab o ATG.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de inmunología del trasplante",
   "fuente_clase": {
@@ -428,14 +392,10 @@
    {
     "id": "D",
     "text": "Prueba cruzada negativa y compatibilidad ABO previas"
-   },
-   {
-    "id": "E",
-    "text": "Rituximab y plasmaféresis a partir del séptimo día postoperatorio"
    }
   ],
   "correct_answer": "D",
-  "explanation": "El rechazo hiperagudo aparece en minutos u horas tras la reperfusión y se debe a anticuerpos preformados anti-HLA o anti-ABO que activan masivamente el complemento. Opción A: los bolos de corticoides son el tratamiento del rechazo agudo celular; no neutralizan anticuerpos preformados ya presentes. Opción B: cambiar el mantenimiento reduce la nefrotoxicidad, pero no evita una lesión mediada por anticuerpos preexistentes en minutos. Opción C: la isquemia prolongada daña el injerto, pero no explica trombosis inmediata por anticuerpos ni la previene. Opción D: es correcta; la clase señala que el rechazo hiperagudo se previene detectando anticuerpos preformados con el crossmatch y asegurando compatibilidad ABO. Opción E: son medidas para el rechazo humoral agudo de días o semanas, y llegarían tarde ante una lesión que ocurre a los minutos. Punto de enseñanza: Rechazo hiperagudo: minutos-horas, anticuerpos preformados y complemento, trombosis y necrosis; se previene con prueba cruzada negativa y compatibilidad ABO.",
+  "explanation": "El rechazo hiperagudo aparece en minutos u horas tras la reperfusión y se debe a anticuerpos preformados anti-HLA o anti-ABO que activan masivamente el complemento. Opción A: los bolos de corticoides son el tratamiento del rechazo agudo celular; no neutralizan anticuerpos preformados ya presentes. Opción B: cambiar el mantenimiento reduce la nefrotoxicidad, pero no evita una lesión mediada por anticuerpos preexistentes en minutos. Opción C: la isquemia prolongada daña el injerto, pero no explica trombosis inmediata por anticuerpos ni la previene. Opción D: es correcta; la clase señala que el rechazo hiperagudo se previene detectando anticuerpos preformados con el crossmatch y asegurando compatibilidad ABO. Punto de enseñanza: Rechazo hiperagudo: minutos-horas, anticuerpos preformados y complemento, trombosis y necrosis; se previene con prueba cruzada negativa y compatibilidad ABO.",
   "teaching_point": "Rechazo hiperagudo: minutos-horas, anticuerpos preformados y complemento, trombosis y necrosis; se previene con prueba cruzada negativa y compatibilidad ABO.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de inmunología del trasplante",
   "fuente_clase": {
@@ -460,27 +420,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Retirar los inmunosupresores para frenar la infección del injerto"
-   },
-   {
-    "id": "B",
     "text": "Trasplantectomía inmediata por tratarse de un rechazo irreversible"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Sustituir el tacrolimus por belatacept como único tratamiento"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Observación clínica, porque el C4d positivo es un hallazgo inespecífico"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Plasmaféresis, inmunoglobulinas intravenosas y rituximab"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "El rechazo agudo aparece en días o semanas, o al descender la inmunosupresión, y puede ser celular (infiltrado linfocitario con endotelitis) o humoral (anticuerpos anti-donante, daño vascular y C4d positivo). Opción A: el hallazgo es inmunológico, no infeccioso; retirar la inmunosupresión agravaría el rechazo. Opción B: el rechazo agudo, a diferencia del crónico, sí responde al tratamiento, por lo que no se indica extirpar el injerto de entrada. Opción C: belatacept se plantea para evitar la nefrotoxicidad de los calcineurínicos, no como tratamiento de un rechazo mediado por anticuerpos. Opción D: en la clase el C4d positivo con daño vascular define precisamente el rechazo humoral, que exige tratamiento activo. Opción E: es correcta; en el rechazo humoral la clase añade a los bolos de corticoides y al ajuste de calcineurínicos la retirada y el bloqueo de anticuerpos con estas medidas. Punto de enseñanza: Rechazo agudo humoral (anticuerpos anti-donante, daño vascular, C4d+): corticoides, ajuste de calcineurínicos y plasmaféresis, IVIG y rituximab.",
+  "correct_answer": "D",
+  "explanation": "El rechazo agudo aparece en días o semanas, o al descender la inmunosupresión, y puede ser celular (infiltrado linfocitario con endotelitis) o humoral (anticuerpos anti-donante, daño vascular y C4d positivo). Opción A: el rechazo agudo, a diferencia del crónico, sí responde al tratamiento, por lo que no se indica extirpar el injerto de entrada. Opción B: belatacept se plantea para evitar la nefrotoxicidad de los calcineurínicos, no como tratamiento de un rechazo mediado por anticuerpos. Opción C: en la clase el C4d positivo con daño vascular define precisamente el rechazo humoral, que exige tratamiento activo. Opción D: es correcta; en el rechazo humoral la clase añade a los bolos de corticoides y al ajuste de calcineurínicos la retirada y el bloqueo de anticuerpos con estas medidas. Punto de enseñanza: Rechazo agudo humoral (anticuerpos anti-donante, daño vascular, C4d+): corticoides, ajuste de calcineurínicos y plasmaféresis, IVIG y rituximab.",
   "teaching_point": "Rechazo agudo humoral (anticuerpos anti-donante, daño vascular, C4d+): corticoides, ajuste de calcineurínicos y plasmaféresis, IVIG y rituximab.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de inmunología del trasplante",
   "fuente_clase": {
@@ -517,15 +473,11 @@
    },
    {
     "id": "D",
-    "text": "Su lesión característica es la trombosis inmediata con necrosis hemorrágica"
-   },
-   {
-    "id": "E",
     "text": "Aparece en los primeros días cuando se reduce la inmunosupresión"
    }
   ],
   "correct_answer": "A",
-  "explanation": "El rechazo crónico se desarrolla en meses o años y su sustrato es una lesión vascular progresiva con inflamación crónica y fibrosis intersticial mediada por linfocitos Th, macrófagos y fibroblastos. Opción A: es correcta; la clase subraya que la pérdida lenta de función por rechazo crónico apenas responde al tratamiento, de modo que lo esencial es prevenirlo. Opción B: ese es el mecanismo del rechazo hiperagudo, que aparece en minutos u horas tras la reperfusión. Opción C: los bolos de corticoides son el tratamiento del rechazo agudo; el crónico no responde bien a ellos. Opción D: esa es la lesión del rechazo hiperagudo; el crónico se caracteriza por fibrosis intersticial y lesión vascular progresiva. Opción E: la aparición en días o semanas, o con descensos de inmunosupresión, corresponde al rechazo agudo. Punto de enseñanza: Rechazo crónico: meses-años, lesión vascular progresiva y fibrosis intersticial, pérdida lenta de función, mala respuesta al tratamiento: prevenir es la clave.",
+  "explanation": "El rechazo crónico se desarrolla en meses o años y su sustrato es una lesión vascular progresiva con inflamación crónica y fibrosis intersticial mediada por linfocitos Th, macrófagos y fibroblastos. Opción A: es correcta; la clase subraya que la pérdida lenta de función por rechazo crónico apenas responde al tratamiento, de modo que lo esencial es prevenirlo. Opción B: ese es el mecanismo del rechazo hiperagudo, que aparece en minutos u horas tras la reperfusión. Opción C: los bolos de corticoides son el tratamiento del rechazo agudo; el crónico no responde bien a ellos. Opción D: la aparición en días o semanas, o con descensos de inmunosupresión, corresponde al rechazo agudo. Punto de enseñanza: Rechazo crónico: meses-años, lesión vascular progresiva y fibrosis intersticial, pérdida lenta de función, mala respuesta al tratamiento: prevenir es la clave.",
   "teaching_point": "Rechazo crónico: meses-años, lesión vascular progresiva y fibrosis intersticial, pérdida lenta de función, mala respuesta al tratamiento: prevenir es la clave.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de inmunología del trasplante",
   "fuente_clase": {
@@ -554,23 +506,19 @@
    },
    {
     "id": "B",
-    "text": "Inserción de genes porcinos de CD46 y CD55 en el receptor humano"
-   },
-   {
-    "id": "C",
     "text": "Cerdos knock-out para α-Gal con genes humanos reguladores del complemento (CD46, CD55)"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Cerdos knock-out para los retrovirus endógenos como única modificación necesaria"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Cerdos con HLA humano de clase I idéntico al del receptor"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "El cerdo expresa el antígeno α-Gal (galactosa-α1,3-galactosa), frente al que el ser humano tiene anticuerpos; además existen incompatibilidades de coagulación y complemento y riesgo de transmisión de retrovirus porcinos (PERV). Opción A: aumentar la expresión de α-Gal intensificaría el rechazo hiperagudo, que es precisamente lo que se pretende evitar. Opción B: los reguladores del complemento que se introducen son humanos y se insertan en el cerdo donante, no genes porcinos en el receptor. Opción C: es correcta; eliminar el antígeno α-Gal y añadir reguladores humanos del complemento son las soluciones transgénicas que recoge la clase, junto con la modificación de vías de coagulación. Opción D: el riesgo de PERV es un problema real, pero no resuelve el rechazo hiperagudo mediado por α-Gal y complemento. Opción E: la clase no propone igualar el HLA; las modificaciones se dirigen al α-Gal, al complemento y a la coagulación. Punto de enseñanza: Xenotrasplante: rechazo hiperagudo por α-Gal, riesgo de PERV e incompatibilidad de coagulación y complemento; solución: cerdos knock-out α-Gal con CD46/CD55 humanos.",
+  "correct_answer": "B",
+  "explanation": "El cerdo expresa el antígeno α-Gal (galactosa-α1,3-galactosa), frente al que el ser humano tiene anticuerpos; además existen incompatibilidades de coagulación y complemento y riesgo de transmisión de retrovirus porcinos (PERV). Opción A: aumentar la expresión de α-Gal intensificaría el rechazo hiperagudo, que es precisamente lo que se pretende evitar. Opción B: es correcta; eliminar el antígeno α-Gal y añadir reguladores humanos del complemento son las soluciones transgénicas que recoge la clase, junto con la modificación de vías de coagulación. Opción C: el riesgo de PERV es un problema real, pero no resuelve el rechazo hiperagudo mediado por α-Gal y complemento. Opción D: la clase no propone igualar el HLA; las modificaciones se dirigen al α-Gal, al complemento y a la coagulación. Punto de enseñanza: Xenotrasplante: rechazo hiperagudo por α-Gal, riesgo de PERV e incompatibilidad de coagulación y complemento; solución: cerdos knock-out α-Gal con CD46/CD55 humanos.",
   "teaching_point": "Xenotrasplante: rechazo hiperagudo por α-Gal, riesgo de PERV e incompatibilidad de coagulación y complemento; solución: cerdos knock-out α-Gal con CD46/CD55 humanos.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -603,19 +551,15 @@
    },
    {
     "id": "C",
-    "text": "Isquemia caliente previa a la perfusión del órgano"
-   },
-   {
-    "id": "D",
     "text": "Diabetes insípida por déficit de ADH"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Fracaso primario del injerto renal"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "El donante en muerte encefálica tiene una fisiopatología propia: tormenta catecolaminérgica inicial, inestabilidad hemodinámica, diabetes insípida y riesgo de edema pulmonar neurogénico, que obligan al manejo activo del donante. Opción A: es un fenómeno precoz que se traduce en hipertensión y taquicardia, no en poliuria hipotónica con hipernatremia. Opción B: se manifiesta con hipoxemia e infiltrados pulmonares, no con poliuria e hipernatremia. Opción C: es característica del donante en asistolia, no del donante en muerte encefálica con circulación conservada. Opción D: es correcta; el cese de la función hipotálamo-hipofisaria suprime la ADH y provoca poliuria de orina diluida con hipernatremia. Opción E: es una complicación del receptor tras el implante, no una alteración del donante antes de la extracción. Punto de enseñanza: Donante en muerte encefálica: tormenta catecolaminérgica, inestabilidad hemodinámica, diabetes insípida por déficit de ADH y edema pulmonar neurogénico.",
+  "correct_answer": "C",
+  "explanation": "El donante en muerte encefálica tiene una fisiopatología propia: tormenta catecolaminérgica inicial, inestabilidad hemodinámica, diabetes insípida y riesgo de edema pulmonar neurogénico, que obligan al manejo activo del donante. Opción A: es un fenómeno precoz que se traduce en hipertensión y taquicardia, no en poliuria hipotónica con hipernatremia. Opción B: se manifiesta con hipoxemia e infiltrados pulmonares, no con poliuria e hipernatremia. Opción C: es correcta; el cese de la función hipotálamo-hipofisaria suprime la ADH y provoca poliuria de orina diluida con hipernatremia. Opción D: es una complicación del receptor tras el implante, no una alteración del donante antes de la extracción. Punto de enseñanza: Donante en muerte encefálica: tormenta catecolaminérgica, inestabilidad hemodinámica, diabetes insípida por déficit de ADH y edema pulmonar neurogénico.",
   "teaching_point": "Donante en muerte encefálica: tormenta catecolaminérgica, inestabilidad hemodinámica, diabetes insípida por déficit de ADH y edema pulmonar neurogénico.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -653,14 +597,10 @@
    {
     "id": "D",
     "text": "Solución UW para el pulmón, con isquemia fría tolerable de 12-15 horas"
-   },
-   {
-    "id": "E",
-    "text": "Perfusión normotérmica para el riñón, porque detiene el metabolismo del órgano"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La clase recoge las soluciones de preservación por órgano, la perfusión fría estática clásica frente a la normotérmica actual y los tiempos orientativos de isquemia fría. Opción A: la UW se asocia al hígado y al páncreas, y el corazón solo tolera 4-6 horas de isquemia fría. Opción B: es correcta; la clase asocia el Custodiol al riñón y al corazón, y el riñón es el órgano que más isquemia fría tolera, de 24 a 36 horas. Opción C: el hígado se preserva con UW en la clase y su isquemia fría orientativa es de 12-15 horas, no de 24-36. Opción D: la clase no asocia la UW al pulmón, y el pulmón comparte con el corazón el margen más corto, de 4-6 horas. Opción E: la perfusión normotérmica mantiene el metabolismo y permite evaluar la función antes del implante; detenerlo es propio de la preservación en frío. Punto de enseñanza: UW: hígado y páncreas; Custodiol: riñón y corazón. Isquemia fría: riñón 24-36 h, hígado 12-15 h, corazón y pulmón 4-6 h.",
+  "explanation": "La clase recoge las soluciones de preservación por órgano, la perfusión fría estática clásica frente a la normotérmica actual y los tiempos orientativos de isquemia fría. Opción A: la UW se asocia al hígado y al páncreas, y el corazón solo tolera 4-6 horas de isquemia fría. Opción B: es correcta; la clase asocia el Custodiol al riñón y al corazón, y el riñón es el órgano que más isquemia fría tolera, de 24 a 36 horas. Opción C: el hígado se preserva con UW en la clase y su isquemia fría orientativa es de 12-15 horas, no de 24-36. Opción D: la clase no asocia la UW al pulmón, y el pulmón comparte con el corazón el margen más corto, de 4-6 horas. Punto de enseñanza: UW: hígado y páncreas; Custodiol: riñón y corazón. Isquemia fría: riñón 24-36 h, hígado 12-15 h, corazón y pulmón 4-6 h.",
   "teaching_point": "UW: hígado y páncreas; Custodiol: riñón y corazón. Isquemia fría: riñón 24-36 h, hígado 12-15 h, corazón y pulmón 4-6 h.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -673,5 +613,227 @@
    "soluciones de preservación"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T31-C001",
+  "tema": 31,
+  "bloque": "trasplante",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La clase abre el tema con una definición de trasplante que abarca desde la transfusión de sangre hasta el injerto de un órgano sólido. Defina qué es un trasplante en un máximo de veinte palabras.",
+  "respuesta_canonica": "Transferencia de células, tejidos u órganos de un individuo a otro para restaurar una función perdida.",
+  "aceptadas": [
+   "Paso de células, tejidos u órganos de un individuo a otro para restaurar una función perdida",
+   "Transferir células, tejidos u órganos de un donante a un receptor para recuperar una función perdida",
+   "Transferencia de células, tejidos u órganos entre individuos con el fin de restaurar la función perdida",
+   "Llevar células, tejidos u órganos de una persona a otra para devolver una función perdida"
+  ],
+  "conceptos_clave": [
+   "tejidos",
+   "órganos",
+   "función perdida"
+  ],
+  "max_palabras": 20,
+  "explanation": "La definición de la clase tiene dos componentes que el alumno debe recoger. El primero es el objeto de la transferencia, que no se limita a los órganos sólidos: incluye también células y tejidos, y por eso la transfusión de sangre se considera el trasplante más frecuente en medicina. El segundo es la finalidad, que es restaurar una función perdida en el receptor; sin esa finalidad se trataría de una simple implantación. A partir de esta definición la clase clasifica los trasplantes según la relación entre donante y receptor en autotrasplante, isotrasplante, alotrasplante y xenotrasplante, aunque esa clasificación ya no forma parte de la definición. Se considera acertada la respuesta que recoja la transferencia de células, tejidos u órganos entre individuos y la finalidad de restaurar una función perdida.",
+  "teaching_point": "Trasplante es transferir células, tejidos u órganos de un individuo a otro para restaurar una función perdida; la transfusión es el más frecuente.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de inmunología del trasplante",
+  "fuente_clase": {
+   "archivo": "31.- Fisiopatología de trasplantes.pdf",
+   "pagina": 2
+  },
+  "tags": [
+   "definiciones",
+   "trasplante"
+  ]
+ },
+ {
+  "id": "T31-C002",
+  "tema": 31,
+  "bloque": "trasplante",
+  "formato": "corta",
+  "categoria": "complicacion",
+  "difficulty": "basica",
+  "stem": "Entre las reacciones transfusionales graves, la clase destaca la lesión pulmonar aguda relacionada con la transfusión (TRALI). Explique, en un máximo de veinte palabras, su mecanismo y el tipo de edema pulmonar que produce.",
+  "respuesta_canonica": "Anticuerpos antileucocitarios del donante lesionan el pulmón del receptor y producen edema pulmonar no cardiogénico.",
+  "aceptadas": [
+   "Anticuerpos antileucocitarios del donante que causan edema pulmonar no cardiogénico",
+   "Los anticuerpos contra los leucocitos presentes en la sangre del donante provocan un edema pulmonar no cardiogénico",
+   "Anticuerpos antileucocitarios del plasma donado; edema pulmonar no cardiogénico",
+   "Mediado por anticuerpos antileucocitarios del donante, con edema de pulmón no cardiogénico"
+  ],
+  "conceptos_clave": [
+   "antileucocitarios",
+   "donante",
+   "edema pulmonar"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase presenta el TRALI como la complicación transfusional grave más importante y lo contrapone a la sobrecarga circulatoria asociada a la transfusión. En el TRALI el problema no es el volumen, sino un mecanismo inmunológico: los anticuerpos antileucocitarios que contiene el producto del donante reaccionan contra los leucocitos del receptor y lesionan el pulmón, de modo que el edema que se produce es no cardiogénico. En la sobrecarga circulatoria, en cambio, el edema es cardiogénico, aparece sobre todo en ancianos o en pacientes con insuficiencia cardíaca y se explica por el exceso de volumen. Distinguir el origen de los anticuerpos, que proceden del donante y no del receptor, es el punto que más se confunde. Se considera acertada la respuesta que recoja los anticuerpos antileucocitarios del donante y el edema pulmonar no cardiogénico.",
+  "teaching_point": "TRALI: anticuerpos antileucocitarios del donante y edema pulmonar no cardiogénico; TACO: sobrecarga de volumen y edema cardiogénico.",
+  "guideline_ref": "Guía sobre la transfusión de componentes sanguíneos y derivados plasmáticos, SETS, 5.ª ed. (2015)",
+  "fuente_clase": {
+   "archivo": "31.- Fisiopatología de trasplantes.pdf",
+   "pagina": 4
+  },
+  "tags": [
+   "transfusión",
+   "TRALI",
+   "reacciones transfusionales"
+  ]
+ },
+ {
+  "id": "T31-C003",
+  "tema": 31,
+  "bloque": "trasplante",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Antes de transfundir un concentrado de hematíes a un paciente programado para cirugía se realiza la prueba cruzada mayor. Indique, en un máximo de veinte palabras, qué se enfrenta en ella y qué detecta.",
+  "respuesta_canonica": "Enfrenta el plasma del receptor con los hematíes del donante y detecta anticuerpos del receptor contra el donante.",
+  "aceptadas": [
+   "Plasma del paciente con hematíes del donante; detecta anticuerpos del receptor frente al donante",
+   "Se mezcla el plasma del receptor con los hematíes del donante para detectar anticuerpos del receptor contra ellos",
+   "Plasma del receptor más hematíes del donante: busca anticuerpos del receptor dirigidos contra el donante",
+   "Enfrenta suero o plasma del paciente con hematíes del donante y detecta anticuerpos antidonante del receptor"
+  ],
+  "conceptos_clave": [
+   "plasma",
+   "hematíes",
+   "anticuerpos"
+  ],
+  "max_palabras": 20,
+  "explanation": "La prueba cruzada mayor reproduce en el laboratorio lo que ocurriría dentro del paciente si se le transfundiera ese concentrado. Por eso se enfrenta el plasma del receptor, que es donde están sus anticuerpos, con los hematíes del donante, que son los que llevan los antígenos. Si el receptor tiene anticuerpos contra esos hematíes, la prueba lo detecta y evita una reacción hemolítica. La misma lógica se aplica al trasplante de órganos, donde la prueba cruzada negativa junto con la compatibilidad ABO previene el rechazo hiperagudo mediado por anticuerpos preformados. El error típico es invertir los términos y hablar del plasma del donante, o limitarse a decir que comprueba la compatibilidad sin precisar qué se busca. Se considera acertada la respuesta que recoja el plasma del receptor, los hematíes del donante y la detección de anticuerpos del receptor contra el donante.",
+  "teaching_point": "Prueba cruzada mayor: plasma del receptor más hematíes del donante, para detectar anticuerpos del receptor contra el donante.",
+  "guideline_ref": "Guía sobre la transfusión de componentes sanguíneos y derivados plasmáticos, SETS, 5.ª ed. (2015)",
+  "fuente_clase": {
+   "archivo": "31.- Fisiopatología de trasplantes.pdf",
+   "pagina": 5
+  },
+  "tags": [
+   "transfusión",
+   "prueba cruzada",
+   "compatibilidad"
+  ]
+ },
+ {
+  "id": "T31-C004",
+  "tema": 31,
+  "bloque": "trasplante",
+  "formato": "corta",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "En el donante en asistolia, especialmente en la asistolia controlada tipo III de Maastricht, el periodo previo a la perfusión del órgano aumenta el daño celular y el riesgo de fracaso primario del injerto. ¿Qué dos medidas recoge la clase para limitarlo? Responda en un máximo de veinte palabras.",
+  "respuesta_canonica": "ECMO abdominal in situ y minimizar el tiempo de isquemia caliente.",
+  "aceptadas": [
+   "Perfusión con ECMO abdominal in situ y reducir al mínimo la isquemia caliente",
+   "ECMO abdominal in situ y acortar todo lo posible el tiempo de isquemia caliente",
+   "Usar ECMO abdominal en el propio donante y minimizar la isquemia caliente",
+   "Minimizar el tiempo de isquemia caliente y aplicar ECMO abdominal in situ"
+  ],
+  "conceptos_clave": [
+   "ECMO",
+   "isquemia caliente"
+  ],
+  "max_palabras": 20,
+  "explanation": "En el donante en asistolia el corazón se detiene antes de que los órganos puedan perfundirse y enfriarse, de modo que transcurre un periodo de isquemia caliente en el que las células siguen consumiendo energía sin recibir oxígeno. Ese periodo es el que explica el mayor daño celular y el riesgo de fracaso primario del injerto, a diferencia del donante en muerte encefálica, en el que la circulación se mantiene hasta la extracción. La clase propone dos medidas complementarias: restablecer la perfusión de los órganos abdominales en el propio donante mediante ECMO abdominal in situ y reducir al mínimo el tiempo de isquemia caliente. El error habitual es responder con medidas del donante en muerte encefálica, como el tratamiento de la diabetes insípida. Se considera acertada la respuesta que recoja la ECMO abdominal in situ y la reducción del tiempo de isquemia caliente.",
+  "teaching_point": "Donante en asistolia: la isquemia caliente aumenta el daño y el fracaso primario del injerto; se limita con ECMO abdominal in situ y acortándola.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de inmunología del trasplante",
+  "fuente_clase": {
+   "archivo": "31.- Fisiopatología de trasplantes.pdf",
+   "pagina": 20
+  },
+  "tags": [
+   "donación",
+   "asistolia",
+   "isquemia caliente"
+  ]
+ },
+ {
+  "id": "T31-L001",
+  "tema": 31,
+  "bloque": "trasplante",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 45 años con insuficiencia renal terminal que recibe un trasplante renal de donante cadáver. Exponga, en un máximo de 350 palabras, la fisiopatología del rechazo del injerto: los antígenos y las células implicados, los tipos de rechazo hiperagudo, agudo y crónico con su cronología, mecanismo, lesión y tratamiento o prevención, y el esquema de inmunosupresión que se emplea para evitarlo.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Identifica los antígenos HLA, la presentación directa e indirecta y el papel protagonista de los linfocitos T",
+    "puntos": 0.5,
+    "claves": [
+     "HLA",
+     "presentación directa",
+     "linfocitos T"
+    ]
+   },
+   {
+    "elemento": "Describe el rechazo hiperagudo: minutos u horas, anticuerpos preformados, activación del complemento, trombosis y necrosis hemorrágica",
+    "puntos": 0.5,
+    "claves": [
+     "minutos",
+     "preformados",
+     "complemento",
+     "trombosis"
+    ]
+   },
+   {
+    "elemento": "Señala que el hiperagudo se previene con prueba cruzada negativa y compatibilidad ABO",
+    "puntos": 0.25,
+    "claves": [
+     "prueba cruzada",
+     "ABO"
+    ]
+   },
+   {
+    "elemento": "Describe el rechazo agudo, celular con endotelitis y humoral con C4d, en días o semanas",
+    "puntos": 0.5,
+    "claves": [
+     "semanas",
+     "endotelitis",
+     "C4d"
+    ]
+   },
+   {
+    "elemento": "Expone el tratamiento del rechazo agudo, con bolos de corticoides y, en el humoral, plasmaféresis, inmunoglobulinas y rituximab",
+    "puntos": 0.5,
+    "claves": [
+     "corticoides",
+     "plasmaféresis",
+     "rituximab"
+    ]
+   },
+   {
+    "elemento": "Describe el rechazo crónico, con fibrosis y pérdida lenta de función en meses o años, y la importancia de la prevención",
+    "puntos": 0.5,
+    "claves": [
+     "años",
+     "fibrosis",
+     "prevención"
+    ]
+   },
+   {
+    "elemento": "Resume la inmunosupresión de inducción y la triple terapia de mantenimiento",
+    "puntos": 0.25,
+    "claves": [
+     "basiliximab",
+     "calcineurina",
+     "micofenolato"
+    ]
+   }
+  ],
+  "respuesta_modelo": "El rechazo es la respuesta inmunitaria del receptor frente a los antígenos del donante. Los principales son las moléculas HLA de clase I y II, muy polimórficas y determinantes de la compatibilidad, junto con los antígenos menores de histocompatibilidad y los anticuerpos preformados anti-HLA y anti-ABO. En la presentación directa, las células presentadoras del donante exponen sus HLA a los linfocitos T CD8 y CD4 del receptor; en la indirecta, las presentadoras del receptor presentan antígenos del donante a los T helper. Los linfocitos T, sobre todo los helper, son los protagonistas del rechazo; los linfocitos B y los anticuerpos median el rechazo humoral, el complemento el hiperagudo y los macrófagos el diferido. El rechazo hiperagudo aparece en minutos u horas tras la reperfusión. Se debe a anticuerpos preformados anti-HLA o anti-ABO que activan masivamente el complemento y producen trombosis inmediata y necrosis hemorrágica del injerto. Se previene con una prueba cruzada negativa y la compatibilidad ABO. El rechazo agudo aparece en días o semanas, o cuando desciende la inmunosupresión. Puede ser celular, mediado por linfocitos T, con infiltrado linfocitario y endotelitis, o humoral, por anticuerpos anti-donante con daño vascular y depósitos de C4d. Se trata con corticoides en bolos y ajuste de los calcineurínicos; en el humoral se añaden plasmaféresis, inmunoglobulinas intravenosas y rituximab. El rechazo crónico se desarrolla en meses o años: lesión vascular progresiva, inflamación crónica y fibrosis intersticial, con linfocitos Th, macrófagos y fibroblastos, que conducen a una pérdida lenta de función del injerto. Responde mal al tratamiento, por lo que la prevención es la clave. Esa prevención descansa en la inmunosupresión, que debe evitar el rechazo sin producir infecciones ni tumores. Se induce con basiliximab o globulina antitimocítica y se mantiene con triple terapia: inhibidores de la calcineurina, como el tacrolimus, antimetabolitos, como el micofenolato, y corticoides.",
+  "explanation": "La pregunta evalúa si el alumno sabe ordenar el rechazo por su cronología y relacionar cada tipo con su mecanismo, su lesión y su manejo, que es el eje de la clase. El error más frecuente es tratar el rechazo hiperagudo como si tuviera tratamiento, cuando lo que la clase enseña es su prevención con la prueba cruzada y la compatibilidad ABO. También se confunde con facilidad la presentación directa con la indirecta, olvidando que en la directa son las células del donante las que presentan sus propias moléculas HLA. En el rechazo agudo se valora que el alumno distinga el componente celular del humoral y cite el depósito de C4d como marcador de este último, con su tratamiento específico. Por último, se espera que relacione la escasa respuesta del rechazo crónico con la necesidad de prevenirlo mediante una inmunosupresión equilibrada que evite infecciones y tumores.",
+  "teaching_point": "Hiperagudo: anticuerpos preformados, se previene. Agudo: celular o humoral, se trata. Crónico: fibrosis progresiva, responde mal y se previene.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de inmunología del trasplante",
+  "fuente_clase": {
+   "archivo": "31.- Fisiopatología de trasplantes.pdf",
+   "pagina": 11
+  },
+  "tags": [
+   "rechazo",
+   "inmunosupresión",
+   "inmunología del trasplante"
+  ]
  }
 ]

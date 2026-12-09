@@ -23,7 +23,7 @@ export const ADMINS = Object.freeze([
 ])
 
 /**
- * Quien puede abrir la revision del banco: recorrer las 555 preguntas con la
+ * Quien puede abrir la revision del banco: recorrer las 740 preguntas con la
  * clave y la explicacion a la vista, marcar las que hay que repasar y anotar
  * por que. Es la misma lista que ADMINS, pero separada a proposito: revisar el
  * banco y ver el panel de uso son dos permisos distintos y no tienen por que ir
@@ -54,20 +54,14 @@ export const CONFIG = Object.freeze({
   fechaExamen: '',
   versionConsentimiento: '1.0',
 
-  // Estructura del examen real, de la presentación de la asignatura: 100
-  // preguntas de elección múltiple, cinco opciones, una correcta, los fallos
-  // NO descuentan. No hay preguntas cortas ni largas.
+  // Estructura del examen real. En 2026-27 el de 3.º tiene el mismo formato
+  // que el de 4.º (la presentación de 2024-25 describía otro: 100 test de cinco
+  // opciones sin penalización, ya no vigente). Todo el marcador sale de aquí.
   examen: Object.freeze({
-    test: Object.freeze({ n: 100, puntos: 100, acierto: 1, fallo: 0, blanco: 0, maxBlanco: null, opciones: 5 }),
-    corta: Object.freeze({ n: 0, puntos: 0, porPregunta: 1, maxPalabras: 20 }),
-    larga: Object.freeze({ n: 0, puntos: 0, porPregunta: 3, maxPalabras: 350 }),
-    // Nivel aceptable de resultados (NAR): aciertos necesarios para el 5. Lo
-    // fija el tribunal cada año; la media de los últimos 11 es 68 (60-76).
-    // La nota sale de una recta: 5 en el NAR y 10 en la mejor nota del examen.
-    aprobado: 68,
-    nar: Object.freeze({ medio: 68, minimo: 60, maximo: 76 }),
-    // La presentación no da la duración del examen. 120 min es el margen del
-    // simulacro (72 s por pregunta); cambiarlo si el tribunal fija otra.
+    test: Object.freeze({ n: 70, puntos: 70, acierto: 1, fallo: -0.33, blanco: 0, maxBlanco: 14, opciones: 4 }),
+    corta: Object.freeze({ n: 15, puntos: 15, porPregunta: 1, maxPalabras: 20 }),
+    larga: Object.freeze({ n: 5, puntos: 15, porPregunta: 3, maxPalabras: 350 }),
+    aprobado: 50,
     minutos: 120,
   }),
 
@@ -147,7 +141,7 @@ export const DEMOSTRACION = false
  * recogida ya no tiene una sola dificultad, tiene dos. Abrir antes de cerrar la
  * revisión estropea justamente lo que se quiere medir.
  *
- * Se pone en true cuando el revisor termina las 555, no antes.
+ * Se pone en true cuando el revisor termina las 740, no antes.
  */
 export const BANCO_VALIDADO = true
 

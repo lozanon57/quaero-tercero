@@ -18,7 +18,7 @@ import { db } from '../db.js'
 import { progresoPorTema, progresoGlobal } from '../progreso.js'
 import { MODOS } from '../quiz.js'
 
-const LONGITUDES = [10, 20, 40, 100]
+const LONGITUDES = [10, 20, 40, 70]
 
 const pct = (x) => (x === null ? '—' : `${Math.round(x * 100)} %`)
 const dosCifras = (n) => String(n).padStart(2, '0')
@@ -69,7 +69,7 @@ export async function vistaInicio(destino, { onEmpezar, onSimulacro }) {
   const disponibles = filas.filter((t) => t.disponible)
   const g = progresoGlobal(disponibles)
   const dias = CONFIG.fechaExamen ? diasHasta(CONFIG.fechaExamen) : null
-  const { test: reglasTest, nar } = CONFIG.examen
+  const { test: reglasTest } = CONFIG.examen
   const penaliza = reglasTest.fallo < 0
 
   const reg = regimenDificultad(intentos)
@@ -206,13 +206,11 @@ export async function vistaInicio(destino, { onEmpezar, onSimulacro }) {
     <section class="tarjeta">
       <div class="titular">
         <h2>Simulacro completo</h2>
-        <span class="ayuda">${CONFIG.examen.minutos} minutos</span>
+        <span class="ayuda">Dos horas</span>
       </div>
       <p style="color:var(--tinta-suave)">
-        La estructura del examen: ${reglasTest.n} preguntas de test de ${reglasTest.opciones}
-        opciones, una correcta, repartidas por todo el temario. Los fallos no restan.
-        Se aprueba con el nivel aceptable de resultados (NAR) que fija el tribunal: de media,
-        ${nar.medio} aciertos de 100 (entre ${nar.minimo} y ${nar.maximo} en los últimos años).
+        La estructura exacta del examen: 70 preguntas de test con penalización, 15 cortas de
+        20 palabras y 5 largas de 350, repartidas por todo el temario.
       </p>
       <button id="simulacro" ${disponibles.length < 5 ? 'disabled' : ''}>Hacer el simulacro</button>
       ${crudo(

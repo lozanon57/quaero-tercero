@@ -22,15 +22,11 @@
    },
    {
     "id": "D",
-    "text": "Pérdida de continuidad de la piel con bordes irregulares y magullados"
-   },
-   {
-    "id": "E",
     "text": "Afectación limitada a la epidermis en forma de escoriación"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La clase gradúa la contusión según la profundidad del daño y el calibre de los vasos rotos; el dolor es común a los tres grados y lo que cambia es la lesión subyacente. Opción A: corresponde al primer grado, en el que la rotura de pequeños vasos produce la equimosis o cardenal. Opción B: es correcta; en el segundo grado se afectan capas más profundas y se rompen vasos más grandes, con formación de hematoma. Opción C: describe el tercer grado, con aplastamiento de partes blandas y necrosis de los tejidos implicados. Opción D: la pérdida de continuidad de la piel define una herida (en este caso contusa), no una contusión. Opción E: la afectación epidérmica pura es la abrasión, que la clase incluye entre las heridas según el tejido afectado. Punto de enseñanza: Contusión: 1.er grado, equimosis; 2.º grado, hematoma; 3.er grado, aplastamiento con necrosis.",
+  "explanation": "La clase gradúa la contusión según la profundidad del daño y el calibre de los vasos rotos; el dolor es común a los tres grados y lo que cambia es la lesión subyacente. Opción A: corresponde al primer grado, en el que la rotura de pequeños vasos produce la equimosis o cardenal. Opción B: es correcta; en el segundo grado se afectan capas más profundas y se rompen vasos más grandes, con formación de hematoma. Opción C: describe el tercer grado, con aplastamiento de partes blandas y necrosis de los tejidos implicados. Opción D: la afectación epidérmica pura es la abrasión, que la clase incluye entre las heridas según el tejido afectado. Punto de enseñanza: Contusión: 1.er grado, equimosis; 2.º grado, hematoma; 3.er grado, aplastamiento con necrosis.",
   "teaching_point": "Contusión: 1.er grado, equimosis; 2.º grado, hematoma; 3.er grado, aplastamiento con necrosis.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -63,19 +59,15 @@
    },
    {
     "id": "C",
-    "text": "Dolor, impotencia funcional y crepitación ósea"
-   },
-   {
-    "id": "D",
     "text": "Dolor, hemorragia y separación de los bordes"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Hemorragia, necrosis y cuerpo extraño"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "La clase resume la clínica de cualquier herida en una tríada que deriva directamente de la solución de continuidad: irritación nerviosa, rotura vascular y retracción de las partes blandas. Opción A: la fiebre y la supuración son signos de infección de la herida, una complicación y no un síntoma propio. Opción B: el edema y la equimosis son propios de las contusiones, en las que la piel está íntegra. Opción C: la impotencia funcional y la crepitación orientan a lesiones asociadas, como fracturas, no a la herida en sí. Opción D: es correcta; los síntomas de las heridas son el dolor, la hemorragia y la separación de los bordes. Opción E: la necrosis y los cuerpos extraños son características de ciertas heridas contusas, no síntomas generales. Punto de enseñanza: Síntomas cardinales de toda herida: dolor, hemorragia y separación de los bordes.",
+  "correct_answer": "C",
+  "explanation": "La clase resume la clínica de cualquier herida en una tríada que deriva directamente de la solución de continuidad: irritación nerviosa, rotura vascular y retracción de las partes blandas. Opción A: la fiebre y la supuración son signos de infección de la herida, una complicación y no un síntoma propio. Opción B: el edema y la equimosis son propios de las contusiones, en las que la piel está íntegra. Opción C: es correcta; los síntomas de las heridas son el dolor, la hemorragia y la separación de los bordes. Opción D: la necrosis y los cuerpos extraños son características de ciertas heridas contusas, no síntomas generales. Punto de enseñanza: Síntomas cardinales de toda herida: dolor, hemorragia y separación de los bordes.",
   "teaching_point": "Síntomas cardinales de toda herida: dolor, hemorragia y separación de los bordes.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -113,14 +105,10 @@
    {
     "id": "D",
     "text": "Contaminada"
-   },
-   {
-    "id": "E",
-    "text": "Limpia con profilaxis"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La clasificación por contaminación ordena las heridas de menor a mayor riesgo de infección; el tiempo de evolución de una perforación y la presencia de pus son los criterios que separan las dos categorías más altas. Opción A: es correcta; la clase define como sucias las perforaciones de más de 12 horas con abscesos o peritonitis, con una frecuencia de infección del 40 %. Opción B: la herida limpia es incisa, no traumática y sin acceso a los tractos digestivo, genitourinario o respiratorio. Opción C: la limpia-contaminada supone la apertura controlada de un tracto con flora, sin vertido ni pus. Opción D: la contaminada corresponde a perforaciones recientes, de hasta 12 horas, sin abscesos establecidos. Opción E: no es una categoría de la clasificación; la profilaxis antibiótica se asocia a la herida limpia-contaminada. Punto de enseñanza: Perforación de más de 12 horas con abscesos o peritonitis: herida sucia (infección en torno al 40 %).",
+  "explanation": "La clasificación por contaminación ordena las heridas de menor a mayor riesgo de infección; el tiempo de evolución de una perforación y la presencia de pus son los criterios que separan las dos categorías más altas. Opción A: es correcta; la clase define como sucias las perforaciones de más de 12 horas con abscesos o peritonitis, con una frecuencia de infección del 40 %. Opción B: la herida limpia es incisa, no traumática y sin acceso a los tractos digestivo, genitourinario o respiratorio. Opción C: la limpia-contaminada supone la apertura controlada de un tracto con flora, sin vertido ni pus. Opción D: la contaminada corresponde a perforaciones recientes, de hasta 12 horas, sin abscesos establecidos. Punto de enseñanza: Perforación de más de 12 horas con abscesos o peritonitis: herida sucia (infección en torno al 40 %).",
   "teaching_point": "Perforación de más de 12 horas con abscesos o peritonitis: herida sucia (infección en torno al 40 %).",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -153,19 +141,15 @@
    },
    {
     "id": "C",
-    "text": "Sangre oscura que sale en chorro rítmico coincidiendo con la diástole"
-   },
-   {
-    "id": "D",
     "text": "Sangre roja rutilante que sale babeando sin pulsatilidad"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Sangre roja rutilante que sale en chorro rítmico con la sístole"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La clase distingue tres tipos de hemorragia en las heridas por el color de la sangre y la forma en que sale: arterial, venosa y capilar. Opción A: describe la hemorragia venosa, de sangre más oscura y que sale babeando. Opción B: describe la hemorragia capilar, que no mana de un punto concreto sino de una superficie difusa. Opción C: mezcla el color venoso con un chorro ligado a la diástole; el chorro arterial acompaña a la sístole. Opción D: el color es el arterial, pero la salida babeante sin pulsatilidad es propia de la hemorragia venosa. Opción E: es correcta; la hemorragia arterial es de sangre roja rutilante que sale en chorro rítmico con la sístole cardiaca. Punto de enseñanza: Arterial: roja rutilante en chorro sistólico; venosa: oscura y babeante; capilar: en sábana. Ante una hemorragia, comprimir.",
+  "correct_answer": "D",
+  "explanation": "La clase distingue tres tipos de hemorragia en las heridas por el color de la sangre y la forma en que sale: arterial, venosa y capilar. Reconocer el tipo de hemorragia orienta la urgencia y la maniobra hemostática, que siempre empieza por comprimir. Opción A: describe la hemorragia venosa, de sangre más oscura y que sale babeando. Opción B: describe la hemorragia capilar, que no mana de un punto concreto sino de una superficie difusa. Opción C: el color es el arterial, pero la salida babeante sin pulsatilidad es propia de la hemorragia venosa. Opción D: es correcta; la hemorragia arterial es de sangre roja rutilante que sale en chorro rítmico con la sístole cardiaca. Punto de enseñanza: Arterial: roja rutilante en chorro sistólico; venosa: oscura y babeante; capilar: en sábana. Ante una hemorragia, comprimir.",
   "teaching_point": "Arterial: roja rutilante en chorro sistólico; venosa: oscura y babeante; capilar: en sábana. Ante una hemorragia, comprimir.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -203,14 +187,10 @@
    {
     "id": "D",
     "text": "Entre 15 y 20 días"
-   },
-   {
-    "id": "E",
-    "text": "Más de un mes"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La equimosis cambia de color por la transformación de la hemoglobina extravasada, y la clase da una cronología orientativa que permite datar el traumatismo. Opción A: el primer día la equimosis es rojo oscura, no verdosa. Opción B: entre el segundo y el tercer día la equimosis es negra. Opción C: es correcta; la fase verdosa corresponde a los días 7 a 12 de evolución. Opción D: entre los días 15 y 20 la equimosis se vuelve amarilla, la última fase antes de desaparecer. Opción E: la cronología de la clase termina en la fase amarilla de los días 15 a 20; no describe una fase verdosa tan tardía. Punto de enseñanza: Equimosis: rojo oscuro (día 1), negra (2-3), azul (3-6), verdosa (7-12) y amarilla (15-20).",
+  "explanation": "La equimosis cambia de color por la transformación de la hemoglobina extravasada, y la clase da una cronología orientativa que permite datar el traumatismo. El color verdoso uniforme y la ausencia de hematoma palpable sitúan al cardenal en una fase intermedia de su evolución, lejos de los primeros días y del amarillo final. Conviene recordar la secuencia completa porque permite datar una lesión. Opción A: el primer día la equimosis es rojo oscura, no verdosa. Opción B: entre el segundo y el tercer día la equimosis es negra. Opción C: es correcta; la fase verdosa corresponde a los días 7 a 12 de evolución. Opción D: entre los días 15 y 20 la equimosis se vuelve amarilla, la última fase antes de desaparecer. Punto de enseñanza: Equimosis: rojo oscuro (día 1), negra (2-3), azul (3-6), verdosa (7-12) y amarilla (15-20).",
   "teaching_point": "Equimosis: rojo oscuro (día 1), negra (2-3), azul (3-6), verdosa (7-12) y amarilla (15-20).",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -235,27 +215,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Contusión de primer grado con equimosis extensa"
-   },
-   {
-    "id": "B",
     "text": "Contusión de tercer grado con necrosis cutánea"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Absceso de partes blandas por herida contusa"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Herida por avulsión del tejido subcutáneo"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Derrame seroso de Morel-Lavallée"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La lesión de Morel-Lavallée es una contusión de segundo grado especial: una fuerza de cizallamiento despega la piel de la fascia profunda y rompe vasos sanguíneos y linfáticos. Opción A: la equimosis es una infiltración superficial de sangre, sin colección fluctuante entre piel y fascia. Opción B: la contusión de tercer grado cursa con zona fría, dura y necrosis, no con una colección fluctuante. Opción C: no hay herida ni signos infecciosos; la piel está íntegra y la colección es serohemática. Opción D: la avulsión es una herida con desgarro tisular abierto, y aquí la piel está intacta. Opción E: es correcta; el derrame de Morel-Lavallée es un hematoma seroso entre piel y fascia profunda tras cizallamiento, típico de la región trocantérea, glútea o del muslo. Punto de enseñanza: Morel-Lavallée: despegamiento piel-fascia por cizallamiento con colección serohemática en zona trocantérea, glútea o muslo.",
+  "correct_answer": "D",
+  "explanation": "La lesión de Morel-Lavallée es una contusión de segundo grado especial: una fuerza de cizallamiento despega la piel de la fascia profunda y rompe vasos sanguíneos y linfáticos. Opción A: la contusión de tercer grado cursa con zona fría, dura y necrosis, no con una colección fluctuante. Opción B: no hay herida ni signos infecciosos; la piel está íntegra y la colección es serohemática. Opción C: la avulsión es una herida con desgarro tisular abierto, y aquí la piel está intacta. Opción D: es correcta; el derrame de Morel-Lavallée es un hematoma seroso entre piel y fascia profunda tras cizallamiento, típico de la región trocantérea, glútea o del muslo. Punto de enseñanza: Morel-Lavallée: despegamiento piel-fascia por cizallamiento con colección serohemática en zona trocantérea, glútea o muslo.",
   "teaching_point": "Morel-Lavallée: despegamiento piel-fascia por cizallamiento con colección serohemática en zona trocantérea, glútea o muslo.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -293,14 +269,10 @@
    {
     "id": "D",
     "text": "Formación de un derrame seroso fluctuante entre piel y fascia"
-   },
-   {
-    "id": "E",
-    "text": "Resolución completa en uno o dos días, una vez superada la fase de vasoconstricción"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La contusión de tercer grado es un estado intermedio entre la contusión y la herida contusa: el golpe lesiona los vasos sin romper la piel, pero la zona deja de irrigarse. Opción A: es correcta; los tejidos mortificados se necrosan, se forma una escara y al eliminarse quedan los planos profundos expuestos a los gérmenes del exterior. Opción B: la cáscara fibrosa que puede calcificarse es una evolución del hematoma de la contusión de segundo grado. Opción C: la evolución cromática describe la equimosis de primer grado, no el aplastamiento con necrosis. Opción D: el derrame seroso entre piel y fascia es la lesión de Morel-Lavallée, una contusión de segundo grado. Opción E: la vasoconstricción inicial dura una o dos horas en cualquier contusión, pero no implica resolución del daño. Punto de enseñanza: Contusión de 3.er grado: piel aparentemente intacta, zona fría y dura, necrosis y escara; se trata como una herida contusa.",
+  "explanation": "La contusión de tercer grado es un estado intermedio entre la contusión y la herida contusa: el golpe lesiona los vasos sin romper la piel, pero la zona deja de irrigarse. Opción A: es correcta; los tejidos mortificados se necrosan, se forma una escara y al eliminarse quedan los planos profundos expuestos a los gérmenes del exterior. Opción B: la cáscara fibrosa que puede calcificarse es una evolución del hematoma de la contusión de segundo grado. Opción C: la evolución cromática describe la equimosis de primer grado, no el aplastamiento con necrosis. Opción D: el derrame seroso entre piel y fascia es la lesión de Morel-Lavallée, una contusión de segundo grado. Punto de enseñanza: Contusión de 3.er grado: piel aparentemente intacta, zona fría y dura, necrosis y escara; se trata como una herida contusa.",
   "teaching_point": "Contusión de 3.er grado: piel aparentemente intacta, zona fría y dura, necrosis y escara; se trata como una herida contusa.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -338,14 +310,10 @@
    {
     "id": "D",
     "text": "Afecta solo a la epidermis y basta la limpieza superficial"
-   },
-   {
-    "id": "E",
-    "text": "Al no sangrar, se trata de una contusión y no de una herida"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La clase clasifica las heridas según el agente lesivo en punzantes, incisas y contusas; cada una tiene un aspecto y un riesgo propios que condicionan la exploración. Opción A: la herida incisa la produce un filo cortante, sangra mucho y es fusiforme; aquí el agente es punzante y sangra poco. Opción B: los bordes magullados con mortificación son propios de la herida contusa, no de la punzante. Opción C: es correcta; en la herida punzante predomina la profundidad sobre la superficie y puede haber lesión de órganos internos aunque solo se vea un pequeño orificio. Opción D: la afectación epidérmica pura es la abrasión, que no corresponde a una herida por estilete. Opción E: hay pérdida de continuidad de la piel, así que es una herida; el escaso sangrado es típico de las punzantes. Punto de enseñanza: Herida punzante: orificio pequeño, bordes netos y poco sangrado, pero profundidad mayor que superficie con riesgo de lesión visceral.",
+  "explanation": "La clase clasifica las heridas según el agente lesivo en punzantes, incisas y contusas; cada una tiene un aspecto y un riesgo propios que condicionan la exploración. Opción A: la herida incisa la produce un filo cortante, sangra mucho y es fusiforme; aquí el agente es punzante y sangra poco. Opción B: los bordes magullados con mortificación son propios de la herida contusa, no de la punzante. Opción C: es correcta; en la herida punzante predomina la profundidad sobre la superficie y puede haber lesión de órganos internos aunque solo se vea un pequeño orificio. Opción D: la afectación epidérmica pura es la abrasión, que no corresponde a una herida por estilete. Punto de enseñanza: Herida punzante: orificio pequeño, bordes netos y poco sangrado, pero profundidad mayor que superficie con riesgo de lesión visceral.",
   "teaching_point": "Herida punzante: orificio pequeño, bordes netos y poco sangrado, pero profundidad mayor que superficie con riesgo de lesión visceral.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -383,14 +351,10 @@
    {
     "id": "D",
     "text": "Abrasión"
-   },
-   {
-    "id": "E",
-    "text": "Herida punzante"
    }
   ],
   "correct_answer": "D",
-  "explanation": "Además de por el agente lesivo y por la contaminación, la clase clasifica las heridas según la profundidad de los tejidos afectados: abrasión, laceración, avulsión y atrición. Opción A: la laceración supone pérdida de la integridad cutánea y, a veces, del tejido subcutáneo y muscular. Opción B: la avulsión es un desgarro tisular, como el scalp, con arrancamiento de tejidos. Opción C: la atrición es una pérdida extensa de tejidos por aplastamiento (crush). Opción D: es correcta; la abrasión es la afectación epidérmica, equivalente a escoriación o escarificación. Opción E: la herida punzante se clasifica por el agente (estilete, aguja) y predomina la profundidad, al contrario que aquí. Punto de enseñanza: Por tejido afectado: abrasión (epidermis), laceración (piel ± subcutáneo y músculo), avulsión (desgarro, scalp) y atrición (crush).",
+  "explanation": "Además de por el agente lesivo y por la contaminación, la clase clasifica las heridas según la profundidad de los tejidos afectados: abrasión, laceración, avulsión y atrición. En el caso del niño, el raspado contra el asfalto solo afecta a la capa más superficial de la piel, sin pérdida de tejido subcutáneo, y los pequeños puntos sangrantes son típicos de esa lesión epidérmica. Opción A: la laceración supone pérdida de la integridad cutánea y, a veces, del tejido subcutáneo y muscular. Opción B: la avulsión es un desgarro tisular, como el scalp, con arrancamiento de tejidos. Opción C: la atrición es una pérdida extensa de tejidos por aplastamiento (crush). Opción D: es correcta; la abrasión es la afectación epidérmica, equivalente a escoriación o escarificación. Punto de enseñanza: Por tejido afectado: abrasión (epidermis), laceración (piel ± subcutáneo y músculo), avulsión (desgarro, scalp) y atrición (crush).",
   "teaching_point": "Por tejido afectado: abrasión (epidermis), laceración (piel ± subcutáneo y músculo), avulsión (desgarro, scalp) y atrición (crush).",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -423,19 +387,15 @@
    },
    {
     "id": "C",
-    "text": "La transformación precoz de la hemoglobina en bilirrubina"
-   },
-   {
-    "id": "D",
     "text": "La formación de un hematoma a tensión que comprime los nervios sensitivos"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La necrosis de las terminaciones nerviosas por la contusión"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La clase describe una respuesta vascular refleja en dos fases tras la contusión: una vasoconstricción pasajera inicial y una vasodilatación posterior con respuesta inflamatoria aguda. Opción A: la vasodilatación es la segunda fase, dura varios días y se acompaña de inflamación y dolor, no de su ausencia. Opción B: es correcta; la fase de vasoconstricción o estupor vascular dura una o dos horas y conmociona las terminaciones nerviosas: «los golpes en caliente no duelen». Opción C: la transformación en bilirrubina ocurre en hematomas evolucionados y no explica la ausencia de dolor inmediato. Opción D: un hematoma a tensión tiende a aumentar el dolor, no a suprimirlo. Opción E: la necrosis es propia de la contusión de tercer grado y no explica la recuperación del dolor horas después. Punto de enseñanza: Contusión: vasoconstricción o estupor vascular de 1-2 horas («los golpes en caliente no duelen»), seguida de vasodilatación inflamatoria de varios días.",
+  "explanation": "La clase describe una respuesta vascular refleja en dos fases tras la contusión: una vasoconstricción pasajera inicial y una vasodilatación posterior con respuesta inflamatoria aguda. Opción A: la vasodilatación es la segunda fase, dura varios días y se acompaña de inflamación y dolor, no de su ausencia. Opción B: es correcta; la fase de vasoconstricción o estupor vascular dura una o dos horas y conmociona las terminaciones nerviosas: «los golpes en caliente no duelen». Opción C: un hematoma a tensión tiende a aumentar el dolor, no a suprimirlo. Opción D: la necrosis es propia de la contusión de tercer grado y no explica la recuperación del dolor horas después. Punto de enseñanza: Contusión: vasoconstricción o estupor vascular de 1-2 horas («los golpes en caliente no duelen»), seguida de vasodilatación inflamatoria de varios días.",
   "teaching_point": "Contusión: vasoconstricción o estupor vascular de 1-2 horas («los golpes en caliente no duelen»), seguida de vasodilatación inflamatoria de varios días.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -473,14 +433,10 @@
    {
     "id": "D",
     "text": "La perpendicular separa más sus bordes que la paralela"
-   },
-   {
-    "id": "E",
-    "text": "Ninguna separa sus bordes, porque la piel no se retrae tras una herida"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La separación de los bordes es uno de los tres síntomas de las heridas y depende de la retracción de las partes blandas, mayor en la piel, y de la orientación de sus fibras elásticas. Opción A: la clase señala que la orientación respecto a las fibras elásticas sí determina la separación, no solo la profundidad. Opción B: invierte la regla: la herida paralela a las fibras separa poco sus bordes. Opción C: la herida perpendicular no libera tensión; al contrario, sus bordes se separan más. Opción D: es correcta; si la herida es perpendicular a las líneas de Langer sus bordes se separan más, y si es paralela se separan poco. Opción E: la clase afirma que las partes blandas se retraen, y más la piel que los planos profundos. Punto de enseñanza: Herida paralela a las líneas de Langer: bordes poco separados; perpendicular: separación mayor.",
+  "explanation": "La separación de los bordes es uno de los tres síntomas de las heridas y depende de la retracción de las partes blandas, mayor en la piel, y de la orientación de sus fibras elásticas. Opción A: la clase señala que la orientación respecto a las fibras elásticas sí determina la separación, no solo la profundidad. Opción B: invierte la regla: la herida paralela a las fibras separa poco sus bordes. Opción C: la herida perpendicular no libera tensión; al contrario, sus bordes se separan más. Opción D: es correcta; si la herida es perpendicular a las líneas de Langer sus bordes se separan más, y si es paralela se separan poco. Punto de enseñanza: Herida paralela a las líneas de Langer: bordes poco separados; perpendicular: separación mayor.",
   "teaching_point": "Herida paralela a las líneas de Langer: bordes poco separados; perpendicular: separación mayor.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -518,14 +474,10 @@
    {
     "id": "D",
     "text": "Desbridamiento inmediato y cierre por segunda intención"
-   },
-   {
-    "id": "E",
-    "text": "Reposo absoluto y, si es mayor, escisión de la piel suprayacente"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El tratamiento de la contusión se escalona por grados: frío en el primero, compresión en el segundo y manejo de herida contusa en el tercero, sin olvidar las lesiones internas. Opción A: la clase reserva antiinflamatorios o corticoides para edema importante y solo durante dos o tres días. Opción B: es correcta; en las de segundo grado suele bastar la compresión, y si el hematoma es mayor se puede recurrir a la punción o al drenaje, cuidando la infección. Opción C: el agua fría, el hielo o la clorhexidina se indican en el primer grado; los antibióticos no son el escalón ante un hematoma mayor. Opción D: el desbridamiento corresponde a la contusión de tercer grado, que se trata como una herida contusa. Opción E: no se indica escisión cutánea; la piel está íntegra y el problema es la colección. Punto de enseñanza: Contusión de 2.º grado: compresión; si el hematoma es grande, punción o drenaje con precaución por el riesgo de infección.",
+  "explanation": "El tratamiento de la contusión se escalona por grados: frío en el primero, compresión en el segundo y manejo de herida contusa en el tercero, sin olvidar las lesiones internas. Opción A: la clase reserva antiinflamatorios o corticoides para edema importante y solo durante dos o tres días. Opción B: es correcta; en las de segundo grado suele bastar la compresión, y si el hematoma es mayor se puede recurrir a la punción o al drenaje, cuidando la infección. Opción C: el agua fría, el hielo o la clorhexidina se indican en el primer grado; los antibióticos no son el escalón ante un hematoma mayor. Opción D: el desbridamiento corresponde a la contusión de tercer grado, que se trata como una herida contusa. Punto de enseñanza: Contusión de 2.º grado: compresión; si el hematoma es grande, punción o drenaje con precaución por el riesgo de infección.",
   "teaching_point": "Contusión de 2.º grado: compresión; si el hematoma es grande, punción o drenaje con precaución por el riesgo de infección.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -550,27 +502,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Scalp, abrasión; crush, laceración"
-   },
-   {
-    "id": "B",
     "text": "Scalp, laceración; crush, avulsión"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Scalp, atrición; crush, avulsión"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Scalp, avulsión; crush, laceración"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Scalp, avulsión; crush, atrición"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "Las cuatro categorías por tejidos afectados van de menor a mayor gravedad: abrasión epidérmica, laceración, avulsión con desgarro y atrición con pérdida extensa de tejido. Opción A: la abrasión es la afectación epidérmica (escoriación) y la laceración es la herida común; ninguna corresponde a los términos citados. Opción B: la laceración es la pérdida de integridad cutánea, no el scalp; y el crush no es una avulsión. Opción C: invierte las categorías: el scalp es una avulsión y el crush una atrición. Opción D: el scalp sí es una avulsión, pero el crush no es una laceración sino una atrición. Opción E: es correcta; la avulsión es el desgarro tisular (scalp) y la atrición la pérdida extensa de tejidos por aplastamiento (crush). Punto de enseñanza: Avulsión = desgarro tisular (scalp); atrición = pérdida extensa de tejido por aplastamiento (crush).",
+  "correct_answer": "D",
+  "explanation": "Las cuatro categorías por tejidos afectados van de menor a mayor gravedad: abrasión epidérmica, laceración, avulsión con desgarro y atrición con pérdida extensa de tejido. Los términos ingleses ayudan a fijar las dos categorías más graves. Opción A: la laceración es la pérdida de integridad cutánea, no el scalp; y el crush no es una avulsión. Opción B: invierte las categorías: el scalp es una avulsión y el crush una atrición. Opción C: el scalp sí es una avulsión, pero el crush no es una laceración sino una atrición. Opción D: es correcta; la avulsión es el desgarro tisular (scalp) y la atrición la pérdida extensa de tejidos por aplastamiento (crush). Punto de enseñanza: Avulsión = desgarro tisular (scalp); atrición = pérdida extensa de tejido por aplastamiento (crush).",
   "teaching_point": "Avulsión = desgarro tisular (scalp); atrición = pérdida extensa de tejido por aplastamiento (crush).",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -608,14 +556,10 @@
    {
     "id": "D",
     "text": "La necrosis muscular extensa propia de la contusión de tercer grado"
-   },
-   {
-    "id": "E",
-    "text": "La calcificación de la cáscara fibrosa del hematoma"
    }
   ],
   "correct_answer": "C",
-  "explanation": "En los hematomas la hemoglobina extravasada se degrada; la clase señala que en los inveterados aparecen cristales de bilirrubina y que la reabsorción de los grandes puede producir un tinte subictérico. Opción A: la infección del hematoma produce abscesificación, con dolor y signos inflamatorios, no un tinte subictérico generalizado. Opción B: la clase cita la oxidación por el aire para explicar que la sangre conjuntival persista roja, no la ictericia. Opción C: es correcta; la hemoglobina se transforma en bilirrubina, y en la reabsorción de grandes hematomas no es infrecuente un tinte subictérico. Opción D: la necrosis de tercer grado produce escara local, no un tinte amarillento de piel y conjuntivas. Opción E: la cáscara fibrosa calcificada es una evolución local y tardía del hematoma, sin repercusión cromática general. Punto de enseñanza: La reabsorción de grandes hematomas puede producir un tinte subictérico por transformación de la hemoglobina en bilirrubina.",
+  "explanation": "En los hematomas la hemoglobina extravasada se degrada; la clase señala que en los inveterados aparecen cristales de bilirrubina y que la reabsorción de los grandes puede producir un tinte subictérico. Opción A: la infección del hematoma produce abscesificación, con dolor y signos inflamatorios, no un tinte subictérico generalizado. Opción B: la clase cita la oxidación por el aire para explicar que la sangre conjuntival persista roja, no la ictericia. Opción C: es correcta; la hemoglobina se transforma en bilirrubina, y en la reabsorción de grandes hematomas no es infrecuente un tinte subictérico. Opción D: la necrosis de tercer grado produce escara local, no un tinte amarillento de piel y conjuntivas. Punto de enseñanza: La reabsorción de grandes hematomas puede producir un tinte subictérico por transformación de la hemoglobina en bilirrubina.",
   "teaching_point": "La reabsorción de grandes hematomas puede producir un tinte subictérico por transformación de la hemoglobina en bilirrubina.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -648,19 +592,15 @@
    },
    {
     "id": "C",
-    "text": "La intensidad del dolor es constante entre individuos para una misma lesión"
-   },
-   {
-    "id": "D",
     "text": "Las heridas de los dedos duelen menos por su escasa inervación cutánea"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La velocidad con que se produce la herida no influye en el dolor percibido"
    }
   ],
   "correct_answer": "A",
-  "explanation": "El dolor de una herida se debe a la irritación de las terminaciones nerviosas y su intensidad varía con la región, el agente, la velocidad del traumatismo, el estado del paciente y un factor individual. Opción A: es correcta; la clase afirma que una herida punzante o incisa duele menos que una contusa y que, por la velocidad, una herida de bala puede ser indolora. Opción B: invierte la relación: la herida contusa es la más dolorosa de las tres según la clase. Opción C: la clase subraya un factor individual muy variable: el mismo pinchazo duele mucho a unos y apenas a otros. Opción D: los dedos son más dolorosos precisamente por la riqueza de su inervación. Opción E: la velocidad sí influye: cuanto más rápida la lesión, menos dolor, como en la herida de bala. Punto de enseñanza: El dolor de la herida depende de la región, el agente (contusa > incisa o punzante), la velocidad, el estado del paciente y la sensibilidad individual.",
+  "explanation": "El dolor de una herida se debe a la irritación de las terminaciones nerviosas y su intensidad varía con la región, el agente, la velocidad del traumatismo, el estado del paciente y un factor individual. Opción A: es correcta; la clase afirma que una herida punzante o incisa duele menos que una contusa y que, por la velocidad, una herida de bala puede ser indolora. Opción B: invierte la relación: la herida contusa es la más dolorosa de las tres según la clase. Opción C: los dedos son más dolorosos precisamente por la riqueza de su inervación. Opción D: la velocidad sí influye: cuanto más rápida la lesión, menos dolor, como en la herida de bala. Punto de enseñanza: El dolor de la herida depende de la región, el agente (contusa > incisa o punzante), la velocidad, el estado del paciente y la sensibilidad individual.",
   "teaching_point": "El dolor de la herida depende de la región, el agente (contusa > incisa o punzante), la velocidad, el estado del paciente y la sensibilidad individual.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -673,5 +613,224 @@
    "agente traumatizante"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T02-C001",
+  "tema": 2,
+  "bloque": "heridas",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La clase abre el tema definiendo qué es un traumatismo antes de distinguir los distintos tipos de energía que pueden producirlo. Defina, en un máximo de veinte palabras, el concepto de traumatismo.",
+  "respuesta_canonica": "Efecto de un agente externo que actúa bruscamente sobre una zona del cuerpo superando la resistencia de sus tejidos",
+  "aceptadas": [
+   "agente externo que actúa de forma brusca sobre una zona corporal y supera la resistencia tisular",
+   "lesión por un agente externo que actúa bruscamente y vence la resistencia de los tejidos de una zona corporal",
+   "acción brusca de un agente externo sobre una parte del cuerpo que supera la resistencia de los tejidos"
+  ],
+  "conceptos_clave": [
+   "agente externo",
+   "brusca",
+   "resistencia"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase define el traumatismo como el efecto producido por un agente externo que actúa de una manera brusca sobre una zona determinada del cuerpo, logrando superar la resistencia de los tejidos sobre los que actúa. La definición tiene tres elementos que conviene recordar juntos: el origen externo del agente, la brusquedad de su acción y el hecho de que la energía aplicada vence la resistencia tisular, porque si no la supera no hay lesión. La energía puede ser física, ya sea mecánica, térmica, eléctrica o por radiación, o química. Los traumatismos mecánicos, que son los que ocupan el resto del tema, se dividen en contusiones o traumatismos cerrados y heridas o traumatismos abiertos. Se considera acertada la respuesta que recoja un agente externo de acción brusca que supera la resistencia de los tejidos de una zona del cuerpo.",
+  "teaching_point": "Traumatismo: agente externo, acción brusca y energía que supera la resistencia de los tejidos.",
+  "guideline_ref": "Parrilla Paricio P, Landa García JI, eds. Cirugía AEC. 2.ª ed. Madrid: Editorial Médica Panamericana; 2010.",
+  "fuente_clase": {
+   "archivo": "1.- CONTUSIONES Y HERIDAS DUJOVNE 2026-2027.pptx",
+   "pagina": 3
+  },
+  "tags": [
+   "traumatismo",
+   "concepto"
+  ]
+ },
+ {
+  "id": "T02-C002",
+  "tema": 2,
+  "bloque": "heridas",
+  "formato": "corta",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "Los instrumentos contundentes tienen superficie roma y lesionan por un impacto violento por o contra objetos duros. Clasifique, en un máximo de veinte palabras, los artefactos contundentes según la clase, con un ejemplo de cada tipo.",
+  "respuesta_canonica": "Naturales, como los dientes; improvisados, como herramientas o un bastón; y preparados, diseñados expresamente para golpear",
+  "aceptadas": [
+   "naturales (órganos del cuerpo, dientes), improvisados (candelabro, bastón, herramientas) y preparados (diseñados para ese fin)",
+   "naturales como los dientes, improvisados como un bastón y preparados o diseñados específicamente para causar daño",
+   "órganos del cuerpo o naturales, objetos improvisados diseñados para otra cosa y preparados para golpear"
+  ],
+  "conceptos_clave": [
+   "naturales",
+   "improvisados",
+   "preparados"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase define los artefactos o instrumentos contundentes como aquellos de superficie roma que causan daño corporal superficial o profundo por un impacto violento por o contra objetos duros, y los divide en tres grupos. Los naturales son órganos del propio cuerpo, y la clase subraya los dientes como ejemplo de agente contundente que a menudo se olvida. Los improvisados son objetos diseñados para otros fines que se utilizan accidentalmente como contundentes, como herramientas, candelabros o un bastón. Los preparados son los diseñados especialmente para producir ese efecto. Esta clasificación se distingue de la de las armas blancas, que lesionan por deslizamiento, si son cortantes, o por compresión, si son punzantes, y de las armas de fuego. Se considera acertada la respuesta que enumere los tres tipos, naturales, improvisados y preparados, aunque los ejemplos varíen.",
+  "teaching_point": "Contundentes: naturales (dientes), improvisados (bastón, herramientas) y preparados para golpear.",
+  "guideline_ref": "Parrilla Paricio P, Landa García JI, eds. Cirugía AEC. 2.ª ed. Madrid: Editorial Médica Panamericana; 2010.",
+  "fuente_clase": {
+   "archivo": "1.- CONTUSIONES Y HERIDAS DUJOVNE 2026-2027.pptx",
+   "pagina": 9
+  },
+  "tags": [
+   "traumatismo mecánico",
+   "instrumentos contundentes"
+  ]
+ },
+ {
+  "id": "T02-C003",
+  "tema": 2,
+  "bloque": "heridas",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En la clasificación de las heridas según el agente lesivo, la herida contusa tiene un aspecto y unos riesgos muy distintos de los de la herida incisa. Describa, en un máximo de veinte palabras, las características de la herida contusa.",
+  "respuesta_canonica": "Bordes irregulares y magullados con mortificación, poco sangrado, posible necrosis y cuerpos extraños que favorecen la infección",
+  "aceptadas": [
+   "bordes irregulares, magullados y mortificados, sangra poco, puede necrosarse y contener cuerpos extraños con riesgo de infección",
+   "herida de bordes irregulares y magullados, poco sangrante, con riesgo de necrosis y cuerpos extraños",
+   "bordes irregulares y contundidos, escaso sangrado, necrosis de los bordes y cuerpos extraños como vía de infección"
+  ],
+  "conceptos_clave": [
+   "irregulares",
+   "magullados",
+   "necrosis",
+   "cuerpos extraños"
+  ],
+  "max_palabras": 20,
+  "explanation": "La herida contusa la produce un agente romo que aplasta los tejidos al romper la piel, de modo que sus bordes son irregulares, magullados y con mortificación. A diferencia de la herida incisa, de bordes limpios, regulares y rectos y muy sangrante, la contusa sangra poco, porque los vasos se aplastan y trombosan en lugar de seccionarse limpiamente. Ese mismo daño de los bordes explica que pueda presentar necrosis. Además, con frecuencia contiene cuerpos extraños, que son una vía importante de infección. Por eso su tratamiento exige una limpieza cuidadosa y la eliminación del tejido desvitalizado, y por eso es la que peor cicatriza. Cuando se combinan ambos mecanismos la clase habla de herida inciso-contusa, a menudo anfractuosa. Se considera acertada la respuesta que recoja los bordes irregulares y magullados, la necrosis y los cuerpos extraños como riesgo de infección.",
+  "teaching_point": "Herida contusa: bordes irregulares y magullados, sangra poco, se necrosa y lleva cuerpos extraños que la infectan.",
+  "guideline_ref": "Parrilla Paricio P, Landa García JI, eds. Cirugía AEC. 2.ª ed. Madrid: Editorial Médica Panamericana; 2010.",
+  "fuente_clase": {
+   "archivo": "1.- CONTUSIONES Y HERIDAS DUJOVNE 2026-2027.pptx",
+   "pagina": 29
+  },
+  "tags": [
+   "heridas",
+   "herida contusa"
+  ]
+ },
+ {
+  "id": "T02-C004",
+  "tema": 2,
+  "bloque": "heridas",
+  "formato": "corta",
+  "categoria": "clasificacion",
+  "difficulty": "intermedia",
+  "stem": "Una nefrectomía o una resección selectiva de colon generan una herida quirúrgica con un riesgo de infección intermedio. Defina, en un máximo de veinte palabras, la herida limpia-contaminada, su frecuencia de infección y la conducta antibiótica que indica la clase.",
+  "respuesta_canonica": "Apertura del tubo digestivo, respiratorio o urinario, contaminación endógena, infección del 5-15 % y profilaxis antibiótica",
+  "aceptadas": [
+   "se abre el tracto digestivo, respiratorio o urinario; infección entre el 5 y el 15 %; requiere profilaxis antibiótica",
+   "herida con apertura de vía digestiva, respiratoria o urinaria por flora endógena; 5-15 % de infección; profilaxis",
+   "apertura controlada de tubo digestivo, vía aérea o urinaria, riesgo del 5 al 15 %, con profilaxis antibiótica"
+  ],
+  "conceptos_clave": [
+   "apertura",
+   "tubo digestivo",
+   "profilaxis"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clasificación de las heridas según la contaminación ordena el riesgo de infección de menor a mayor: limpia, limpia-contaminada, contaminada y sucia. La herida limpia-contaminada es aquella en la que se ha abierto el tubo digestivo, el tracto respiratorio o el tracto urinario; como dentro de ellos hay flora que puede salir y proliferar, se consideran potencialmente contaminadas. El origen de la contaminación es la colonización endógena del propio paciente, y no el ambiente del quirófano como en la herida limpia. Su frecuencia de infección se sitúa entre el 5 y el 15 %, y la conducta que indica la clase es la profilaxis antibiótica, frente al tratamiento antibiótico de la contaminada. Ejemplos de la clase son la nefrectomía, la resección selectiva de colon y la neumonectomía. Se considera acertada la respuesta que recoja la apertura de un tracto con flora y la indicación de profilaxis antibiótica.",
+  "teaching_point": "Limpia-contaminada: se abre digestivo, respiratorio o urinario; flora endógena, 5-15 % de infección y profilaxis antibiótica.",
+  "guideline_ref": "Mangram AJ, Horan TC, Pearson ML, Silver LC, Jarvis WR. Guideline for prevention of surgical site infection, 1999. Infect Control Hosp Epidemiol. 1999;20(4):250-78.",
+  "fuente_clase": {
+   "archivo": "1.- CONTUSIONES Y HERIDAS DUJOVNE 2026-2027.pptx",
+   "pagina": 42
+  },
+  "tags": [
+   "heridas",
+   "contaminación",
+   "profilaxis antibiótica"
+  ]
+ },
+ {
+  "id": "T02-L001",
+  "tema": 2,
+  "bloque": "heridas",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Un motorista de 41 años sufre una caída con deslizamiento sobre el asfalto. Tiene un amplio cardenal en el muslo y, días después, una tumefacción fluctuante en la región trocantérea con la piel íntegra. Exponga, en un máximo de 350 palabras, las contusiones: concepto y grados, fisiopatología de la reacción vascular, evolución y complicaciones de la equimosis y del hematoma, el diagnóstico de la colección trocantérea y el tratamiento según el grado, incluida la precaución que exige toda contusión.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Define la contusión como traumatismo cerrado sin rotura de la piel",
+    "puntos": 0.25,
+    "claves": [
+     "traumatismo cerrado",
+     "instrumento romo"
+    ]
+   },
+   {
+    "elemento": "Describe los tres grados de contusión: equimosis, hematoma y aplastamiento con necrosis",
+    "puntos": 0.5,
+    "claves": [
+     "primer grado",
+     "equimosis",
+     "hematoma",
+     "tercer grado"
+    ]
+   },
+   {
+    "elemento": "Explica la reacción vascular en dos fases: estupor vascular con analgesia inicial y vasodilatación inflamatoria",
+    "puntos": 0.5,
+    "claves": [
+     "vasoconstricción",
+     "estupor vascular",
+     "vasodilatación"
+    ]
+   },
+   {
+    "elemento": "Expone la evolución de la equimosis y las complicaciones del hematoma (cáscara fibrosa, infección, bilirrubina)",
+    "puntos": 0.5,
+    "claves": [
+     "hemoglobina",
+     "cáscara fibrosa",
+     "abscesificarse",
+     "bilirrubina"
+    ]
+   },
+   {
+    "elemento": "Identifica el derrame seroso de Morel-Lavallée y su mecanismo",
+    "puntos": 0.5,
+    "claves": [
+     "Morel-Lavallée",
+     "fascia profunda",
+     "linfáticos"
+    ]
+   },
+   {
+    "elemento": "Indica el tratamiento por grados: frío, compresión, punción o drenaje y antiinflamatorios",
+    "puntos": 0.5,
+    "claves": [
+     "hielo",
+     "compresión",
+     "punción",
+     "drenaje"
+    ]
+   },
+   {
+    "elemento": "Recuerda que ante toda contusión deben descartarse lesiones internas",
+    "puntos": 0.25,
+    "claves": [
+     "lesiones internas",
+     "fracturas"
+    ]
+   }
+  ],
+  "respuesta_modelo": "La contusión es un traumatismo cerrado, sin rotura de la piel, producido por el choque de un instrumento romo contra el organismo. Se clasifica en tres grados. En la de primer grado se afecta la zona cutánea superficial y se rompen pequeños vasos, lo que produce equimosis. En la de segundo grado se afectan capas más profundas y se rompen vasos mayores, de modo que la sangre se colecciona en un hematoma. En la de tercer grado el impacto aplasta intensamente grasa y músculo, y puede afectar a nervios y huesos; la piel se vuelve frágil y los tejidos pueden necrosarse. La fisiopatología comienza con una reacción vascular refleja en dos fases. La fase de vasoconstricción o estupor vascular es pasajera, dura una o dos horas, evita la pérdida de sangre y conmociona las terminaciones nerviosas: los golpes en caliente no duelen. Le sigue la fase de vasodilatación, que dura varios días, con destrucción celular y liberación de mediadores que desencadenan una respuesta inflamatoria aguda y edema. La equimosis cambia de color por la transformación de la hemoglobina: roja oscura, negra, azul, verdosa y amarilla. El hematoma es una tumefacción fluctuante que se coagula en la periferia; puede rodearse de una cáscara fibrosa calcificable, infectarse y abscesificarse, y en su reabsorción la hemoglobina pasa a bilirrubina, con posible tinte subictérico. En este motorista, con deslizamiento sobre el asfalto y colección fluctuante trocantérea, debe pensarse en un derrame seroso de Morel-Lavallée: separación de la piel respecto de la fascia profunda por rotura de vasos sanguíneos y linfáticos. El tratamiento depende del grado. En el primero bastan agua fría o hielo. En el segundo suele ser suficiente la compresión, y si el hematoma es mayor se recurre a la punción o al drenaje, vigilando la infección; el Morel-Lavallée leve se trata con vendaje compresivo y el importante con aspiración o drenaje. Si hay edema importante son útiles los antiinflamatorios. El tercer grado se trata como una herida contusa. Ante cualquier contusión hay que pensar siempre en posibles lesiones internas, como fracturas o roturas de órganos.",
+  "explanation": "La pregunta evalúa si el alumno entiende la contusión como un proceso que evoluciona en el tiempo y no como una lista de grados. Se espera que relacione cada grado con su lesión vascular y tisular, que explique por qué un golpe apenas duele al principio y duele horas después, y que sepa qué ocurre con la sangre extravasada. El caso obliga a reconocer el derrame de Morel-Lavallée, que muchos alumnos confunden con un absceso o con un simple hematoma subcutáneo, olvidando el mecanismo de cizallamiento y su localización trocantérea típica. Otro error frecuente es proponer el mismo tratamiento para todos los grados o recomendar el drenaje sistemático de cualquier hematoma. Por último, se penaliza no mencionar la obligación de descartar fracturas y lesiones de órganos internos, que es la advertencia con la que la clase cierra el tratamiento de las contusiones.",
+  "teaching_point": "Contusión: tres grados, estupor vascular y vasodilatación, hematoma que evoluciona y tratamiento escalonado; siempre descartar lesiones internas.",
+  "guideline_ref": "Parrilla Paricio P, Landa García JI, eds. Cirugía AEC. 2.ª ed. Madrid: Editorial Médica Panamericana; 2010.",
+  "fuente_clase": {
+   "archivo": "1.- CONTUSIONES Y HERIDAS DUJOVNE 2026-2027.pptx",
+   "pagina": 11
+  },
+  "tags": [
+   "contusión",
+   "hematoma",
+   "Morel-Lavallée"
+  ]
  }
 ]

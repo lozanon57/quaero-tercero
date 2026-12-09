@@ -23,14 +23,10 @@
    {
     "id": "D",
     "text": "TP53"
-   },
-   {
-    "id": "E",
-    "text": "HER2"
    }
   ],
   "correct_answer": "D",
-  "explanation": "El tumor primario nace de una lesión del genoma. Los protooncogenes se convierten en oncogenes con ganancia de función, mientras que los genes supresores contribuyen al cáncer cuando pierden su función. Opción A: RAS es un protooncogén que, mutado, se convierte en oncogén por ganancia de función. Opción B: BRAF figura en la clase entre los protooncogenes con ganancia de función. Opción C: EGFR es un receptor de factor de crecimiento incluido entre los protooncogenes. Opción D: es correcta; TP53, junto con APC, RB1 y SMAD4, es un gen supresor cuya pérdida de función favorece el cáncer. Opción E: HER2 es un protooncogén; su amplificación es una ganancia de función. Punto de enseñanza: Oncogenes por ganancia de función: RAS, BRAF, EGFR, HER2, MYC. Supresores por pérdida de función: APC, TP53, RB1, SMAD4.",
+  "explanation": "El tumor primario nace de una lesión del genoma. Los protooncogenes se convierten en oncogenes con ganancia de función, mientras que los genes supresores contribuyen al cáncer cuando pierden su función. La reparación del ADN (MMR, BRCA1/2) y la epigenética son otros mecanismos que recoge la clase. Opción A: RAS es un protooncogén que, mutado, se convierte en oncogén por ganancia de función. Opción B: BRAF figura en la clase entre los protooncogenes con ganancia de función. Opción C: EGFR es un receptor de factor de crecimiento incluido entre los protooncogenes. Opción D: es correcta; TP53, junto con APC, RB1 y SMAD4, es un gen supresor cuya pérdida de función favorece el cáncer. Punto de enseñanza: Oncogenes por ganancia de función: RAS, BRAF, EGFR, HER2, MYC. Supresores por pérdida de función: APC, TP53, RB1, SMAD4.",
   "teaching_point": "Oncogenes por ganancia de función: RAS, BRAF, EGFR, HER2, MYC. Supresores por pérdida de función: APC, TP53, RB1, SMAD4.",
   "guideline_ref": "DeVita, Hellman, and Rosenberg's Cancer: Principles and Practice of Oncology, 12.ª ed.",
   "fuente_clase": {
@@ -69,14 +65,10 @@
    {
     "id": "D",
     "text": "Colon por la semilla y el suelo de Paget; melanoma ocular por el filtro capilar de Ewing"
-   },
-   {
-    "id": "E",
-    "text": "Colon por diseminación linfática; melanoma ocular por contigüidad"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La cascada metastásica pasa por invasión, intravasación, supervivencia circulatoria, extravasación y colonización. Dos teorías explican el órgano de destino: una mecánica y otra biológica. Opción A: el colon sí se explica por el filtro capilar (drenaje portal al hígado), pero el melanoma ocular no tiene un primer filtro hepático anatómico; la clase lo pone como ejemplo de Paget. Opción B: es correcta; el colon drena por la porta al primer lecho capilar, el hígado (Ewing), mientras que el tropismo del melanoma ocular por el hígado se explica por la interacción biológica entre célula y órgano (Paget). Opción C: el colon-hígado es el ejemplo que la clase usa para el modelo mecánico de Ewing, no para Paget. Opción D: invierte los ejemplos de la clase: mama-hueso y melanoma ocular-hígado son Paget; colon-hígado y sarcoma-pulmón son Ewing. Opción E: la pregunta trata de la diseminación hematógena; ni la vía linfática ni la contigüidad explican las metástasis hepáticas de estos tumores. Punto de enseñanza: Paget (semilla y suelo, 1889): mama-hueso, melanoma ocular-hígado. Ewing (primer filtro capilar, 1928): colon-hígado, sarcoma-pulmón.",
+  "explanation": "La cascada metastásica pasa por invasión, intravasación, supervivencia circulatoria, extravasación y colonización. Dos teorías explican el órgano de destino: una mecánica y otra biológica. Opción A: el colon sí se explica por el filtro capilar (drenaje portal al hígado), pero el melanoma ocular no tiene un primer filtro hepático anatómico; la clase lo pone como ejemplo de Paget. Opción B: es correcta; el colon drena por la porta al primer lecho capilar, el hígado (Ewing), mientras que el tropismo del melanoma ocular por el hígado se explica por la interacción biológica entre célula y órgano (Paget). Opción C: el colon-hígado es el ejemplo que la clase usa para el modelo mecánico de Ewing, no para Paget. Opción D: invierte los ejemplos de la clase: mama-hueso y melanoma ocular-hígado son Paget; colon-hígado y sarcoma-pulmón son Ewing. Punto de enseñanza: Paget (semilla y suelo, 1889): mama-hueso, melanoma ocular-hígado. Ewing (primer filtro capilar, 1928): colon-hígado, sarcoma-pulmón.",
   "teaching_point": "Paget (semilla y suelo, 1889): mama-hueso, melanoma ocular-hígado. Ewing (primer filtro capilar, 1928): colon-hígado, sarcoma-pulmón.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -110,19 +102,15 @@
    },
    {
     "id": "C",
-    "text": "Pólipo pediculado de 5 mm"
-   },
-   {
-    "id": "D",
     "text": "Pólipo hiperplásico de cualquier tamaño"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Adenoma velloso mayor de 2 cm"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "Los adenomas acumulan mutaciones y desarrollan displasia progresiva hasta el carcinoma. El pico de pólipos a los 50 años y de carcinoma a los 60 sugiere unos 10 años para completar la secuencia. Opción A: el adenoma tubular menor de 1 cm tiene un riesgo inferior al 5 %. Opción B: el adenoma tubular de 1-2 cm tiene un riesgo superior al 30 %, pero no llega al 50 %. Opción C: un pólipo de 5 mm tiene un riesgo bajo; la forma pediculada además facilita su extirpación con asa. Opción D: la clase no da cifras de riesgo para pólipos hiperplásicos; no es la respuesta respaldada. Opción E: es correcta; el adenoma velloso mayor de 2 cm tiene un riesgo de cáncer superior al 50 %. Punto de enseñanza: Riesgo de cáncer en adenomas: tubular < 1 cm < 5 %; 1-2 cm > 30 %; velloso > 2 cm > 50 %.",
+  "correct_answer": "D",
+  "explanation": "Los adenomas acumulan mutaciones y desarrollan displasia progresiva hasta el carcinoma. El pico de pólipos a los 50 años y de carcinoma a los 60 sugiere unos 10 años para completar la secuencia. Opción A: el adenoma tubular menor de 1 cm tiene un riesgo inferior al 5 %. Opción B: el adenoma tubular de 1-2 cm tiene un riesgo superior al 30 %, pero no llega al 50 %. Opción C: la clase no da cifras de riesgo para pólipos hiperplásicos; no es la respuesta respaldada. Opción D: es correcta; el adenoma velloso mayor de 2 cm tiene un riesgo de cáncer superior al 50 %. Punto de enseñanza: Riesgo de cáncer en adenomas: tubular < 1 cm < 5 %; 1-2 cm > 30 %; velloso > 2 cm > 50 %.",
   "teaching_point": "Riesgo de cáncer en adenomas: tubular < 1 cm < 5 %; 1-2 cm > 30 %; velloso > 2 cm > 50 %.",
   "guideline_ref": "Fearon ER, Vogelstein B. A genetic model for colorectal tumorigenesis. Cell. 1990;61:759-767",
   "fuente_clase": {
@@ -160,14 +148,10 @@
    {
     "id": "D",
     "text": "Mutación germinal de BRCA1 (17q21)"
-   },
-   {
-    "id": "E",
-    "text": "Amplificación somática del gen HER2"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La poliposis adenomatosa familiar es autosómica dominante, con incidencia de 1 por 10.000 nacidos, y en un 30 % la mutación es de novo, por lo que puede faltar la historia familiar. Opción A: es correcta; más de 100 adenomas en un adulto joven con hipertrofia congénita del epitelio pigmentario de la retina es una PAF clásica por mutación germinal de APC (5q21). Opción B: KRAS es un paso de la secuencia adenoma-carcinoma esporádica, pero no explica una poliposis de cientos de pólipos con manifestaciones extracolónicas. Opción C: la metilación de MLH1 origina la mayoría de los CCR esporádicos con inestabilidad de microsatélites, no una poliposis. Opción D: BRCA1 interviene en la recombinación homóloga y se asocia a otros cánceres, no a la PAF. Opción E: HER2 se amplifica en algunos tumores, pero no causa poliposis hereditaria. Punto de enseñanza: PAF clásica: autosómica dominante, gen APC (5q21), más de 100 adenomas en jóvenes, hipertrofia del epitelio pigmentario de la retina; un 30 % de novo.",
+  "explanation": "La poliposis adenomatosa familiar es autosómica dominante, con incidencia de 1 por 10.000 nacidos, y en un 30 % la mutación es de novo, por lo que puede faltar la historia familiar. Opción A: es correcta; más de 100 adenomas en un adulto joven con hipertrofia congénita del epitelio pigmentario de la retina es una PAF clásica por mutación germinal de APC (5q21). Opción B: KRAS es un paso de la secuencia adenoma-carcinoma esporádica, pero no explica una poliposis de cientos de pólipos con manifestaciones extracolónicas. Opción C: la metilación de MLH1 origina la mayoría de los CCR esporádicos con inestabilidad de microsatélites, no una poliposis. Opción D: BRCA1 interviene en la recombinación homóloga y se asocia a otros cánceres, no a la PAF. Punto de enseñanza: PAF clásica: autosómica dominante, gen APC (5q21), más de 100 adenomas en jóvenes, hipertrofia del epitelio pigmentario de la retina; un 30 % de novo.",
   "teaching_point": "PAF clásica: autosómica dominante, gen APC (5q21), más de 100 adenomas en jóvenes, hipertrofia del epitelio pigmentario de la retina; un 30 % de novo.",
   "guideline_ref": "NCCN Guidelines: Genetic/Familial High-Risk Assessment: Colorectal",
   "fuente_clase": {
@@ -205,14 +189,10 @@
    {
     "id": "D",
     "text": "Hemicolectomía derecha con vigilancia del recto"
-   },
-   {
-    "id": "E",
-    "text": "Sulindac y erlotinib como tratamiento definitivo"
    }
   ],
   "correct_answer": "C",
-  "explanation": "En la PAF todos los pacientes desarrollan cáncer colorrectal, por lo que el tratamiento es quirúrgico. La elección entre conservar o no el recto depende de la carga de pólipos rectales y de la localización de la mutación. Opción A: la colectomía total con anastomosis ileorrectal se reserva para mutaciones antes del codón 1250, con pocos pólipos rectales; aquí el recto está muy afectado. Opción B: la vigilancia endoscópica no basta en una enfermedad en la que todos los pacientes desarrollan cáncer. Opción C: es correcta; con muchos pólipos en el recto o mutación entre los codones 1250 y 1464 se indica coloproctectomía total con anastomosis ileoanal. Opción D: una resección parcial del colon deja colon y recto en riesgo; no es una opción en la PAF. Opción E: sulindac y erlotinib pueden disminuir los pólipos, pero no sustituyen a la cirugía. Punto de enseñanza: PAF: colectomía total + ileorrectal si la mutación es anterior al codón 1250; coloproctectomía + ileoanal si hay muchos pólipos rectales o mutación entre 1250 y 1464.",
+  "explanation": "En la PAF todos los pacientes desarrollan cáncer colorrectal, por lo que el tratamiento es quirúrgico. La elección entre conservar o no el recto depende de la carga de pólipos rectales y de la localización de la mutación. Opción A: la colectomía total con anastomosis ileorrectal se reserva para mutaciones antes del codón 1250, con pocos pólipos rectales; aquí el recto está muy afectado. Opción B: la vigilancia endoscópica no basta en una enfermedad en la que todos los pacientes desarrollan cáncer. Opción C: es correcta; con muchos pólipos en el recto o mutación entre los codones 1250 y 1464 se indica coloproctectomía total con anastomosis ileoanal. Opción D: una resección parcial del colon deja colon y recto en riesgo; no es una opción en la PAF. Punto de enseñanza: PAF: colectomía total + ileorrectal si la mutación es anterior al codón 1250; coloproctectomía + ileoanal si hay muchos pólipos rectales o mutación entre 1250 y 1464.",
   "teaching_point": "PAF: colectomía total + ileorrectal si la mutación es anterior al codón 1250; coloproctectomía + ileoanal si hay muchos pólipos rectales o mutación entre 1250 y 1464.",
   "guideline_ref": "NCCN Guidelines: Genetic/Familial High-Risk Assessment: Colorectal",
   "fuente_clase": {
@@ -249,15 +229,11 @@
    },
    {
     "id": "D",
-    "text": "Síndrome de Carney-Stratakis"
-   },
-   {
-    "id": "E",
     "text": "Síndrome de Gardner"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La clase recoge dos síndromes asociados a la PAF que añaden manifestaciones extracolónicas a la poliposis. Opción A: el síndrome de Turcot asocia a la PAF tumores cerebrales, no osteomas ni desmoides. Opción B: el síndrome de Lynch se debe a mutaciones de genes reparadores (MMR) y no se caracteriza por poliposis masiva. Opción C: Li-Fraumeni se debe a mutación de p53 y predispone a sarcomas y otros tumores, no a poliposis con osteomas. Opción D: Carney-Stratakis asocia GIST y paragangliomas por mutaciones de la succinato deshidrogenasa. Opción E: es correcta; el síndrome de Gardner añade a la PAF quistes epidérmicos, osteomas, tumores desmoides y neoplasias periampulares. Punto de enseñanza: Gardner = PAF + quistes epidérmicos, osteomas, desmoides y neoplasias periampulares. Turcot = PAF + tumores cerebrales.",
+  "correct_answer": "D",
+  "explanation": "La clase recoge dos síndromes asociados a la PAF que añaden manifestaciones extracolónicas a la poliposis. Ambos comparten la mutación germinal de APC y la poliposis colorrectal de la PAF clásica. Opción A: el síndrome de Turcot asocia a la PAF tumores cerebrales, no osteomas ni desmoides. Opción B: el síndrome de Lynch se debe a mutaciones de genes reparadores (MMR) y no se caracteriza por poliposis masiva. Opción C: Li-Fraumeni se debe a mutación de p53 y predispone a sarcomas y otros tumores, no a poliposis con osteomas. Opción D: es correcta; el síndrome de Gardner añade a la PAF quistes epidérmicos, osteomas, tumores desmoides y neoplasias periampulares. Punto de enseñanza: Gardner = PAF + quistes epidérmicos, osteomas, desmoides y neoplasias periampulares. Turcot = PAF + tumores cerebrales.",
   "teaching_point": "Gardner = PAF + quistes epidérmicos, osteomas, desmoides y neoplasias periampulares. Turcot = PAF + tumores cerebrales.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -296,14 +272,10 @@
    {
     "id": "D",
     "text": "Mutación germinal de TP53"
-   },
-   {
-    "id": "E",
-    "text": "Pérdida de E-cadherina por transición epitelio-mesénquima"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La inestabilidad de microsatélites aparece en un 15 % del cáncer colorrectal esporádico y en el síndrome de Lynch. En el esporádico, la clase la vincula al fenotipo metilador de islas CpG (CIMP). Opción A: es correcta; la metilación anormal de MLH1 (CIMP) origina la mayoría de los CCR esporádicos con MSI, típicamente en colon derecho, mujeres, tumores mucinosos y con mutación de BRAF. Opción B: APC se asocia a la PAF y a la vía clásica; no explica la inestabilidad de microsatélites. Opción C: HER2 se determina en la enfermedad metastásica, pero no causa la inestabilidad de microsatélites. Opción D: p53 se relaciona con Li-Fraumeni y la vía cromosómica, no con la MSI. Opción E: la pérdida de E-cadherina forma parte de la transición epitelio-mesénquima e invasión, no de la reparación del ADN. Punto de enseñanza: CCR esporádico con MSI: casi siempre por hipermetilación de MLH1 (CIMP), alteración epigenética con secuencia de ADN íntegra; colon derecho, mujer, mucinoso, BRAF.",
+  "explanation": "La inestabilidad de microsatélites aparece en un 15 % del cáncer colorrectal esporádico y en el síndrome de Lynch. En el esporádico, la clase la vincula al fenotipo metilador de islas CpG (CIMP). Opción A: es correcta; la metilación anormal de MLH1 (CIMP) origina la mayoría de los CCR esporádicos con MSI, típicamente en colon derecho, mujeres, tumores mucinosos y con mutación de BRAF. Opción B: APC se asocia a la PAF y a la vía clásica; no explica la inestabilidad de microsatélites. Opción C: HER2 se determina en la enfermedad metastásica, pero no causa la inestabilidad de microsatélites. Opción D: p53 se relaciona con Li-Fraumeni y la vía cromosómica, no con la MSI. Punto de enseñanza: CCR esporádico con MSI: casi siempre por hipermetilación de MLH1 (CIMP), alteración epigenética con secuencia de ADN íntegra; colon derecho, mujer, mucinoso, BRAF.",
   "teaching_point": "CCR esporádico con MSI: casi siempre por hipermetilación de MLH1 (CIMP), alteración epigenética con secuencia de ADN íntegra; colon derecho, mujer, mucinoso, BRAF.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -333,23 +305,19 @@
    },
    {
     "id": "B",
-    "text": "Se deben a mutaciones del gen APC en la línea germinal"
-   },
-   {
-    "id": "C",
     "text": "Mantienen la euploidía pese a acumular errores de replicación"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Se originan sobre todo en adenomas tubulares del colon izquierdo"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La alteración afecta a genes como KRAS, NRAS y BRAF"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "Los genes MMR (MLH1, MSH2, MSH3, MSH6, PMS1, PMS2) cuidan la integridad del ADN corrigiendo los errores de replicación. Cuando fallan, se acumulan errores en las secuencias repetidas. Opción A: la clase cifra la MSI en el 15 % del cáncer colorrectal esporádico, además del síndrome de Lynch. Opción B: APC se relaciona con la PAF; la MSI depende de genes reparadores como MLH1 o MSH2. Opción C: es correcta; la clase señala que en estos tumores se mantiene la euploidía, a diferencia de la vía de inestabilidad cromosómica. Opción D: los tumores CIMP-MSI se originan en pólipos serrados sésiles y predominan en el colon derecho. Opción E: KRAS, NRAS y BRAF se determinan en la enfermedad metastásica, pero no son genes reparadores del ADN. Punto de enseñanza: MSI: fallo de genes MMR (MLH1, MSH2, MSH3, MSH6, PMS1, PMS2), 15 % del CCR esporádico y Lynch; se mantiene la euploidía.",
+  "correct_answer": "B",
+  "explanation": "Los genes MMR (MLH1, MSH2, MSH3, MSH6, PMS1, PMS2) cuidan la integridad del ADN corrigiendo los errores de replicación. Cuando fallan, se acumulan errores en las secuencias repetidas. Opción A: la clase cifra la MSI en el 15 % del cáncer colorrectal esporádico, además del síndrome de Lynch. Opción B: es correcta; la clase señala que en estos tumores se mantiene la euploidía, a diferencia de la vía de inestabilidad cromosómica. Opción C: los tumores CIMP-MSI se originan en pólipos serrados sésiles y predominan en el colon derecho. Opción D: KRAS, NRAS y BRAF se determinan en la enfermedad metastásica, pero no son genes reparadores del ADN. Punto de enseñanza: MSI: fallo de genes MMR (MLH1, MSH2, MSH3, MSH6, PMS1, PMS2), 15 % del CCR esporádico y Lynch; se mantiene la euploidía.",
   "teaching_point": "MSI: fallo de genes MMR (MLH1, MSH2, MSH3, MSH6, PMS1, PMS2), 15 % del CCR esporádico y Lynch; se mantiene la euploidía.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -388,14 +356,10 @@
    {
     "id": "D",
     "text": "KRAS, NRAS, BRAF y HER2"
-   },
-   {
-    "id": "E",
-    "text": "MYC y telomerasa"
    }
   ],
   "correct_answer": "D",
-  "explanation": "El diagnóstico del cáncer colorrectal incluye colonoscopia con biopsia (con MMR/MSI), analítica con coagulación y CEA, y TC toracoabdominopélvica. Cuando hay metástasis se añaden biomarcadores que orientan el tratamiento sistémico. Opción A: son genes de la secuencia adenoma-carcinoma, pero no son los biomarcadores que se piden en la enfermedad metastásica. Opción B: BRCA1/2 son genes de recombinación homóloga y no figuran en la estadificación molecular del cáncer colorrectal de la clase. Opción C: KIT y PDGFRA son los receptores mutados en los GIST, no en el adenocarcinoma de colon. Opción D: es correcta; en la enfermedad metastásica se determinan KRAS, NRAS, BRAF y HER2. Opción E: MYC y la telomerasa aparecen en la biología del cáncer, pero no son determinaciones de rutina en el CCR metastásico. Punto de enseñanza: CCR: biopsia con MMR/MSI, CEA y TC TAP; si hay metástasis, determinar KRAS, NRAS, BRAF y HER2.",
+  "explanation": "El diagnóstico del cáncer colorrectal incluye colonoscopia con biopsia (con MMR/MSI), analítica con coagulación y CEA, y TC toracoabdominopélvica. Cuando hay metástasis se añaden biomarcadores que orientan el tratamiento sistémico. Opción A: son genes de la secuencia adenoma-carcinoma, pero no son los biomarcadores que se piden en la enfermedad metastásica. Opción B: BRCA1/2 son genes de recombinación homóloga y no figuran en la estadificación molecular del cáncer colorrectal de la clase. Opción C: KIT y PDGFRA son los receptores mutados en los GIST, no en el adenocarcinoma de colon. Opción D: es correcta; en la enfermedad metastásica se determinan KRAS, NRAS, BRAF y HER2. Punto de enseñanza: CCR: biopsia con MMR/MSI, CEA y TC TAP; si hay metástasis, determinar KRAS, NRAS, BRAF y HER2.",
   "teaching_point": "CCR: biopsia con MMR/MSI, CEA y TC TAP; si hay metástasis, determinar KRAS, NRAS, BRAF y HER2.",
   "guideline_ref": "NCCN Guidelines: Colon Cancer; AJCC Cancer Staging Manual, 8.ª ed.",
   "fuente_clase": {
@@ -434,14 +398,10 @@
    {
     "id": "D",
     "text": "De las células de Schwann; proteína S-100"
-   },
-   {
-    "id": "E",
-    "text": "De los adipocitos de la submucosa; MDM2"
    }
   ],
   "correct_answer": "B",
-  "explanation": "Los GIST suponen el 3 % de los tumores gástricos. Hoy se sabe que tienen un origen específico y receptores tirosina cinasa característicos. Opción A: es el origen con el que se confundían antes; la clase establece que no derivan del músculo liso. Opción B: es correcta; derivan de las células intersticiales de Cajal, marcapasos intestinales, y su marcador es CD117, epítopo extracelular de KIT. Opción C: el CEA es un marcador del adenocarcinoma colorrectal, no del GIST. Opción D: las células de Schwann originan tumores de vaina nerviosa; no es el origen del GIST. Opción E: los adipocitos dan lugar a lipomas y liposarcomas, no a GIST. Punto de enseñanza: GIST: derivan de las células intersticiales de Cajal; marcador CD117 (KIT). Mutaciones: KIT 75 %, PDGFRA 10 %, SDH 14 %.",
+  "explanation": "Los GIST suponen el 3 % de los tumores gástricos. Hoy se sabe que tienen un origen específico y receptores tirosina cinasa característicos. A nivel molecular, alrededor del 75 % de los GIST presenta mutación de KIT y el 10 % de PDGFRA. Opción A: es el origen con el que se confundían antes; la clase establece que no derivan del músculo liso. Opción B: es correcta; derivan de las células intersticiales de Cajal, marcapasos intestinales, y su marcador es CD117, epítopo extracelular de KIT. Opción C: el CEA es un marcador del adenocarcinoma colorrectal, no del GIST. Opción D: las células de Schwann originan tumores de vaina nerviosa; no es el origen del GIST. Punto de enseñanza: GIST: derivan de las células intersticiales de Cajal; marcador CD117 (KIT). Mutaciones: KIT 75 %, PDGFRA 10 %, SDH 14 %.",
   "teaching_point": "GIST: derivan de las células intersticiales de Cajal; marcador CD117 (KIT). Mutaciones: KIT 75 %, PDGFRA 10 %, SDH 14 %.",
   "guideline_ref": "Guía ESMO-EURACAN-GENTURIS 2022 de tumores del estroma gastrointestinal (Ann Oncol)",
   "fuente_clase": {
@@ -479,15 +439,11 @@
    },
    {
     "id": "D",
-    "text": "Radioterapia del lecho quirúrgico"
-   },
-   {
-    "id": "E",
     "text": "Seguimiento sin tratamiento adyuvante"
    }
   ],
   "correct_answer": "A",
-  "explanation": "El tratamiento del GIST es la cirugía con márgenes libres; el imatinib, inhibidor competitivo de KIT y PDGFRA, se añade según el riesgo de progresión, que depende del tamaño y del índice mitótico. Opción A: es correcta; un tumor de más de 5 y hasta 10 cm con más de 5 mitosis es de alto riesgo y la clase indica imatinib adyuvante 3 años. Opción B: un año es la pauta para el riesgo intermedio; este tumor es de alto riesgo. Opción C: el GIST no se trata con quimioterapia convencional; el fármaco de referencia es el imatinib. Opción D: la radioterapia no figura en el tratamiento del GIST gástrico de la clase. Opción E: con alto riesgo de progresión la observación sola no es adecuada. Punto de enseñanza: GIST resecado: imatinib adyuvante 1 año si riesgo intermedio y 3 años si riesgo alto (tamaño y mitosis).",
+  "explanation": "El tratamiento del GIST es la cirugía con márgenes libres; el imatinib, inhibidor competitivo de KIT y PDGFRA, se añade según el riesgo de progresión, que depende del tamaño y del índice mitótico. Opción A: es correcta; un tumor de más de 5 y hasta 10 cm con más de 5 mitosis es de alto riesgo y la clase indica imatinib adyuvante 3 años. Opción B: un año es la pauta para el riesgo intermedio; este tumor es de alto riesgo. Opción C: el GIST no se trata con quimioterapia convencional; el fármaco de referencia es el imatinib. Opción D: con alto riesgo de progresión la observación sola no es adecuada. Punto de enseñanza: GIST resecado: imatinib adyuvante 1 año si riesgo intermedio y 3 años si riesgo alto (tamaño y mitosis).",
   "teaching_point": "GIST resecado: imatinib adyuvante 1 año si riesgo intermedio y 3 años si riesgo alto (tamaño y mitosis).",
   "guideline_ref": "Guía ESMO-EURACAN-GENTURIS 2022 de tumores del estroma gastrointestinal (Ann Oncol)",
   "fuente_clase": {
@@ -521,19 +477,15 @@
    },
    {
     "id": "C",
-    "text": "Afectan con más frecuencia a mujeres menores de 40 años"
-   },
-   {
-    "id": "D",
     "text": "Predominan en el estómago y metastatizan a peritoneo e hígado"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Rara vez se descubren como hallazgo incidental"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "Los GIST pueden aparecer en cualquier parte del tubo digestivo e incluso fuera de él (epiplón, mesenterio, útero, retroperitoneo). Su forma de diseminar condiciona el estudio y la cirugía. Opción A: el colon supone alrededor del 15 %; el estómago (40-60 %) y el intestino delgado (30 %) son más frecuentes. Opción B: las metástasis ganglionares son raras; la diseminación típica es peritoneal y hepática. Opción C: la clase los sitúa por encima de los 50 años y con igual incidencia en ambos sexos. Opción D: es correcta; el estómago es la localización más frecuente (40-60 %) y las metástasis son peritoneales y hepáticas. Opción E: un 30 % son asintomáticos y se descubren de forma incidental, una proporción nada despreciable. Punto de enseñanza: GIST: estómago 40-60 %, intestino delgado 30 %, colon 15 %; mayores de 50 años, H = M; metástasis peritoneales y hepáticas, raras en ganglios.",
+  "correct_answer": "C",
+  "explanation": "Los GIST pueden aparecer en cualquier parte del tubo digestivo e incluso fuera de él (epiplón, mesenterio, útero, retroperitoneo). Su forma de diseminar condiciona el estudio y la cirugía. Opción A: el colon supone alrededor del 15 %; el estómago (40-60 %) y el intestino delgado (30 %) son más frecuentes. Opción B: las metástasis ganglionares son raras; la diseminación típica es peritoneal y hepática. Opción C: es correcta; el estómago es la localización más frecuente (40-60 %) y las metástasis son peritoneales y hepáticas. Opción D: un 30 % son asintomáticos y se descubren de forma incidental, una proporción nada despreciable. Punto de enseñanza: GIST: estómago 40-60 %, intestino delgado 30 %, colon 15 %; mayores de 50 años, H = M; metástasis peritoneales y hepáticas, raras en ganglios.",
   "teaching_point": "GIST: estómago 40-60 %, intestino delgado 30 %, colon 15 %; mayores de 50 años, H = M; metástasis peritoneales y hepáticas, raras en ganglios.",
   "guideline_ref": "Guía ESMO-EURACAN-GENTURIS 2022 de tumores del estroma gastrointestinal (Ann Oncol)",
   "fuente_clase": {
@@ -571,14 +523,10 @@
    {
     "id": "D",
     "text": "Biopsia quirúrgica excisional"
-   },
-   {
-    "id": "E",
-    "text": "Citología de un lavado peritoneal"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La clase recoge tres modalidades de biopsia: la PAAF, la biopsia con aguja gruesa (tipo trucut) y la biopsia quirúrgica, incisional o excisional. Elegir bien importa, porque no todas permiten ver la arquitectura del tejido. Opción A: la PAAF aspira células y da un diagnóstico citológico, no histológico. Opción B: es correcta; la BAG, con el mecanismo del trucut, corta un cilindro de tejido que permite el estudio histológico. Opción C: la incisional da histología, pero es quirúrgica. Opción D: la excisional extirpa la lesión completa y también es quirúrgica. Opción E: la citología de líquidos no obtiene tejido, solo células sueltas, y además no figura entre las biopsias de la clase. Punto de enseñanza: PAAF = citología; BAG = histología; biopsia quirúrgica incisional o excisional cuando no basta la percutánea.",
+  "explanation": "La clase recoge tres modalidades de biopsia: la PAAF, la biopsia con aguja gruesa (tipo trucut) y la biopsia quirúrgica, incisional o excisional. Elegir bien importa, porque no todas permiten ver la arquitectura del tejido. La biopsia quirúrgica, incisional o excisional, también da histología, pero exige una intervención. Opción A: la PAAF aspira células y da un diagnóstico citológico, no histológico. Opción B: es correcta; la BAG, con el mecanismo del trucut, corta un cilindro de tejido que permite el estudio histológico. Opción C: la incisional da histología, pero es quirúrgica. Opción D: la excisional extirpa la lesión completa y también es quirúrgica. Punto de enseñanza: PAAF = citología; BAG = histología; biopsia quirúrgica incisional o excisional cuando no basta la percutánea.",
   "teaching_point": "PAAF = citología; BAG = histología; biopsia quirúrgica incisional o excisional cuando no basta la percutánea.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -616,14 +564,10 @@
    {
     "id": "D",
     "text": "Pierden la expresión de MHC de clase I y no presentan antígenos"
-   },
-   {
-    "id": "E",
-    "text": "Dependen de la amplificación de HER2"
    }
   ],
   "correct_answer": "C",
-  "explanation": "El esquema de la clase muestra un tumor con MSI que, por el sistema de reparación deficiente, genera neoantígenos presentados por MHC de clase I e infiltración por linfocitos T citotóxicos, frenados por PD-1/PD-L1 y CTLA-4. Opción A: KIT es la diana del imatinib en los GIST, no la base de la inmunoterapia. Opción B: es lo contrario; los tumores con MSI acumulan mutaciones y tienen abundante infiltración linfocitaria. Opción C: es correcta; los neoantígenos atraen linfocitos T citotóxicos y el bloqueo de PD-1 o CTLA-4 quita el freno a esa respuesta. Opción D: el esquema muestra despliegue de neoantígenos por MHC de clase I, no su pérdida. Opción E: HER2 es una diana de terapia dirigida que se estudia en enfermedad metastásica, no el fundamento de la inmunoterapia. Punto de enseñanza: Tumor MSI: muchos neoantígenos e infiltración por linfocitos T frenados por PD-1/CTLA-4; bloquear esos frenos libera la respuesta citotóxica.",
+  "explanation": "El esquema de la clase muestra un tumor con MSI que, por el sistema de reparación deficiente, genera neoantígenos presentados por MHC de clase I e infiltración por linfocitos T citotóxicos, frenados por PD-1/PD-L1 y CTLA-4. Opción A: KIT es la diana del imatinib en los GIST, no la base de la inmunoterapia. Opción B: es lo contrario; los tumores con MSI acumulan mutaciones y tienen abundante infiltración linfocitaria. Opción C: es correcta; los neoantígenos atraen linfocitos T citotóxicos y el bloqueo de PD-1 o CTLA-4 quita el freno a esa respuesta. Opción D: el esquema muestra despliegue de neoantígenos por MHC de clase I, no su pérdida. Punto de enseñanza: Tumor MSI: muchos neoantígenos e infiltración por linfocitos T frenados por PD-1/CTLA-4; bloquear esos frenos libera la respuesta citotóxica.",
   "teaching_point": "Tumor MSI: muchos neoantígenos e infiltración por linfocitos T frenados por PD-1/CTLA-4; bloquear esos frenos libera la respuesta citotóxica.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -661,15 +605,11 @@
    },
    {
     "id": "D",
-    "text": "Valorar la respuesta a la quimioterapia neoadyuvante"
-   },
-   {
-    "id": "E",
     "text": "Analizar el primer ganglio de drenaje del tumor"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La diapositiva de linfadenectomías muestra la biopsia selectiva del ganglio centinela: el trazador se sigue visualmente o con sonda, y los primeros ganglios que lo captan se extirpan y se analizan. Opción A: eso es la linfadenectomía completa; la técnica del centinela busca precisamente evitarla cuando no hay afectación. Opción B: el trazador marca el drenaje linfático, no localiza el tumor primario. Opción C: la técnica es diagnóstica y de estadificación, no un tratamiento radioterápico. Opción D: no es su finalidad en el esquema de la clase; el ganglio centinela estadifica la axila. Opción E: es correcta; el ganglio centinela es el primero que recibe el drenaje del tumor y su estudio informa del estado de la cadena ganglionar. Punto de enseñanza: Ganglio centinela: trazador radiactivo o colorante junto al tumor, se extirpan los primeros ganglios que lo captan y se analizan para estadificar.",
+  "correct_answer": "D",
+  "explanation": "La diapositiva de linfadenectomías muestra la biopsia selectiva del ganglio centinela: el trazador se sigue visualmente o con sonda, y los primeros ganglios que lo captan se extirpan y se analizan. Opción A: eso es la linfadenectomía completa; la técnica del centinela busca precisamente evitarla cuando no hay afectación. Opción B: el trazador marca el drenaje linfático, no localiza el tumor primario. Opción C: la técnica es diagnóstica y de estadificación, no un tratamiento radioterápico. Opción D: es correcta; el ganglio centinela es el primero que recibe el drenaje del tumor y su estudio informa del estado de la cadena ganglionar. Punto de enseñanza: Ganglio centinela: trazador radiactivo o colorante junto al tumor, se extirpan los primeros ganglios que lo captan y se analizan para estadificar.",
   "teaching_point": "Ganglio centinela: trazador radiactivo o colorante junto al tumor, se extirpan los primeros ganglios que lo captan y se analizan para estadificar.",
   "guideline_ref": "Guía ASCO 2017 de biopsia del ganglio centinela en cáncer de mama precoz (J Clin Oncol)",
   "fuente_clase": {
@@ -682,5 +622,220 @@
    "estadificación"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T28-C001",
+  "tema": 28,
+  "bloque": "oncologia",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Para que un carcinoma de colon llegue a formar una metástasis hepática, sus células tienen que superar una serie ordenada de pasos. Enumere, en un máximo de veinte palabras, los pasos de la cascada metastásica.",
+  "respuesta_canonica": "Invasión local, intravasación, supervivencia en la circulación, extravasación y colonización del órgano diana.",
+  "aceptadas": [
+   "invasión local, intravasación, supervivencia circulatoria, extravasación y colonización",
+   "invasión, entrada en el vaso, supervivencia en la sangre, salida del vaso y colonización",
+   "invasión local, intravasación, supervivencia, extravasación y colonización de nichos premetastásicos"
+  ],
+  "conceptos_clave": [
+   "invasión",
+   "intravasación",
+   "supervivencia",
+   "extravasación",
+   "colonización"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase describe la metástasis como una cascada de pasos que la célula tumoral debe superar uno tras otro. Primero invade localmente los tejidos vecinos, lo que exige la transición epitelio-mesénquima, con pérdida de E-cadherina y ganancia de motilidad. Después penetra en un vaso (intravasación), tiene que sobrevivir en la circulación, sale del vaso en el órgano de destino (extravasación) y, por último, coloniza ese órgano, a menudo en nichos premetastásicos preparados de antemano. La elección del órgano diana se explica por dos teorías: la de la semilla y el suelo de Paget, que pone el acento en la interacción biológica entre la célula y el órgano, y la del primer filtro capilar de Ewing, que se centra en factores mecánicos y anatómicos de la circulación. Se considera acertada la respuesta que enumere en orden invasión, intravasación, supervivencia en la circulación, extravasación y colonización.",
+  "teaching_point": "Cascada metastásica: invasión local, intravasación, supervivencia circulatoria, extravasación y colonización (nichos premetastásicos).",
+  "guideline_ref": "DeVita, Hellman, and Rosenberg's Cancer: Principles and Practice of Oncology, 12.ª ed.",
+  "fuente_clase": {
+   "archivo": "24.-Cirugía Oncológica.pdf",
+   "pagina": 5
+  },
+  "tags": [
+   "metástasis",
+   "cascada metastásica",
+   "biología tumoral"
+  ]
+ },
+ {
+  "id": "T28-C002",
+  "tema": 28,
+  "bloque": "oncologia",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Las estrategias de tratamiento del paciente oncológico se diseñan en un comité multidisciplinar. Enumere, en un máximo de veinte palabras, los profesionales que lo componen según la clase.",
+  "respuesta_canonica": "Cirujanos, oncólogos médicos, radioterapeutas, radiólogos, patólogos, nutricionistas y psicólogos.",
+  "aceptadas": [
+   "cirujanos, oncólogos, radioterapeutas, radiólogos y patólogos",
+   "cirujano, oncólogo médico, oncólogo radioterápico, radiólogo y patólogo, con nutricionista y psicólogo",
+   "cirugía, oncología médica, oncología radioterápica, radiología, anatomía patológica, nutrición y psicología"
+  ],
+  "conceptos_clave": [
+   "cirujanos",
+   "oncólogos",
+   "radioterapeutas",
+   "radiólogos",
+   "patólogos"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase presenta el tratamiento del cáncer como la combinación de tratamientos quirúrgicos, tratamientos médicos (quimioterapia, fármacos biológicos, inmunoterapia), radioterapia y técnicas especiales como la ablación, la embolización o la HIPEC. Ninguna especialidad domina por sí sola todas estas herramientas, y el orden en que se aplican cambia el resultado. Por eso las estrategias se diseñan en un comité multidisciplinar, formado por cirujanos, oncólogos médicos, radioterapeutas, radiólogos y patólogos, a los que se suman nutricionistas y psicólogos. El radiólogo estadifica, el patólogo aporta el diagnóstico y la biología del tumor, y el resto decide la secuencia terapéutica. La frase de Blake Cady que recoge la clase resume la idea: la biología manda, la selección de casos va después y los detalles técnicos de la cirugía rara vez la vencen a largo plazo. Se considera acertada la respuesta que recoja al menos cirujanos, oncólogos, radioterapeutas, radiólogos y patólogos.",
+  "teaching_point": "Comité multidisciplinar: cirujanos, oncólogos médicos, radioterapeutas, radiólogos y patólogos, con nutricionistas y psicólogos.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "24.-Cirugía Oncológica.pdf",
+   "pagina": 20
+  },
+  "tags": [
+   "comité multidisciplinar",
+   "estrategia terapéutica"
+  ]
+ },
+ {
+  "id": "T28-C003",
+  "tema": 28,
+  "bloque": "oncologia",
+  "formato": "corta",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "Además de su uso adyuvante y en la enfermedad metastásica, el imatinib puede administrarse antes de la cirugía en algunos GIST. Indique, en un máximo de veinte palabras, las dos situaciones en que está indicado como neoadyuvante.",
+  "respuesta_canonica": "En GIST localmente avanzados cuya resección conlleva alta morbilidad y en irresecables, para hacerlos resecables.",
+  "aceptadas": [
+   "localmente avanzados con resección muy mórbida e irresecables para convertirlos en resecables",
+   "tumores localmente avanzados cuya cirugía sería muy agresiva y tumores irresecables, para hacerlos operables",
+   "para reducir GIST localmente avanzados de cirugía mórbida y para hacer resecables los irresecables"
+  ],
+  "conceptos_clave": [
+   "localmente avanzados",
+   "morbilidad",
+   "irresecables"
+  ],
+  "max_palabras": 20,
+  "explanation": "El imatinib es un inhibidor competitivo de los receptores tirosina cinasa KIT y PDGFRA, que son los oncogenes que impulsan la mayoría de los GIST. El tratamiento de base es la cirugía con márgenes libres, y el imatinib se usa en tres escenarios. Como adyuvante tras la resección, durante un año si el riesgo es intermedio y tres años si es alto. Como neoadyuvante, en dos situaciones: en tumores localmente avanzados cuya resección conllevaría una morbilidad alta, para reducirlos y permitir una cirugía menos agresiva, y en tumores irresecables, para convertirlos en resecables. Y, por último, como tratamiento de mantenimiento en la enfermedad irresecable o metastásica. Confundir estos escenarios es el error habitual. Se considera acertada la respuesta que recoja los GIST localmente avanzados con resección muy mórbida y los irresecables que se quieren hacer resecables.",
+  "teaching_point": "Imatinib neoadyuvante en GIST: localmente avanzados con resección de alta morbilidad e irresecables para hacerlos resecables.",
+  "guideline_ref": "Guía ESMO-EURACAN-GENTURIS 2022 de tumores del estroma gastrointestinal (Ann Oncol)",
+  "fuente_clase": {
+   "archivo": "24.-Cirugía Oncológica.pdf",
+   "pagina": 17
+  },
+  "tags": [
+   "GIST",
+   "imatinib",
+   "neoadyuvancia"
+  ]
+ },
+ {
+  "id": "T28-C004",
+  "tema": 28,
+  "bloque": "oncologia",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Además de la poliposis adenomatosa familiar clásica por mutación de APC, la clase describe una forma atenuada por mutación del gen MYH. Indique, en un máximo de veinte palabras, su tipo de herencia y en qué se diferencia de la forma clásica.",
+  "respuesta_canonica": "Herencia autosómica recesiva; es una forma atenuada, con menos pólipos y de aparición más tardía.",
+  "aceptadas": [
+   "autosómica recesiva; menos pólipos y más tardíos (PAF atenuada)",
+   "es recesiva y produce una poliposis atenuada, con menos pólipos y más tardía",
+   "herencia autosómica recesiva, con menor número de pólipos que aparecen más tarde"
+  ],
+  "conceptos_clave": [
+   "recesiva",
+   "menos pólipos"
+  ],
+  "max_palabras": 20,
+  "explanation": "La poliposis adenomatosa familiar clásica se debe a una mutación germinal del gen APC, en el cromosoma 5 (5q21), se hereda de forma autosómica dominante y produce más de cien pólipos adenomatosos en colon y recto desde la adolescencia, con un riesgo de cáncer colorrectal que alcanza a todos los pacientes. La clase describe además la mutación del gen MYH, que da lugar a una forma atenuada (AFAP). Su herencia es autosómica recesiva, y la mutación de MYH favorece alteraciones somáticas del APC. Clínicamente se diferencia de la forma clásica en que los pólipos son menos numerosos y aparecen más tarde. Reconocer esta forma evita descartar una poliposis cuando el número de pólipos es menor o el diagnóstico se hace a una edad más avanzada. Se considera acertada la respuesta que recoja la herencia autosómica recesiva y una poliposis con menos pólipos y más tardía.",
+  "teaching_point": "PAF por MYH: forma atenuada, autosómica recesiva, con menos pólipos y más tardíos que la PAF clásica por APC (autosómica dominante).",
+  "guideline_ref": "NCCN Guidelines: Genetic/Familial High-Risk Assessment: Colorectal",
+  "fuente_clase": {
+   "archivo": "24.-Cirugía Oncológica.pdf",
+   "pagina": 10
+  },
+  "tags": [
+   "poliposis adenomatosa familiar",
+   "MYH",
+   "cáncer hereditario"
+  ]
+ },
+ {
+  "id": "T28-L001",
+  "tema": 28,
+  "bloque": "oncologia",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 22 años, sin antecedentes familiares conocidos, al que una colonoscopia muestra más de cien pólipos adenomatosos en colon y recto, muchos de ellos rectales. Exponga, en un máximo de 350 palabras, la poliposis adenomatosa familiar: su base genética y su herencia, las manifestaciones colónicas y extracolónicas, los síndromes asociados, la forma atenuada y el tratamiento quirúrgico según la mutación.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Expone la base genética: mutación germinal de APC (5q21), herencia autosómica dominante y un 30 % de mutaciones de novo",
+    "puntos": 0.75,
+    "claves": [
+     "APC",
+     "5q21",
+     "autosómica dominante",
+     "de novo"
+    ]
+   },
+   {
+    "elemento": "Describe la afectación colónica: más de 100 pólipos desde la adolescencia y cáncer en todos los pacientes",
+    "puntos": 0.5,
+    "claves": [
+     "100",
+     "adolescencia",
+     "todos"
+    ]
+   },
+   {
+    "elemento": "Enumera manifestaciones extracolónicas: hipertrofia del epitelio pigmentario de la retina, tiroides papilar, meduloblastoma y adenocarcinoma periampular",
+    "puntos": 0.5,
+    "claves": [
+     "epitelio pigmentario",
+     "tiroides",
+     "periampular"
+    ]
+   },
+   {
+    "elemento": "Define los síndromes de Gardner y Turcot",
+    "puntos": 0.5,
+    "claves": [
+     "Gardner",
+     "Turcot",
+     "desmoides",
+     "cerebrales"
+    ]
+   },
+   {
+    "elemento": "Describe la forma atenuada por MYH y su herencia recesiva",
+    "puntos": 0.25,
+    "claves": [
+     "MYH",
+     "recesiva"
+    ]
+   },
+   {
+    "elemento": "Indica el tratamiento según la mutación: colectomía con anastomosis ileorrectal o coloproctectomía con anastomosis ileoanal (codones 1250-1464)",
+    "puntos": 0.5,
+    "claves": [
+     "ileorrectal",
+     "ileoanal",
+     "1250"
+    ]
+   }
+  ],
+  "respuesta_modelo": "La poliposis adenomatosa familiar clásica se debe a una mutación en la línea germinal del gen APC, un gen supresor situado en el cromosoma 5 (5q21). Se hereda de forma autosómica dominante, con una incidencia de 1 por cada 10.000 nacidos y sin diferencias entre sexos, pero alrededor del 30 % de los casos son mutaciones de novo, lo que explica que este paciente no tenga antecedentes familiares. En el colon, los pacientes desarrollan más de 100 pólipos adenomatosos en colon y recto, que aparecen en la adolescencia o en el adulto joven, con una edad media de detección de 29 años. Siguiendo la secuencia adenoma-carcinoma, todos los pacientes acaban desarrollando un cáncer colorrectal si no se operan. Fuera del colon destaca la hipertrofia congénita del epitelio pigmentario de la retina, visible en el fondo de ojo, y la predisposición a otros tumores: carcinoma papilar de tiroides, meduloblastoma, hipertrofia de las glándulas fúndicas gástricas y adenocarcinoma periampular. Dos síndromes se asocian a la poliposis. El síndrome de Gardner añade quistes epidérmicos, osteomas, tumores desmoides y neoplasias periampulares, y el síndrome de Turcot añade tumores cerebrales. Existe además una forma atenuada por mutación del gen MYH, de herencia autosómica recesiva, con menos pólipos y de aparición más tardía, en la que la mutación favorece alteraciones somáticas del APC. Sulindac y erlotinib pueden disminuir el número de pólipos, pero el tratamiento es quirúrgico y depende de la mutación y de la carga rectal. Cuando la mutación se sitúa antes del codón 1250 puede hacerse una colectomía total con anastomosis ileorrectal, conservando el recto. Si hay muchos pólipos en el recto o un riesgo aumentado de cáncer rectal, como ocurre con las mutaciones entre los codones 1250 y 1464, está indicada la coloproctectomía total con anastomosis ileoanal. En este paciente, con numerosos pólipos rectales, la indicación es la coloproctectomía.",
+  "explanation": "La pregunta evalúa el síndrome de cáncer colorrectal hereditario más importante de la clase y comprueba que el alumno conecta la genética con la decisión quirúrgica. El error más frecuente es asumir que la ausencia de antecedentes familiares descarta una enfermedad dominante, cuando alrededor del 30 % de los casos son mutaciones de novo. También es habitual confundir el gen APC de la poliposis con los genes reparadores del síndrome de Lynch, o mezclar los síndromes asociados: Gardner con quistes epidérmicos, osteomas y desmoides, y Turcot con tumores cerebrales. La forma atenuada por MYH suele olvidarse, o se le atribuye herencia dominante. Por último, muchos alumnos proponen siempre la misma cirugía, cuando la clase la gradúa según la localización de la mutación y la carga de pólipos rectales: la anastomosis ileorrectal conserva el recto y solo es aceptable si el riesgo rectal es bajo.",
+  "teaching_point": "PAF: APC germinal (5q21), dominante, 30 % de novo; más de 100 pólipos y cáncer en todos. Recto respetado: ileorrectal; muchos pólipos rectales o codones 1250-1464: coloproctectomía con ileoanal.",
+  "guideline_ref": "NCCN Guidelines: Genetic/Familial High-Risk Assessment: Colorectal",
+  "fuente_clase": {
+   "archivo": "24.-Cirugía Oncológica.pdf",
+   "pagina": 11
+  },
+  "tags": [
+   "poliposis adenomatosa familiar",
+   "APC",
+   "cáncer hereditario",
+   "cirugía profiláctica"
+  ]
  }
 ]

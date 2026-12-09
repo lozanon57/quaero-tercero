@@ -155,8 +155,7 @@ async function pantallaInicio() {
     },
     onSimulacro: async (temas) => {
       const empezar = await confirmar(
-        `El simulacro son ${CONFIG.examen.test.n} preguntas de test en ${CONFIG.examen.minutos} minutos. ` +
-          'Los fallos no restan, como en el examen. ¿Empezamos?',
+        'El simulacro son 90 preguntas en dos horas, con −0,33 por cada fallo de test. ¿Empezamos?',
         { si: 'Empezar el simulacro' },
       )
       if (!empezar) return

@@ -10,9 +10,9 @@
  *     recuperación se potencia con retroalimentación inmediata que permita
  *     corregir el error mientras aún se recuerda por qué se falló.
  *
- *   examen — nada de corrección hasta el final y navegación libre entre
- *     preguntas, con las reglas de CONFIG.examen. En 3.º los fallos no restan,
- *     así que no hay botón de dejar en blanco: dejarla vacía nunca compensa.
+ *   examen — nada de corrección hasta el final, navegación libre entre
+ *     preguntas, penalización de −0,33 y opción de dejar en blanco. Reproduce
+ *     el examen real, incluida la decisión de arriesgar o no.
  */
 import { CONFIG } from './config.js'
 import { corregirCorta, analizarLarga, puntuarTest, marcador } from './correccion.js'

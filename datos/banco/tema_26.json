@@ -22,15 +22,11 @@
    },
    {
     "id": "D",
-    "text": "Aumenta, porque la sangre se acelera en la estenosis"
-   },
-   {
-    "id": "E",
     "text": "Se reduce a un tercio del flujo normal"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La ley de Poiseuille establece que el flujo laminar es proporcional a la cuarta potencia del radio, de modo que pequeñas reducciones del calibre tienen efectos desproporcionados sobre el caudal. Opción A: confunde una relación lineal con una potencial; si el flujo dependiera del radio sin exponente bajaría a la mitad, pero depende de r elevado a la cuarta. Opción B: correspondería a una dependencia del radio al cuadrado (como el área de sección), no a la cuarta potencia que manda en Poiseuille. Opción C: es correcta; (1/2) elevado a la cuarta es 1/16, aproximadamente un 6 % del flujo, que es exactamente el punto rojo de la curva de la diapositiva. Opción D: la aceleración de la sangre en la estenosis explica el flujo turbulento y el soplo, pero el caudal que atraviesa el segmento estrechado disminuye, no aumenta. Opción E: no corresponde a ninguna potencia entera del radio; es un valor inventado que no se deriva de la ecuación. Punto de enseñanza: El flujo es proporcional al radio elevado a la cuarta: con la mitad de radio queda un 6 % del flujo, por eso una estenosis «pequeña» no lo es.",
+  "explanation": "La ley de Poiseuille establece que el flujo laminar es proporcional a la cuarta potencia del radio, de modo que pequeñas reducciones del calibre tienen efectos desproporcionados sobre el caudal. Opción A: confunde una relación lineal con una potencial; si el flujo dependiera del radio sin exponente bajaría a la mitad, pero depende de r elevado a la cuarta. Opción B: correspondería a una dependencia del radio al cuadrado (como el área de sección), no a la cuarta potencia que manda en Poiseuille. Opción C: es correcta; (1/2) elevado a la cuarta es 1/16, aproximadamente un 6 % del flujo, que es exactamente el punto rojo de la curva de la diapositiva. Opción D: no corresponde a ninguna potencia entera del radio; es un valor inventado que no se deriva de la ecuación. Punto de enseñanza: El flujo es proporcional al radio elevado a la cuarta: con la mitad de radio queda un 6 % del flujo, por eso una estenosis «pequeña» no lo es.",
   "teaching_point": "El flujo es proporcional al radio elevado a la cuarta: con la mitad de radio queda un 6 % del flujo, por eso una estenosis «pequeña» no lo es.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -69,14 +65,10 @@
    {
     "id": "D",
     "text": "Disección aórtica; tratamiento médico antihipertensivo"
-   },
-   {
-    "id": "E",
-    "text": "Isquemia crónica Fontaine IV; amputación primaria"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La isquemia aguda se debe a embolia (44 %, arteria sana) o a trombosis (53 %, arteria enferma). La clave clínica de la clase es explorar la otra pierna y la velocidad de instauración. Opción A: es correcta; instauración en minutos, foco embolígeno (fibrilación auricular), ausencia de colaterales previas y pulsos contralaterales normales apuntan a embolia, que se trata con Fogarty. Opción B: la trombosis aparece sobre una arteria enferma, con colaterales desarrolladas, se instaura en horas o días y suele acompañarse de pulsos también ausentes en la otra pierna. Opción C: la TVP produce una pierna hinchada y caliente, no fría, pálida y sin pulsos; el cuadro descrito es arterial. Opción D: nada en el caso orienta a una disección (dolor torácico o dorsal, hipertensión); además el tratamiento médico no resolvería una oclusión aguda de la extremidad. Opción E: Fontaine describe la isquemia crónica en escalones que tardan años; aquí el cuadro es agudo y en minutos, y la amputación solo se plantea en la isquemia irreversible. Punto de enseñanza: Pulso contralateral normal e instauración en minutos sugieren embolia (Fogarty); pulsos ausentes en ambas piernas sugieren trombosis sobre arteria enferma.",
+  "explanation": "La isquemia aguda se debe a embolia (44 %, arteria sana) o a trombosis (53 %, arteria enferma). La clave clínica de la clase es explorar la otra pierna y la velocidad de instauración. Opción A: es correcta; instauración en minutos, foco embolígeno (fibrilación auricular), ausencia de colaterales previas y pulsos contralaterales normales apuntan a embolia, que se trata con Fogarty. Opción B: la trombosis aparece sobre una arteria enferma, con colaterales desarrolladas, se instaura en horas o días y suele acompañarse de pulsos también ausentes en la otra pierna. Opción C: la TVP produce una pierna hinchada y caliente, no fría, pálida y sin pulsos; el cuadro descrito es arterial. Opción D: nada en el caso orienta a una disección (dolor torácico o dorsal, hipertensión); además el tratamiento médico no resolvería una oclusión aguda de la extremidad. Punto de enseñanza: Pulso contralateral normal e instauración en minutos sugieren embolia (Fogarty); pulsos ausentes en ambas piernas sugieren trombosis sobre arteria enferma.",
   "teaching_point": "Pulso contralateral normal e instauración en minutos sugieren embolia (Fogarty); pulsos ausentes en ambas piernas sugieren trombosis sobre arteria enferma.",
   "guideline_ref": "Guía ESVS 2020 de isquemia aguda de extremidades (Eur J Vasc Endovasc Surg)",
   "fuente_clase": {
@@ -114,15 +106,11 @@
    },
    {
     "id": "D",
-    "text": "Estadio IV"
-   },
-   {
-    "id": "E",
     "text": "Estadio IIb"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La clasificación de Fontaine ordena la isquemia crónica según se va agotando la reserva vasodilatadora: asintomático, claudicación, dolor de reposo y lesión trófica. Opción A: el estadio I es el paciente asintomático, que no nota nada; este paciente ya claudica. Opción B: el IIa corresponde a claudicación a más de 200 m; aquí la distancia es menor. Opción C: el estadio III es el dolor en reposo, típicamente nocturno y que alivia al colgar la pierna, que este paciente no tiene. Opción D: el estadio IV implica úlcera o gangrena; no hay lesiones tróficas en el caso. Opción E: es correcta; claudicación intermitente a menos de 200 m sin dolor de reposo ni lesiones define el estadio IIb. Punto de enseñanza: Fontaine: I asintomático, IIa claudica a más de 200 m, IIb a menos de 200 m, III dolor de reposo, IV úlcera o gangrena.",
+  "correct_answer": "D",
+  "explanation": "La clasificación de Fontaine ordena la isquemia crónica según se va agotando la reserva vasodilatadora: asintomático, claudicación, dolor de reposo y lesión trófica. Opción A: el estadio I es el paciente asintomático, que no nota nada; este paciente ya claudica. Opción B: el IIa corresponde a claudicación a más de 200 m; aquí la distancia es menor. Opción C: el estadio III es el dolor en reposo, típicamente nocturno y que alivia al colgar la pierna, que este paciente no tiene. Opción D: es correcta; claudicación intermitente a menos de 200 m sin dolor de reposo ni lesiones define el estadio IIb. Punto de enseñanza: Fontaine: I asintomático, IIa claudica a más de 200 m, IIb a menos de 200 m, III dolor de reposo, IV úlcera o gangrena.",
   "teaching_point": "Fontaine: I asintomático, IIa claudica a más de 200 m, IIb a menos de 200 m, III dolor de reposo, IV úlcera o gangrena.",
   "guideline_ref": "Clasificación de Fontaine; Sabiston. Tratado de cirugía, 21.ª ed., cap. de enfermedad arterial periférica",
   "fuente_clase": {
@@ -159,15 +147,11 @@
    },
    {
     "id": "D",
-    "text": "Isquemia grave; amputación primaria del pie"
-   },
-   {
-    "id": "E",
     "text": "Índice normal; iniciar programa de marcha supervisada"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El índice tobillo-brazo es la primera exploración de la isquemia crónica, pero por encima de 1,40 no es normal: indica una arteria calcificada que no se deja comprimir, típica de diabéticos de larga evolución y pacientes en diálisis. Opción A: es la trampa que señala la clase; un ITB por encima de 1,40 no es normal y no permite descartar isquemia en una úlcera sin pulsos. Opción B: es correcta; ante un ITB mayor de 1,40 hay que medir la presión en el dedo (o el oxígeno transcutáneo), porque la úlcera puede ser perfectamente isquémica. Opción C: el intervalo límite es 0,91-0,99; 1,55 está muy por encima y la prueba de marcha no corrige la falta de compresibilidad de la arteria. Opción D: la isquemia grave se define por un ITB de 0,39 o menos; además, la amputación no es la respuesta a un índice falseado. Opción E: el índice no es normal y un programa de marcha no está indicado en un paciente con úlcera, que es un estadio IV que requiere valorar revascularización. Punto de enseñanza: Un ITB mayor de 1,40 significa arteria no compresible (calcificada), no normalidad: hay que medir la presión en el dedo.",
+  "explanation": "El índice tobillo-brazo es la primera exploración de la isquemia crónica, pero por encima de 1,40 no es normal: indica una arteria calcificada que no se deja comprimir, típica de diabéticos de larga evolución y pacientes en diálisis. Opción A: es la trampa que señala la clase; un ITB por encima de 1,40 no es normal y no permite descartar isquemia en una úlcera sin pulsos. Opción B: es correcta; ante un ITB mayor de 1,40 hay que medir la presión en el dedo (o el oxígeno transcutáneo), porque la úlcera puede ser perfectamente isquémica. Opción C: el intervalo límite es 0,91-0,99; 1,55 está muy por encima y la prueba de marcha no corrige la falta de compresibilidad de la arteria. Opción D: el índice no es normal y un programa de marcha no está indicado en un paciente con úlcera, que es un estadio IV que requiere valorar revascularización. Punto de enseñanza: Un ITB mayor de 1,40 significa arteria no compresible (calcificada), no normalidad: hay que medir la presión en el dedo.",
   "teaching_point": "Un ITB mayor de 1,40 significa arteria no compresible (calcificada), no normalidad: hay que medir la presión en el dedo.",
   "guideline_ref": "Guía ESC/ESVS 2017 de enfermedad arterial periférica (Eur Heart J)",
   "fuente_clase": {
@@ -201,19 +185,15 @@
    },
    {
     "id": "C",
-    "text": "La aparición de varices por sobrecarga venosa"
-   },
-   {
-    "id": "D",
     "text": "El potasio y la aparición de un síndrome compartimental"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La progresión a claudicación intermitente a largo plazo"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "La secuencia de la clase es heparina, graduar con Rutherford, actuar según el grado y vigilar. Al restablecer el flujo, el músculo isquémico libera a la sangre lo que ha acumulado y además se edematiza. Opción A: un soplo traduce flujo turbulento tras una estenosis, pero no es la complicación grave que se vigila tras reperfundir una extremidad isquémica. Opción B: el ITB es útil en la isquemia crónica; no es lo que define el riesgo inmediato tras la revascularización de una isquemia aguda. Opción C: la reperfusión arterial no causa varices; estas dependen de la insuficiencia valvular venosa. Opción D: es correcta; tras abrir el flujo hay que vigilar la hiperpotasemia por lo que suelta el músculo isquémico y el síndrome compartimental por el edema de reperfusión. Opción E: la claudicación es una manifestación de isquemia crónica y no es la complicación que se busca en el postoperatorio inmediato. Punto de enseñanza: Tras revascularizar una isquemia aguda: vigilar potasio y síndrome compartimental, porque el músculo reperfundido libera su contenido y se hincha.",
+  "correct_answer": "C",
+  "explanation": "La secuencia de la clase es heparina, graduar con Rutherford, actuar según el grado y vigilar. Al restablecer el flujo, el músculo isquémico libera a la sangre lo que ha acumulado y además se edematiza. Opción A: un soplo traduce flujo turbulento tras una estenosis, pero no es la complicación grave que se vigila tras reperfundir una extremidad isquémica. Opción B: el ITB es útil en la isquemia crónica; no es lo que define el riesgo inmediato tras la revascularización de una isquemia aguda. Opción C: es correcta; tras abrir el flujo hay que vigilar la hiperpotasemia por lo que suelta el músculo isquémico y el síndrome compartimental por el edema de reperfusión. Opción D: la claudicación es una manifestación de isquemia crónica y no es la complicación que se busca en el postoperatorio inmediato. Punto de enseñanza: Tras revascularizar una isquemia aguda: vigilar potasio y síndrome compartimental, porque el músculo reperfundido libera su contenido y se hincha.",
   "teaching_point": "Tras revascularizar una isquemia aguda: vigilar potasio y síndrome compartimental, porque el músculo reperfundido libera su contenido y se hincha.",
   "guideline_ref": "Guía ESVS 2020 de isquemia aguda de extremidades (Eur J Vasc Endovasc Surg)",
   "fuente_clase": {
@@ -247,19 +227,15 @@
    },
    {
     "id": "C",
-    "text": "I, viable: tratamiento diferido sin urgencia"
-   },
-   {
-    "id": "D",
     "text": "III, irreversible: amputación primaria"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "IIa, amenaza marginal: anticoagulación y observación"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La clasificación de Rutherford gradúa la urgencia de la isquemia aguda como un semáforo: verde (I), ámbar (IIa), rojo (IIb) y negro (III). Lo que separa el rojo del negro es el Doppler venoso. Opción A: es correcta; el déficit motor define el grado IIb y, al conservarse el Doppler venoso, la extremidad todavía es salvable: hay que revascularizar ya. Opción B: el IIa solo tiene déficit sensitivo mínimo sin afectación motora; este paciente ya tiene debilidad, lo que lo sube de grado. Opción C: el grado I es viable y conserva Doppler arterial audible; aquí el Doppler arterial es inaudible y hay déficit neurológico. Opción D: el grado III exige Doppler venoso inaudible; al ser audible, la extremidad no es irreversible y amputar sería un error. Opción E: además de equivocar el grado, la anticoagulación aislada no basta cuando hay déficit motor, que indica que se acaba el tiempo. Punto de enseñanza: Rutherford: déficit motor significa IIb y revascularizar ya; solo el Doppler venoso inaudible define la isquemia irreversible (III).",
+  "explanation": "La clasificación de Rutherford gradúa la urgencia de la isquemia aguda como un semáforo: verde (I), ámbar (IIa), rojo (IIb) y negro (III). Lo que separa el rojo del negro es el Doppler venoso. Opción A: es correcta; el déficit motor define el grado IIb y, al conservarse el Doppler venoso, la extremidad todavía es salvable: hay que revascularizar ya. Opción B: el IIa solo tiene déficit sensitivo mínimo sin afectación motora; este paciente ya tiene debilidad, lo que lo sube de grado. Opción C: el grado III exige Doppler venoso inaudible; al ser audible, la extremidad no es irreversible y amputar sería un error. Opción D: además de equivocar el grado, la anticoagulación aislada no basta cuando hay déficit motor, que indica que se acaba el tiempo. Punto de enseñanza: Rutherford: déficit motor significa IIb y revascularizar ya; solo el Doppler venoso inaudible define la isquemia irreversible (III).",
   "teaching_point": "Rutherford: déficit motor significa IIb y revascularizar ya; solo el Doppler venoso inaudible define la isquemia irreversible (III).",
   "guideline_ref": "Guía ESVS 2020 de isquemia aguda de extremidades (Eur J Vasc Endovasc Surg)",
   "fuente_clase": {
@@ -289,23 +265,19 @@
    },
    {
     "id": "B",
-    "text": "Los síntomas dependen sobre todo de la longitud de la placa y no de su diámetro"
-   },
-   {
-    "id": "C",
     "text": "Hasta el 50 % del diámetro (75 % del área) la vasodilatación compensa"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Las colaterales devuelven el flujo completo hasta una estenosis del 90 %"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La estenosis da síntomas desde que supera el 25 % del diámetro"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "El concepto de estenosis crítica explica por qué la enfermedad arterial es silente durante mucho tiempo: la circulación distal compensa mediante vasodilatación hasta que se agota la reserva. Opción A: la curva de la clase es plana al 100 % hasta la estenosis crítica y luego cae; no es una caída lineal. Opción B: la curva relaciona el flujo con la reducción del diámetro de la luz, que es lo que determina la estenosis crítica en el modelo explicado. Opción C: es correcta; una estenosis del 50 % del diámetro equivale al 75 % del área y es el umbral a partir del cual la reserva se agota y aparecen los síntomas. Opción D: las colaterales, como máximo, devuelven un 40 % del flujo original; no lo reponen completo. Opción E: por debajo del 50 % del diámetro el paciente está asintomático porque la vasodilatación compensa; el 25 % no es un umbral sintomático. Punto de enseñanza: Estenosis crítica: 50 % del diámetro = 75 % del área. Hasta ahí el cuerpo compensa; después el flujo se desploma.",
+  "correct_answer": "B",
+  "explanation": "El concepto de estenosis crítica explica por qué la enfermedad arterial es silente durante mucho tiempo: la circulación distal compensa mediante vasodilatación hasta que se agota la reserva. Opción A: la curva de la clase es plana al 100 % hasta la estenosis crítica y luego cae; no es una caída lineal. Opción B: es correcta; una estenosis del 50 % del diámetro equivale al 75 % del área y es el umbral a partir del cual la reserva se agota y aparecen los síntomas. Opción C: las colaterales, como máximo, devuelven un 40 % del flujo original; no lo reponen completo. Opción D: por debajo del 50 % del diámetro el paciente está asintomático porque la vasodilatación compensa; el 25 % no es un umbral sintomático. Punto de enseñanza: Estenosis crítica: 50 % del diámetro = 75 % del área. Hasta ahí el cuerpo compensa; después el flujo se desploma.",
   "teaching_point": "Estenosis crítica: 50 % del diámetro = 75 % del área. Hasta ahí el cuerpo compensa; después el flujo se desploma.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -342,15 +314,11 @@
    },
    {
     "id": "D",
-    "text": "Porque las colaterales solo funcionan con la pierna colgando"
-   },
-   {
-    "id": "E",
     "text": "Porque las colaterales aportan como mucho un 40 % del flujo"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "Tras una oclusión, la red colateral se desarrolla en semanas, pero tiene un techo: no sustituye a la arteria original. Opción A: la curva de la clase muestra que las colaterales crecen en las primeras semanas tras la oclusión, no tras años. Opción B: el flujo turbulento produce soplo, pero no es la causa del dolor al andar; el dolor se debe a falta de aporte al músculo. Opción C: la disfunción endotelial es el primer paso de la aterosclerosis, no la explicación de la claudicación en una arteria ya ocluida. Opción D: aliviar el dolor colgando la pierna es propio del dolor de reposo del estadio III, y no explica la claudicación. Opción E: es correcta; el techo de la colateral es aproximadamente un 40 %, que cubre el reposo pero no el ejercicio ni la cicatrización: eso es la claudicación. Punto de enseñanza: Las colaterales dan para el reposo, no para andar: como mucho devuelven un 40 % del flujo, y esa diferencia es la claudicación.",
+  "correct_answer": "D",
+  "explanation": "Tras una oclusión, la red colateral se desarrolla en semanas, pero tiene un techo: no sustituye a la arteria original. Opción A: la curva de la clase muestra que las colaterales crecen en las primeras semanas tras la oclusión, no tras años. Opción B: el flujo turbulento produce soplo, pero no es la causa del dolor al andar; el dolor se debe a falta de aporte al músculo. Opción C: la disfunción endotelial es el primer paso de la aterosclerosis, no la explicación de la claudicación en una arteria ya ocluida. Opción D: es correcta; el techo de la colateral es aproximadamente un 40 %, que cubre el reposo pero no el ejercicio ni la cicatrización: eso es la claudicación. Punto de enseñanza: Las colaterales dan para el reposo, no para andar: como mucho devuelven un 40 % del flujo, y esa diferencia es la claudicación.",
   "teaching_point": "Las colaterales dan para el reposo, no para andar: como mucho devuelven un 40 % del flujo, y esa diferencia es la claudicación.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -388,14 +356,10 @@
    {
     "id": "D",
     "text": "La secreción de factores de crecimiento para la reparación"
-   },
-   {
-    "id": "E",
-    "text": "La capacidad del endotelio de contraerse"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El endotelio cumple funciones de barrera, hemostasia, tono, inflamación y reparación. La clase define la disfunción endotelial como la falta de óxido nítrico y la sitúa como primer paso de la aterosclerosis. Opción A: la barrera endotelial deja pasar menos del 0,05 % de las proteínas, pero no es la primera función que la clase señala como perdida. Opción B: es correcta; sin óxido nítrico hay disfunción endotelial, el primer paso de la aterosclerosis, y ocurre mucho antes de que haya placa. Opción C: las selectinas, ICAM y VCAM forman parte de la función inflamatoria del endotelio; no son lo primero que se pierde. Opción D: los factores de crecimiento intervienen en la reparación; tampoco es la función que la clase identifica como la primera en fallar. Opción E: el endotelio no se contrae: la capa que se contrae es la media, de músculo liso. Punto de enseñanza: Sin óxido nítrico = disfunción endotelial, primer paso de la aterosclerosis, mucho antes de que haya placa.",
+  "explanation": "El endotelio cumple funciones de barrera, hemostasia, tono, inflamación y reparación. La clase define la disfunción endotelial como la falta de óxido nítrico y la sitúa como primer paso de la aterosclerosis. Opción A: la barrera endotelial deja pasar menos del 0,05 % de las proteínas, pero no es la primera función que la clase señala como perdida. Opción B: es correcta; sin óxido nítrico hay disfunción endotelial, el primer paso de la aterosclerosis, y ocurre mucho antes de que haya placa. Opción C: las selectinas, ICAM y VCAM forman parte de la función inflamatoria del endotelio; no son lo primero que se pierde. Opción D: los factores de crecimiento intervienen en la reparación; tampoco es la función que la clase identifica como la primera en fallar. Punto de enseñanza: Sin óxido nítrico = disfunción endotelial, primer paso de la aterosclerosis, mucho antes de que haya placa.",
   "teaching_point": "Sin óxido nítrico = disfunción endotelial, primer paso de la aterosclerosis, mucho antes de que haya placa.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -428,19 +392,15 @@
    },
    {
     "id": "C",
-    "text": "Pancreatitis aguda; fluidoterapia y TC a las 72 horas"
-   },
-   {
-    "id": "D",
     "text": "Aneurisma de aorta abdominal roto; quirófano inmediato"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Disección aórtica; control de la tensión y observación"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "La ley de Laplace explica que un aneurisma, al dilatarse, aumenta la tensión de su pared en un círculo vicioso cuyo final es la rotura. La clase da la tríada clínica y el perfil de paciente. Opción A: el cólico puede dar dolor lumbar, pero no explica el shock ni la masa pulsátil abdominal. Opción B: la isquemia mesentérica no se presenta con masa pulsátil, y retrasar con pruebas a un paciente en shock sería un error. Opción C: la pancreatitis no explica una masa pulsátil; además, el caso exige actuar de inmediato, no esperar días. Opción D: es correcta; dolor abdominal o lumbar súbito, hipotensión o shock y masa pulsátil en un varón mayor, hipertenso y fumador es un aneurisma roto, y si está inestable va al quirófano. Opción E: la disección no se presenta con masa pulsátil abdominal; y en un paciente en shock con esta tríada la observación no es una opción. Punto de enseñanza: Dolor abdominal o lumbar súbito + shock + masa pulsátil en varón mayor, hipertenso y fumador = aneurisma roto; si está inestable, al quirófano.",
+  "correct_answer": "C",
+  "explanation": "La ley de Laplace explica que un aneurisma, al dilatarse, aumenta la tensión de su pared en un círculo vicioso cuyo final es la rotura. La clase da la tríada clínica y el perfil de paciente. Opción A: el cólico puede dar dolor lumbar, pero no explica el shock ni la masa pulsátil abdominal. Opción B: la isquemia mesentérica no se presenta con masa pulsátil, y retrasar con pruebas a un paciente en shock sería un error. Opción C: es correcta; dolor abdominal o lumbar súbito, hipotensión o shock y masa pulsátil en un varón mayor, hipertenso y fumador es un aneurisma roto, y si está inestable va al quirófano. Opción D: la disección no se presenta con masa pulsátil abdominal; y en un paciente en shock con esta tríada la observación no es una opción. Punto de enseñanza: Dolor abdominal o lumbar súbito + shock + masa pulsátil en varón mayor, hipertenso y fumador = aneurisma roto; si está inestable, al quirófano.",
   "teaching_point": "Dolor abdominal o lumbar súbito + shock + masa pulsátil en varón mayor, hipertenso y fumador = aneurisma roto; si está inestable, al quirófano.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de aneurismas de aorta",
   "fuente_clase": {
@@ -470,23 +430,19 @@
    },
    {
     "id": "B",
-    "text": "Porque el flujo en el aneurisma se vuelve laminar y acelera la sangre"
-   },
-   {
-    "id": "C",
     "text": "Porque la presión arterial media aumenta en proporción al radio"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Porque el grosor de la pared aumenta y la hace más rígida"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Porque sube el radio, se adelgaza la pared y crece la tensión"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La ley de Laplace dice que la tensión de la pared es igual a la presión por el radio dividido por el grosor de la pared. En un aneurisma ambos factores empeoran a la vez. Opción A: es la relación inversa a la real; la tensión es directamente proporcional al radio. Opción B: en un saco dilatado la velocidad disminuye y el flujo tiende a ser turbulento; además, el flujo no es la variable de Laplace. Opción C: la presión no aumenta por el hecho de que el radio crezca; lo que sube es la tensión parietal para una misma presión. Opción D: en el aneurisma la pared se adelgaza, no se engrosa; un mayor grosor reduciría la tensión. Opción E: es correcta; sube el radio y se adelgaza la pared, de modo que la tensión aumenta, el saco se dilata más y se cierra el círculo vicioso que acaba en rotura. Punto de enseñanza: Laplace: tensión = presión × radio ÷ grosor. En el aneurisma sube el radio y baja el grosor: círculo vicioso hacia la rotura.",
+  "correct_answer": "D",
+  "explanation": "La ley de Laplace dice que la tensión de la pared es igual a la presión por el radio dividido por el grosor de la pared. En un aneurisma ambos factores empeoran a la vez. Opción A: es la relación inversa a la real; la tensión es directamente proporcional al radio. Opción B: la presión no aumenta por el hecho de que el radio crezca; lo que sube es la tensión parietal para una misma presión. Opción C: en el aneurisma la pared se adelgaza, no se engrosa; un mayor grosor reduciría la tensión. Opción D: es correcta; sube el radio y se adelgaza la pared, de modo que la tensión aumenta, el saco se dilata más y se cierra el círculo vicioso que acaba en rotura. Punto de enseñanza: Laplace: tensión = presión × radio ÷ grosor. En el aneurisma sube el radio y baja el grosor: círculo vicioso hacia la rotura.",
   "teaching_point": "Laplace: tensión = presión × radio ÷ grosor. En el aneurisma sube el radio y baja el grosor: círculo vicioso hacia la rotura.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -524,14 +480,10 @@
    {
     "id": "D",
     "text": "Bypass con vena safena de forma preferente"
-   },
-   {
-    "id": "E",
-    "text": "Reposo relativo para evitar el dolor isquémico"
    }
   ],
   "correct_answer": "A",
-  "explanation": "En el claudicante el orden de la clase es andar, dejar de fumar, estatina y antiagregante, y operar solo si tras meses no hace vida normal. Opción A: es correcta; la marcha supervisada, andando hasta que duela, multiplica por tres la distancia que camina, porque enseña al músculo a aprovechar mejor la sangre que le llega. Opción B: la estatina y el antiagregante protegen el corazón y el cerebro, no la pierna; no son lo que mejora la distancia de marcha. Opción C: la revascularización en el estadio II se plantea solo si limita la calidad de vida tras meses de tratamiento; esta paciente hace vida normal. Opción D: el bypass es una técnica de revascularización que tampoco está indicada de entrada en una claudicación que no limita. Opción E: el reposo es lo contrario de lo que se indica; el ejercicio es la base del tratamiento del claudicante. Punto de enseñanza: En la claudicación lo primero es andar y dejar de fumar; la marcha supervisada triplica la distancia, y operar es lo último.",
+  "explanation": "En el claudicante el orden de la clase es andar, dejar de fumar, estatina y antiagregante, y operar solo si tras meses no hace vida normal. Opción A: es correcta; la marcha supervisada, andando hasta que duela, multiplica por tres la distancia que camina, porque enseña al músculo a aprovechar mejor la sangre que le llega. Opción B: la estatina y el antiagregante protegen el corazón y el cerebro, no la pierna; no son lo que mejora la distancia de marcha. Opción C: la revascularización en el estadio II se plantea solo si limita la calidad de vida tras meses de tratamiento; esta paciente hace vida normal. Opción D: el bypass es una técnica de revascularización que tampoco está indicada de entrada en una claudicación que no limita. Punto de enseñanza: En la claudicación lo primero es andar y dejar de fumar; la marcha supervisada triplica la distancia, y operar es lo último.",
   "teaching_point": "En la claudicación lo primero es andar y dejar de fumar; la marcha supervisada triplica la distancia, y operar es lo último.",
   "guideline_ref": "Guía ESC/ESVS 2017 de enfermedad arterial periférica (Eur Heart J)",
   "fuente_clase": {
@@ -569,14 +521,10 @@
    {
     "id": "D",
     "text": "El PDGF de plaquetas y macrófagos hace proliferar el músculo liso"
-   },
-   {
-    "id": "E",
-    "text": "El óxido nítrico contrae la media y activa las plaquetas"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La clase resume que el endotelio da las órdenes, la media las ejecuta y el PDGF la hace crecer. Conocer quién hace qué permite entender cómo engorda la placa. Opción A: el endotelio no se contrae; manda señales, sobre todo óxido nítrico. La capa que se contrae es la media. Opción B: el PDGF es el factor de crecimiento derivado de las plaquetas y lo sueltan plaquetas y macrófagos, no el endotelio sano. Opción C: en la placa el músculo liso de la media emigra a la íntima, no a la adventicia, que contiene vasa vasorum, nervios y colágeno. Opción D: es correcta; el PDGF lo liberan plaquetas y macrófagos y hace crecer el músculo liso, que emigra a la íntima y engorda la placa. Opción E: es al revés; el óxido nítrico relaja la media y frena las plaquetas. Punto de enseñanza: El endotelio da las órdenes (óxido nítrico), la media las ejecuta (se contrae) y el PDGF de plaquetas y macrófagos hace crecer la placa.",
+  "explanation": "La clase resume que el endotelio da las órdenes, la media las ejecuta y el PDGF la hace crecer. Conocer quién hace qué permite entender cómo engorda la placa. Opción A: el endotelio no se contrae; manda señales, sobre todo óxido nítrico. La capa que se contrae es la media. Opción B: el PDGF es el factor de crecimiento derivado de las plaquetas y lo sueltan plaquetas y macrófagos, no el endotelio sano. Opción C: en la placa el músculo liso de la media emigra a la íntima, no a la adventicia, que contiene vasa vasorum, nervios y colágeno. Opción D: es correcta; el PDGF lo liberan plaquetas y macrófagos y hace crecer el músculo liso, que emigra a la íntima y engorda la placa. Punto de enseñanza: El endotelio da las órdenes (óxido nítrico), la media las ejecuta (se contrae) y el PDGF de plaquetas y macrófagos hace crecer la placa.",
   "teaching_point": "El endotelio da las órdenes (óxido nítrico), la media las ejecuta (se contrae) y el PDGF de plaquetas y macrófagos hace crecer la placa.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -615,14 +563,10 @@
    {
     "id": "D",
     "text": "Angio-RM de todo el árbol arterial"
-   },
-   {
-    "id": "E",
-    "text": "Radiografía simple para ver calcificaciones"
    }
   ],
   "correct_answer": "C",
-  "explanation": "Tras el índice tobillo-brazo, la clase ordena las pruebas de imagen de menos a más invasiva y reserva el mapa completo para cuando se va a revascularizar. Opción A: la angio-TC da un mapa en 3D con las colaterales, pero se reserva para cuando se va a revascularizar, no como primera prueba. Opción B: la arteriografía es invasiva, con catéter, y se hace en el propio tratamiento endovascular. Opción C: es correcta; el eco-Doppler es la primera prueba, sin radiación ni contraste, y dice dónde está la lesión y cuánto frena. Opción D: la angio-RM, igual que la angio-TC, se pide antes de revascularizar para planificar, no como primera prueba. Opción E: la radiografía simple no figura en el algoritmo de la clase y no informa de la repercusión hemodinámica. Punto de enseñanza: Primero el eco-Doppler; el mapa en 3D (angio-TC o angio-RM) solo cuando se va a revascularizar.",
+  "explanation": "Tras el índice tobillo-brazo, la clase ordena las pruebas de imagen de menos a más invasiva y reserva el mapa completo para cuando se va a revascularizar. Opción A: la angio-TC da un mapa en 3D con las colaterales, pero se reserva para cuando se va a revascularizar, no como primera prueba. Opción B: la arteriografía es invasiva, con catéter, y se hace en el propio tratamiento endovascular. Opción C: es correcta; el eco-Doppler es la primera prueba, sin radiación ni contraste, y dice dónde está la lesión y cuánto frena. Opción D: la angio-RM, igual que la angio-TC, se pide antes de revascularizar para planificar, no como primera prueba. Punto de enseñanza: Primero el eco-Doppler; el mapa en 3D (angio-TC o angio-RM) solo cuando se va a revascularizar.",
   "teaching_point": "Primero el eco-Doppler; el mapa en 3D (angio-TC o angio-RM) solo cuando se va a revascularizar.",
   "guideline_ref": "Guía ESC/ESVS 2017 de enfermedad arterial periférica (Eur Heart J)",
   "fuente_clase": {
@@ -660,14 +604,10 @@
    {
     "id": "D",
     "text": "Estadio IIa; cirugía solo si limita la calidad de vida"
-   },
-   {
-    "id": "E",
-    "text": "Estadio I; tratamiento de los factores de riesgo"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El dolor en reposo, de predominio nocturno y que mejora al colgar la pierna, indica que ni siquiera el reposo está cubierto. La clase separa la indicación de cirugía por calidad de vida (estadio II) de la de salvamento (III y IV). Opción A: el IIb es claudicación a menos de 200 m sin dolor en reposo; y en este caso esperar tres meses sería inadecuado. Opción B: es correcta; el dolor de reposo nocturno que alivia al colgar la pierna es el estadio III, y en el III y el IV se revasculariza para salvar la pierna. Opción C: el IV requiere úlcera o gangrena, que el paciente no tiene, y la amputación primaria no es la conducta de la clase. Opción D: el IIa es claudicación a más de 200 m; el dolor nocturno en reposo es un escalón más avanzado. Opción E: el estadio I es asintomático; este paciente tiene dolor que lo despierta. Punto de enseñanza: Dolor de reposo nocturno que alivia al colgar la pierna = Fontaine III: se revasculariza para salvar la pierna, no por calidad de vida.",
+  "explanation": "El dolor en reposo, de predominio nocturno y que mejora al colgar la pierna, indica que ni siquiera el reposo está cubierto. La clase separa la indicación de cirugía por calidad de vida (estadio II) de la de salvamento (III y IV). Opción A: el IIb es claudicación a menos de 200 m sin dolor en reposo; y en este caso esperar tres meses sería inadecuado. Opción B: es correcta; el dolor de reposo nocturno que alivia al colgar la pierna es el estadio III, y en el III y el IV se revasculariza para salvar la pierna. Opción C: el IV requiere úlcera o gangrena, que el paciente no tiene, y la amputación primaria no es la conducta de la clase. Opción D: el IIa es claudicación a más de 200 m; el dolor nocturno en reposo es un escalón más avanzado. Punto de enseñanza: Dolor de reposo nocturno que alivia al colgar la pierna = Fontaine III: se revasculariza para salvar la pierna, no por calidad de vida.",
   "teaching_point": "Dolor de reposo nocturno que alivia al colgar la pierna = Fontaine III: se revasculariza para salvar la pierna, no por calidad de vida.",
   "guideline_ref": "Clasificación de Fontaine; Guía ESC/ESVS 2017 de enfermedad arterial periférica (Eur Heart J)",
   "fuente_clase": {
@@ -680,5 +620,225 @@
    "revascularización"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T26-C001",
+  "tema": 26,
+  "bloque": "vascular",
+  "formato": "corta",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "Un paciente acude con una isquemia aguda de la pierna, y la clase resume sus manifestaciones clínicas en las «seis P». Enumere, en un máximo de veinte palabras, las seis P y qué indican las dos últimas.",
+  "respuesta_canonica": "Dolor, palidez, ausencia de pulso, frialdad, parestesias y parálisis; las dos últimas indican sufrimiento nervioso: se acaba el tiempo.",
+  "aceptadas": [
+   "dolor, palidez, ausencia de pulso, frialdad, parestesias y parálisis",
+   "pain, pallor, pulselessness, poikilothermia, paresthesia y paralysis; las dos últimas indican daño del nervio",
+   "dolor, palidez, sin pulso, pierna fría, parestesias y parálisis; las dos últimas avisan de que se acaba el tiempo"
+  ],
+  "conceptos_clave": [
+   "palidez",
+   "pulso",
+   "frialdad",
+   "parestesias",
+   "parálisis"
+  ],
+  "max_palabras": 20,
+  "explanation": "Las seis P resumen la clínica de la isquemia aguda de una extremidad: dolor (pain), palidez (pallor), ausencia de pulso (pulselessness), frialdad (poikilothermia), parestesias (paresthesia) y parálisis (paralysis). Las cuatro primeras dicen que falta riego, pero todavía no informan de cuánto tiempo queda. Las dos últimas tienen un significado distinto, porque el nervio es el tejido que peor aguanta la isquemia: cuando aparecen parestesias y, sobre todo, parálisis, el sufrimiento tisular ya es neurológico y la extremidad está amenazada. Por eso la clase insiste en que las dos últimas P dicen que se acaba el tiempo, y por eso la clasificación de Rutherford separa los grados precisamente por el déficit sensitivo y motor. Se considera acertada la respuesta que recoja al menos palidez, ausencia de pulso, frialdad, parestesias y parálisis, idealmente con el dolor y con la idea de que las dos últimas expresan afectación nerviosa.",
+  "teaching_point": "Seis P: dolor, palidez, ausencia de pulso, frialdad, parestesias y parálisis. Las dos últimas indican sufrimiento del nervio: se acaba el tiempo.",
+  "guideline_ref": "Guía ESVS 2020 de isquemia aguda de extremidades (Eur J Vasc Endovasc Surg)",
+  "fuente_clase": {
+   "archivo": "Temas 25-26 - Fisiopatologia arterial (alumnos).pdf",
+   "pagina": 16
+  },
+  "tags": [
+   "isquemia aguda",
+   "seis P",
+   "exploración"
+  ]
+ },
+ {
+  "id": "T26-C002",
+  "tema": 26,
+  "bloque": "vascular",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Al auscultar la ingle de un paciente con una estenosis ilíaca se oye un soplo. Explique, en un máximo de veinte palabras, qué tipo de flujo produce el soplo y en qué circunstancias aparece.",
+  "respuesta_canonica": "Flujo turbulento, en remolinos, que aparece tras una estenosis o a mucha velocidad y pierde más energía.",
+  "aceptadas": [
+   "flujo turbulento tras una estenosis",
+   "el flujo turbulento, en remolinos, que se forma después de una estenosis o con velocidad alta",
+   "turbulencia del flujo distal a la estenosis o por velocidad elevada, con mayor pérdida de energía"
+  ],
+  "conceptos_clave": [
+   "turbulento",
+   "estenosis"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase distingue dos maneras de correr la sangre. En el flujo laminar la sangre avanza en láminas concéntricas paralelas a la pared: la capa pegada a la pared está casi quieta, la central es la más rápida y el perfil de velocidades es una parábola. La ley de Poiseuille solo es válida para este flujo laminar. Tras una estenosis, o cuando la velocidad es muy alta, el flujo se vuelve turbulento y forma remolinos; ese flujo pierde mucha más energía, frena más y hace ruido, que es precisamente el soplo que se ausculta sobre la arteria. Por eso un soplo en la ingle o en el abdomen sugiere una estenosis proximal. Se considera acertada la respuesta que identifique el flujo turbulento como origen del soplo y lo relacione con una estenosis o con una velocidad elevada.",
+  "teaching_point": "El soplo es el ruido del flujo turbulento, que aparece tras una estenosis o a gran velocidad y pierde más energía que el laminar.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Temas 25-26 - Fisiopatologia arterial (alumnos).pdf",
+   "pagina": 5
+  },
+  "tags": [
+   "hemodinámica",
+   "flujo turbulento",
+   "soplo"
+  ]
+ },
+ {
+  "id": "T26-C003",
+  "tema": 26,
+  "bloque": "vascular",
+  "formato": "corta",
+  "categoria": "clasificacion",
+  "difficulty": "intermedia",
+  "stem": "Un fumador de 70 años con claudicación invalidante tiene un índice tobillo-brazo de 0,32 en la pierna derecha. Indique, en un máximo de veinte palabras, cómo interpreta la clase este valor y qué conducta implica.",
+  "respuesta_canonica": "Un índice igual o inferior a 0,39 indica isquemia grave y obliga a una consulta vascular urgente.",
+  "aceptadas": [
+   "isquemia grave; consulta vascular urgente",
+   "ITB ≤ 0,39: isquemia grave que requiere valoración por cirugía vascular de forma urgente",
+   "es una isquemia grave y hay que remitirlo a cirugía vascular con urgencia"
+  ],
+  "conceptos_clave": [
+   "isquemia grave",
+   "urgente"
+  ],
+  "max_palabras": 20,
+  "explanation": "El índice tobillo-brazo divide la presión sistólica en el tobillo entre la del brazo y estratifica la enfermedad arterial de la pierna. Según la clase, entre 1,00 y 1,40 es normal; entre 0,91 y 0,99, límite; entre 0,40 y 0,90, anormal, lo que indica que hay enfermedad arterial; y un valor igual o inferior a 0,39 corresponde a isquemia grave y exige consulta vascular urgente. Por encima de 1,40 el resultado no es normal, sino que traduce una arteria calcificada no compresible, y hay que medir en el dedo. Un valor de 0,32 está claramente en el tramo de isquemia grave, con independencia de que el síntoma dominante todavía sea la claudicación. Se considera acertada la respuesta que interprete el valor como isquemia grave y proponga una valoración vascular urgente.",
+  "teaching_point": "ITB ≤ 0,39: isquemia grave, consulta vascular urgente. 0,40-0,90: enfermedad arterial. 1,00-1,40: normal. > 1,40: no compresible.",
+  "guideline_ref": "Guía ESC/ESVS 2017 de enfermedad arterial periférica (Eur Heart J)",
+  "fuente_clase": {
+   "archivo": "Temas 25-26 - Fisiopatologia arterial (alumnos).pdf",
+   "pagina": 20
+  },
+  "tags": [
+   "índice tobillo-brazo",
+   "isquemia crónica"
+  ]
+ },
+ {
+  "id": "T26-C004",
+  "tema": 26,
+  "bloque": "vascular",
+  "formato": "corta",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "Un paciente con isquemia crónica en estadio III de Fontaine necesita revascularización, que puede hacerse con un bypass con vena safena o por vía endovascular con balón y stent. Indique, en un máximo de veinte palabras, los tres factores que deciden la técnica.",
+  "respuesta_canonica": "La localización de la lesión (dónde está), su longitud (cuánto mide) y el estado del paciente.",
+  "aceptadas": [
+   "dónde está la lesión, cuánto mide y cómo está el paciente",
+   "localización y longitud de la lesión y situación clínica del paciente",
+   "la localización, la extensión de la placa y el estado general del paciente"
+  ],
+  "conceptos_clave": [
+   "localización",
+   "longitud",
+   "paciente"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase presenta las dos formas de abrir una arteria tapada. El bypass rodea la zona ocluida, idealmente con la vena safena del propio paciente, mientras que el tratamiento endovascular la abre desde dentro con un catéter, un balón y un stent. Las dos técnicas sirven y ninguna es superior en todos los casos; la pregunta es cuál conviene a este paciente concreto. La decisión depende de tres factores: dónde está la lesión, cuánto mide y cómo está el paciente, es decir, su situación clínica y su capacidad para tolerar una cirugía abierta. Recordar que la revascularización se indica en los estadios III y IV para salvar la pierna, y en el estadio II solo si limita la calidad de vida, completa el razonamiento. Se considera acertada la respuesta que recoja la localización de la lesión, su longitud y el estado del paciente.",
+  "teaching_point": "Bypass o endovascular: decide dónde está la lesión, cuánto mide y cómo está el paciente. Las dos técnicas sirven.",
+  "guideline_ref": "Guía ESC/ESVS 2017 de enfermedad arterial periférica (Eur Heart J)",
+  "fuente_clase": {
+   "archivo": "Temas 25-26 - Fisiopatologia arterial (alumnos).pdf",
+   "pagina": 24
+  },
+  "tags": [
+   "revascularización",
+   "bypass",
+   "endovascular"
+  ]
+ },
+ {
+  "id": "T26-L001",
+  "tema": 26,
+  "bloque": "vascular",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 78 años con fibrilación auricular que, desde hace cinco horas, presenta dolor brusco, frialdad y palidez en la pierna izquierda, con hormigueo en el pie y sin pulsos distales. Exponga, en un máximo de 350 palabras, la isquemia aguda de la extremidad: sus dos causas y cómo distinguirlas, las seis P y su significado, la clasificación de Rutherford con la conducta de cada grado y la secuencia de actuación, incluido qué vigilar tras revascularizar.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Distingue embolia (arteria sana, minutos, sin colaterales) y trombosis (arteria enferma, horas o días, colaterales desarrolladas)",
+    "puntos": 0.5,
+    "claves": [
+     "embolia",
+     "trombosis",
+     "arteria sana",
+     "colaterales"
+    ]
+   },
+   {
+    "elemento": "Señala el pulso de la otra pierna como el dato que las distingue",
+    "puntos": 0.25,
+    "claves": [
+     "otra pierna",
+     "pulso"
+    ]
+   },
+   {
+    "elemento": "Asigna el tratamiento característico: Fogarty en la embolia, arteriografía y revascularización en la trombosis",
+    "puntos": 0.25,
+    "claves": [
+     "Fogarty",
+     "arteriografía"
+    ]
+   },
+   {
+    "elemento": "Enumera las seis P y explica que parestesias y parálisis indican sufrimiento del nervio",
+    "puntos": 0.5,
+    "claves": [
+     "palidez",
+     "parestesias",
+     "parálisis",
+     "nervio"
+    ]
+   },
+   {
+    "elemento": "Expone los cuatro grados de Rutherford con su conducta y el papel del Doppler venoso",
+    "puntos": 0.75,
+    "claves": [
+     "viable",
+     "marginal",
+     "inmediata",
+     "irreversible",
+     "Doppler venoso"
+    ]
+   },
+   {
+    "elemento": "Ordena la actuación: heparina antes de cualquier prueba, graduar y actuar según el grado",
+    "puntos": 0.25,
+    "claves": [
+     "heparina",
+     "antes de cualquier prueba"
+    ]
+   },
+   {
+    "elemento": "Indica la vigilancia del potasio y del síndrome compartimental tras revascularizar",
+    "puntos": 0.5,
+    "claves": [
+     "potasio",
+     "síndrome compartimental"
+    ]
+   }
+  ],
+  "respuesta_modelo": "La isquemia aguda es la interrupción brusca del riego de una extremidad y tiene dos causas. La embolia, alrededor del 44 %, ocurre sobre una arteria sana: un émbolo, típicamente cardiaco en la fibrilación auricular, la ocluye en minutos y, como faltan colaterales desarrolladas, la isquemia es intensa. La trombosis, alrededor del 53 %, se produce sobre una arteria enferma por aterosclerosis, se instaura en horas o días y encuentra colaterales ya formadas. El dato que las separa en segundos es el pulso de la otra pierna: normal en la embolia y también ausente en la trombosis. El tratamiento característico de la embolia es la embolectomía con catéter de Fogarty; el de la trombosis, la arteriografía seguida de revascularización. La clínica se resume en las seis P: dolor, palidez, ausencia de pulso, frialdad, parestesias y parálisis. Las cuatro primeras indican que falta riego; las dos últimas, que se acaba el tiempo, porque el nervio es el tejido que peor tolera la isquemia. La urgencia se gradúa con la clasificación de Rutherford, apoyada en el Doppler. El grado I, extremidad viable, conserva el Doppler arterial audible y permite estudiar al paciente con calma. El grado IIa, amenaza marginal, tiene un déficit sensitivo mínimo sin déficit motor y puede tratarse con trombólisis por catéter. El grado IIb, amenaza inmediata, presenta déficit motor y obliga a revascularizar ya. El grado III, irreversible, tiene el Doppler venoso inaudible y se trata con amputación primaria; lo único que separa el IIb del III es, por tanto, el Doppler venoso. La actuación sigue un orden: heparina antes de cualquier prueba, graduar con Rutherford, actuar según el grado y vigilar. Al restablecer el flujo, el músculo isquémico libera a la sangre lo que ha acumulado, por lo que tras revascularizar hay que vigilar el potasio y la aparición de un síndrome compartimental. En esta paciente, con fibrilación auricular, instauración brusca y parestesias, la sospecha es una embolia que hay que graduar de inmediato.",
+  "explanation": "La pregunta evalúa si el alumno integra en un razonamiento clínico ordenado los tres pilares de la isquemia aguda: la causa, la gravedad y la secuencia de actuación. El error más frecuente es tratar embolia y trombosis como sinónimos y olvidar el dato más rentable de la exploración, que es palpar los pulsos de la pierna contraria. El segundo error típico es recitar las seis P sin explicar que las dos últimas cambian el pronóstico porque reflejan sufrimiento del nervio. En la clasificación de Rutherford muchos alumnos confunden la amenaza marginal con la inmediata, cuando lo que las separa es el déficit motor, y desconocen que el Doppler venoso es lo único que distingue el grado IIb del III. También se penaliza retrasar la heparina hasta tener pruebas de imagen y omitir la vigilancia del potasio y del síndrome compartimental, que son la causa de muchas complicaciones graves tras una revascularización técnicamente correcta.",
+  "teaching_point": "Isquemia aguda: mirar la otra pierna (embolia o trombosis), heparina antes de cualquier prueba, graduar con Rutherford y, tras revascularizar, vigilar potasio y síndrome compartimental.",
+  "guideline_ref": "Guía ESVS 2020 de isquemia aguda de extremidades (Eur J Vasc Endovasc Surg)",
+  "fuente_clase": {
+   "archivo": "Temas 25-26 - Fisiopatologia arterial (alumnos).pdf",
+   "pagina": 17
+  },
+  "tags": [
+   "isquemia aguda",
+   "Rutherford",
+   "embolia",
+   "trombosis arterial"
+  ]
  }
 ]

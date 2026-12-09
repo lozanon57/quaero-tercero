@@ -23,14 +23,10 @@
    {
     "id": "D",
     "text": "Tronco"
-   },
-   {
-    "id": "E",
-    "text": "Vísceras abdominales y torácicas"
    }
   ],
   "correct_answer": "A",
-  "explanation": "Los sarcomas de partes blandas derivan del mesodermo (tejido conectivo, vasos, grasa, músculo) y de los nervios periféricos (ectodermo), con más de 140 histologías distintas. Se dividen en dos grandes grupos, sarcomas de partes blandas y sarcomas óseos, y su localización condiciona la presentación clínica y la cirugía. Opción A: es correcta; las extremidades concentran alrededor del 43 % de los sarcomas de partes blandas. Opción B: el retroperitoneo supone alrededor del 15 %. Opción C: cabeza y cuello suponen alrededor del 10 %. Opción D: el tronco también ronda el 10 %. Opción E: las localizaciones viscerales abdominales y torácicas suponen alrededor del 20 %. Punto de enseñanza: Sarcomas de partes blandas: extremidades 43 %, viscerales 20 %, retroperitoneo 15 %, cabeza y cuello 10 %, tronco 10 %.",
+  "explanation": "Los sarcomas de partes blandas derivan del mesodermo (tejido conectivo, vasos, grasa, músculo) y de los nervios periféricos (ectodermo), con más de 140 histologías distintas. Se dividen en dos grandes grupos, sarcomas de partes blandas y sarcomas óseos, y su localización condiciona la presentación clínica y la cirugía. Los sarcomas viscerales abdominales y torácicos suponen alrededor del 20 %. Opción A: es correcta; las extremidades concentran alrededor del 43 % de los sarcomas de partes blandas. Opción B: el retroperitoneo supone alrededor del 15 %. Opción C: cabeza y cuello suponen alrededor del 10 %. Opción D: el tronco también ronda el 10 %. Punto de enseñanza: Sarcomas de partes blandas: extremidades 43 %, viscerales 20 %, retroperitoneo 15 %, cabeza y cuello 10 %, tronco 10 %.",
   "teaching_point": "Sarcomas de partes blandas: extremidades 43 %, viscerales 20 %, retroperitoneo 15 %, cabeza y cuello 10 %, tronco 10 %.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -67,15 +63,11 @@
    },
    {
     "id": "D",
-    "text": "Amputación del miembro por sospecha de sarcoma"
-   },
-   {
-    "id": "E",
     "text": "Resonancia magnética y biopsia con aguja gruesa antes de cualquier cirugía"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La presentación habitual del sarcoma es una tumoración indolora. Los criterios de riesgo son tamaño superior a 5 cm, crecimiento rápido y localización profunda; este paciente cumple los tres. Opción A: extirpar sin estudio previo es un error grave en una masa sospechosa: compromete la cirugía definitiva con márgenes libres. Opción B: con tres criterios de riesgo no está justificado esperar. Opción C: la clase prefiere la biopsia con aguja gruesa, que obtiene un cilindro para diagnóstico histológico; la PAAF solo da citología. Opción D: no se decide ningún tratamiento sin diagnóstico histológico ni estadificación; además, hoy se intenta evitar las amputaciones. Opción E: es correcta; tras historia y exploración se estudia con imagen (RM, TC) y se biopsia con aguja gruesa, después se estadifica y se presenta en comité. Punto de enseñanza: Masa de partes blandas > 5 cm, profunda o de crecimiento rápido: imagen (RM/TC) y biopsia con aguja gruesa antes de operar; luego estadificación y comité.",
+  "correct_answer": "D",
+  "explanation": "La presentación habitual del sarcoma es una tumoración indolora. Los criterios de riesgo son tamaño superior a 5 cm, crecimiento rápido y localización profunda; este paciente cumple los tres. Opción A: extirpar sin estudio previo es un error grave en una masa sospechosa: compromete la cirugía definitiva con márgenes libres. Opción B: con tres criterios de riesgo no está justificado esperar. Opción C: la clase prefiere la biopsia con aguja gruesa, que obtiene un cilindro para diagnóstico histológico; la PAAF solo da citología. Opción D: es correcta; tras historia y exploración se estudia con imagen (RM, TC) y se biopsia con aguja gruesa, después se estadifica y se presenta en comité. Punto de enseñanza: Masa de partes blandas > 5 cm, profunda o de crecimiento rápido: imagen (RM/TC) y biopsia con aguja gruesa antes de operar; luego estadificación y comité.",
   "teaching_point": "Masa de partes blandas > 5 cm, profunda o de crecimiento rápido: imagen (RM/TC) y biopsia con aguja gruesa antes de operar; luego estadificación y comité.",
   "guideline_ref": "Guía ESMO-EURACAN-GENTURIS 2021 de sarcomas de partes blandas y viscerales (Ann Oncol)",
   "fuente_clase": {
@@ -100,27 +92,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Liposarcoma bien diferenciado"
-   },
-   {
-    "id": "B",
     "text": "Leiomiosarcoma retroperitoneal"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Sarcoma sinovial"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Liposarcoma mixoide"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Sarcoma pleomórfico indiferenciado"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "La clase establece que los sarcomas no metastatizan a ganglios linfáticos y que su diseminación es hematógena, principalmente al pulmón. Hay, sin embargo, tres excepciones que hay que conocer porque obligan a explorar las cadenas ganglionares. Opción A: el liposarcoma no da metástasis linfáticas según la clase. Opción B: la clase indica expresamente que el leiomiosarcoma no da metástasis linfáticas. Opción C: es correcta; el sarcoma sinovial, junto con el epitelioide y el de células claras, es una de las excepciones con metástasis ganglionares. Opción D: el liposarcoma, en todos sus tipos histológicos, figura sin metástasis linfáticas. Opción E: el pleomórfico indiferenciado no figura entre las excepciones de la clase. Punto de enseñanza: Los sarcomas no dan metástasis ganglionares, salvo el epitelioide, el de células claras y el sinovial.",
+  "correct_answer": "B",
+  "explanation": "La clase establece que los sarcomas no metastatizan a ganglios linfáticos y que su diseminación es hematógena, principalmente al pulmón. Hay, sin embargo, tres excepciones que hay que conocer porque obligan a explorar las cadenas ganglionares. Esa diseminación pulmonar se explica por la teoría del primer filtro capilar de Ewing. Opción A: la clase indica expresamente que el leiomiosarcoma no da metástasis linfáticas. Opción B: es correcta; el sarcoma sinovial, junto con el epitelioide y el de células claras, es una de las excepciones con metástasis ganglionares. Opción C: el liposarcoma, en todos sus tipos histológicos, figura sin metástasis linfáticas. Opción D: el pleomórfico indiferenciado no figura entre las excepciones de la clase. Punto de enseñanza: Los sarcomas no dan metástasis ganglionares, salvo el epitelioide, el de células claras y el sinovial.",
   "teaching_point": "Los sarcomas no dan metástasis ganglionares, salvo el epitelioide, el de células claras y el sinovial.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -157,15 +145,11 @@
    },
    {
     "id": "D",
-    "text": "Cerebro"
-   },
-   {
-    "id": "E",
     "text": "Ganglios inguinales"
    }
   ],
   "correct_answer": "B",
-  "explanation": "Los sarcomas diseminan sobre todo por vía hematógena. La teoría del primer filtro capilar de Ewing explica bien su destino preferente. Opción A: el hígado es el primer filtro de los tumores que drenan por la porta, como el colon, pero no de los sarcomas de las extremidades. Opción B: es correcta; las metástasis de los sarcomas son hematógenas y principalmente pulmonares, el primer lecho capilar que encuentran. Opción C: el hueso es el destino típico del cáncer de mama en la teoría de Paget, no de los sarcomas. Opción D: el cerebro no es el órgano diana principal de los sarcomas en la clase. Opción E: los sarcomas no metastatizan a ganglios salvo excepciones (epitelioide, células claras, sinovial). Punto de enseñanza: Los sarcomas metastatizan por vía hematógena, sobre todo al pulmón (primer filtro capilar de Ewing).",
+  "explanation": "Los sarcomas diseminan sobre todo por vía hematógena. La teoría del primer filtro capilar de Ewing explica bien su destino preferente. Opción A: el hígado es el primer filtro de los tumores que drenan por la porta, como el colon, pero no de los sarcomas de las extremidades. Opción B: es correcta; las metástasis de los sarcomas son hematógenas y principalmente pulmonares, el primer lecho capilar que encuentran. Opción C: el hueso es el destino típico del cáncer de mama en la teoría de Paget, no de los sarcomas. Opción D: los sarcomas no metastatizan a ganglios salvo excepciones (epitelioide, células claras, sinovial). Punto de enseñanza: Los sarcomas metastatizan por vía hematógena, sobre todo al pulmón (primer filtro capilar de Ewing).",
   "teaching_point": "Los sarcomas metastatizan por vía hematógena, sobre todo al pulmón (primer filtro capilar de Ewing).",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -203,14 +187,10 @@
    {
     "id": "D",
     "text": "Crece lentamente y tiende más a la recidiva local"
-   },
-   {
-    "id": "E",
-    "text": "Es por definición un tumor benigno"
    }
   ],
   "correct_answer": "D",
-  "explanation": "El grado histológico (FNCLCC: diferenciación, mitosis y necrosis) es un factor pronóstico fundamental en los sarcomas y condiciona el patrón de recaída. Opción A: esas son características del sarcoma de alto grado: crecimiento rápido y mayor tendencia a metástasis hematógenas. Opción B: los sarcomas, en general, no dan metástasis ganglionares; el grado no cambia esa regla. Opción C: la clase distingue claramente el comportamiento de ambos grados. Opción D: es correcta; el bajo grado crece lento y tiende más a la recidiva local, mientras que el alto grado tiende a metastatizar por vía hematógena. Opción E: un sarcoma de bajo grado sigue siendo maligno; puede recidivar y requiere resección con márgenes libres. Punto de enseñanza: Alto grado: crecimiento rápido y metástasis hematógenas. Bajo grado: crecimiento lento y recidiva local.",
+  "explanation": "El grado histológico (FNCLCC: diferenciación, mitosis y necrosis) es un factor pronóstico fundamental en los sarcomas y condiciona el patrón de recaída. Conocer el grado orienta qué tipo de recaída hay que vigilar durante el seguimiento. Opción A: esas son características del sarcoma de alto grado: crecimiento rápido y mayor tendencia a metástasis hematógenas. Opción B: los sarcomas, en general, no dan metástasis ganglionares; el grado no cambia esa regla. Opción C: la clase distingue claramente el comportamiento de ambos grados. Opción D: es correcta; el bajo grado crece lento y tiende más a la recidiva local, mientras que el alto grado tiende a metastatizar por vía hematógena. Punto de enseñanza: Alto grado: crecimiento rápido y metástasis hematógenas. Bajo grado: crecimiento lento y recidiva local.",
   "teaching_point": "Alto grado: crecimiento rápido y metástasis hematógenas. Bajo grado: crecimiento lento y recidiva local.",
   "guideline_ref": "NCCN Guidelines: Soft Tissue Sarcoma, versión 2.2024; AJCC Cancer Staging Manual, 8.ª ed.",
   "fuente_clase": {
@@ -248,14 +228,10 @@
    {
     "id": "D",
     "text": "RT preoperatoria (± QT) seguida de resección"
-   },
-   {
-    "id": "E",
-    "text": "Observación con RM seriadas"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La resección con márgenes libres es el tratamiento de elección del sarcoma de partes blandas. La proximidad a vasos, nervios o articulaciones complica la decisión. Opción A: la clase subraya que en extremidades la radioterapia preoperatoria y la resección evitan amputaciones; amputar de entrada no es lo indicado. Opción B: la resección intralesional deja tumor y no cumple el objetivo de márgenes libres. Opción C: es una paciente sin metástasis con un tumor potencialmente resecable; el objetivo es curativo. Opción D: es correcta; la RT con o sin QT preoperatoria reduce el tumor, evita amputaciones o pérdida de función y permite la resección con márgenes libres. Opción E: un sarcoma de alto grado no se observa; requiere tratamiento. Punto de enseñanza: Sarcoma de extremidad cerca de vasos o nervios: RT ± QT preoperatoria y resección con márgenes libres; así se evitan amputaciones.",
+  "explanation": "La resección con márgenes libres es el tratamiento de elección del sarcoma de partes blandas. La proximidad a vasos, nervios o articulaciones complica la decisión. Opción A: la clase subraya que en extremidades la radioterapia preoperatoria y la resección evitan amputaciones; amputar de entrada no es lo indicado. Opción B: la resección intralesional deja tumor y no cumple el objetivo de márgenes libres. Opción C: es una paciente sin metástasis con un tumor potencialmente resecable; el objetivo es curativo. Opción D: es correcta; la RT con o sin QT preoperatoria reduce el tumor, evita amputaciones o pérdida de función y permite la resección con márgenes libres. Punto de enseñanza: Sarcoma de extremidad cerca de vasos o nervios: RT ± QT preoperatoria y resección con márgenes libres; así se evitan amputaciones.",
   "teaching_point": "Sarcoma de extremidad cerca de vasos o nervios: RT ± QT preoperatoria y resección con márgenes libres; así se evitan amputaciones.",
   "guideline_ref": "Guía ESMO-EURACAN-GENTURIS 2021 de sarcomas de partes blandas y viscerales (Ann Oncol)",
   "fuente_clase": {
@@ -292,15 +268,11 @@
    },
    {
     "id": "D",
-    "text": "Imatinib adyuvante durante 3 años"
-   },
-   {
-    "id": "E",
     "text": "Seguimiento sin tratamiento complementario"
    }
   ],
   "correct_answer": "B",
-  "explanation": "Además de la radioterapia preoperatoria, la clase define cuándo se indica la radioterapia después de la cirugía, en función de los márgenes obtenidos. Opción A: la amputación no está indicada por un margen estrecho; la clase insiste en evitar amputaciones. Opción B: es correcta; la radioterapia postoperatoria se indica con márgenes menores de 1 cm o microscópicamente positivos junto a hueso, vasos o nervios. Opción C: ampliar resecando el húmero supondría una morbilidad desproporcionada; la clase propone radioterapia en esta situación. Opción D: el imatinib es el tratamiento adyuvante de los GIST, no de los sarcomas de partes blandas de las extremidades. Opción E: un margen menor de 1 cm junto al hueso es precisamente una indicación de tratamiento complementario. Punto de enseñanza: RT postoperatoria si los márgenes son menores de 1 cm o microscópicamente positivos en hueso, vasos o nervios.",
+  "explanation": "Además de la radioterapia preoperatoria, la clase define cuándo se indica la radioterapia después de la cirugía, en función de los márgenes obtenidos. Opción A: la amputación no está indicada por un margen estrecho; la clase insiste en evitar amputaciones. Opción B: es correcta; la radioterapia postoperatoria se indica con márgenes menores de 1 cm o microscópicamente positivos junto a hueso, vasos o nervios. Opción C: ampliar resecando el húmero supondría una morbilidad desproporcionada; la clase propone radioterapia en esta situación. Opción D: un margen menor de 1 cm junto al hueso es precisamente una indicación de tratamiento complementario. Punto de enseñanza: RT postoperatoria si los márgenes son menores de 1 cm o microscópicamente positivos en hueso, vasos o nervios.",
   "teaching_point": "RT postoperatoria si los márgenes son menores de 1 cm o microscópicamente positivos en hueso, vasos o nervios.",
   "guideline_ref": "Guía ESMO-EURACAN-GENTURIS 2021 de sarcomas de partes blandas y viscerales (Ann Oncol)",
   "fuente_clase": {
@@ -337,15 +309,11 @@
    },
    {
     "id": "D",
-    "text": "Sarcoma sinovial"
-   },
-   {
-    "id": "E",
     "text": "Tumor del estroma gastrointestinal"
    }
   ],
   "correct_answer": "A",
-  "explanation": "Los sarcomas retroperitoneales son raros (1 caso por 100.000 habitantes y año), se presentan entre los 50 y 60 años y suelen diagnosticarse con gran tamaño, unos 15 cm de media, por síntomas vagos. Opción A: es correcta; el liposarcoma supone alrededor del 75 % de los sarcomas retroperitoneales y su componente graso orienta el diagnóstico. Opción B: el leiomiosarcoma es el segundo (15 %) y suele originarse en un gran vaso, como la cava, no tiene componente graso. Opción C: el rabdomiosarcoma es el sarcoma característico de la edad pediátrica. Opción D: el sarcoma sinovial no figura entre los sarcomas retroperitoneales frecuentes de la clase. Opción E: el GIST se origina en la pared del tubo digestivo y no se presenta como una masa grasa retroperitoneal. Punto de enseñanza: Sarcoma retroperitoneal: liposarcoma 75 %, leiomiosarcoma 15 %; síntomas vagos y diagnóstico tardío con gran tamaño (media 15 cm).",
+  "explanation": "Los sarcomas retroperitoneales son raros (1 caso por 100.000 habitantes y año), se presentan entre los 50 y 60 años y suelen diagnosticarse con gran tamaño, unos 15 cm de media, por síntomas vagos. Opción A: es correcta; el liposarcoma supone alrededor del 75 % de los sarcomas retroperitoneales y su componente graso orienta el diagnóstico. Opción B: el leiomiosarcoma es el segundo (15 %) y suele originarse en un gran vaso, como la cava, no tiene componente graso. Opción C: el rabdomiosarcoma es el sarcoma característico de la edad pediátrica. Opción D: el GIST se origina en la pared del tubo digestivo y no se presenta como una masa grasa retroperitoneal. Punto de enseñanza: Sarcoma retroperitoneal: liposarcoma 75 %, leiomiosarcoma 15 %; síntomas vagos y diagnóstico tardío con gran tamaño (media 15 cm).",
   "teaching_point": "Sarcoma retroperitoneal: liposarcoma 75 %, leiomiosarcoma 15 %; síntomas vagos y diagnóstico tardío con gran tamaño (media 15 cm).",
   "guideline_ref": "Swallow CJ, et al. Management of primary retroperitoneal sarcoma: consensus of the Transatlantic Australasian RPS Working Group (Ann Surg Oncol 2021)",
   "fuente_clase": {
@@ -378,19 +346,15 @@
    },
    {
     "id": "C",
-    "text": "La hipoglucemia grave"
-   },
-   {
-    "id": "D",
     "text": "La toxicidad de la quimioterapia"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La recurrencia local"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La clase resume los datos de los sarcomas retroperitoneales: incidencia baja, igual en ambos sexos, diagnóstico tardío y supervivencia global a 5 años del 35-40 %. Opción A: los sarcomas no suelen dar metástasis ganglionares; no es la causa principal de muerte. Opción B: la clase no menciona las metástasis cerebrales como causa de muerte. Opción C: la hipoglucemia es una manifestación rara de estos tumores, no la causa principal de muerte. Opción D: no es lo que señala la clase; el problema es la evolución del propio tumor. Opción E: es correcta; la recurrencia local es más frecuente que en los miembros (hasta el 50 %) y es la causa principal de muerte. Punto de enseñanza: En el sarcoma retroperitoneal la recurrencia local es más frecuente que en los miembros (hasta 50 %) y es la causa principal de muerte.",
+  "correct_answer": "D",
+  "explanation": "La clase resume los datos de los sarcomas retroperitoneales: incidencia baja, igual en ambos sexos, diagnóstico tardío y supervivencia global a 5 años del 35-40 %. Opción A: los sarcomas no suelen dar metástasis ganglionares; no es la causa principal de muerte. Opción B: la clase no menciona las metástasis cerebrales como causa de muerte. Opción C: no es lo que señala la clase; el problema es la evolución del propio tumor. Opción D: es correcta; la recurrencia local es más frecuente que en los miembros (hasta el 50 %) y es la causa principal de muerte. Punto de enseñanza: En el sarcoma retroperitoneal la recurrencia local es más frecuente que en los miembros (hasta 50 %) y es la causa principal de muerte.",
   "teaching_point": "En el sarcoma retroperitoneal la recurrencia local es más frecuente que en los miembros (hasta 50 %) y es la causa principal de muerte.",
   "guideline_ref": "Swallow CJ, et al. Management of primary retroperitoneal sarcoma: consensus of the Transatlantic Australasian RPS Working Group (Ann Surg Oncol 2021)",
   "fuente_clase": {
@@ -427,15 +391,11 @@
    },
    {
     "id": "D",
-    "text": "El leiomiosarcoma da metástasis linfáticas con frecuencia y exige linfadenectomía"
-   },
-   {
-    "id": "E",
     "text": "El liposarcoma recidiva localmente en un 10 % tras la resección"
    }
   ],
   "correct_answer": "C",
-  "explanation": "Los dos sarcomas retroperitoneales más frecuentes tienen patrones de fracaso opuestos, lo que condiciona la extensión de la cirugía. Opción A: es al revés; el liposarcoma da menos metástasis a distancia (32 % en el desdiferenciado) y recidiva localmente en más del 50 %. Opción B: la clase indica resección compartimental para el liposarcoma, no para el leiomiosarcoma. Opción C: es correcta; el leiomiosarcoma metastatiza a distancia en un 50 %, recidiva localmente en un 10 %, puede originarse en un gran vaso y no precisa resección compartimental. Opción D: ninguno de los dos da metástasis linfáticas según la clase. Opción E: el 10 % de recidiva local corresponde al leiomiosarcoma; el liposarcoma supera el 50 %. Punto de enseñanza: Liposarcoma RP: recidiva local > 50 %, pocas metástasis, resección compartimental. Leiomiosarcoma: metástasis 50 %, recidiva local 10 %, sin resección compartimental.",
+  "explanation": "Los dos sarcomas retroperitoneales más frecuentes tienen patrones de fracaso opuestos, lo que condiciona la extensión de la cirugía. Opción A: es al revés; el liposarcoma da menos metástasis a distancia (32 % en el desdiferenciado) y recidiva localmente en más del 50 %. Opción B: la clase indica resección compartimental para el liposarcoma, no para el leiomiosarcoma. Opción C: es correcta; el leiomiosarcoma metastatiza a distancia en un 50 %, recidiva localmente en un 10 %, puede originarse en un gran vaso y no precisa resección compartimental. Opción D: el 10 % de recidiva local corresponde al leiomiosarcoma; el liposarcoma supera el 50 %. Punto de enseñanza: Liposarcoma RP: recidiva local > 50 %, pocas metástasis, resección compartimental. Leiomiosarcoma: metástasis 50 %, recidiva local 10 %, sin resección compartimental.",
   "teaching_point": "Liposarcoma RP: recidiva local > 50 %, pocas metástasis, resección compartimental. Leiomiosarcoma: metástasis 50 %, recidiva local 10 %, sin resección compartimental.",
   "guideline_ref": "Swallow CJ, et al. Management of primary retroperitoneal sarcoma: consensus of the Transatlantic Australasian RPS Working Group (Ann Surg Oncol 2021)",
   "fuente_clase": {
@@ -473,14 +433,10 @@
    {
     "id": "D",
     "text": "Un linfoma, con PAAF de un ganglio periférico"
-   },
-   {
-    "id": "E",
-    "text": "Una metástasis de melanoma, con exploración de la piel"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El diagnóstico diferencial de una masa retroperitoneal incluye tumor de células germinales, linfoma, angiomiolipoma, mielolipoma suprarrenal y metástasis. La edad del paciente orienta la prioridad. Opción A: el mielolipoma suprarrenal figura en el diferencial, pero no es lo que la clase destaca en el paciente joven. Opción B: es correcta; en un paciente joven hay que descartar un tumor de células germinales explorando el testículo y midiendo AFP y β-HCG. Opción C: el angiomiolipoma forma parte del diferencial, pero la clase no lo asocia específicamente al varón joven. Opción D: el linfoma está en el diferencial, pero la indicación específica para el paciente joven es la de células germinales. Opción E: las metástasis entran en el diferencial, pero lo prioritario a esta edad, según la clase, es el tumor germinal. Punto de enseñanza: Masa retroperitoneal en un varón joven: descartar tumor de células germinales (exploración testicular, AFP, β-HCG) antes de pensar en sarcoma.",
+  "explanation": "El diagnóstico diferencial de una masa retroperitoneal incluye tumor de células germinales, linfoma, angiomiolipoma, mielolipoma suprarrenal y metástasis. La edad del paciente orienta la prioridad. Opción A: el mielolipoma suprarrenal figura en el diferencial, pero no es lo que la clase destaca en el paciente joven. Opción B: es correcta; en un paciente joven hay que descartar un tumor de células germinales explorando el testículo y midiendo AFP y β-HCG. Opción C: el angiomiolipoma forma parte del diferencial, pero la clase no lo asocia específicamente al varón joven. Opción D: el linfoma está en el diferencial, pero la indicación específica para el paciente joven es la de células germinales. Punto de enseñanza: Masa retroperitoneal en un varón joven: descartar tumor de células germinales (exploración testicular, AFP, β-HCG) antes de pensar en sarcoma.",
   "teaching_point": "Masa retroperitoneal en un varón joven: descartar tumor de células germinales (exploración testicular, AFP, β-HCG) antes de pensar en sarcoma.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -517,15 +473,11 @@
    },
    {
     "id": "D",
-    "text": "Síndrome de Carney-Stratakis"
-   },
-   {
-    "id": "E",
     "text": "Retinoblastoma hereditario"
    }
   ],
   "correct_answer": "C",
-  "explanation": "Entre los factores predisponentes de los sarcomas, la clase cita la radioterapia previa y varias mutaciones de línea germinal. Reconocer estos síndromes permite sospechar un sarcoma en pacientes jóvenes y orientar el consejo genético familiar. Opción A: la neurofibromatosis tipo 1 se debe a mutación del gen NF1. Opción B: la PAF se debe a mutación del gen APC. Opción C: es correcta; el síndrome de Li-Fraumeni se debe a mutación germinal de p53. Opción D: Carney-Stratakis asocia GIST y paragangliomas por mutaciones de la succinato deshidrogenasa. Opción E: el retinoblastoma hereditario se debe a mutación del gen RB1, no de p53. Punto de enseñanza: Predisposición a sarcomas: radioterapia previa, NF1 (NF1), Li-Fraumeni (p53), PAF (APC), Carney-Stratakis (SDH) y retinoblastoma hereditario.",
+  "explanation": "Entre los factores predisponentes de los sarcomas, la clase cita la radioterapia previa y varias mutaciones de línea germinal. Reconocer estos síndromes permite sospechar un sarcoma en pacientes jóvenes y orientar el consejo genético familiar. La mayoría de los sarcomas, no obstante, son esporádicos y no se asocian a ningún síndrome hereditario. Opción A: la neurofibromatosis tipo 1 se debe a mutación del gen NF1. Opción B: la PAF se debe a mutación del gen APC. Opción C: es correcta; el síndrome de Li-Fraumeni se debe a mutación germinal de p53. Opción D: el retinoblastoma hereditario se debe a mutación del gen RB1, no de p53. Punto de enseñanza: Predisposición a sarcomas: radioterapia previa, NF1 (NF1), Li-Fraumeni (p53), PAF (APC), Carney-Stratakis (SDH) y retinoblastoma hereditario.",
   "teaching_point": "Predisposición a sarcomas: radioterapia previa, NF1 (NF1), Li-Fraumeni (p53), PAF (APC), Carney-Stratakis (SDH) y retinoblastoma hereditario.",
   "guideline_ref": "Guía ESMO-EURACAN-GENTURIS 2021 de sarcomas de partes blandas y viscerales (Ann Oncol)",
   "fuente_clase": {
@@ -550,27 +502,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Biopsia quirúrgica por laparotomía exploradora"
-   },
-   {
-    "id": "B",
     "text": "Punción-aspiración con aguja fina para citología"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Biopsia por laparoscopia con apertura del peritoneo"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Biopsia percutánea con aguja gruesa (cilindro)"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Resección completa de entrada sin biopsia previa"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "El diagnóstico del sarcoma retroperitoneal se basa en la TC o la RM, que valoran la lesión y su relación con vasos y órganos, y en la biopsia para confirmar la histología. Opción A: la laparotomía para biopsiar es una agresión innecesaria cuando existe una vía percutánea. Opción B: la PAAF solo da citología, insuficiente para tipificar un sarcoma. Opción C: abrir el peritoneo para biopsiar no es lo que propone la clase. Opción D: es correcta; la clase indica punción con aguja gruesa para obtener un cilindro de tejido y diagnóstico histológico. Opción E: operar sin histología impide planificar un posible tratamiento preoperatorio y descartar otros diagnósticos como linfoma o tumor germinal. Punto de enseñanza: Sarcoma retroperitoneal: biopsia percutánea con aguja gruesa (cilindro, diagnóstico histológico) guiada por imagen.",
+  "correct_answer": "C",
+  "explanation": "El diagnóstico del sarcoma retroperitoneal se basa en la TC o la RM, que valoran la lesión y su relación con vasos y órganos, y en la biopsia para confirmar la histología. El diagnóstico diferencial incluye tumor germinal, linfoma, angiomiolipoma, mielolipoma suprarrenal y metástasis. Opción A: la PAAF solo da citología, insuficiente para tipificar un sarcoma. Opción B: abrir el peritoneo para biopsiar no es lo que propone la clase. Opción C: es correcta; la clase indica punción con aguja gruesa para obtener un cilindro de tejido y diagnóstico histológico. Opción D: operar sin histología impide planificar un posible tratamiento preoperatorio y descartar otros diagnósticos como linfoma o tumor germinal. Punto de enseñanza: Sarcoma retroperitoneal: biopsia percutánea con aguja gruesa (cilindro, diagnóstico histológico) guiada por imagen.",
   "teaching_point": "Sarcoma retroperitoneal: biopsia percutánea con aguja gruesa (cilindro, diagnóstico histológico) guiada por imagen.",
   "guideline_ref": "Swallow CJ, et al. Management of primary retroperitoneal sarcoma: consensus of the Transatlantic Australasian RPS Working Group (Ann Surg Oncol 2021)",
   "fuente_clase": {
@@ -608,14 +556,10 @@
    {
     "id": "D",
     "text": "T4"
-   },
-   {
-    "id": "E",
-    "text": "TX"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La estadificación AJCC de los sarcomas de tronco y extremidades combina T (tamaño), N, M y el grado histológico FNCLCC, que suma diferenciación, recuento mitótico y necrosis. La categoría T depende solo del diámetro máximo. Opción A: es correcta; T3 corresponde a más de 10 cm y hasta 15 cm de diámetro máximo. Opción B: T1 corresponde a 5 cm o menos. Opción C: T2 corresponde a más de 5 cm y hasta 10 cm. Opción D: T4 corresponde a más de 15 cm. Opción E: TX se usa cuando el tumor primario no puede evaluarse, que no es el caso. Punto de enseñanza: AJCC 8 sarcoma de tronco y extremidades: T1 ≤ 5 cm; T2 > 5-10 cm; T3 > 10-15 cm; T4 > 15 cm.",
+  "explanation": "La estadificación AJCC de los sarcomas de tronco y extremidades combina T (tamaño), N, M y el grado histológico FNCLCC, que suma diferenciación, recuento mitótico y necrosis. La categoría T depende solo del diámetro máximo. Un tumor de 12 cm supera los 10 cm sin llegar a 15 cm, de ahí la categoría. Opción A: es correcta; T3 corresponde a más de 10 cm y hasta 15 cm de diámetro máximo. Opción B: T1 corresponde a 5 cm o menos. Opción C: T2 corresponde a más de 5 cm y hasta 10 cm. Opción D: T4 corresponde a más de 15 cm. Punto de enseñanza: AJCC 8 sarcoma de tronco y extremidades: T1 ≤ 5 cm; T2 > 5-10 cm; T3 > 10-15 cm; T4 > 15 cm.",
   "teaching_point": "AJCC 8 sarcoma de tronco y extremidades: T1 ≤ 5 cm; T2 > 5-10 cm; T3 > 10-15 cm; T4 > 15 cm.",
   "guideline_ref": "NCCN Guidelines: Soft Tissue Sarcoma, versión 2.2024; AJCC Cancer Staging Manual, 8.ª ed.",
   "fuente_clase": {
@@ -652,15 +596,11 @@
    },
    {
     "id": "D",
-    "text": "Los músculos elevadores del ano"
-   },
-   {
-    "id": "E",
     "text": "El peritoneo parietal posterior"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "El retroperitoneo es el espacio donde crecen los sarcomas retroperitoneales y contiene aorta, cava, linfáticos, raíces nerviosas somáticas, plexos vegetativos, suprarrenales, riñones, uréteres y tejido conjuntivo-adiposo. Conocer sus límites permite entender qué estructuras pueden resecarse en bloque con el tumor. Opción A: el diafragma es el límite superior del retroperitoneo, no el anterior. Opción B: el cuadrado lumbar, el psoas y el ilíaco forman el límite posterior. Opción C: el músculo transverso es el límite lateral. Opción D: los músculos elevadores del ano forman el límite inferior. Opción E: es correcta; el límite anterior del retroperitoneo es el peritoneo parietal posterior. Punto de enseñanza: Retroperitoneo: superior diafragma, inferior elevadores del ano, lateral transverso, posterior cuadrado lumbar, psoas e ilíaco, anterior peritoneo parietal posterior.",
+  "correct_answer": "D",
+  "explanation": "El retroperitoneo es el espacio donde crecen los sarcomas retroperitoneales y contiene aorta, cava, linfáticos, raíces nerviosas somáticas, plexos vegetativos, suprarrenales, riñones, uréteres y tejido conjuntivo-adiposo. Conocer sus límites permite entender qué estructuras pueden resecarse en bloque con el tumor. Este conocimiento es la base de la resección compartimental que se plantea en el liposarcoma retroperitoneal. Opción A: el diafragma es el límite superior del retroperitoneo, no el anterior. Opción B: el cuadrado lumbar, el psoas y el ilíaco forman el límite posterior. Opción C: el músculo transverso es el límite lateral. Opción D: es correcta; el límite anterior del retroperitoneo es el peritoneo parietal posterior. Punto de enseñanza: Retroperitoneo: superior diafragma, inferior elevadores del ano, lateral transverso, posterior cuadrado lumbar, psoas e ilíaco, anterior peritoneo parietal posterior.",
   "teaching_point": "Retroperitoneo: superior diafragma, inferior elevadores del ano, lateral transverso, posterior cuadrado lumbar, psoas e ilíaco, anterior peritoneo parietal posterior.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -673,5 +613,223 @@
    "límites"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T30-C001",
+  "tema": 30,
+  "bloque": "oncologia",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Ante una tumoración de partes blandas en una extremidad, la clase recoge tres criterios de riesgo que obligan a sospechar un sarcoma. Enumere, en un máximo de veinte palabras, esos tres criterios.",
+  "respuesta_canonica": "Tamaño superior a 5 cm, crecimiento rápido y localización profunda.",
+  "aceptadas": [
+   "más de 5 cm, rápido crecimiento y localización profunda",
+   "tamaño mayor de cinco centímetros, que crezca deprisa y que sea profunda a la fascia",
+   "mayor de 5 cm, crecimiento rápido y situación profunda"
+  ],
+  "conceptos_clave": [
+   "5 cm",
+   "rápido",
+   "profunda"
+  ],
+  "max_palabras": 20,
+  "explanation": "La presentación más habitual de un sarcoma de partes blandas es una tumoración indolora en una extremidad o en cualquier otra parte del cuerpo. Como la inmensa mayoría de los bultos de partes blandas son benignos, la clase da tres criterios de riesgo que obligan a sospechar un sarcoma: un tamaño superior a 5 cm, un crecimiento rápido y una localización profunda. La ausencia de dolor no tranquiliza, porque es precisamente lo típico. Ante cualquiera de estos criterios la masa no debe extirparse directamente, sino estudiarse siguiendo los principios generales de manejo: historia clínica y exploración, antecedentes, resonancia magnética o TAC, biopsia con aguja gruesa, estadificación y presentación en un comité multidisciplinar. Esta secuencia permite planificar desde el principio una resección con márgenes libres, que es el tratamiento de elección. Se considera acertada la respuesta que recoja el tamaño superior a 5 cm, el crecimiento rápido y la localización profunda.",
+  "teaching_point": "Criterios de riesgo de una masa de partes blandas: más de 5 cm, crecimiento rápido y localización profunda. Ante ellos, imagen y biopsia antes de operar.",
+  "guideline_ref": "Guía ESMO-EURACAN-GENTURIS 2021 de sarcomas de partes blandas y viscerales (Ann Oncol)",
+  "fuente_clase": {
+   "archivo": "32.B.- Sarcomas de partes blandas.pdf",
+   "pagina": 4
+  },
+  "tags": [
+   "sarcoma de partes blandas",
+   "criterios de riesgo",
+   "evaluación clínica"
+  ]
+ },
+ {
+  "id": "T30-C002",
+  "tema": 30,
+  "bloque": "oncologia",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Los sarcomas de partes blandas comprenden más de 140 histologías distintas. Indique, en un máximo de veinte palabras, de qué hojas embrionarias derivan y qué tejidos les dan origen.",
+  "respuesta_canonica": "Del mesodermo (tejido conectivo, vasos, grasa, músculo esquelético) y del ectodermo en los nervios periféricos.",
+  "aceptadas": [
+   "mesodermo (conectivo, vasos, grasa, músculo) y ectodermo (nervios periféricos)",
+   "derivan del mesodermo y, los de los nervios periféricos, del ectodermo",
+   "son mesodérmicos (tejido conectivo, adiposo, vascular y muscular), salvo los de nervios periféricos, que son ectodérmicos"
+  ],
+  "conceptos_clave": [
+   "mesodermo",
+   "ectodermo",
+   "nervios periféricos"
+  ],
+  "max_palabras": 20,
+  "explanation": "Los sarcomas son tumores malignos de origen mesenquimal. Según la clase, derivan del mesodermo, que da lugar al tejido conectivo, los vasos sanguíneos, el tejido adiposo, el músculo esquelético y el tejido óseo, y de los nervios periféricos, que tienen origen en el ectodermo. Esta diversidad de tejidos explica que existan más de 140 histologías diferentes. Se dividen en dos grandes grupos, los sarcomas de partes blandas y los sarcomas óseos, y los de partes blandas se localizan sobre todo en las extremidades, seguidas de las vísceras abdominales y torácicas, el retroperitoneo, la cabeza y el cuello y el tronco. En el adulto suponen alrededor del 1 % de los tumores, y los más frecuentes son el GIST, el liposarcoma, el leiomiosarcoma y el pleomórfico indiferenciado. Se considera acertada la respuesta que recoja el origen mesodérmico y el ectodérmico de los nervios periféricos.",
+  "teaching_point": "Sarcomas: origen mesodérmico (conectivo, vasos, grasa, músculo, hueso) y ectodérmico en los nervios periféricos; más de 140 histologías.",
+  "guideline_ref": "Guía ESMO-EURACAN-GENTURIS 2021 de sarcomas de partes blandas y viscerales (Ann Oncol)",
+  "fuente_clase": {
+   "archivo": "32.B.- Sarcomas de partes blandas.pdf",
+   "pagina": 2
+  },
+  "tags": [
+   "sarcoma de partes blandas",
+   "origen embriológico"
+  ]
+ },
+ {
+  "id": "T30-C003",
+  "tema": 30,
+  "bloque": "oncologia",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En un sarcoma retroperitoneal, la TC o la RM definen la lesión primaria y su relación con los vasos y órganos próximos. Indique, en un máximo de veinte palabras, qué aporta además la PET según la clase.",
+  "respuesta_canonica": "Correlación con el grado histológico, valoración de la respuesta al tratamiento y detección de afectación a distancia.",
+  "aceptadas": [
+   "se correlaciona con el grado histológico y la respuesta al tratamiento y detecta afectación a distancia",
+   "informa del grado histológico, de la respuesta al tratamiento y de las metástasis a distancia",
+   "orienta sobre el grado, valora la respuesta terapéutica y busca enfermedad a distancia"
+  ],
+  "conceptos_clave": [
+   "grado",
+   "respuesta",
+   "distancia"
+  ],
+  "max_palabras": 20,
+  "explanation": "El estudio por imagen del sarcoma retroperitoneal combina varias pruebas con papeles distintos. La TC y la RM son las pruebas que definen la lesión primaria y su relación con los vasos y órganos vecinos, información imprescindible para planificar una resección compartimental. La PET aporta otra información: su captación se correlaciona con el grado histológico del tumor, permite valorar la respuesta al tratamiento y detecta afectación a distancia. Ninguna prueba de imagen sustituye a la histología, que se obtiene con una biopsia percutánea con aguja gruesa para conseguir un cilindro de tejido, y el diagnóstico diferencial debe incluir el tumor germinal en el paciente joven, el linfoma, el angiomiolipoma, el mielolipoma suprarrenal y las metástasis. Se considera acertada la respuesta que recoja la correlación con el grado histológico, la valoración de la respuesta al tratamiento y la detección de enfermedad a distancia.",
+  "teaching_point": "Sarcoma retroperitoneal: TC o RM para la lesión y su relación con vasos y órganos; PET para el grado, la respuesta al tratamiento y la afectación a distancia.",
+  "guideline_ref": "Swallow CJ, et al. Management of primary retroperitoneal sarcoma: consensus of the Transatlantic Australasian RPS Working Group (Ann Surg Oncol 2021)",
+  "fuente_clase": {
+   "archivo": "32.B.- Sarcomas de partes blandas.pdf",
+   "pagina": 15
+  },
+  "tags": [
+   "sarcoma retroperitoneal",
+   "PET",
+   "diagnóstico por imagen"
+  ]
+ },
+ {
+  "id": "T30-C004",
+  "tema": 30,
+  "bloque": "oncologia",
+  "formato": "corta",
+  "categoria": "clasificacion",
+  "difficulty": "intermedia",
+  "stem": "El liposarcoma es el sarcoma retroperitoneal más frecuente, y su comportamiento depende del tipo histológico. Enumere, en un máximo de veinte palabras, los tres tipos histológicos de liposarcoma que recoge la clase.",
+  "respuesta_canonica": "Bien diferenciado, desdiferenciado y mixoide.",
+  "aceptadas": [
+   "bien diferenciado, desdiferenciado, mixoide",
+   "liposarcoma bien diferenciado, liposarcoma desdiferenciado y liposarcoma mixoide",
+   "el bien diferenciado, el desdiferenciado y el mixoide"
+  ],
+  "conceptos_clave": [
+   "bien diferenciado",
+   "desdiferenciado",
+   "mixoide"
+  ],
+  "max_palabras": 20,
+  "explanation": "El liposarcoma supone alrededor del 75 % de los sarcomas retroperitoneales, frente al 15 % del leiomiosarcoma. La clase distingue tres tipos histológicos: bien diferenciado, desdiferenciado y mixoide. Su comportamiento es fundamentalmente local: no da metástasis linfáticas, las metástasis a distancia son menos frecuentes que en el leiomiosarcoma, en torno al 32 % en el desdiferenciado, y la recurrencia local supera el 50 %. Por eso el liposarcoma retroperitoneal se trata con resección compartimental, que extirpa en bloque el tumor con las estructuras vecinas del compartimento. El leiomiosarcoma se comporta al revés: da metástasis a distancia con frecuencia, en torno al 50 %, recidiva localmente en un 10 % y no precisa resección compartimental. En el retroperitoneo, la recurrencia local es la principal causa de muerte. Se considera acertada la respuesta que recoja los tipos bien diferenciado, desdiferenciado y mixoide.",
+  "teaching_point": "Liposarcoma: bien diferenciado, desdiferenciado y mixoide. Recidiva local > 50 %, sin metástasis linfáticas: resección compartimental.",
+  "guideline_ref": "Swallow CJ, et al. Management of primary retroperitoneal sarcoma: consensus of the Transatlantic Australasian RPS Working Group (Ann Surg Oncol 2021)",
+  "fuente_clase": {
+   "archivo": "32.B.- Sarcomas de partes blandas.pdf",
+   "pagina": 14
+  },
+  "tags": [
+   "liposarcoma",
+   "sarcoma retroperitoneal",
+   "anatomía patológica"
+  ]
+ },
+ {
+  "id": "T30-L001",
+  "tema": 30,
+  "bloque": "oncologia",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 55 años con una masa indolora de 11 cm en el compartimento anterior del muslo, profunda a la fascia, que ha crecido rápidamente en tres meses. Exponga, en un máximo de 350 palabras, el manejo de la sospecha de sarcoma de partes blandas: criterios de riesgo, secuencia diagnóstica y biopsia, patrón de diseminación y papel del grado histológico, y tratamiento quirúrgico con el lugar de la radioterapia preoperatoria y postoperatoria.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Reconoce los criterios de riesgo: más de 5 cm, rápido crecimiento y localización profunda",
+    "puntos": 0.5,
+    "claves": [
+     "5 cm",
+     "rápido crecimiento",
+     "profunda"
+    ]
+   },
+   {
+    "elemento": "Expone la secuencia de manejo: imagen con RM o TAC, biopsia con aguja gruesa, estadificación y comité multidisciplinar",
+    "puntos": 0.75,
+    "claves": [
+     "RM",
+     "aguja gruesa",
+     "estadificación",
+     "comité multidisciplinar"
+    ]
+   },
+   {
+    "elemento": "Describe la diseminación hematógena al pulmón y las excepciones con metástasis ganglionares",
+    "puntos": 0.5,
+    "claves": [
+     "pulmón",
+     "ganglios",
+     "sinovial"
+    ]
+   },
+   {
+    "elemento": "Relaciona el grado con el comportamiento: alto grado y metástasis, bajo grado y recidiva local",
+    "puntos": 0.25,
+    "claves": [
+     "alto grado",
+     "bajo grado",
+     "recidiva local"
+    ]
+   },
+   {
+    "elemento": "Establece la resección con márgenes libres como tratamiento de elección",
+    "puntos": 0.25,
+    "claves": [
+     "márgenes libres",
+     "elección"
+    ]
+   },
+   {
+    "elemento": "Explica la radioterapia preoperatoria, con o sin quimioterapia, para evitar amputaciones y lograr márgenes libres",
+    "puntos": 0.5,
+    "claves": [
+     "preoperatoria",
+     "amputaciones"
+    ]
+   },
+   {
+    "elemento": "Indica la radioterapia postoperatoria si los márgenes son menores de 1 cm o microscópicamente positivos junto a hueso, vasos o nervios",
+    "puntos": 0.25,
+    "claves": [
+     "postoperatoria",
+     "1 cm"
+    ]
+   }
+  ],
+  "respuesta_modelo": "Esta masa reúne los tres criterios de riesgo que obligan a sospechar un sarcoma de partes blandas: mide más de 5 cm, presenta un rápido crecimiento y tiene una localización profunda. Que sea indolora no tranquiliza, porque es la presentación habitual. Por eso no debe extirparse directamente, sino estudiarse con una secuencia ordenada: historia clínica y exploración física, antecedentes personales y familiares, estudio por imagen con RM o TAC, biopsia, estadificación y presentación en un comité multidisciplinar. La biopsia preferible es la percutánea con aguja gruesa, que obtiene un cilindro de tejido para el diagnóstico histológico y el grado. La estadificación debe buscar sobre todo enfermedad en el pulmón, porque las metástasis de los sarcomas son hematógenas y su órgano diana principal es el pulmón, lo que encaja con la teoría del primer filtro capilar de Ewing. La afectación de los ganglios linfáticos es excepcional, y solo la presentan el sarcoma epitelioide, el de células claras y el sinovial. El grado histológico condiciona el comportamiento. El sarcoma de alto grado crece rápido y tiende más a las metástasis hematógenas, mientras que el de bajo grado crece lentamente y tiende más a la recidiva local. El tratamiento de elección es la resección del tumor con márgenes libres. La proximidad a vasos, nervios o articulaciones complica la decisión, y en ese contexto la radioterapia preoperatoria, con o sin quimioterapia, se indica con frecuencia para reducir el tamaño, prevenir amputaciones o pérdidas de función y poder realizar una resección con márgenes libres. En las extremidades, la combinación de radioterapia preoperatoria y resección evita amputaciones. Cuando el tumor se ha resecado sin tratamiento previo, la radioterapia postoperatoria está indicada si los márgenes son inferiores a 1 cm o microscópicamente positivos junto al hueso, los vasos o los nervios.",
+  "explanation": "La pregunta evalúa el principio más importante del manejo de los sarcomas: una masa de partes blandas con criterios de riesgo se estudia antes de tocarla. El error más grave y más frecuente es proponer la extirpación directa para tener el diagnóstico, sin imagen ni biopsia previas, o pedir una punción-aspiración con aguja fina, que solo da citología. También es habitual extrapolar el comportamiento de los carcinomas y proponer una linfadenectomía, cuando los sarcomas apenas dan metástasis ganglionares, salvo tres subtipos concretos, y su diseminación es hematógena al pulmón. Muchos alumnos confunden el significado del grado, atribuyendo al bajo grado la tendencia a metastatizar. Por último, se valora que el alumno distinga la finalidad de la radioterapia preoperatoria, que busca evitar la amputación y conseguir márgenes libres, de la postoperatoria, reservada a márgenes estrechos o positivos junto a estructuras críticas.",
+  "teaching_point": "Masa de más de 5 cm, de crecimiento rápido o profunda: RM y biopsia con aguja gruesa antes de operar. Resección con márgenes libres, radioterapia preoperatoria para salvar el miembro y postoperatoria si el margen es menor de 1 cm.",
+  "guideline_ref": "Guía ESMO-EURACAN-GENTURIS 2021 de sarcomas de partes blandas y viscerales (Ann Oncol)",
+  "fuente_clase": {
+   "archivo": "32.B.- Sarcomas de partes blandas.pdf",
+   "pagina": 9
+  },
+  "tags": [
+   "sarcoma de partes blandas",
+   "biopsia",
+   "radioterapia",
+   "cirugía conservadora"
+  ]
  }
 ]

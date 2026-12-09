@@ -22,15 +22,11 @@
    },
    {
     "id": "D",
-    "text": "La hipertrófica es indolora y el queloide pica y duele"
-   },
-   {
-    "id": "E",
     "text": "El queloide aparece en zonas de tensión y quemaduras, y la hipertrófica no"
    }
   ],
   "correct_answer": "A",
-  "explanation": "Hipertrófica y queloide son cicatrices aumentadas de tamaño, pero difieren en su extensión, histología, causa, prevención y evolución, como recoge la tabla comparativa de la clase. Opción A: es correcta; el queloide crece más allá de los bordes de la herida original, mientras que la hipertrófica se mantiene en el mismo lugar con mayor volumen. Opción B: invierte los términos: la hipertrófica respeta los límites de la herida. Opción C: es la hipertrófica la que involuciona; el queloide rara vez lo hace. Opción D: la hipertrófica cursa con picor y dolor según la clase. Opción E: la relación con quemaduras y tensión elevada es propia de la hipertrófica; el queloide depende de susceptibilidad genética y factores hormonales. Punto de enseñanza: Hipertrófica: en el mismo lugar, prevenible, involuciona; queloide: rebasa los bordes, no prevenible, no involuciona.",
+  "explanation": "Hipertrófica y queloide son cicatrices aumentadas de tamaño, pero difieren en su extensión, histología, causa, prevención y evolución, como recoge la tabla comparativa de la clase. Opción A: es correcta; el queloide crece más allá de los bordes de la herida original, mientras que la hipertrófica se mantiene en el mismo lugar con mayor volumen. Opción B: invierte los términos: la hipertrófica respeta los límites de la herida. Opción C: es la hipertrófica la que involuciona; el queloide rara vez lo hace. Opción D: la relación con quemaduras y tensión elevada es propia de la hipertrófica; el queloide depende de susceptibilidad genética y factores hormonales. Punto de enseñanza: Hipertrófica: en el mismo lugar, prevenible, involuciona; queloide: rebasa los bordes, no prevenible, no involuciona.",
   "teaching_point": "Hipertrófica: en el mismo lugar, prevenible, involuciona; queloide: rebasa los bordes, no prevenible, no involuciona.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -67,15 +63,11 @@
    },
    {
     "id": "D",
-    "text": "A partir de 1 año"
-   },
-   {
-    "id": "E",
     "text": "A partir de 3 meses"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La clase define la herida crónica como la que no ha logrado avanzar en un proceso reparador ordenado y oportuno hasta la integridad anatómica y funcional en un plazo determinado. Opción A: dos semanas es un plazo demasiado corto; muchas heridas normales siguen en fase proliferativa a esa altura. Opción B: a las tres semanas empieza la remodelación de una herida normal, pero no define la cronicidad. Opción C: seis semanas no es el plazo que da la definición de la clase. Opción D: un año es el umbral que la clase usa para la cirugía de cicatrices hipertróficas o queloides refractarias, no para definir la herida crónica. Opción E: es correcta; se considera crónica la herida que no alcanza la integridad anatómica y funcional en 3 meses, como las úlceras por presión, diabéticas o vasculares. Punto de enseñanza: Herida crónica: no alcanza integridad anatómica y funcional en 3 meses (úlceras por presión, diabéticas, venosas o arteriales).",
+  "correct_answer": "D",
+  "explanation": "La clase define la herida crónica como la que no ha logrado avanzar en un proceso reparador ordenado y oportuno hasta la integridad anatómica y funcional en un plazo determinado. Opción A: dos semanas es un plazo demasiado corto; muchas heridas normales siguen en fase proliferativa a esa altura. Opción B: a las tres semanas empieza la remodelación de una herida normal, pero no define la cronicidad. Opción C: seis semanas no es el plazo que da la definición de la clase. Opción D: es correcta; se considera crónica la herida que no alcanza la integridad anatómica y funcional en 3 meses, como las úlceras por presión, diabéticas o vasculares. Punto de enseñanza: Herida crónica: no alcanza integridad anatómica y funcional en 3 meses (úlceras por presión, diabéticas, venosas o arteriales).",
   "teaching_point": "Herida crónica: no alcanza integridad anatómica y funcional en 3 meses (úlceras por presión, diabéticas, venosas o arteriales).",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -100,27 +92,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Más de 10 mmHg mantenidos durante 10 minutos"
-   },
-   {
-    "id": "B",
     "text": "Más de 30 mmHg mantenidos durante 24 horas"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Más de 60 mmHg mantenidos durante 15 minutos"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Más de 30 mmHg perpendiculares durante una hora"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Más de 120 mmHg mantenidos durante seis horas"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "En las úlceras por presión actúan varias fuerzas; la presión perpendicular a la piel es la principal y la clase da un umbral concreto, junto a la fricción tangencial. Opción A: ni la presión ni el tiempo coinciden con el umbral de la clase. Opción B: la presión es la correcta, pero la clase habla de una hora, no de un día, lo que subraya la necesidad de cambios posturales frecuentes. Opción C: no es el umbral que da la clase. Opción D: es correcta; una presión perpendicular a la piel de más de 30 mmHg mantenida durante una hora produce oclusión capilar e isquemia. Opción E: las cifras exageran el umbral; con presiones mucho menores ya hay isquemia. Punto de enseñanza: Presión perpendicular > 30 mmHg durante una hora ocluye los capilares; las úlceras por presión son evitables en un 95 %.",
+  "correct_answer": "C",
+  "explanation": "En las úlceras por presión actúan varias fuerzas; la presión perpendicular a la piel es la principal y la clase da un umbral concreto, junto a la fricción tangencial. Opción A: la presión es la correcta, pero la clase habla de una hora, no de un día, lo que subraya la necesidad de cambios posturales frecuentes. Opción B: no es el umbral que da la clase. Opción C: es correcta; una presión perpendicular a la piel de más de 30 mmHg mantenida durante una hora produce oclusión capilar e isquemia. Opción D: las cifras exageran el umbral; con presiones mucho menores ya hay isquemia. Punto de enseñanza: Presión perpendicular > 30 mmHg durante una hora ocluye los capilares; las úlceras por presión son evitables en un 95 %.",
   "teaching_point": "Presión perpendicular > 30 mmHg durante una hora ocluye los capilares; las úlceras por presión son evitables en un 95 %.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -157,15 +145,11 @@
    },
    {
     "id": "D",
-    "text": "Retirar las suturas antes de las 48 horas"
-   },
-   {
-    "id": "E",
     "text": "Inyectar corticoides intralesionales en el momento del cierre"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La clase sitúa en la tensión el origen de la cicatriz hipertrófica (tensión, aumento de TGF-β, activación de fibroblastos), de ahí que la prevención actúe sobre ese factor. Opción A: la radioterapia se reserva como complemento tras la escisión de queloides refractarios. Opción B: es correcta; se previene evitando la tensión y con apósitos compresivos o de silicona, que pueden mantenerse durante la maduración. Opción C: el imiquimod se plantea en el tratamiento del queloide, asociado o no a cirugía. Opción D: la clase no propone la retirada precoz de suturas, que aumentaría la tensión sobre la herida. Opción E: los corticoides intralesionales se usan ante una hipertrofia mantenida, no de forma preventiva en el cierre. Punto de enseñanza: Prevención de la cicatriz hipertrófica: evitar la tensión y aplicar compresión o silicona durante la maduración.",
+  "explanation": "La clase sitúa en la tensión el origen de la cicatriz hipertrófica (tensión, aumento de TGF-β, activación de fibroblastos), de ahí que la prevención actúe sobre ese factor. En la tiroidectomía del caso, por tanto, lo decisivo es actuar desde el cierre. Opción A: la radioterapia se reserva como complemento tras la escisión de queloides refractarios. Opción B: es correcta; se previene evitando la tensión y con apósitos compresivos o de silicona, que pueden mantenerse durante la maduración. Opción C: el imiquimod se plantea en el tratamiento del queloide, asociado o no a cirugía. Opción D: los corticoides intralesionales se usan ante una hipertrofia mantenida, no de forma preventiva en el cierre. Punto de enseñanza: Prevención de la cicatriz hipertrófica: evitar la tensión y aplicar compresión o silicona durante la maduración.",
   "teaching_point": "Prevención de la cicatriz hipertrófica: evitar la tensión y aplicar compresión o silicona durante la maduración.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -203,14 +187,10 @@
    {
     "id": "D",
     "text": "Úlcera de Marjolin"
-   },
-   {
-    "id": "E",
-    "text": "Cicatriz atrófica"
    }
   ],
   "correct_answer": "C",
-  "explanation": "El queloide reúne rasgos epidemiológicos, topográficos y evolutivos muy característicos que la clase resume: población, localización, extensión y ausencia de involución. Opción A: la hipertrófica no rebasa los bordes de la herida y tiende a involucionar. Opción B: la retráctil aparece por tracción crónica, típicamente sobre pliegues de flexión, y causa limitación funcional. Opción C: es correcta; el queloide crece más allá de los bordes, rara vez involuciona, es más frecuente en afroamericanos y asiáticos y aparece en clavículas, tronco, extremidades superiores y cara. Opción D: la úlcera de Marjolin es una transformación maligna de heridas crónicas o cicatrices de quemadura, no una lesión sobreelevada creciente tras una herida banal. Opción E: la cicatriz atrófica es deprimida, al contrario que esta lesión, y la clase no la incluye en este capítulo. Punto de enseñanza: Queloide: rebasa los bordes, no involuciona, predomina en afroamericanos y asiáticos y en clavículas, tronco, extremidades superiores y cara.",
+  "explanation": "El queloide reúne rasgos epidemiológicos, topográficos y evolutivos muy característicos que la clase resume: población, localización, extensión y ausencia de involución. Opción A: la hipertrófica no rebasa los bordes de la herida y tiende a involucionar. Opción B: la retráctil aparece por tracción crónica, típicamente sobre pliegues de flexión, y causa limitación funcional. Opción C: es correcta; el queloide crece más allá de los bordes, rara vez involuciona, es más frecuente en afroamericanos y asiáticos y aparece en clavículas, tronco, extremidades superiores y cara. Opción D: la úlcera de Marjolin es una transformación maligna de heridas crónicas o cicatrices de quemadura, no una lesión sobreelevada creciente tras una herida banal. Punto de enseñanza: Queloide: rebasa los bordes, no involuciona, predomina en afroamericanos y asiáticos y en clavículas, tronco, extremidades superiores y cara.",
   "teaching_point": "Queloide: rebasa los bordes, no involuciona, predomina en afroamericanos y asiáticos y en clavículas, tronco, extremidades superiores y cara.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -239,23 +219,19 @@
    },
    {
     "id": "B",
-    "text": "Imiquimod al 5 % tópico de forma indefinida"
-   },
-   {
-    "id": "C",
     "text": "Radioterapia con braquiterapia de iridio 192"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Tratamiento quirúrgico con plastia en Z o W o colgajos cutáneos"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Observación, porque involucionará espontáneamente"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "La cicatriz retráctil, también llamada hipertrófica extensa o retráctil, aparece en cicatrices sometidas de forma crónica a tracción, como las que cruzan pliegues de flexión en palmas y dedos o las bridas de las quemaduras. Opción A: los corticoides intralesionales son el tratamiento de la hipertrofia mantenida, no la solución de una brida con limitación funcional. Opción B: el imiquimod se plantea en el queloide, no en la retracción. Opción C: la braquiterapia con iridio 192 es complemento de la escisión de queloides refractarios. Opción D: es correcta; en la cicatriz retráctil es más frecuente necesitar tratamiento quirúrgico, con plastias en Z o en W o colgajos cutáneos. Opción E: con limitación funcional y fijación a planos profundos no cabe esperar la involución; la tracción perpetúa el proceso. Punto de enseñanza: Cicatriz retráctil (bridas sobre pliegues, quemaduras): con frecuencia requiere cirugía con plastia en Z o W o colgajos.",
+  "correct_answer": "C",
+  "explanation": "La cicatriz retráctil, también llamada hipertrófica extensa o retráctil, aparece en cicatrices sometidas de forma crónica a tracción, como las que cruzan pliegues de flexión en palmas y dedos o las bridas de las quemaduras. Opción A: los corticoides intralesionales son el tratamiento de la hipertrofia mantenida, no la solución de una brida con limitación funcional. Opción B: la braquiterapia con iridio 192 es complemento de la escisión de queloides refractarios. Opción C: es correcta; en la cicatriz retráctil es más frecuente necesitar tratamiento quirúrgico, con plastias en Z o en W o colgajos cutáneos. Opción D: con limitación funcional y fijación a planos profundos no cabe esperar la involución; la tracción perpetúa el proceso. Punto de enseñanza: Cicatriz retráctil (bridas sobre pliegues, quemaduras): con frecuencia requiere cirugía con plastia en Z o W o colgajos.",
   "teaching_point": "Cicatriz retráctil (bridas sobre pliegues, quemaduras): con frecuencia requiere cirugía con plastia en Z o W o colgajos.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -293,14 +269,10 @@
    {
     "id": "D",
     "text": "Realizar una plastia en Z para liberar la tensión"
-   },
-   {
-    "id": "E",
-    "text": "Desbridar y dejar cicatrizar por segunda intención sin estudio"
    }
   ],
   "correct_answer": "A",
-  "explanation": "Las heridas crónicas mantienen estímulos proinflamatorios potentes y son susceptibles de transformación neoplásica; la clase lo ilustra con la úlcera de Marjolin. Opción A: es correcta; las quemaduras, la osteomielitis crónica, las úlceras por presión o por estasis y la hidrosadenitis pueden malignizarse, y ante un cambio de aspecto se debe biopsiar. Opción B: la silicona y la compresión son medidas para cicatrices hipertróficas o queloides, no para una úlcera sospechosa. Opción C: los corticoides intralesionales tratan cicatrices hipertróficas y no están indicados en una lesión con sospecha de malignidad. Opción D: la plastia en Z corrige cicatrices retráctiles; operar sin diagnóstico es un error. Opción E: desbridar sin estudio histológico deja sin diagnosticar una posible neoplasia. Punto de enseñanza: Herida crónica que cambia de aspecto (quemadura, osteomielitis, úlcera por presión o estasis, hidrosadenitis): biopsia por sospecha de úlcera de Marjolin.",
+  "explanation": "Las heridas crónicas mantienen estímulos proinflamatorios potentes y son susceptibles de transformación neoplásica; la clase lo ilustra con la úlcera de Marjolin. Opción A: es correcta; las quemaduras, la osteomielitis crónica, las úlceras por presión o por estasis y la hidrosadenitis pueden malignizarse, y ante un cambio de aspecto se debe biopsiar. Opción B: la silicona y la compresión son medidas para cicatrices hipertróficas o queloides, no para una úlcera sospechosa. Opción C: los corticoides intralesionales tratan cicatrices hipertróficas y no están indicados en una lesión con sospecha de malignidad. Opción D: la plastia en Z corrige cicatrices retráctiles; operar sin diagnóstico es un error. Punto de enseñanza: Herida crónica que cambia de aspecto (quemadura, osteomielitis, úlcera por presión o estasis, hidrosadenitis): biopsia por sospecha de úlcera de Marjolin.",
   "teaching_point": "Herida crónica que cambia de aspecto (quemadura, osteomielitis, úlcera por presión o estasis, hidrosadenitis): biopsia por sospecha de úlcera de Marjolin.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -329,23 +301,19 @@
    },
    {
     "id": "B",
-    "text": "Braquiterapia con iridio 192"
-   },
-   {
-    "id": "C",
     "text": "Verapamilo intralesional como primera opción terapéutica"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Plastia en W con colgajos cutáneos"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Corticoides intralesionales en dermis papilar cada 2-4 semanas"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "El tratamiento de la cicatriz hipertrófica es escalonado: primero prevención y compresión o silicona, después corticoides intralesionales si la hipertrofia se mantiene y, por último, cirugía si persiste más de un año. Opción A: la cirugía se reserva para cicatrices hipertróficas lineales permanentes de más de un año, y la radioterapia es complemento en queloides. Opción B: la braquiterapia con iridio 192 es complemento postoperatorio de queloides refractarios. Opción C: el verapamilo intralesional figura entre las opciones para el queloide, no como primera línea de la hipertrófica. Opción D: las plastias en W y los colgajos son el tratamiento de la cicatriz retráctil. Opción E: es correcta; ante una hipertrofia mantenida se inyectan corticoides en la dermis papilar cada 2-4 semanas hasta que se aplane, vigilando atrofia, hipopigmentación, telangiectasias y dolor; responden el 50-100 %, con recidivas del 9-50 %. Punto de enseñanza: Hipertrofia mantenida: corticoides intralesionales en dermis papilar cada 2-4 semanas; efectos adversos: atrofia, hipopigmentación, telangiectasias y dolor.",
+  "correct_answer": "D",
+  "explanation": "El tratamiento de la cicatriz hipertrófica es escalonado: primero prevención y compresión o silicona, después corticoides intralesionales si la hipertrofia se mantiene y, por último, cirugía si persiste más de un año. Opción A: la cirugía se reserva para cicatrices hipertróficas lineales permanentes de más de un año, y la radioterapia es complemento en queloides. Opción B: el verapamilo intralesional figura entre las opciones para el queloide, no como primera línea de la hipertrófica. Opción C: las plastias en W y los colgajos son el tratamiento de la cicatriz retráctil. Opción D: es correcta; ante una hipertrofia mantenida se inyectan corticoides en la dermis papilar cada 2-4 semanas hasta que se aplane, vigilando atrofia, hipopigmentación, telangiectasias y dolor; responden el 50-100 %, con recidivas del 9-50 %. Punto de enseñanza: Hipertrofia mantenida: corticoides intralesionales en dermis papilar cada 2-4 semanas; efectos adversos: atrofia, hipopigmentación, telangiectasias y dolor.",
   "teaching_point": "Hipertrofia mantenida: corticoides intralesionales en dermis papilar cada 2-4 semanas; efectos adversos: atrofia, hipopigmentación, telangiectasias y dolor.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -382,15 +350,11 @@
    },
    {
     "id": "D",
-    "text": "El edema diluye las bacterias y reduce la inflamación"
-   },
-   {
-    "id": "E",
     "text": "El edema estimula la angiogénesis y aumenta el aporte de oxígeno"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La clase describe un círculo vicioso en la herida crónica: colonización, necrosis y cuerpos extraños activan neutrófilos y proteasas con un estado prooxidante, mientras el edema agrava la hipoxia. Opción A: la clase no relaciona el edema con las colagenasas, que actúan en la remodelación normal. Opción B: es correcta; el edema tisular aumenta la distancia entre los capilares y reduce la difusión de oxígeno, lo que agrava la hipoxia localizada. Opción C: la clase no describe una compresión de los queratinocitos como mecanismo de la hipoxia. Opción D: el edema no reduce la inflamación; la herida crónica mantiene estímulos proinflamatorios potentes. Opción E: el efecto es el opuesto: el edema empeora la oxigenación del tejido. Punto de enseñanza: En la herida crónica el edema aumenta la distancia intercapilar y reduce la difusión de oxígeno, perpetuando la hipoxia.",
+  "explanation": "La clase describe un círculo vicioso en la herida crónica: colonización, necrosis y cuerpos extraños activan neutrófilos y proteasas con un estado prooxidante, mientras el edema agrava la hipoxia. Opción A: la clase no relaciona el edema con las colagenasas, que actúan en la remodelación normal. Opción B: es correcta; el edema tisular aumenta la distancia entre los capilares y reduce la difusión de oxígeno, lo que agrava la hipoxia localizada. Opción C: la clase no describe una compresión de los queratinocitos como mecanismo de la hipoxia. Opción D: el efecto es el opuesto: el edema empeora la oxigenación del tejido. Punto de enseñanza: En la herida crónica el edema aumenta la distancia intercapilar y reduce la difusión de oxígeno, perpetuando la hipoxia.",
   "teaching_point": "En la herida crónica el edema aumenta la distancia intercapilar y reduce la difusión de oxígeno, perpetuando la hipoxia.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -415,27 +379,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Cicatriz normal madura"
-   },
-   {
-    "id": "B",
     "text": "Cicatriz hipertrófica"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Queloide"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Úlcera de Marjolin"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Tejido de granulación"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "La histología permite distinguir las cicatrices patológicas: la clase describe patrones distintos para la hipertrófica y para el queloide. Opción A: la cicatriz normal madura tiene predominio de colágeno tipo I organizado, sin haces engrosados ni estructuras acelulares profundas. Opción B: la hipertrófica contiene colágeno tipo III bien organizado e islas de fibroblastos, pequeños vasos y fibras de colágeno por toda la dermis. Opción C: es correcta; el queloide muestra colágeno tipo I y III desorganizado, haces más gruesos y abundantes y estructuras acelulares en la dermis profunda. Opción D: la úlcera de Marjolin es una transformación neoplásica y mostraría células tumorales, no este patrón. Opción E: el tejido de granulación es un tejido joven, muy vascular y celular, propio de la segunda intención. Punto de enseñanza: Histología: hipertrófica, colágeno III organizado en islas; queloide, colágeno I y III desorganizado, haces gruesos y zonas acelulares profundas.",
+  "correct_answer": "B",
+  "explanation": "La histología permite distinguir las cicatrices patológicas: la clase describe patrones distintos para la hipertrófica y para el queloide. Opción A: la hipertrófica contiene colágeno tipo III bien organizado e islas de fibroblastos, pequeños vasos y fibras de colágeno por toda la dermis. Opción B: es correcta; el queloide muestra colágeno tipo I y III desorganizado, haces más gruesos y abundantes y estructuras acelulares en la dermis profunda. Opción C: la úlcera de Marjolin es una transformación neoplásica y mostraría células tumorales, no este patrón. Opción D: el tejido de granulación es un tejido joven, muy vascular y celular, propio de la segunda intención. Punto de enseñanza: Histología: hipertrófica, colágeno III organizado en islas; queloide, colágeno I y III desorganizado, haces gruesos y zonas acelulares profundas.",
   "teaching_point": "Histología: hipertrófica, colágeno III organizado en islas; queloide, colágeno I y III desorganizado, haces gruesos y zonas acelulares profundas.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -472,15 +432,11 @@
    },
    {
     "id": "D",
-    "text": "Herida crónica por presión"
-   },
-   {
-    "id": "E",
     "text": "Ectropión por cicatriz retráctil"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "Las cicatrices retráctiles planas pueden ser solo antiestéticas, pero traccionan las estructuras vecinas con poca resistencia, como los labios, las cejas o los párpados. Opción A: el queloide es una cicatriz que rebasa los bordes; no explica la eversión del párpado. Opción B: la úlcera de Marjolin es una degeneración maligna de heridas crónicas, ajena a este cuadro. Opción C: la hipertrófica que involuciona no produce tracción mantenida sobre el párpado. Opción D: no hay mecanismo de presión ni úlcera en este caso. Opción E: es correcta; en los párpados la cicatriz retráctil puede producir una auténtica eversión que motive un ectropión. Punto de enseñanza: La cicatriz retráctil tracciona estructuras de poca resistencia (labios, cejas, párpados) y puede causar ectropión.",
+  "correct_answer": "D",
+  "explanation": "Las cicatrices retráctiles planas pueden ser solo antiestéticas, pero traccionan las estructuras vecinas con poca resistencia, como los labios, las cejas o los párpados. El lagrimeo y la exposición conjuntival del caso son la consecuencia directa de que el borde palpebral se haya evertido por la tracción de una cicatriz que se contrae. Opción A: el queloide es una cicatriz que rebasa los bordes; no explica la eversión del párpado. Opción B: la úlcera de Marjolin es una degeneración maligna de heridas crónicas, ajena a este cuadro. Opción C: la hipertrófica que involuciona no produce tracción mantenida sobre el párpado. Opción D: es correcta; en los párpados la cicatriz retráctil puede producir una auténtica eversión que motive un ectropión. Punto de enseñanza: La cicatriz retráctil tracciona estructuras de poca resistencia (labios, cejas, párpados) y puede causar ectropión.",
   "teaching_point": "La cicatriz retráctil tracciona estructuras de poca resistencia (labios, cejas, párpados) y puede causar ectropión.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -518,14 +474,10 @@
    {
     "id": "D",
     "text": "Resección y cierre de la herida por segunda intención"
-   },
-   {
-    "id": "E",
-    "text": "Resección con imiquimod tópico al 5 % como complemento obligado"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La clase reserva la cirugía de la cicatriz hipertrófica para las lineales permanentes de más de un año y describe una técnica concreta orientada a reducir la tensión. Opción A: es correcta; en las hipertróficas lineales permanentes de más de un año, la resección simple y el cierre primario pueden combinarse con suturas subcutáneas y, si hace falta, una plastia en Z. Opción B: la braquiterapia con iridio 192 complementa la escisión de queloides refractarios, no de cicatrices hipertróficas. Opción C: el injerto no es la técnica que propone la clase para la cicatriz hipertrófica lineal. Opción D: la segunda intención favorece la contracción y la hipertrofia, al contrario de lo que se busca. Opción E: la asociación de imiquimod y cirugía se describe para el queloide, con recidivas del 0-29 %. Punto de enseñanza: Cicatriz hipertrófica lineal de más de un año: resección, cierre primario con suturas subcutáneas ± plastia en Z.",
+  "explanation": "La clase reserva la cirugía de la cicatriz hipertrófica para las lineales permanentes de más de un año y describe una técnica concreta orientada a reducir la tensión. Opción A: es correcta; en las hipertróficas lineales permanentes de más de un año, la resección simple y el cierre primario pueden combinarse con suturas subcutáneas y, si hace falta, una plastia en Z. Opción B: la braquiterapia con iridio 192 complementa la escisión de queloides refractarios, no de cicatrices hipertróficas. Opción C: el injerto no es la técnica que propone la clase para la cicatriz hipertrófica lineal. Opción D: la segunda intención favorece la contracción y la hipertrofia, al contrario de lo que se busca. Punto de enseñanza: Cicatriz hipertrófica lineal de más de un año: resección, cierre primario con suturas subcutáneas ± plastia en Z.",
   "teaching_point": "Cicatriz hipertrófica lineal de más de un año: resección, cierre primario con suturas subcutáneas ± plastia en Z.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -562,15 +514,11 @@
    },
    {
     "id": "D",
-    "text": "Induce la apoptosis de los macrófagos y linfocitos que infiltran la lesión"
-   },
-   {
-    "id": "E",
     "text": "Actúa como antimetabolito que inhibe la proliferación de los fibroblastos"
    }
   ],
   "correct_answer": "C",
-  "explanation": "El tratamiento médico del queloide incluye silicona, corticoides (con peores resultados que en la hipertrófica), fármacos intralesionales como 5-fluorouracilo, bleomicina o verapamilo, y el imiquimod tópico. Opción A: la clase no atribuye al imiquimod una inhibición directa del TGF-β1. Opción B: el bloqueo de canales de calcio sería el mecanismo del verapamilo, que la clase cita como opción intralesional distinta. Opción C: es correcta; el imiquimod estimula la producción de interferón gamma, que aumenta la degradación del colágeno y suprime su formación. Opción D: la clase no describe la inducción de apoptosis de células inflamatorias. Opción E: la acción antimetabolito corresponde al 5-fluorouracilo, otra opción intralesional. Punto de enseñanza: Imiquimod 5 %: inmunomodulador que estimula el interferón gamma, con más degradación y menos formación de colágeno; con cirugía, recidiva 0-29 %.",
+  "explanation": "El tratamiento médico del queloide incluye silicona, corticoides (con peores resultados que en la hipertrófica), fármacos intralesionales como 5-fluorouracilo, bleomicina o verapamilo, y el imiquimod tópico. Por eso conviene asociar cada fármaco a su mecanismo. Opción A: la clase no atribuye al imiquimod una inhibición directa del TGF-β1. Opción B: el bloqueo de canales de calcio sería el mecanismo del verapamilo, que la clase cita como opción intralesional distinta. Opción C: es correcta; el imiquimod estimula la producción de interferón gamma, que aumenta la degradación del colágeno y suprime su formación. Opción D: la acción antimetabolito corresponde al 5-fluorouracilo, otra opción intralesional. Punto de enseñanza: Imiquimod 5 %: inmunomodulador que estimula el interferón gamma, con más degradación y menos formación de colágeno; con cirugía, recidiva 0-29 %.",
   "teaching_point": "Imiquimod 5 %: inmunomodulador que estimula el interferón gamma, con más degradación y menos formación de colágeno; con cirugía, recidiva 0-29 %.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -608,14 +556,10 @@
    {
     "id": "D",
     "text": "Desbridamiento de la lesión y cierre por segunda intención"
-   },
-   {
-    "id": "E",
-    "text": "Dermoabrasión superficial seguida de presoterapia prolongada"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El queloide no es prevenible y recidiva con facilidad, por lo que la clase reserva la cirugía para los refractarios de más de un año y siempre asociada a un tratamiento complementario. Opción A: la escisión aislada no es lo que propone la clase para los queloides, que exigen tratamiento complementario. Opción B: es correcta; en queloides refractarios de más de un año se indica escisión quirúrgica con tratamiento complementario, como radioterapia o braquiterapia postoperatoria con iridio 192. Opción C: plastias y colgajos son el tratamiento de la cicatriz retráctil. Opción D: la segunda intención no se plantea en el tratamiento del queloide. Opción E: la dermoabrasión no figura en la clase entre los tratamientos del queloide. Punto de enseñanza: Queloide refractario de más de un año: escisión más tratamiento complementario (radioterapia o braquiterapia con iridio 192, o imiquimod).",
+  "explanation": "El queloide no es prevenible y recidiva con facilidad, por lo que la clase reserva la cirugía para los refractarios de más de un año y siempre asociada a un tratamiento complementario. Opción A: la escisión aislada no es lo que propone la clase para los queloides, que exigen tratamiento complementario. Opción B: es correcta; en queloides refractarios de más de un año se indica escisión quirúrgica con tratamiento complementario, como radioterapia o braquiterapia postoperatoria con iridio 192. Opción C: plastias y colgajos son el tratamiento de la cicatriz retráctil. Opción D: la segunda intención no se plantea en el tratamiento del queloide. Punto de enseñanza: Queloide refractario de más de un año: escisión más tratamiento complementario (radioterapia o braquiterapia con iridio 192, o imiquimod).",
   "teaching_point": "Queloide refractario de más de un año: escisión más tratamiento complementario (radioterapia o braquiterapia con iridio 192, o imiquimod).",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -653,14 +597,10 @@
    {
     "id": "D",
     "text": "IL-3/4 de macrófagos y linfocitos, TGF-β1 de queratinocitos y paso a miofibroblasto"
-   },
-   {
-    "id": "E",
-    "text": "Queratinocitos que secretan interferón gamma y activan las colagenasas"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La clase explica el queloide como una respuesta inflamatoria anómala que acaba en miofibroblastos persistentes, con una secuencia distinta de la que propone para la hipertrófica, centrada en la tensión. Opción A: es la secuencia de la cicatriz hipertrófica, en la que la tensión aumenta el TGF-β y activa los fibroblastos. Opción B: describe la fisiopatología de las úlceras por presión. Opción C: el PDGF plaquetario pertenece a la fase de hemostasia de la cicatrización normal. Opción D: es correcta; en el queloide, macrófagos y linfocitos secretan IL-3/4, que estimulan la secreción de TGF-β1 por los queratinocitos, y el fibroblasto se transforma en miofibroblasto, que persiste. Opción E: el interferón gamma lo induce el imiquimod y su efecto es antifibrótico, no causal del queloide. Punto de enseñanza: Queloide: macrófagos y linfocitos (IL-3/4), TGF-β1 de queratinocitos y miofibroblastos persistentes; hipertrófica: tensión, TGF-β y fibroblastos.",
+  "explanation": "La clase explica el queloide como una respuesta inflamatoria anómala que acaba en miofibroblastos persistentes, con una secuencia distinta de la que propone para la hipertrófica, centrada en la tensión. Opción A: es la secuencia de la cicatriz hipertrófica, en la que la tensión aumenta el TGF-β y activa los fibroblastos. Opción B: describe la fisiopatología de las úlceras por presión. Opción C: el PDGF plaquetario pertenece a la fase de hemostasia de la cicatrización normal. Opción D: es correcta; en el queloide, macrófagos y linfocitos secretan IL-3/4, que estimulan la secreción de TGF-β1 por los queratinocitos, y el fibroblasto se transforma en miofibroblasto, que persiste. Punto de enseñanza: Queloide: macrófagos y linfocitos (IL-3/4), TGF-β1 de queratinocitos y miofibroblastos persistentes; hipertrófica: tensión, TGF-β y fibroblastos.",
   "teaching_point": "Queloide: macrófagos y linfocitos (IL-3/4), TGF-β1 de queratinocitos y miofibroblastos persistentes; hipertrófica: tensión, TGF-β y fibroblastos.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -673,5 +613,227 @@
    "miofibroblastos"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T05-C001",
+  "tema": 5,
+  "bloque": "heridas",
+  "formato": "corta",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "La clase define la herida crónica como la que no logra una integridad anatómica y funcional mediante un proceso reparador ordenado y oportuno. Enumere, en un máximo de veinte palabras, los tipos de herida crónica que recoge la clase.",
+  "respuesta_canonica": "Úlceras por presión, úlceras diabéticas y úlceras por insuficiencia venosa o arteriopatía periférica",
+  "aceptadas": [
+   "úlcera por presión, úlcera del pie diabético y úlcera venosa o arterial",
+   "úlceras por presión, diabéticas, venosas por insuficiencia venosa y arteriales por arteriopatía periférica",
+   "las úlceras de presión, las diabéticas y las vasculares, por insuficiencia venosa o arteriopatía periférica"
+  ],
+  "conceptos_clave": [
+   "presión",
+   "diabéticas",
+   "venosa",
+   "arteriopatía"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase define la herida crónica como aquella que no ha logrado avanzar a lo largo de un proceso reparador ordenado y oportuno para producir una integridad anatómica y funcional en tres meses. Dentro de este concepto agrupa tres tipos de lesión. Las úlceras por presión son lesiones isquémicas de la piel y de los tejidos subyacentes en zonas de apoyo, producidas por presión y fricción. Las úlceras diabéticas asientan sobre la neuropatía y la vasculopatía del diabético. Las úlceras vasculares se deben a insuficiencia venosa o a arteriopatía periférica, es decir, a estasis venosa o a isquemia. Todas comparten un estímulo proinflamatorio mantenido y una hipoxia tisular localizada que impiden que la herida progrese por las fases normales de la cicatrización. Se considera acertada la respuesta que enumere las úlceras por presión, las diabéticas y las de origen vascular, venoso o arterial.",
+  "teaching_point": "Heridas crónicas: úlceras por presión, diabéticas y vasculares, por insuficiencia venosa o arteriopatía periférica.",
+  "guideline_ref": "Frykberg RG, Banks J. Challenges in the treatment of chronic wounds. Adv Wound Care. 2015;4(9):560-82.",
+  "fuente_clase": {
+   "archivo": "Tema 4. Cicatriz patológica.pdf",
+   "pagina": 25
+  },
+  "tags": [
+   "heridas crónicas",
+   "úlceras"
+  ]
+ },
+ {
+  "id": "T05-C002",
+  "tema": 5,
+  "bloque": "heridas",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Las úlceras por presión son un problema frecuente en los pacientes hospitalizados y, sobre todo, en los críticos. Indique, en un máximo de veinte palabras, su incidencia en críticos y en el medio hospitalario y qué proporción es evitable.",
+  "respuesta_canonica": "Incidencia del 20 % en críticos y del 8 % en el hospital; son evitables en un 95 %",
+  "aceptadas": [
+   "20 % en pacientes críticos, 8 % en hospitalizados y evitables en el 95 % de los casos",
+   "afectan al 20 % de los críticos y al 8 % de los hospitalizados; el 95 % se pueden evitar",
+   "veinte por ciento en críticos, ocho por ciento en planta, y el noventa y cinco por ciento son evitables"
+  ],
+  "conceptos_clave": [
+   "20",
+   "8",
+   "95",
+   "evitables"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase recoge tres cifras sobre las úlceras por presión que conviene recordar juntas. Su incidencia es del 20 % en los pacientes críticos y del 8 % en el medio hospitalario general, lo que refleja que el riesgo aumenta con la inmovilidad, la sedación, la inestabilidad hemodinámica y el mal estado nutricional del enfermo crítico. La tercera cifra es la más importante desde el punto de vista práctico: son evitables en un 95 %. Esto convierte la úlcera por presión en un indicador de calidad de los cuidados, porque su prevención depende de medidas sencillas como los cambios posturales, el alivio de la presión en las zonas de apoyo y el control de la fricción con las sábanas o el deslizamiento del paciente. Se considera acertada la respuesta que recoja la mayor incidencia en críticos que en hospitalizados y que la gran mayoría, en torno al 95 %, son evitables.",
+  "teaching_point": "Úlceras por presión: 20 % en críticos, 8 % en hospitalizados y evitables en el 95 %: son un indicador de calidad asistencial.",
+  "guideline_ref": "Frykberg RG, Banks J. Challenges in the treatment of chronic wounds. Adv Wound Care. 2015;4(9):560-82.",
+  "fuente_clase": {
+   "archivo": "Tema 4. Cicatriz patológica.pdf",
+   "pagina": 26
+  },
+  "tags": [
+   "úlceras por presión",
+   "epidemiología"
+  ]
+ },
+ {
+  "id": "T05-C003",
+  "tema": 5,
+  "bloque": "heridas",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Las heridas crónicas se caracterizan por estímulos proinflamatorios potentes que perpetúan la lesión. Explique, en un máximo de veinte palabras, qué estímulos los originan y qué cadena desencadenan según la clase.",
+  "respuesta_canonica": "Colonización bacteriana, tejido necrótico y cuerpos extraños activan neutrófilos y proteasas, creando un estado prooxidante que amplifica la inflamación",
+  "aceptadas": [
+   "bacterias, necrosis y cuerpos extraños activan los PMN, que activan proteasas y generan un estado prooxidante que se amplifica",
+   "la colonización bacteriana, el tejido necrótico y los cuerpos extraños activan PMN y proteasas con estado prooxidante",
+   "estímulos bacterianos, necróticos y cuerpos extraños que activan polimorfonucleares y proteasas y amplifican la inflamación por oxidación"
+  ],
+  "conceptos_clave": [
+   "colonización bacteriana",
+   "tejido necrótico",
+   "cuerpos extraños",
+   "proteasas"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase explica la cronificación de las heridas por dos mecanismos que se suman. El primero es un estímulo proinflamatorio potente y mantenido: la colonización bacteriana, el tejido necrótico y los cuerpos extraños activan a los neutrófilos polimorfonucleares, estos activan proteasas y se genera un estado prooxidante que amplifica la propia inflamación, de modo que la herida queda atrapada en la fase inflamatoria y no progresa a la proliferación. El segundo es la hipoxia tisular localizada, porque el edema aumenta la distancia entre los capilares y reduce la difusión de oxígeno. De ahí se deduce la lógica del tratamiento de la herida crónica: desbridar el tejido necrótico, retirar los cuerpos extraños y controlar la carga bacteriana para romper el círculo. Se considera acertada la respuesta que recoja los tres estímulos y su efecto de activación de neutrófilos y proteasas con amplificación inflamatoria.",
+  "teaching_point": "En la herida crónica, bacterias, necrosis y cuerpos extraños activan PMN y proteasas en un círculo prooxidante que la detiene en la inflamación.",
+  "guideline_ref": "Frykberg RG, Banks J. Challenges in the treatment of chronic wounds. Adv Wound Care. 2015;4(9):560-82.",
+  "fuente_clase": {
+   "archivo": "Tema 4. Cicatriz patológica.pdf",
+   "pagina": 28
+  },
+  "tags": [
+   "heridas crónicas",
+   "inflamación"
+  ]
+ },
+ {
+  "id": "T05-C004",
+  "tema": 5,
+  "bloque": "heridas",
+  "formato": "corta",
+  "categoria": "complicacion",
+  "difficulty": "intermedia",
+  "stem": "Algunas lesiones crónicas pueden sufrir transformación neoplásica, y la clase indica biopsiarlas ante cualquier cambio sospechoso. Enumere, en un máximo de veinte palabras, las lesiones susceptibles de esa transformación que recoge la clase.",
+  "respuesta_canonica": "Quemaduras, osteomielitis crónica, úlceras por presión o por estasis venosa e hidrosadenitis",
+  "aceptadas": [
+   "cicatrices de quemadura, osteomielitis crónica, úlceras por presión, úlceras venosas e hidradenitis",
+   "quemaduras, osteomielitis de larga evolución, úlceras de presión o venosas e hidrosadenitis supurativa",
+   "cicatrices de quemaduras, osteomielitis crónica, úlceras por presión o estasis venosa e hidrosadenitis"
+  ],
+  "conceptos_clave": [
+   "quemaduras",
+   "osteomielitis",
+   "estasis venosa",
+   "hidrosadenitis"
+  ],
+  "max_palabras": 20,
+  "explanation": "Las heridas crónicas mantienen durante años un estímulo inflamatorio y proliferativo que favorece la aparición de un carcinoma sobre la cicatriz o la úlcera, conocido como úlcera de Marjolin. La clase enumera las lesiones susceptibles de transformación neoplásica: las cicatrices de quemaduras, la osteomielitis crónica, las úlceras por presión o por estasis venosa y la hidrosadenitis. La consecuencia práctica es que cualquier cambio en el comportamiento de una de estas lesiones de larga evolución, como un crecimiento inesperado, unos bordes evertidos o un aspecto vegetante, obliga a tomar una biopsia antes de plantear cualquier otro tratamiento. Tratar una úlcera de Marjolin como una herida crónica más retrasa el diagnóstico de un tumor potencialmente agresivo. Se considera acertada la respuesta que enumere al menos las quemaduras, la osteomielitis crónica, las úlceras por presión o venosas y la hidrosadenitis.",
+  "teaching_point": "Quemaduras, osteomielitis crónica, úlceras por presión o venosas e hidrosadenitis pueden malignizar: ante un cambio, biopsia.",
+  "guideline_ref": "Townsend CM, Beauchamp RD, Evers BM, Mattox KL, eds. Sabiston. Tratado de cirugía. 21.ª ed. Barcelona: Elsevier; 2022.",
+  "fuente_clase": {
+   "archivo": "Tema 4. Cicatriz patológica.pdf",
+   "pagina": 28
+  },
+  "tags": [
+   "úlcera de Marjolin",
+   "transformación neoplásica"
+  ]
+ },
+ {
+  "id": "T05-L001",
+  "tema": 5,
+  "bloque": "heridas",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Una mujer de 26 años, de origen asiático, consulta por una cicatriz sobreelevada en la región preesternal tras la extirpación de un nevus hace 18 meses. La lesión pica, ha rebasado los bordes de la incisión y sigue creciendo. Exponga, en un máximo de 350 palabras, el diagnóstico diferencial entre cicatriz hipertrófica y queloide (clínica, epidemiología, histología y evolución), la fisiopatología de cada una, el diagnóstico de esta paciente y el tratamiento escalonado de ambas.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Describe la clínica de la cicatriz hipertrófica y su relación con la tensión y las quemaduras",
+    "puntos": 0.5,
+    "claves": [
+     "mismo lugar",
+     "rosada",
+     "quemaduras",
+     "tensión"
+    ]
+   },
+   {
+    "elemento": "Describe el queloide: rebasa los bordes, no involuciona, epidemiología y localizaciones",
+    "puntos": 0.5,
+    "claves": [
+     "más allá de los bordes",
+     "afroamericanos",
+     "asiáticos",
+     "clavículas"
+    ]
+   },
+   {
+    "elemento": "Diferencia la histología: colágeno III organizado frente a colágeno I y III desorganizado",
+    "puntos": 0.5,
+    "claves": [
+     "colágeno tipo III",
+     "desorganizado",
+     "acelulares"
+    ]
+   },
+   {
+    "elemento": "Explica la fisiopatología de ambas: TGF-β por tensión en la hipertrófica e IL-3/4 y TGF-β1 de queratinocitos en el queloide",
+    "puntos": 0.5,
+    "claves": [
+     "TGF-β",
+     "IL-3",
+     "queratinocitos",
+     "miofibroblastos"
+    ]
+   },
+   {
+    "elemento": "Establece el diagnóstico de queloide en la paciente",
+    "puntos": 0.25,
+    "claves": [
+     "rebasa la incisión",
+     "corresponde a un queloide"
+    ]
+   },
+   {
+    "elemento": "Expone el tratamiento escalonado de la hipertrófica: prevención, silicona, corticoides intralesionales y cirugía con plastia en Z",
+    "puntos": 0.5,
+    "claves": [
+     "silicona",
+     "dermis papilar",
+     "plastia en Z"
+    ]
+   },
+   {
+    "elemento": "Expone el tratamiento del queloide, incluido el imiquimod y la escisión con radioterapia o braquiterapia",
+    "puntos": 0.25,
+    "claves": [
+     "imiquimod",
+     "braquiterapia",
+     "iridio"
+    ]
+   }
+  ],
+  "respuesta_modelo": "La cicatrización patológica aumentada de tamaño comprende la cicatriz hipertrófica y el queloide, y conviene distinguirlas porque su pronóstico y su tratamiento difieren. La cicatriz hipertrófica permanece en el mismo lugar de la herida, con mayor volumen; es rosada, rugosa, rígida, pica y duele. Es frecuente en quemaduras y zonas de elevada tensión. Su histología muestra colágeno tipo III bien organizado, con islas de fibroblastos, pequeños vasos y fibras de colágeno. Se origina por una alteración de la contracción: la tensión aumenta el TGF-β, que activa los fibroblastos, con excesivo depósito y menor degradación de colágeno, y los miofibroblastos persisten tras la epitelización. Es prevenible e involuciona. El queloide crece más allá de los bordes de la herida original y rara vez involuciona. Predomina en afroamericanos y asiáticos, con susceptibilidad genética y posibles factores hormonales, y asienta en clavículas, tronco, extremidades superiores y cara. Muestra colágeno tipo I y III desorganizado, con haces gruesos y abundantes y estructuras acelulares en la dermis profunda. En su origen, macrófagos y linfocitos secretan IL-3 e IL-4, que estimulan la secreción de TGF-β1 por los queratinocitos; el fibroblasto se transforma en miofibroblasto y persisten miofibroblastos patológicos. No es prevenible. La lesión de esta paciente, que rebasa la incisión y sigue creciendo, corresponde a un queloide. El tratamiento de la hipertrófica empieza por la prevención: evitar la tensión y aplicar apósitos compresivos o de silicona. Si la hipertrofia se mantiene se inyectan corticoides en la dermis papilar cada 2-4 semanas, y si persiste más de un año se realiza resección con cierre primario y suturas subcutáneas, con plastia en Z. En el queloide se usan silicona y corticoides, con peores resultados, además de 5-fluorouracilo, bleomicina, verapamilo e imiquimod al 5 %, que estimula el interferón gamma. Si es refractario más de un año se indica escisión con tratamiento complementario, como radioterapia o braquiterapia con iridio 192, porque la escisión aislada recidiva.",
+  "explanation": "La pregunta evalúa si el alumno distingue con criterios firmes la cicatriz hipertrófica del queloide, una confusión muy frecuente. El dato clínico decisivo es que el queloide rebasa los bordes de la herida original y no involuciona, mientras que la hipertrófica se queda en el mismo lugar y tiende a mejorar. Muchos alumnos invierten la histología, atribuyendo el colágeno desorganizado a la hipertrófica, o explican ambas lesiones con la misma cascada, cuando la clase relaciona la hipertrófica con la tensión y el queloide con una respuesta inflamatoria mediada por IL-3 e IL-4 y TGF-β1 de los queratinocitos. En el tratamiento, el error típico es proponer la escisión simple del queloide, que recidiva, sin tratamiento complementario. También se valora recordar que la hipertrófica es prevenible y el queloide no, y que los corticoides funcionan peor en el queloide.",
+  "teaching_point": "Hipertrófica: no rebasa la herida, colágeno III ordenado, prevenible e involutiva; queloide: rebasa, colágeno desordenado y recidiva sin tratamiento complementario.",
+  "guideline_ref": "Gauglitz GG, Korting HC, Pavicic T, Ruzicka T, Jeschke MG. Hypertrophic scarring and keloids: pathomechanisms and current and emerging treatment strategies. Mol Med. 2011;17(1-2):113-25.",
+  "fuente_clase": {
+   "archivo": "Tema 4. Cicatriz patológica.pdf",
+   "pagina": 18
+  },
+  "tags": [
+   "cicatriz hipertrófica",
+   "queloide",
+   "cicatriz patológica"
+  ]
  }
 ]

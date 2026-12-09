@@ -18,19 +18,15 @@
    },
    {
     "id": "C",
-    "text": "Índice cardiaco > 4 l/min/m² y PCP < 8 mmHg"
-   },
-   {
-    "id": "D",
     "text": "Índice cardiaco < 1,8 l/min/m² y PCP > 18 mmHg"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Índice cardiaco < 1,8 l/min/m² y PCP < 8 mmHg"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "El shock cardiogénico combina bajo gasto (índice cardiaco inferior a 1,8 l/min/m²) con presiones de llenado izquierdas elevadas (presión capilar pulmonar mayor de 18 mmHg) y edema agudo de pulmón. Opción A: un índice de 3,5 l/min/m² es normal y una PCP baja descarta la congestión que caracteriza al shock cardiogénico. Opción B: la PVC baja orienta a hipovolemia, no a fallo de bomba, y el corte de índice cardiaco no es el de la clase. Opción C: un índice cardiaco alto con PCP baja es el perfil de un estado hiperdinámico, como el séptico. Opción D: es correcta; la clase define el shock cardiogénico por un índice cardiaco menor de 1,8 l/min/m² y una presión capilar pulmonar mayor de 18 mmHg. Opción E: el índice cardiaco bajo es correcto, pero una PCP baja indica falta de precarga (hipovolemia) y no la congestión del fallo ventricular. Punto de enseñanza: Shock cardiogénico: índice cardiaco < 1,8 l/min/m² con PCP > 18 mmHg y edema agudo de pulmón.",
+  "correct_answer": "C",
+  "explanation": "El shock cardiogénico combina bajo gasto (índice cardiaco inferior a 1,8 l/min/m²) con presiones de llenado izquierdas elevadas (presión capilar pulmonar mayor de 18 mmHg) y edema agudo de pulmón. Opción A: un índice de 3,5 l/min/m² es normal y una PCP baja descarta la congestión que caracteriza al shock cardiogénico. Opción B: la PVC baja orienta a hipovolemia, no a fallo de bomba, y el corte de índice cardiaco no es el de la clase. Opción C: es correcta; la clase define el shock cardiogénico por un índice cardiaco menor de 1,8 l/min/m² y una presión capilar pulmonar mayor de 18 mmHg. Opción D: el índice cardiaco bajo es correcto, pero una PCP baja indica falta de precarga (hipovolemia) y no la congestión del fallo ventricular. Punto de enseñanza: Shock cardiogénico: índice cardiaco < 1,8 l/min/m² con PCP > 18 mmHg y edema agudo de pulmón.",
   "teaching_point": "Shock cardiogénico: índice cardiaco < 1,8 l/min/m² con PCP > 18 mmHg y edema agudo de pulmón.",
   "guideline_ref": "Guía ESC 2021 sobre el diagnóstico y tratamiento de la insuficiencia cardiaca aguda y crónica (McDonagh TA et al., Eur Heart J 2021)",
   "fuente_clase": {
@@ -67,15 +63,11 @@
    },
    {
     "id": "D",
-    "text": "Mixoma auricular"
-   },
-   {
-    "id": "E",
     "text": "Rotura del septo interventricular"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El fallo de la bomba suele deberse a la pérdida brusca de masa contráctil del ventrículo izquierdo, y la causa que lo produce con más frecuencia es el infarto agudo de miocardio. Opción A: el taponamiento pericárdico figura entre las causas obstructivas; produce shock, pero no es la causa más frecuente. Opción B: es correcta; la clase señala el infarto agudo de miocardio como la causa más frecuente de shock cardiogénico. Opción C: el tromboembolismo pulmonar es una causa obstructiva, menos frecuente que el infarto. Opción D: el mixoma auricular es una causa obstructiva rara, citada como ejemplo. Opción E: la rotura septal es una complicación mecánica del infarto y una urgencia quirúrgica, pero mucho menos frecuente que el propio infarto. Punto de enseñanza: La causa más frecuente de shock cardiogénico es el infarto agudo de miocardio.",
+  "explanation": "El fallo de la bomba suele deberse a la pérdida brusca de masa contráctil del ventrículo izquierdo, y la causa que lo produce con más frecuencia es el infarto agudo de miocardio. Opción A: el taponamiento pericárdico figura entre las causas obstructivas; produce shock, pero no es la causa más frecuente. Opción B: es correcta; la clase señala el infarto agudo de miocardio como la causa más frecuente de shock cardiogénico. Opción C: el tromboembolismo pulmonar es una causa obstructiva, menos frecuente que el infarto. Opción D: la rotura septal es una complicación mecánica del infarto y una urgencia quirúrgica, pero mucho menos frecuente que el propio infarto. Punto de enseñanza: La causa más frecuente de shock cardiogénico es el infarto agudo de miocardio.",
   "teaching_point": "La causa más frecuente de shock cardiogénico es el infarto agudo de miocardio.",
   "guideline_ref": "Guía ESC 2021 sobre el diagnóstico y tratamiento de la insuficiencia cardiaca aguda y crónica (McDonagh TA et al., Eur Heart J 2021)",
   "fuente_clase": {
@@ -113,14 +105,10 @@
    {
     "id": "D",
     "text": "Ringer lactato, el mismo volumen perdido"
-   },
-   {
-    "id": "E",
-    "text": "Suero glucosado al 10 %, tres veces el volumen perdido"
    }
   ],
   "correct_answer": "A",
-  "explanation": "Los cristaloides difunden a través del endotelio capilar: aproximadamente el 75 % de lo perfundido pasa al espacio intersticial, de modo que solo una cuarta parte permanece en el vaso. Opción A: es correcta; la clase recomienda Ringer lactato (o, en su defecto, suero salino fisiológico) en un volumen tres veces superior a la volemia perdida. Opción B: las soluciones glucosadas actúan como agua libre, se reparten rápidamente fuera del vaso y son inapropiadas para la expansión plasmática inmediata. Opción C: el suero hipotónico tampoco se queda en el vaso y no es la solución recomendada para la reposición inicial. Opción D: la solución es la adecuada, pero el volumen es insuficiente: como el 75 % pasa al intersticio, hay que administrar unas tres veces lo perdido. Opción E: la glucosa al 10 % actúa como agua libre y aporte calórico; no sirve para expandir el plasma. Punto de enseñanza: Reposición inicial con cristaloides: Ringer lactato (o salino fisiológico) en un volumen tres veces la pérdida, porque el 75 % pasa al intersticio.",
+  "explanation": "Los cristaloides difunden a través del endotelio capilar: aproximadamente el 75 % de lo perfundido pasa al espacio intersticial, de modo que solo una cuarta parte permanece en el vaso. Opción A: es correcta; la clase recomienda Ringer lactato (o, en su defecto, suero salino fisiológico) en un volumen tres veces superior a la volemia perdida. Opción B: las soluciones glucosadas actúan como agua libre, se reparten rápidamente fuera del vaso y son inapropiadas para la expansión plasmática inmediata. Opción C: el suero hipotónico tampoco se queda en el vaso y no es la solución recomendada para la reposición inicial. Opción D: la solución es la adecuada, pero el volumen es insuficiente: como el 75 % pasa al intersticio, hay que administrar unas tres veces lo perdido. Punto de enseñanza: Reposición inicial con cristaloides: Ringer lactato (o salino fisiológico) en un volumen tres veces la pérdida, porque el 75 % pasa al intersticio.",
   "teaching_point": "Reposición inicial con cristaloides: Ringer lactato (o salino fisiológico) en un volumen tres veces la pérdida, porque el 75 % pasa al intersticio.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -153,19 +141,15 @@
    },
    {
     "id": "C",
-    "text": "Solo se emplean durante la cirugía con circulación extracorpórea"
-   },
-   {
-    "id": "D",
     "text": "Oxigenan la sangre mediante una membrana extracorpórea"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Se colocan en paralelo con uno o ambos ventrículos, sin extirpar el corazón"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "Los sistemas de asistencia mecánica circulatoria son bombas capaces de suplir la función del corazón. El corazón artificial sustituye al órgano extirpado; los ventrículos artificiales trabajan junto al corazón nativo. Opción A: describe el corazón artificial, que se coloca en lugar del corazón enfermo tras extirparlo. Opción B: también corresponde al corazón artificial, formado por dos bombas de sangre que ocupan el lugar del corazón. Opción C: los ventrículos artificiales pueden usarse durante días o meses, como puente al trasplante o incluso como tratamiento definitivo. Opción D: la oxigenación por membrana es propia de la ECMO, no de los ventrículos artificiales. Opción E: es correcta; los ventrículos artificiales se colocan en paralelo con uno o los dos ventrículos, aportan sangre suficiente y no requieren extirpar el corazón. Punto de enseñanza: Ventrículos artificiales: en paralelo con el corazón nativo, sin extirparlo; corazón artificial: dos bombas que sustituyen al corazón extirpado.",
+  "correct_answer": "D",
+  "explanation": "Los sistemas de asistencia mecánica circulatoria son bombas capaces de suplir la función del corazón. El corazón artificial sustituye al órgano extirpado; los ventrículos artificiales trabajan junto al corazón nativo. Opción A: describe el corazón artificial, que se coloca en lugar del corazón enfermo tras extirparlo. Opción B: también corresponde al corazón artificial, formado por dos bombas de sangre que ocupan el lugar del corazón. Opción C: la oxigenación por membrana es propia de la ECMO, no de los ventrículos artificiales. Opción D: es correcta; los ventrículos artificiales se colocan en paralelo con uno o los dos ventrículos, aportan sangre suficiente y no requieren extirpar el corazón. Punto de enseñanza: Ventrículos artificiales: en paralelo con el corazón nativo, sin extirparlo; corazón artificial: dos bombas que sustituyen al corazón extirpado.",
   "teaching_point": "Ventrículos artificiales: en paralelo con el corazón nativo, sin extirparlo; corazón artificial: dos bombas que sustituyen al corazón extirpado.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -190,27 +174,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Shock hipovolémico por deshidratación"
-   },
-   {
-    "id": "B",
     "text": "Shock séptico de origen respiratorio"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Shock cardiogénico por infarto inferior con edema agudo de pulmón"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Taponamiento pericárdico por rotura cardiaca"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Tromboembolismo pulmonar masivo"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "Es el caso que abre la clase. Hipotensión con hipoperfusión (obnubilación, frialdad, relleno capilar lento, lactato alto), congestión pulmonar y un ECG de infarto inferior con bloqueo completo definen un fallo de bomba. Opción A: la ingurgitación yugular y los crepitantes indican sobrecarga de presión, no falta de volumen. Opción B: no hay foco infeccioso ni perfil hiperdinámico; las extremidades frías y la congestión apuntan a un bajo gasto cardiaco. Opción C: es correcta; la clase concluye shock cardiogénico por infarto inferior, con disfunción biventricular y edema agudo de pulmón secundario. Opción D: el taponamiento cursa con pulmones limpios y tonos apagados; aquí hay crepitantes extensos y un ECG de infarto agudo. Opción E: el tromboembolismo masivo no explica los crepitantes hasta campos medios ni el ascenso del ST inferior con bloqueo AV completo. Punto de enseñanza: Hipotensión con hipoperfusión, congestión pulmonar y datos de infarto agudo definen el shock cardiogénico.",
+  "correct_answer": "B",
+  "explanation": "Es el caso que abre la clase. Hipotensión con hipoperfusión (obnubilación, frialdad, relleno capilar lento, lactato alto), congestión pulmonar y un ECG de infarto inferior con bloqueo completo definen un fallo de bomba. Opción A: no hay foco infeccioso ni perfil hiperdinámico; las extremidades frías y la congestión apuntan a un bajo gasto cardiaco. Opción B: es correcta; la clase concluye shock cardiogénico por infarto inferior, con disfunción biventricular y edema agudo de pulmón secundario. Opción C: el taponamiento cursa con pulmones limpios y tonos apagados; aquí hay crepitantes extensos y un ECG de infarto agudo. Opción D: el tromboembolismo masivo no explica los crepitantes hasta campos medios ni el ascenso del ST inferior con bloqueo AV completo. Punto de enseñanza: Hipotensión con hipoperfusión, congestión pulmonar y datos de infarto agudo definen el shock cardiogénico.",
   "teaching_point": "Hipotensión con hipoperfusión, congestión pulmonar y datos de infarto agudo definen el shock cardiogénico.",
   "guideline_ref": "Guía ESC 2021 sobre el diagnóstico y tratamiento de la insuficiencia cardiaca aguda y crónica (McDonagh TA et al., Eur Heart J 2021)",
   "fuente_clase": {
@@ -247,15 +227,11 @@
    },
    {
     "id": "D",
-    "text": "Shock distributivo por lesión medular"
-   },
-   {
-    "id": "E",
     "text": "Taponamiento pericárdico"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "El taponamiento pericárdico es una causa obstructiva de shock por bloqueo del retorno. La clase lo resume en la tríada de Beck (hipotensión, distensión yugular y tonos apagados), junto con el pulso paradójico y el signo de Kussmaul. Opción A: el neumotórax a tensión también distiende las yugulares, pero cursa con ausencia de murmullo e hiperresonancia en un hemitórax, y aquí el murmullo está conservado. Opción B: el hemotórax masivo produce hipovolemia con yugulares planas y disminución del murmullo en el lado afectado. Opción C: un varón joven con herida penetrante precordial no tiene un infarto, y los tonos apagados con pulso paradójico apuntan al pericardio. Opción D: la lesión medular produce hipotensión con yugulares planas y no explica los tonos apagados ni el pulso paradójico. Opción E: es correcta; hipotensión, ingurgitación yugular y tonos apagados (tríada de Beck) con pulso paradójico, caída de la sistólica de 10 mmHg o más en inspiración, tras una herida precordial. Punto de enseñanza: Taponamiento pericárdico: tríada de Beck (hipotensión, ingurgitación yugular, tonos apagados) más pulso paradójico.",
+  "correct_answer": "D",
+  "explanation": "El taponamiento pericárdico es una causa obstructiva de shock por bloqueo del retorno. La clase lo resume en la tríada de Beck (hipotensión, distensión yugular y tonos apagados), junto con el pulso paradójico y el signo de Kussmaul. Opción A: el neumotórax a tensión también distiende las yugulares, pero cursa con ausencia de murmullo e hiperresonancia en un hemitórax, y aquí el murmullo está conservado. Opción B: el hemotórax masivo produce hipovolemia con yugulares planas y disminución del murmullo en el lado afectado. Opción C: un varón joven con herida penetrante precordial no tiene un infarto, y los tonos apagados con pulso paradójico apuntan al pericardio. Opción D: es correcta; hipotensión, ingurgitación yugular y tonos apagados (tríada de Beck) con pulso paradójico, caída de la sistólica de 10 mmHg o más en inspiración, tras una herida precordial. Punto de enseñanza: Taponamiento pericárdico: tríada de Beck (hipotensión, ingurgitación yugular, tonos apagados) más pulso paradójico.",
   "teaching_point": "Taponamiento pericárdico: tríada de Beck (hipotensión, ingurgitación yugular, tonos apagados) más pulso paradójico.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -293,14 +269,10 @@
    {
     "id": "D",
     "text": "Expansión de volumen e inotrópicos"
-   },
-   {
-    "id": "E",
-    "text": "Tomografía computarizada de tórax urgente"
    }
   ],
   "correct_answer": "A",
-  "explanation": "El neumotórax a tensión bloquea el retorno venoso por un mecanismo valvular. La clase insiste en reconocerlo, identificar la causa y tratarlo, y su tratamiento es la descompresión inmediata. Opción A: es correcta; ausencia de murmullo, hiperresonancia, desviación traqueal contralateral, ingurgitación yugular e hipotensión configuran un neumotórax a tensión, que exige descompresión inmediata. Opción B: el diagnóstico del neumotórax a tensión es clínico; esperar a la radiografía retrasa un tratamiento del que depende la vida del paciente. Opción C: la pericardiocentesis trata el taponamiento, que no explica la ausencia de murmullo ni la desviación traqueal. Opción D: el problema es la obstrucción al retorno venoso; sin descomprimir, ni el volumen ni los inotrópicos corrigen el shock. Opción E: la tomografía no tiene sitio en un paciente inestable con un diagnóstico clínico evidente. Punto de enseñanza: Neumotórax a tensión (hipotensión, yugulares distendidas, ausencia de murmullo, hiperresonancia, tráquea desviada al lado contrario): descompresión inmediata, sin esperar a la imagen.",
+  "explanation": "El neumotórax a tensión bloquea el retorno venoso por un mecanismo valvular. La clase insiste en reconocerlo, identificar la causa y tratarlo, y su tratamiento es la descompresión inmediata. Opción A: es correcta; ausencia de murmullo, hiperresonancia, desviación traqueal contralateral, ingurgitación yugular e hipotensión configuran un neumotórax a tensión, que exige descompresión inmediata. Opción B: el diagnóstico del neumotórax a tensión es clínico; esperar a la radiografía retrasa un tratamiento del que depende la vida del paciente. Opción C: la pericardiocentesis trata el taponamiento, que no explica la ausencia de murmullo ni la desviación traqueal. Opción D: el problema es la obstrucción al retorno venoso; sin descomprimir, ni el volumen ni los inotrópicos corrigen el shock. Punto de enseñanza: Neumotórax a tensión (hipotensión, yugulares distendidas, ausencia de murmullo, hiperresonancia, tráquea desviada al lado contrario): descompresión inmediata, sin esperar a la imagen.",
   "teaching_point": "Neumotórax a tensión (hipotensión, yugulares distendidas, ausencia de murmullo, hiperresonancia, tráquea desviada al lado contrario): descompresión inmediata, sin esperar a la imagen.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -338,14 +310,10 @@
    {
     "id": "D",
     "text": "Cirugía urgente para reparar la complicación mecánica"
-   },
-   {
-    "id": "E",
-    "text": "Fibrinólisis intravenosa inmediata"
    }
   ],
   "correct_answer": "D",
-  "explanation": "Las complicaciones mecánicas del infarto (rotura septal, rotura del aparato valvular mitral, rotura miocárdica) son urgencias quirúrgicas: el defecto anatómico no se corrige con fármacos. Opción A: la dobutamina puede ayudar a sostener al paciente mientras se prepara la intervención, pero no corrige la rotura septal. Opción B: la noradrenalina aumenta la poscarga, lo que incrementa el cortocircuito izquierda-derecha; tampoco resuelve el problema. Opción C: los vasodilatadores pueden reducir el cortocircuito de forma transitoria, pero no son un tratamiento definitivo y la hipotensión los limita. Opción D: es correcta; la clase señala que en el shock cardiogénico por rotura del músculo papilar o del septo interventricular la cirugía puede ser la única posibilidad de salvar la vida. Opción E: la fibrinólisis no repara un defecto mecánico y no tiene indicación en una rotura septal. Punto de enseñanza: En el shock cardiogénico por rotura del septo interventricular o del músculo papilar, la cirugía urgente puede ser la única opción de supervivencia.",
+  "explanation": "Las complicaciones mecánicas del infarto (rotura septal, rotura del aparato valvular mitral, rotura miocárdica) son urgencias quirúrgicas: el defecto anatómico no se corrige con fármacos. Opción A: la dobutamina puede ayudar a sostener al paciente mientras se prepara la intervención, pero no corrige la rotura septal. Opción B: la noradrenalina aumenta la poscarga, lo que incrementa el cortocircuito izquierda-derecha; tampoco resuelve el problema. Opción C: los vasodilatadores pueden reducir el cortocircuito de forma transitoria, pero no son un tratamiento definitivo y la hipotensión los limita. Opción D: es correcta; la clase señala que en el shock cardiogénico por rotura del músculo papilar o del septo interventricular la cirugía puede ser la única posibilidad de salvar la vida. Punto de enseñanza: En el shock cardiogénico por rotura del septo interventricular o del músculo papilar, la cirugía urgente puede ser la única opción de supervivencia.",
   "teaching_point": "En el shock cardiogénico por rotura del septo interventricular o del músculo papilar, la cirugía urgente puede ser la única opción de supervivencia.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de shock, electrolitos y líquidos",
   "fuente_clase": {
@@ -382,15 +350,11 @@
    },
    {
     "id": "D",
-    "text": "En la bradicardia sintomática para subir la frecuencia"
-   },
-   {
-    "id": "E",
     "text": "En la parada cardiorrespiratoria como fármaco de elección"
    }
   ],
   "correct_answer": "B",
-  "explanation": "Los agonistas alfa adrenérgicos (noradrenalina, metaraminol) aumentan las resistencias vasculares. Por eso solo tienen sentido cuando el problema es precisamente una caída extrema de esas resistencias. Opción A: en el shock cardiogénico el aumento de la poscarga empeora el gasto; la clase prefiere inotrópicos como la dobutamina. Opción B: es correcta; según la clase, el uso de agonistas alfa adrenérgicos solo está justificado en casos de vasodilatación extrema. Opción C: contraer los vasos de un paciente hipovolémico sin reponer el volumen agrava la hipoperfusión tisular. Opción D: el fármaco cronotrópico que se cita en clase es el isoproterenol, de uso muy restringido; la noradrenalina no se indica para la bradicardia. Opción E: la clase reserva la adrenalina, no la noradrenalina, para la parada cardiorrespiratoria y el shock anafiláctico. Punto de enseñanza: Los agonistas alfa (noradrenalina, metaraminol) solo están justificados en la vasodilatación extrema; la adrenalina queda para la anafilaxia y la parada.",
+  "explanation": "Los agonistas alfa adrenérgicos (noradrenalina, metaraminol) aumentan las resistencias vasculares. Por eso solo tienen sentido cuando el problema es precisamente una caída extrema de esas resistencias. Opción A: en el shock cardiogénico el aumento de la poscarga empeora el gasto; la clase prefiere inotrópicos como la dobutamina. Opción B: es correcta; según la clase, el uso de agonistas alfa adrenérgicos solo está justificado en casos de vasodilatación extrema. Opción C: contraer los vasos de un paciente hipovolémico sin reponer el volumen agrava la hipoperfusión tisular. Opción D: la clase reserva la adrenalina, no la noradrenalina, para la parada cardiorrespiratoria y el shock anafiláctico. Punto de enseñanza: Los agonistas alfa (noradrenalina, metaraminol) solo están justificados en la vasodilatación extrema; la adrenalina queda para la anafilaxia y la parada.",
   "teaching_point": "Los agonistas alfa (noradrenalina, metaraminol) solo están justificados en la vasodilatación extrema; la adrenalina queda para la anafilaxia y la parada.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de shock, electrolitos y líquidos",
   "fuente_clase": {
@@ -427,15 +391,11 @@
    },
    {
     "id": "D",
-    "text": "Diuresis horaria"
-   },
-   {
-    "id": "E",
     "text": "Gradiente de temperatura central-periférica"
    }
   ],
   "correct_answer": "C",
-  "explanation": "El catéter de Swan-Ganz avanza por las cavidades derechas hasta la arteria pulmonar y permite medir la PVC, la presión de arteria pulmonar y la presión capilar pulmonar (en enclavamiento), además del gasto cardiaco por termodilución y las resistencias vasculares. Opción A: la presión arterial directa se obtiene con una cánula en la arteria radial o humeral, no con el Swan-Ganz. Opción B: la fracción de eyección se estima con ecocardiografía; no figura entre los parámetros del Swan-Ganz que enumera la clase. Opción C: es correcta; el catéter de Swan-Ganz mide el gasto cardiaco por termodilución, además de la PVC, la PCP, la presión de arteria pulmonar y las resistencias. Opción D: la diuresis se monitoriza mediante sondaje vesical. Opción E: el gradiente de temperatura central-periférica es un parámetro de monitorización metabólica, que se mide con sondas de temperatura y no con el Swan-Ganz. Punto de enseñanza: El Swan-Ganz mide PVC, presión de arteria pulmonar, PCP (enclavamiento), gasto cardiaco por termodilución y resistencias vasculares, y permite extraer sangre venosa mixta.",
+  "explanation": "El catéter de Swan-Ganz avanza por las cavidades derechas hasta la arteria pulmonar y permite medir la PVC, la presión de arteria pulmonar y la presión capilar pulmonar (en enclavamiento), además del gasto cardiaco por termodilución y las resistencias vasculares. Opción A: la presión arterial directa se obtiene con una cánula en la arteria radial o humeral, no con el Swan-Ganz. Opción B: la fracción de eyección se estima con ecocardiografía; no figura entre los parámetros del Swan-Ganz que enumera la clase. Opción C: es correcta; el catéter de Swan-Ganz mide el gasto cardiaco por termodilución, además de la PVC, la PCP, la presión de arteria pulmonar y las resistencias. Opción D: el gradiente de temperatura central-periférica es un parámetro de monitorización metabólica, que se mide con sondas de temperatura y no con el Swan-Ganz. Punto de enseñanza: El Swan-Ganz mide PVC, presión de arteria pulmonar, PCP (enclavamiento), gasto cardiaco por termodilución y resistencias vasculares, y permite extraer sangre venosa mixta.",
   "teaching_point": "El Swan-Ganz mide PVC, presión de arteria pulmonar, PCP (enclavamiento), gasto cardiaco por termodilución y resistencias vasculares, y permite extraer sangre venosa mixta.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de shock, electrolitos y líquidos",
   "fuente_clase": {
@@ -473,14 +433,10 @@
    {
     "id": "D",
     "text": "Hipocalcemia secundaria a transfusión masiva"
-   },
-   {
-    "id": "E",
-    "text": "Transmisión transfusional de hepatitis C"
    }
   ],
   "correct_answer": "A",
-  "explanation": "Las reacciones hemolíticas inmediatas se deben a incompatibilidad AB0: la reacción antígeno-anticuerpo activa el sistema de la coagulación. En el paciente despierto dan fiebre, escalofríos, dolor torácico y lumbar, taquicardia e hipotensión; en el anestesiado, hemorragias difusas en el campo operatorio. Opción A: es correcta; un error de identificación, una aparición inmediata y un sangrado difuso en el campo operatorio de una paciente anestesiada son la presentación típica de la reacción hemolítica inmediata por incompatibilidad AB0. Opción B: las reacciones hemolíticas tardías aparecen días después de la transfusión, no a los pocos minutos. Opción C: las reacciones no hemolíticas por anticuerpos antileucocitarios ocurren en politransfundidos o multíparas y no explican un sangrado difuso tras un error de identificación. Opción D: la hipocalcemia es una complicación de la transfusión masiva, y aquí solo se ha iniciado una unidad. Opción E: la transmisión de una infección viral no produce manifestaciones en minutos. Punto de enseñanza: En el paciente anestesiado, la reacción hemolítica aguda por incompatibilidad AB0 se manifiesta por hipotensión y hemorragia difusa en el campo operatorio.",
+  "explanation": "Las reacciones hemolíticas inmediatas se deben a incompatibilidad AB0: la reacción antígeno-anticuerpo activa el sistema de la coagulación. En el paciente despierto dan fiebre, escalofríos, dolor torácico y lumbar, taquicardia e hipotensión; en el anestesiado, hemorragias difusas en el campo operatorio. Opción A: es correcta; un error de identificación, una aparición inmediata y un sangrado difuso en el campo operatorio de una paciente anestesiada son la presentación típica de la reacción hemolítica inmediata por incompatibilidad AB0. Opción B: las reacciones hemolíticas tardías aparecen días después de la transfusión, no a los pocos minutos. Opción C: las reacciones no hemolíticas por anticuerpos antileucocitarios ocurren en politransfundidos o multíparas y no explican un sangrado difuso tras un error de identificación. Opción D: la hipocalcemia es una complicación de la transfusión masiva, y aquí solo se ha iniciado una unidad. Punto de enseñanza: En el paciente anestesiado, la reacción hemolítica aguda por incompatibilidad AB0 se manifiesta por hipotensión y hemorragia difusa en el campo operatorio.",
   "teaching_point": "En el paciente anestesiado, la reacción hemolítica aguda por incompatibilidad AB0 se manifiesta por hipotensión y hemorragia difusa en el campo operatorio.",
   "guideline_ref": "Guía sobre la transfusión de componentes sanguíneos y derivados plasmáticos, 5.ª ed. (Sociedad Española de Transfusión Sanguínea, 2015)",
   "fuente_clase": {
@@ -509,23 +465,19 @@
    },
    {
     "id": "B",
-    "text": "Hiperglucemia, policitemia y alcalosis"
-   },
-   {
-    "id": "C",
     "text": "Hepatitis C, citomegalovirus y sida"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Reacción hemolítica tardía y aloinmunización"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Trombocitopenia, hipocalcemia e hipotermia"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La transfusión masiva es la sustitución de toda la volemia por sangre de banco en menos de 24 horas, o la transfusión de 10 o más unidades en ese tiempo. Sus complicaciones propias dependen del volumen y de la velocidad de infusión. Opción A: cada término es el opuesto de lo que ocurre: el citrato produce hipocalcemia, la dilución trombocitopenia y la sangre fría hipotermia. Opción B: ninguna de estas alteraciones figura entre las complicaciones de la transfusión masiva que recoge la clase. Opción C: son complicaciones infecciosas de cualquier transfusión, que dependen del producto y no del volumen y la velocidad de infusión. Opción D: son complicaciones inmunológicas de la transfusión en general, no las que la clase liga al volumen y la velocidad. Opción E: es correcta; la clase enumera como complicaciones de la transfusión masiva la trombocitopenia, la hipocalcemia y la hipotermia. Punto de enseñanza: Transfusión masiva (toda la volemia o 10 o más unidades en 24 h): trombocitopenia, hipocalcemia e hipotermia.",
+  "correct_answer": "D",
+  "explanation": "La transfusión masiva es la sustitución de toda la volemia por sangre de banco en menos de 24 horas, o la transfusión de 10 o más unidades en ese tiempo. Sus complicaciones propias dependen del volumen y de la velocidad de infusión. Opción A: cada término es el opuesto de lo que ocurre: el citrato produce hipocalcemia, la dilución trombocitopenia y la sangre fría hipotermia. Opción B: son complicaciones infecciosas de cualquier transfusión, que dependen del producto y no del volumen y la velocidad de infusión. Opción C: son complicaciones inmunológicas de la transfusión en general, no las que la clase liga al volumen y la velocidad. Opción D: es correcta; la clase enumera como complicaciones de la transfusión masiva la trombocitopenia, la hipocalcemia y la hipotermia. Punto de enseñanza: Transfusión masiva (toda la volemia o 10 o más unidades en 24 h): trombocitopenia, hipocalcemia e hipotermia.",
   "teaching_point": "Transfusión masiva (toda la volemia o 10 o más unidades en 24 h): trombocitopenia, hipocalcemia e hipotermia.",
   "guideline_ref": "Guía sobre la transfusión de componentes sanguíneos y derivados plasmáticos, 5.ª ed. (Sociedad Española de Transfusión Sanguínea, 2015)",
   "fuente_clase": {
@@ -563,14 +515,10 @@
    {
     "id": "D",
     "text": "Reacción anafiláctica al coloide"
-   },
-   {
-    "id": "E",
-    "text": "Insuficiencia renal por exceso de cristaloides"
    }
   ],
   "correct_answer": "B",
-  "explanation": "Los hidroxietilalmidones derivan de la amilopectina y están modificados para resistir la hidrólisis por la amilasa. La clase advierte que elevan la amilasa plasmática y que hay que tenerlo en cuenta para no diagnosticar erróneamente una pancreatitis. Opción A: una paciente sin dolor abdominal y con lipasa normal no cumple criterios de pancreatitis; la hiperamilasemia tiene otra explicación. Opción B: es correcta; el hidroxietilalmidón incrementa la amilasa plasmática, un efecto que la clase destaca para evitar el error diagnóstico de pancreatitis. Opción C: la isquemia mesentérica produciría dolor desproporcionado y deterioro clínico, no una hiperamilasemia aislada en una paciente asintomática. Opción D: una reacción anafiláctica cursa con hipotensión, broncoespasmo o lesiones cutáneas, no con una hiperamilasemia aislada. Opción E: la paciente no ha recibido cristaloides en exceso, y la amilasa elevada se explica directamente por el coloide administrado. Punto de enseñanza: El hidroxietilalmidón eleva la amilasa plasmática: hay que tenerlo en cuenta para no diagnosticar una pancreatitis inexistente.",
+  "explanation": "Los hidroxietilalmidones derivan de la amilopectina y están modificados para resistir la hidrólisis por la amilasa. La clase advierte que elevan la amilasa plasmática y que hay que tenerlo en cuenta para no diagnosticar erróneamente una pancreatitis. Opción A: una paciente sin dolor abdominal y con lipasa normal no cumple criterios de pancreatitis; la hiperamilasemia tiene otra explicación. Opción B: es correcta; el hidroxietilalmidón incrementa la amilasa plasmática, un efecto que la clase destaca para evitar el error diagnóstico de pancreatitis. Opción C: la isquemia mesentérica produciría dolor desproporcionado y deterioro clínico, no una hiperamilasemia aislada en una paciente asintomática. Opción D: una reacción anafiláctica cursa con hipotensión, broncoespasmo o lesiones cutáneas, no con una hiperamilasemia aislada. Punto de enseñanza: El hidroxietilalmidón eleva la amilasa plasmática: hay que tenerlo en cuenta para no diagnosticar una pancreatitis inexistente.",
   "teaching_point": "El hidroxietilalmidón eleva la amilasa plasmática: hay que tenerlo en cuenta para no diagnosticar una pancreatitis inexistente.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -603,19 +551,15 @@
    },
    {
     "id": "C",
-    "text": "La frecuencia de bombeo, que no se adapta al esfuerzo"
-   },
-   {
-    "id": "D",
     "text": "El llenado, porque nunca dan más flujo del que reciben"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La oxigenación, porque carecen de membrana oxigenadora"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "La primera premisa de la asistencia mecánica circulatoria dice que, sea cual sea la bomba, nunca podrá suministrar más flujo del que recibe. La segunda añade que el llenado de la bomba izquierda depende del flujo derecho y, por tanto, todas las bombas son interdependientes. Opción A: la clase afirma justo lo contrario: los dispositivos nunca tienen problemas para vaciarse. Opción B: la hemólisis es una complicación posible de las bombas, pero no es la premisa que limita su flujo según la clase. Opción C: la frecuencia no es el factor limitante que se destaca; sin llenado suficiente, aumentar la velocidad no aumenta el flujo. Opción D: es correcta; el problema crucial de los dispositivos es su llenado, porque ninguna bomba puede suministrar más flujo del que recibe. Opción E: la oxigenación por membrana es propia de la ECMO; no tiene relación con un flujo bajo de una asistencia ventricular. Punto de enseñanza: Primera premisa de la asistencia mecánica: una bomba nunca da más flujo del que recibe; el problema es el llenado, no el vaciado.",
+  "correct_answer": "C",
+  "explanation": "La primera premisa de la asistencia mecánica circulatoria dice que, sea cual sea la bomba, nunca podrá suministrar más flujo del que recibe. La segunda añade que el llenado de la bomba izquierda depende del flujo derecho y, por tanto, todas las bombas son interdependientes. Opción A: la clase afirma justo lo contrario: los dispositivos nunca tienen problemas para vaciarse. Opción B: la hemólisis es una complicación posible de las bombas, pero no es la premisa que limita su flujo según la clase. Opción C: es correcta; el problema crucial de los dispositivos es su llenado, porque ninguna bomba puede suministrar más flujo del que recibe. Opción D: la oxigenación por membrana es propia de la ECMO; no tiene relación con un flujo bajo de una asistencia ventricular. Punto de enseñanza: Primera premisa de la asistencia mecánica: una bomba nunca da más flujo del que recibe; el problema es el llenado, no el vaciado.",
   "teaching_point": "Primera premisa de la asistencia mecánica: una bomba nunca da más flujo del que recibe; el problema es el llenado, no el vaciado.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -653,14 +597,10 @@
    {
     "id": "D",
     "text": "Congelarse a -80 °C tras siete días de almacenamiento"
-   },
-   {
-    "id": "E",
-    "text": "Mantenerse a 22 °C en agitación durante 5 días"
    }
   ],
   "correct_answer": "C",
-  "explanation": "Los factores lábiles de la coagulación (V y VIII) se degradan con rapidez. Por eso el plasma debe congelarse pronto para que se considere plasma fresco congelado; si la preparación se retrasa, el producto se denomina simplemente plasma. Opción A: -4 °C no es una temperatura de congelación adecuada y 24 horas superan el plazo que da la clase. Opción B: la temperatura es correcta, pero a las 72 horas los factores lábiles ya se han degradado y el producto solo se considera plasma. Opción C: es correcta; el plasma remanente congelado a -30 °C dentro de las 6 horas de la donación conserva todos los factores estables y lábiles. Opción D: almacenar el plasma siete días sin congelar destruye los factores lábiles. Opción E: la conservación a 22 °C en agitación corresponde a los concentrados de plaquetas, no al plasma. Punto de enseñanza: Plasma fresco congelado: congelado a -30 °C en las 6 horas siguientes a la donación; si se retrasa, es solo plasma.",
+  "explanation": "Los factores lábiles de la coagulación (V y VIII) se degradan con rapidez. Por eso el plasma debe congelarse pronto para que se considere plasma fresco congelado; si la preparación se retrasa, el producto se denomina simplemente plasma. Opción A: -4 °C no es una temperatura de congelación adecuada y 24 horas superan el plazo que da la clase. Opción B: la temperatura es correcta, pero a las 72 horas los factores lábiles ya se han degradado y el producto solo se considera plasma. Opción C: es correcta; el plasma remanente congelado a -30 °C dentro de las 6 horas de la donación conserva todos los factores estables y lábiles. Opción D: almacenar el plasma siete días sin congelar destruye los factores lábiles. Punto de enseñanza: Plasma fresco congelado: congelado a -30 °C en las 6 horas siguientes a la donación; si se retrasa, es solo plasma.",
   "teaching_point": "Plasma fresco congelado: congelado a -30 °C en las 6 horas siguientes a la donación; si se retrasa, es solo plasma.",
   "guideline_ref": "Guía sobre la transfusión de componentes sanguíneos y derivados plasmáticos, 5.ª ed. (Sociedad Española de Transfusión Sanguínea, 2015)",
   "fuente_clase": {
@@ -673,5 +613,226 @@
    "factores de coagulación"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T12-C001",
+  "tema": 12,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Las drogas vasoactivas empleadas en el shock, como la dobutamina, la dopamina o la noradrenalina, comparten su forma de administración y su perfil farmacocinético. Indique, en un máximo de veinte palabras, cuáles son según la clase.",
+  "respuesta_canonica": "Se administran en perfusión continua, tienen acción inmediata y una vida media muy corta.",
+  "aceptadas": [
+   "Perfusión continua, acción inmediata y vida media muy corta.",
+   "Van en perfusión continua porque su acción es inmediata y su vida media muy corta.",
+   "Se dan en perfusión intravenosa continua; acción inmediata y vida media corta."
+  ],
+  "conceptos_clave": [
+   "perfusión continua",
+   "acción inmediata",
+   "vida media"
+  ],
+  "max_palabras": 20,
+  "explanation": "Las drogas vasoactivas se administran en perfusión continua porque actúan de forma inmediata y su vida media es muy corta: el efecto aparece en minutos y desaparece en minutos al suspenderlas. Esta propiedad es la que permite ajustarlas a la respuesta hemodinámica que se observa en la monitorización, subiendo o bajando la dosis según la presión arterial, la frecuencia, la diuresis o los datos del catéter de Swan-Ganz. Por la misma razón, una interrupción accidental de la perfusión puede provocar un colapso brusco. La clase repasa después cada fármaco: la dobutamina como inotrópico beta 1, la dopamina con efectos dosis dependientes, el isoproterenol muy restringido, la adrenalina relegada al shock anafiláctico y a la parada, y los agonistas alfa reservados a la vasodilatación extrema. Se considera acertada la respuesta que recoja la perfusión continua, la acción inmediata y la vida media muy corta.",
+  "teaching_point": "Las drogas vasoactivas van en perfusión continua: acción inmediata y vida media muy corta, que permiten ajustarlas al minuto.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de shock, electrolitos y líquidos",
+  "fuente_clase": {
+   "archivo": "2023 Shock Cardiogenico_Monitorizacion.pdf",
+   "pagina": 36
+  },
+  "tags": [
+   "drogas vasoactivas",
+   "farmacología",
+   "tratamiento del shock"
+  ]
+ },
+ {
+  "id": "T12-C002",
+  "tema": 12,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "En la monitorización metabólica del paciente en shock se compara la temperatura central con la periférica, porque la de la piel depende de la perfusión. Indique, en un máximo de veinte palabras, el gradiente normal y qué significa un gradiente muy elevado.",
+  "respuesta_canonica": "Normalmente es inferior a 0,75 °C; un gradiente muy elevado indica mala perfusión periférica y mal pronóstico.",
+  "aceptadas": [
+   "Menor de 0,75 °C en sanos; si es muy alto, mala perfusión periférica y mal pronóstico.",
+   "Hasta 0,75 °C es normal; un gradiente muy elevado traduce mala perfusión periférica y es de mal pronóstico.",
+   "En individuos sanos, por debajo de 0,75 °C; muy elevado significa mala perfusión periférica y mal pronóstico."
+  ],
+  "conceptos_clave": [
+   "0,75",
+   "mala perfusión",
+   "mal pronóstico"
+  ],
+  "max_palabras": 20,
+  "explanation": "En el shock, la temperatura de la piel está comprometida porque la vasoconstricción periférica reduce el flujo cutáneo para preservar los órganos vitales. La diferencia entre la temperatura central y la periférica es, por tanto, un índice sencillo y no invasivo de la perfusión periférica. En individuos sanos ese gradiente no supera 0,75 °C; un gradiente muy elevado indica un mal estado de perfusión periférica y es índice de mal pronóstico. La clase lo incluye en la monitorización metabólica junto con el ácido láctico, cuyo aumento traduce una oxigenación tisular insuficiente y también se asocia a peor pronóstico. Ambos parámetros complementan la monitorización hemodinámica, que mide presiones y flujos pero no informa directamente de lo que ocurre en los tejidos. Se considera acertada la respuesta que recoja el umbral de 0,75 °C y su significado de mala perfusión periférica y mal pronóstico.",
+  "teaching_point": "Gradiente térmico central-periférico normal ≤ 0,75 °C; muy elevado = mala perfusión periférica y mal pronóstico.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2023 Shock Cardiogenico_Monitorizacion.pdf",
+   "pagina": 30
+  },
+  "tags": [
+   "monitorización",
+   "gradiente térmico",
+   "perfusión periférica"
+  ]
+ },
+ {
+  "id": "T12-C003",
+  "tema": 12,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "clasificacion",
+  "difficulty": "intermedia",
+  "stem": "La autotransfusión es la principal alternativa a la transfusión de sangre homóloga en cirugía. Enumere, en un máximo de veinte palabras, los cuatro tipos de autotransfusión que recoge la clase.",
+  "respuesta_canonica": "Sangre autóloga previamente recogida, autotransfusión perioperatoria con hemodilución, autotransfusión intraoperatoria y autotransfusión postoperatoria.",
+  "aceptadas": [
+   "Transfusión autóloga predepósito, hemodilución perioperatoria, recuperación intraoperatoria y recuperación postoperatoria.",
+   "Sangre autóloga recogida antes, hemodilución perioperatoria, autotransfusión intraoperatoria y postoperatoria.",
+   "Autóloga previamente donada, con hemodilución, intraoperatoria del campo y postoperatoria de los drenajes."
+  ],
+  "conceptos_clave": [
+   "autóloga",
+   "hemodilución",
+   "intraoperatoria",
+   "postoperatoria"
+  ],
+  "max_palabras": 20,
+  "explanation": "La autotransfusión evita los riesgos inmunológicos e infecciosos de la sangre homóloga. La clase describe cuatro modalidades. En la transfusión de sangre autóloga previamente recogida, la sangre se extrae al propio enfermo días, semanas o meses antes de una cirugía programada con pérdidas previsibles. En la autotransfusión perioperatoria con hemodilución se diluye la sangre para que, si hay hemorragia, se pierda sobre todo plasma o su sustituto; puede ser normovolémica, extrayendo sangre y reponiéndola a la vez, o hipervolémica, infundiendo dextrano o hidroxietilalmidón. En la autotransfusión intraoperatoria se aspira la sangre del campo y se reinfunde, con riesgo de hemólisis, coagulopatía y embolia gaseosa. En la postoperatoria se recoge con máxima asepsia la sangre de los drenajes. Se considera acertada la respuesta que recoja la sangre autóloga previa, la hemodilución y la recuperación intraoperatoria y postoperatoria.",
+  "teaching_point": "Autotransfusión: predepósito autólogo, hemodilución perioperatoria, recuperación intraoperatoria y postoperatoria.",
+  "guideline_ref": "Guía sobre la transfusión de componentes sanguíneos y derivados plasmáticos, 5.ª ed. (Sociedad Española de Transfusión Sanguínea, 2015)",
+  "fuente_clase": {
+   "archivo": "2023 Shock Cardiogenico_Monitorizacion.pdf",
+   "pagina": 73
+  },
+  "tags": [
+   "autotransfusión",
+   "ahorro de sangre",
+   "hemoderivados"
+  ]
+ },
+ {
+  "id": "T12-C004",
+  "tema": 12,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Los sueros glucosados al 5 y al 10 % se emplean como aporte de calorías o de agua libre en estados de hiperosmolalidad. Explique, en un máximo de veinte palabras, por qué son inapropiados para la expansión plasmática inmediata.",
+  "respuesta_canonica": "Actúan como agua libre y se equilibran rápidamente entre el espacio intravascular y el extravascular, sin permanecer en el vaso.",
+  "aceptadas": [
+   "Se comportan como agua libre y pasan enseguida del espacio intravascular al extravascular.",
+   "Porque son agua libre: se reparten rápidamente entre los espacios intravascular y extravascular.",
+   "Tras metabolizarse la glucosa queda agua libre, que se equilibra rápidamente con el espacio extravascular."
+  ],
+  "conceptos_clave": [
+   "agua libre",
+   "extravascular"
+  ],
+  "max_palabras": 20,
+  "explanation": "La glucosa de estos sueros se metaboliza con rapidez y lo que queda en el organismo es agua sin solutos, que se reparte libremente entre todos los compartimentos. Por eso las soluciones glucosadas al 5 y al 10 % se equilibran enseguida entre el espacio intravascular y el extravascular y apenas permanecen en el vaso, de modo que no sirven para la expansión plasmática inmediata. La clase reserva su uso para aportar calorías o agua libre en estados de hiperosmolalidad y recuerda que solo la glucosa al 5 % puede infundirse por vía periférica sin irritar la vena. Para la reposición inicial de la volemia recomienda el Ringer lactato, o en su defecto el suero salino fisiológico, que contienen sodio y se distribuyen por todo el espacio extracelular. Se considera acertada la respuesta que recoja que actúan como agua libre y pasan rápidamente al espacio extravascular.",
+  "teaching_point": "Los glucosados actúan como agua libre y abandonan el vaso enseguida: no sirven para expandir la volemia.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de shock, electrolitos y líquidos",
+  "fuente_clase": {
+   "archivo": "2023 Shock Cardiogenico_Monitorizacion.pdf",
+   "pagina": 62
+  },
+  "tags": [
+   "fluidoterapia",
+   "cristaloides",
+   "sueros glucosados"
+  ]
+ },
+ {
+  "id": "T12-L001",
+  "tema": 12,
+  "bloque": "agresion",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 62 años, hipertenso, dislipémico y fumador, con dolor torácico y disnea. Está obnubilado y sudoroso: FC 35 lpm, PA 70/50 mmHg, SatO2 82 %, ingurgitación yugular, crepitantes hasta campos medios y relleno capilar de 7 s; lactato 10 mmol/l. El ECG muestra bloqueo AV completo y ascenso del ST inferior, y la ecocardiografía una FEVI del 10 %. Exponga, en un máximo de 350 palabras, el diagnóstico, la definición hemodinámica del shock cardiogénico, su fisiopatología, su etiología, la monitorización y el tratamiento.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Establece el diagnóstico de shock cardiogénico por infarto inferior con edema agudo de pulmón",
+    "puntos": 0.25,
+    "claves": [
+     "infarto",
+     "edema agudo de pulmón"
+    ]
+   },
+   {
+    "elemento": "Da la definición hemodinámica con índice cardiaco y presión capilar pulmonar",
+    "puntos": 0.5,
+    "claves": [
+     "índice cardiaco",
+     "presión capilar pulmonar",
+     "mala perfusión"
+    ]
+   },
+   {
+    "elemento": "Explica el círculo vicioso: resistencias, postcarga y perfusión coronaria",
+    "puntos": 0.5,
+    "claves": [
+     "resistencias vasculares",
+     "postcarga",
+     "perfusión coronaria"
+    ]
+   },
+   {
+    "elemento": "Enumera la etiología: infarto, complicaciones mecánicas, arritmias y causas obstructivas",
+    "puntos": 0.5,
+    "claves": [
+     "complicaciones mecánicas",
+     "taquiarritmias",
+     "obstructivas",
+     "taponamiento"
+    ]
+   },
+   {
+    "elemento": "Describe la monitorización hemodinámica y metabólica",
+    "puntos": 0.5,
+    "claves": [
+     "Swan-Ganz",
+     "termodilución",
+     "diuresis",
+     "ácido láctico"
+    ]
+   },
+   {
+    "elemento": "Sitúa el tratamiento farmacológico inotrópico en los estadios leves",
+    "puntos": 0.25,
+    "claves": [
+     "dobutamina",
+     "inotrópico"
+    ]
+   },
+   {
+    "elemento": "Expone la estrategia invasiva: revascularización, soporte mecánico, asistencia y trasplante",
+    "puntos": 0.5,
+    "claves": [
+     "revascularización",
+     "soporte circulatorio mecánico",
+     "asistencia biventricular",
+     "trasplante"
+    ]
+   }
+  ],
+  "respuesta_modelo": "El paciente presenta un shock cardiogénico por infarto agudo de miocardio inferior, con bloqueo auriculoventricular completo, disfunción biventricular y edema agudo de pulmón secundario.\n\nEl shock cardiogénico es la forma más grave del fallo del corazón como bomba. Se define por una caída del gasto cardiaco, con índice cardiaco menor de 1,8 l/min/m², hipotensión y mala perfusión periférica, junto con una elevación de la presión capilar pulmonar por encima de 18 mmHg y edema agudo de pulmón.\n\nSu fisiopatología es un círculo vicioso. Los mecanismos compensadores aumentan las resistencias vasculares sistémicas; el aumento de la postcarga deteriora más el gasto cardiaco y reduce la perfusión coronaria, de modo que el miocardio se contrae con menos eficacia. A la vez, el edema pulmonar produce hipoxia, que empeora la contractilidad. Si el círculo no se rompe, termina con la vida del paciente.\n\nLa causa más frecuente es el infarto agudo de miocardio. Le siguen sus complicaciones mecánicas, que son urgencias quirúrgicas (rotura del septo interventricular, disfunción mitral por rotura del aparato valvular, rotura miocárdica o disección aórtica con insuficiencia valvular), las bradiarritmias y taquiarritmias que dificultan el llenado ventricular y las causas obstructivas: taponamiento pericárdico, mixoma auricular, neumotórax a presión y tromboembolismo pulmonar.\n\nLa monitorización incluye presión arterial invasiva, ECG continuo, diuresis por sondaje vesical, presión venosa central y catéter de Swan-Ganz, que mide la presión capilar pulmonar, la presión de la arteria pulmonar, las resistencias y el gasto cardiaco por termodilución. Se completa con gasometrías, el gradiente térmico central-periférico y el ácido láctico, cuyo aumento indica mal pronóstico.\n\nEn los estadios leves se emplean fármacos que favorecen la contracción aun en condiciones adversas, como la dobutamina, con gran efecto inotrópico. En los graves se necesita un sistema mecánico de bombeo. En este paciente la estrategia es la reanimación avanzada con intubación y ventilación mecánica, la revascularización miocárdica percutánea emergente, el soporte circulatorio mecánico con balón intraórtico de contrapulsación o ECMO venoarterial, una asistencia biventricular como terapia puente y, finalmente, el trasplante cardiaco. Si la causa es una complicación mecánica, la cirugía urgente puede ser la única posibilidad de salvar la vida.",
+  "explanation": "La pregunta reproduce el caso inaugural de la clase y evalúa si el alumno sabe pasar de un paciente concreto a la estructura completa del shock cardiogénico. Debe dar la definición con sus dos cifras hemodinámicas, índice cardiaco menor de 1,8 l/min/m² y presión capilar pulmonar mayor de 18 mmHg, y no confundirla con la del shock hipovolémico, en el que la presión capilar pulmonar está baja. El núcleo fisiopatológico es el círculo vicioso entre el aumento de las resistencias, la postcarga y la perfusión coronaria, que explica por qué el cuadro se agrava solo. Los errores típicos son olvidar las causas obstructivas y las complicaciones mecánicas, que tienen tratamiento específico inmediato, recurrir a vasoconstrictores como primera opción y limitar el tratamiento a fármacos sin mencionar la revascularización ni el soporte mecánico, que en los estadios graves son los que cambian el pronóstico.",
+  "teaching_point": "Shock cardiogénico: IC < 1,8 l/min/m² y PCP > 18 mmHg; se rompe el círculo vicioso con revascularización, inotrópicos y soporte mecánico.",
+  "guideline_ref": "Guía ESC 2021 sobre el diagnóstico y tratamiento de la insuficiencia cardiaca aguda y crónica (McDonagh TA et al., Eur Heart J 2021)",
+  "fuente_clase": {
+   "archivo": "2023 Shock Cardiogenico_Monitorizacion.pdf",
+   "pagina": 15
+  },
+  "tags": [
+   "shock cardiogénico",
+   "infarto agudo de miocardio",
+   "soporte circulatorio mecánico"
+  ]
  }
 ]

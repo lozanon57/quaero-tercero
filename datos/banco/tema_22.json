@@ -18,19 +18,15 @@
    },
    {
     "id": "C",
-    "text": "La edad del paciente y sus enfermedades previas al traumatismo"
-   },
-   {
-    "id": "D",
     "text": "El tipo de lesión primaria visible en la primera TC craneal"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La administración precoz de corticoides a dosis altas"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La lesión primaria ya está hecha cuando llega el paciente; lo que el equipo puede modificar es el daño secundario, y eso depende sobre todo de cómo se perfunde y oxigena el encéfalo. Opción A: la GCS inicial tiene valor pronóstico, pero es un dato de partida que describe la lesión ya producida, no algo sobre lo que se pueda actuar. Opción B: es correcta; la diapositiva lo señala literalmente como el principal factor pronóstico modificable del TCE severo, porque la hipotensión y la hipoxia agravan la lesión secundaria. Opción C: son factores pronósticos reconocidos en los hematomas, pero ninguno es modificable por el equipo que atiende al paciente. Opción D: la lesión primaria se produce en el momento del impacto y no puede revertirse; condiciona el pronóstico pero no es el objetivo terapéutico. Opción E: no figura en la clase como factor pronóstico del TCE grave y no forma parte de las medidas antiedema que se presentan. Punto de enseñanza: En el TCE grave lo que podemos cambiar es la perfusión y la oxigenación cerebral: evitar hipotensión e hipoxia es prevenir la lesión secundaria.",
+  "explanation": "La lesión primaria ya está hecha cuando llega el paciente; lo que el equipo puede modificar es el daño secundario, y eso depende sobre todo de cómo se perfunde y oxigena el encéfalo. Opción A: la GCS inicial tiene valor pronóstico, pero es un dato de partida que describe la lesión ya producida, no algo sobre lo que se pueda actuar. Opción B: es correcta; la diapositiva lo señala literalmente como el principal factor pronóstico modificable del TCE severo, porque la hipotensión y la hipoxia agravan la lesión secundaria. Opción C: la lesión primaria se produce en el momento del impacto y no puede revertirse; condiciona el pronóstico pero no es el objetivo terapéutico. Opción D: no figura en la clase como factor pronóstico del TCE grave y no forma parte de las medidas antiedema que se presentan. Punto de enseñanza: En el TCE grave lo que podemos cambiar es la perfusión y la oxigenación cerebral: evitar hipotensión e hipoxia es prevenir la lesión secundaria.",
   "teaching_point": "En el TCE grave lo que podemos cambiar es la perfusión y la oxigenación cerebral: evitar hipotensión e hipoxia es prevenir la lesión secundaria.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
   "fuente_clase": {
@@ -68,14 +64,10 @@
    {
     "id": "D",
     "text": "TCE moderado"
-   },
-   {
-    "id": "E",
-    "text": "Coma estructural"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La escala de coma de Glasgow estratifica la gravedad del TCE en tres grupos con puntos de corte fijos que conviene saber de memoria: leve 13-15, moderado 9-12 y grave 3-8. Opción A: el TCE leve corresponde a una GCS de 13 a 15, que es el grupo más numeroso (80 %) pero no incluye un 10. Opción B: el TCE grave es la GCS de 3 a 8, es decir, el paciente en coma; con 10 puntos no se alcanza ese umbral. Opción C: esta categoría no existe en la clasificación presentada; la clase separa los leves con 15 y con 13-14 solo a efectos de manejo. Opción D: es correcta; ojos 3, verbal 3 y motor 5 suman 10, dentro del intervalo 9-12 que la clase define como TCE moderado. Opción E: el coma corresponde a una GCS de 8 o menos; con 10 puntos el paciente no está en coma. Punto de enseñanza: GCS 13-15 leve, 9-12 moderado y 3-8 grave (coma).",
+  "explanation": "La escala de coma de Glasgow estratifica la gravedad del TCE en tres grupos con puntos de corte fijos que conviene saber de memoria: leve 13-15, moderado 9-12 y grave 3-8. Opción A: el TCE leve corresponde a una GCS de 13 a 15, que es el grupo más numeroso (80 %) pero no incluye un 10. Opción B: el TCE grave es la GCS de 3 a 8, es decir, el paciente en coma; con 10 puntos no se alcanza ese umbral. Opción C: esta categoría no existe en la clasificación presentada; la clase separa los leves con 15 y con 13-14 solo a efectos de manejo. Opción D: es correcta; ojos 3, verbal 3 y motor 5 suman 10, dentro del intervalo 9-12 que la clase define como TCE moderado. Punto de enseñanza: GCS 13-15 leve, 9-12 moderado y 3-8 grave (coma).",
   "teaching_point": "GCS 13-15 leve, 9-12 moderado y 3-8 grave (coma).",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
   "fuente_clase": {
@@ -112,14 +104,10 @@
    {
     "id": "D",
     "text": "La superficie medial de la pierna"
-   },
-   {
-    "id": "E",
-    "text": "El borde lateral del pie"
    }
   ],
   "correct_answer": "A",
-  "explanation": "El examen sensorial por dermatomas determina el nivel de la lesión y permite evaluar la mejoría o el deterioro neurológico en exploraciones sucesivas. El nivel sensorial se define como el dermatoma más distal con función sensorial normal, y para establecerlo la clase propone una serie de puntos clave que son referencias anatómicas fáciles de recordar. Opción A: es correcta; la clase sitúa el dermatoma T10 a la altura del ombligo. Opción B: corresponde al dermatoma C5, que es además el miotomo de la abducción del hombro, no a T10. Opción C: es la referencia del dermatoma T4, varios segmentos por encima del ombligo. Opción D: es el punto clave del dermatoma L4. Opción E: corresponde al dermatoma S1. Punto de enseñanza: Puntos clave: C5 deltoides, T4 pezón, T10 ombligo, L4 cara medial de la pierna, S1 borde lateral del pie, S4-S5 región perianal.",
+  "explanation": "El examen sensorial por dermatomas determina el nivel de la lesión y permite evaluar la mejoría o el deterioro neurológico en exploraciones sucesivas. El nivel sensorial se define como el dermatoma más distal con función sensorial normal, y para establecerlo la clase propone una serie de puntos clave que son referencias anatómicas fáciles de recordar. Opción A: es correcta; la clase sitúa el dermatoma T10 a la altura del ombligo. Opción B: corresponde al dermatoma C5, que es además el miotomo de la abducción del hombro, no a T10. Opción C: es la referencia del dermatoma T4, varios segmentos por encima del ombligo. Opción D: es el punto clave del dermatoma L4. Punto de enseñanza: Puntos clave: C5 deltoides, T4 pezón, T10 ombligo, L4 cara medial de la pierna, S1 borde lateral del pie, S4-S5 región perianal.",
   "teaching_point": "Puntos clave: C5 deltoides, T4 pezón, T10 ombligo, L4 cara medial de la pierna, S1 borde lateral del pie, S4-S5 región perianal.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo de columna y médula espinal",
   "fuente_clase": {
@@ -152,19 +140,15 @@
    },
    {
     "id": "C",
-    "text": "La compresión del tronco del encéfalo por herniación transtentorial"
-   },
-   {
-    "id": "D",
     "text": "La afectación del nervio frénico con hipoventilación grave"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La interrupción de las vías simpáticas descendentes"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La clase distingue dos conceptos que se confunden a menudo: el shock neurogénico, que es hemodinámico, y el shock medular, que es neurológico. Opción A: describe el shock medular, que es un fenómeno neurológico y no una alteración hemodinámica. Opción B: sería un shock hemorrágico, que siempre debe descartarse primero, pero no es el shock neurogénico. Opción C: es un mecanismo del TCE; la clase lo menciona solo en fase terminal por disfunción bulbo-medular. Opción D: produce insuficiencia respiratoria en las lesiones C3-C4, no shock. Opción E: es correcta; la pérdida simpática produce hipotensión por vasodilatación y bradicardia por desnervación simpática cardíaca. Punto de enseñanza: Shock neurogénico = hipotensión con bradicardia por pérdida del simpático; shock medular = flaccidez y pérdida sensitiva bajo la lesión.",
+  "correct_answer": "D",
+  "explanation": "La clase distingue dos conceptos que se confunden a menudo: el shock neurogénico, que es hemodinámico, y el shock medular, que es neurológico. Por eso, ante una hipotensión con bradicardia en un traumatismo raquimedular, la clase ordena descartar primero el origen hemorrágico y después tratar con atropina o dopamina, con una presión sistólica objetivo superior a 90 mmHg. Opción A: describe el shock medular, que es un fenómeno neurológico y no una alteración hemodinámica. Opción B: sería un shock hemorrágico, que siempre debe descartarse primero, pero no es el shock neurogénico. Opción C: produce insuficiencia respiratoria en las lesiones C3-C4, no shock. Opción D: es correcta; la pérdida simpática produce hipotensión por vasodilatación y bradicardia por desnervación simpática cardíaca. Punto de enseñanza: Shock neurogénico = hipotensión con bradicardia por pérdida del simpático; shock medular = flaccidez y pérdida sensitiva bajo la lesión.",
   "teaching_point": "Shock neurogénico = hipotensión con bradicardia por pérdida del simpático; shock medular = flaccidez y pérdida sensitiva bajo la lesión.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo de columna y médula espinal",
   "fuente_clase": {
@@ -200,15 +184,11 @@
    },
    {
     "id": "D",
-    "text": "Bóveda craneal parietal"
-   },
-   {
-    "id": "E",
     "text": "Lámina cribosa del etmoides"
    }
   ],
   "correct_answer": "C",
-  "explanation": "En las fracturas de la base del cráneo los signos clínicos dependen de la fosa afectada, y la clase los agrupa por fosas. Opción A: se asocia a equimosis periorbitaria en «ojos de mapache», rinorrea y anosmia, que este paciente no presenta. Opción B: da sobre todo ataxia y nistagmo; aunque puede acompañarse de Battle, el cuadro con otorragia, hemotímpano y vértigo es el de la fosa media. Opción C: es correcta; la clase atribuye a la fosa media el hemotímpano, la otorragia, la otorrea, el vértigo y el signo de Battle (equimosis retroauricular). Opción D: las fracturas de bóveda son lineales o estrelladas y no producen estos signos de base. Opción E: forma parte de la base anterior y se manifestaría con rinorrea y anosmia. Punto de enseñanza: Anterior: ojos de mapache, rinorrea, anosmia. Media: hemotímpano, otorragia, vértigo y signo de Battle. Posterior: ataxia y nistagmo.",
+  "explanation": "En las fracturas de la base del cráneo los signos clínicos dependen de la fosa afectada, y la clase los agrupa por fosas. Opción A: se asocia a equimosis periorbitaria en «ojos de mapache», rinorrea y anosmia, que este paciente no presenta. Opción B: da sobre todo ataxia y nistagmo; aunque puede acompañarse de Battle, el cuadro con otorragia, hemotímpano y vértigo es el de la fosa media. Opción C: es correcta; la clase atribuye a la fosa media el hemotímpano, la otorragia, la otorrea, el vértigo y el signo de Battle (equimosis retroauricular). Opción D: forma parte de la base anterior y se manifestaría con rinorrea y anosmia. Punto de enseñanza: Anterior: ojos de mapache, rinorrea, anosmia. Media: hemotímpano, otorragia, vértigo y signo de Battle. Posterior: ataxia y nistagmo.",
   "teaching_point": "Anterior: ojos de mapache, rinorrea, anosmia. Media: hemotímpano, otorragia, vértigo y signo de Battle. Posterior: ataxia y nistagmo.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
   "fuente_clase": {
@@ -246,14 +226,10 @@
    {
     "id": "D",
     "text": "Una contusión cortical por contragolpe"
-   },
-   {
-    "id": "E",
-    "text": "La rotura de un aneurisma del polígono de Willis"
    }
   ],
   "correct_answer": "A",
-  "explanation": "Los hematomas extraaxiales se distinguen por la edad, el vaso lesionado y su morfología en la TC, rasgos que la clase compara lado a lado. Opción A: es correcta; el epidural es propio de jóvenes, suele ser arterial en la región frontotemporal, tiene imagen biconvexa que respeta suturas y puede dar intervalo lúcido. Opción B: son el origen del hematoma subdural, que da una imagen semilunar capaz de atravesar suturas. Opción C: no es el origen típico que se presenta en la clase para ninguno de los dos hematomas. Opción D: las contusiones son intraparenquimatosas, predominan en lóbulos frontal y temporal y suelen aparecer más tarde. Opción E: daría una hemorragia subaracnoidea espontánea, no una colección extraaxial biconvexa postraumática. Punto de enseñanza: Epidural: joven, arteria meníngea media, imagen biconvexa que respeta suturas, intervalo lúcido en solo un 30 %.",
+  "explanation": "Los hematomas extraaxiales se distinguen por la edad, el vaso lesionado y su morfología en la TC, rasgos que la clase compara lado a lado. Opción A: es correcta; el epidural es propio de jóvenes, suele ser arterial en la región frontotemporal, tiene imagen biconvexa que respeta suturas y puede dar intervalo lúcido. Opción B: son el origen del hematoma subdural, que da una imagen semilunar capaz de atravesar suturas. Opción C: no es el origen típico que se presenta en la clase para ninguno de los dos hematomas. Opción D: las contusiones son intraparenquimatosas, predominan en lóbulos frontal y temporal y suelen aparecer más tarde. Punto de enseñanza: Epidural: joven, arteria meníngea media, imagen biconvexa que respeta suturas, intervalo lúcido en solo un 30 %.",
   "teaching_point": "Epidural: joven, arteria meníngea media, imagen biconvexa que respeta suturas, intervalo lúcido en solo un 30 %.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
   "fuente_clase": {
@@ -282,23 +258,19 @@
    },
    {
     "id": "B",
-    "text": "Una fractura lineal de la bóveda craneal"
-   },
-   {
-    "id": "C",
     "text": "La isquemia cerebral con «swelling» postraumático"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "La laceración cerebral por un fragmento óseo"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La muerte neuronal y glial diferida días después"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "La patología intracraneal es dinámica: las lesiones primarias se producen en el impacto, mientras que las secundarias aparecen tras un intervalo y son el verdadero objetivo del tratamiento. Opción A: se produce en el instante del impacto y figura entre las lesiones primarias. Opción B: las fracturas son lesiones primarias inmediatas al golpe. Opción C: es correcta; el edema cerebral, la herniación, la isquemia y la alteración de la autorregulación y de la barrera hematoencefálica son lesiones secundarias, con potencial intervención terapéutica. Opción D: es una lesión primaria que ocurre en el momento del traumatismo. Opción E: corresponde a la lesión terciaria, que la clase describe como muerte celular retardada. Punto de enseñanza: Primarias en el impacto (fracturas, hematomas, contusiones, LAD); secundarias tras un intervalo (edema, herniación, isquemia) y tratables; terciarias, muerte celular retardada.",
+  "correct_answer": "B",
+  "explanation": "La patología intracraneal es dinámica: las lesiones primarias se producen en el impacto, mientras que las secundarias aparecen tras un intervalo y son el verdadero objetivo del tratamiento. Opción A: se produce en el instante del impacto y figura entre las lesiones primarias. Opción B: es correcta; el edema cerebral, la herniación, la isquemia y la alteración de la autorregulación y de la barrera hematoencefálica son lesiones secundarias, con potencial intervención terapéutica. Opción C: es una lesión primaria que ocurre en el momento del traumatismo. Opción D: corresponde a la lesión terciaria, que la clase describe como muerte celular retardada. Punto de enseñanza: Primarias en el impacto (fracturas, hematomas, contusiones, LAD); secundarias tras un intervalo (edema, herniación, isquemia) y tratables; terciarias, muerte celular retardada.",
   "teaching_point": "Primarias en el impacto (fracturas, hematomas, contusiones, LAD); secundarias tras un intervalo (edema, herniación, isquemia) y tratables; terciarias, muerte celular retardada.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
   "fuente_clase": {
@@ -334,15 +306,11 @@
    },
    {
     "id": "D",
-    "text": "25 mmHg; la PIC equivale a la perfusión cerebral"
-   },
-   {
-    "id": "E",
     "text": "55 mmHg; por debajo de 70 mmHg, se asocia a mala evolución"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La presión de perfusión cerebral se calcula como presión arterial media menos presión intracraneal; la clase da umbrales concretos para interpretarla. Opción A: suma ambas presiones en lugar de restarlas; la fórmula es PAM menos PIC. Opción B: el cálculo es correcto, pero la interpretación no: además, una PIC de 25 mmHg ya es anormal (más de 20). Opción C: divide las presiones en lugar de restarlas; no tiene sentido fisiológico. Opción D: confunde PIC con PPC; la PIC es solo uno de los dos términos de la fórmula. Opción E: es correcta; 80 − 25 = 55 mmHg, inferior a 70 mmHg, umbral que la clase asocia a mala evolución, aunque aún por encima de 50 mmHg. Punto de enseñanza: PPC = PAM − PIC. PIC normal 7-15 mmHg (anormal >20); PPC <70 mmHg se asocia a mala evolución y <50 mmHg a muerte cerebral.",
+  "correct_answer": "D",
+  "explanation": "La presión de perfusión cerebral se calcula como presión arterial media menos presión intracraneal; la clase da umbrales concretos para interpretarla. Opción A: suma ambas presiones en lugar de restarlas; la fórmula es PAM menos PIC. Opción B: el cálculo es correcto, pero la interpretación no: además, una PIC de 25 mmHg ya es anormal (más de 20). Opción C: divide las presiones en lugar de restarlas; no tiene sentido fisiológico. Opción D: es correcta; 80 − 25 = 55 mmHg, inferior a 70 mmHg, umbral que la clase asocia a mala evolución, aunque aún por encima de 50 mmHg. Punto de enseñanza: PPC = PAM − PIC. PIC normal 7-15 mmHg (anormal >20); PPC <70 mmHg se asocia a mala evolución y <50 mmHg a muerte cerebral.",
   "teaching_point": "PPC = PAM − PIC. PIC normal 7-15 mmHg (anormal >20); PPC <70 mmHg se asocia a mala evolución y <50 mmHg a muerte cerebral.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
   "fuente_clase": {
@@ -380,14 +348,10 @@
    {
     "id": "D",
     "text": "Midriasis derecha y hemiparesia derecha"
-   },
-   {
-    "id": "E",
-    "text": "Pupilas isocóricas y paraplejía"
    }
   ],
   "correct_answer": "B",
-  "explanation": "En la herniación del uncus el III par y la vía piramidal se comprimen en el mismo lado del hematoma, pero sus consecuencias se expresan en lados distintos. Opción A: invierte ambos lados; la midriasis es ipsilateral al hematoma. Opción B: es correcta; la compresión de las fibras parasimpáticas del III par da midriasis ipsilateral y la del tracto piramidal, hemiparesia contralateral. Opción C: la compresión del III par afecta a sus fibras parasimpáticas superficiales y produce midriasis, no miosis. Opción D: la hemiparesia por compresión del tracto corticoespinal es contralateral, porque la vía piramidal se decusa por debajo. Opción E: no se corresponde con una herniación del uncus; la paraplejía orienta a lesión medular. Punto de enseñanza: Herniación transtentorial: midriasis del lado del hematoma y hemiparesia del lado contrario.",
+  "explanation": "En la herniación del uncus el III par y la vía piramidal se comprimen en el mismo lado del hematoma, pero sus consecuencias se expresan en lados distintos. Las fibras parasimpáticas viajan en la superficie del III par, y la vía piramidal cruza la línea media por debajo de la zona comprimida. Opción A: invierte ambos lados; la midriasis es ipsilateral al hematoma. Opción B: es correcta; la compresión de las fibras parasimpáticas del III par da midriasis ipsilateral y la del tracto piramidal, hemiparesia contralateral. Opción C: la compresión del III par afecta a sus fibras parasimpáticas superficiales y produce midriasis, no miosis. Opción D: la hemiparesia por compresión del tracto corticoespinal es contralateral, porque la vía piramidal se decusa por debajo. Punto de enseñanza: Herniación transtentorial: midriasis del lado del hematoma y hemiparesia del lado contrario.",
   "teaching_point": "Herniación transtentorial: midriasis del lado del hematoma y hemiparesia del lado contrario.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
   "fuente_clase": {
@@ -425,14 +389,10 @@
    {
     "id": "D",
     "text": "Realizar una TC craneal pese a la GCS de 15"
-   },
-   {
-    "id": "E",
-    "text": "Intubación orotraqueal para proteger la vía aérea"
    }
   ],
   "correct_answer": "D",
-  "explanation": "En el TCE leve con GCS 15 la regla general es la observación domiciliaria sin TC, pero la clase enumera excepciones que obligan a hacer TC. Opción A: sería lo indicado en un GCS 15 sin factores de riesgo, pero la anticoagulación es precisamente una excepción. Opción B: la clase solo reserva la radiografía para niños menores de 3 años con hematoma subgaleal. Opción C: es el manejo del TCE grave (GCS 3-8), desproporcionado en esta paciente. Opción D: es correcta; la clase indica TC en el TCE con GCS 15 cuando hay anticoagulación, otorragia, rinorrea, otorrea o focalidad neurológica. Opción E: se indica en el TCE grave; con GCS 15 la vía aérea está protegida. Punto de enseñanza: GCS 15: observación domiciliaria sin TC, salvo anticoagulación, otorragia, rinorrea, otorrea o focalidad.",
+  "explanation": "En el TCE leve con GCS 15 la regla general es la observación domiciliaria sin TC, pero la clase enumera excepciones que obligan a hacer TC. Esas excepciones son la otorragia, la rinorrea, la otorrea, la focalidad neurológica y la anticoagulación. Opción A: sería lo indicado en un GCS 15 sin factores de riesgo, pero la anticoagulación es precisamente una excepción. Opción B: la clase solo reserva la radiografía para niños menores de 3 años con hematoma subgaleal. Opción C: es el manejo del TCE grave (GCS 3-8), desproporcionado en esta paciente. Opción D: es correcta; la clase indica TC en el TCE con GCS 15 cuando hay anticoagulación, otorragia, rinorrea, otorrea o focalidad neurológica. Punto de enseñanza: GCS 15: observación domiciliaria sin TC, salvo anticoagulación, otorragia, rinorrea, otorrea o focalidad.",
   "teaching_point": "GCS 15: observación domiciliaria sin TC, salvo anticoagulación, otorragia, rinorrea, otorrea o focalidad.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
   "fuente_clase": {
@@ -469,15 +429,11 @@
    },
    {
     "id": "D",
-    "text": "Una cefalea intensa acompañada de vómitos aislados"
-   },
-   {
-    "id": "E",
     "text": "Hundimiento de la bóveda superior al espesor de la calota"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "El mejor indicador para decidir la cirugía en el TCE es el estado neurológico, al que se suman ciertos hallazgos de la TC y de la exploración. Opción A: las fracturas lineales sin hundimiento no se citan como indicación quirúrgica. Opción B: un paciente estable y sin focalidad no cumple ninguno de los criterios de cirugía enumerados. Opción C: no se presenta como indicación quirúrgica; solo si provoca hidrocefalia puede requerir derivación. Opción D: es un síntoma que obliga a vigilar, pero no es una indicación quirúrgica por sí mismo. Opción E: es correcta; la clase lo enumera junto al deterioro neurológico rápido, la asimetría pupilar, la hemiparesia y la patología quirúrgica en la TC. Punto de enseñanza: Indican cirugía: deterioro neurológico rápido, asimetría pupilar, hemiparesia, lesión quirúrgica en la TC y hundimiento mayor que el grosor de la calota.",
+  "correct_answer": "D",
+  "explanation": "El mejor indicador para decidir la cirugía en el TCE es el estado neurológico, al que se suman ciertos hallazgos de la TC y de la exploración. Opción A: las fracturas lineales sin hundimiento no se citan como indicación quirúrgica. Opción B: un paciente estable y sin focalidad no cumple ninguno de los criterios de cirugía enumerados. Opción C: no se presenta como indicación quirúrgica; solo si provoca hidrocefalia puede requerir derivación. Opción D: es correcta; la clase lo enumera junto al deterioro neurológico rápido, la asimetría pupilar, la hemiparesia y la patología quirúrgica en la TC. Punto de enseñanza: Indican cirugía: deterioro neurológico rápido, asimetría pupilar, hemiparesia, lesión quirúrgica en la TC y hundimiento mayor que el grosor de la calota.",
   "teaching_point": "Indican cirugía: deterioro neurológico rápido, asimetría pupilar, hemiparesia, lesión quirúrgica en la TC y hundimiento mayor que el grosor de la calota.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
   "fuente_clase": {
@@ -515,14 +471,10 @@
    {
     "id": "D",
     "text": "Shock medular; mejorará en 6-8 semanas sin soporte"
-   },
-   {
-    "id": "E",
-    "text": "Broncoaspiración; precisa solo aspiración de secreciones"
    }
   ],
   "correct_answer": "B",
-  "explanation": "El nivel cervical de la lesión determina si se conserva el diafragma, inervado por el nervio frénico (C3-C5). Opción A: describe el nivel C4-C5, que conserva el diafragma; en C3 la ventilación espontánea no es suficiente. Opción B: es correcta; la clase indica que una lesión C3-C4 requiere ventilación mecánica por afectación del nervio frénico y de la musculatura torácica. Opción C: el shock neurogénico explica hipotensión y bradicardia, no la hipoventilación de este paciente. Opción D: el shock medular es la flaccidez transitoria bajo la lesión; no resuelve la insuficiencia respiratoria aguda. Opción E: es la principal causa de muerte en estos pacientes, pero aquí el problema es la parálisis diafragmática. Punto de enseñanza: Lesión C3-C4: ventilación mecánica por afectación del frénico; C4-C5: conserva el diafragma con respiración abdominal.",
+  "explanation": "El nivel cervical de la lesión determina si se conserva el diafragma, inervado por el nervio frénico (C3-C5). La clase lo concreta así: en una lesión C3-C4 se requiere ventilación mecánica, mientras que en C4-C5 se mantiene la función del diafragma y aparece respiración abdominal. Opción A: describe el nivel C4-C5, que conserva el diafragma; en C3 la ventilación espontánea no es suficiente. Opción B: es correcta; la clase indica que una lesión C3-C4 requiere ventilación mecánica por afectación del nervio frénico y de la musculatura torácica. Opción C: el shock neurogénico explica hipotensión y bradicardia, no la hipoventilación de este paciente. Opción D: el shock medular es la flaccidez transitoria bajo la lesión; no resuelve la insuficiencia respiratoria aguda. Punto de enseñanza: Lesión C3-C4: ventilación mecánica por afectación del frénico; C4-C5: conserva el diafragma con respiración abdominal.",
   "teaching_point": "Lesión C3-C4: ventilación mecánica por afectación del frénico; C4-C5: conserva el diafragma con respiración abdominal.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo de columna y médula espinal",
   "fuente_clase": {
@@ -555,19 +507,15 @@
    },
    {
     "id": "C",
-    "text": "Es una concusión leve, con conciencia preservada"
-   },
-   {
-    "id": "D",
     "text": "Es una lesión axonal difusa por disrupción de la interfase gris-blanca"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Es una lesión terciaria por muerte neuronal retardada"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "Las lesiones difusas son la forma más común de TCE y pueden coexistir con una TC normal; la clase las clasifica por la profundidad y duración del coma. Opción A: la concusión clásica cursa con pérdida de conciencia transitoria, no con coma prolongado. Opción B: un epidural con efecto clínico se ve como colección biconvexa en la TC. Opción C: por definición la concusión leve conserva la conciencia. Opción D: es correcta; la LAD produce coma prolongado con TC normal, por desaceleración brusca que rompe la interfase entre sustancia gris y blanca, y puede confundirse con encefalopatía anóxica. Opción E: la lesión terciaria aparece de forma diferida; aquí el coma es inmediato al impacto. Punto de enseñanza: TC normal con coma prolongado tras desaceleración: pensar en lesión axonal difusa.",
+  "correct_answer": "C",
+  "explanation": "Las lesiones difusas son la forma más común de TCE y pueden coexistir con una TC normal; la clase las clasifica por la profundidad y duración del coma. Los tres grados son la concusión leve, la concusión clásica y la lesión axonal difusa. Opción A: la concusión clásica cursa con pérdida de conciencia transitoria, no con coma prolongado. Opción B: un epidural con efecto clínico se ve como colección biconvexa en la TC. Opción C: es correcta; la LAD produce coma prolongado con TC normal, por desaceleración brusca que rompe la interfase entre sustancia gris y blanca, y puede confundirse con encefalopatía anóxica. Opción D: la lesión terciaria aparece de forma diferida; aquí el coma es inmediato al impacto. Punto de enseñanza: TC normal con coma prolongado tras desaceleración: pensar en lesión axonal difusa.",
   "teaching_point": "TC normal con coma prolongado tras desaceleración: pensar en lesión axonal difusa.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
   "fuente_clase": {
@@ -600,19 +548,15 @@
    },
    {
     "id": "C",
-    "text": "Adulto con fractura de fosa media y otorragia"
-   },
-   {
-    "id": "D",
     "text": "Anciano con contusión frontal bilateral"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Adolescente con lesión axonal difusa y TC normal"
    }
   ],
   "correct_answer": "A",
-  "explanation": "El cráneo apenas admite volumen de sangre, por lo que el shock rara vez es de origen craneal; la clase enumera tres excepciones concretas. Opción A: es correcta; el gran hematoma subgaleal o epidural del lactante es una de las excepciones, junto al sangrado profuso del cuero cabelludo y la disfunción bulbo-medular terminal. Opción B: en el adulto el volumen intracraneal es insuficiente para causar shock; hay que buscar otra fuente de sangrado. Opción C: la otorragia es un signo de fractura de base, no una pérdida capaz de producir shock. Opción D: las contusiones cerebrales no justifican hipotensión; obligan a buscar hemorragia extracraneal. Opción E: la LAD no produce pérdida de volemia y no explica la hipotensión. Punto de enseñanza: Hipotensión en TCE = buscar hemorragia en otro lugar, salvo cuero cabelludo sangrante, gran hematoma subgaleal o epidural en el lactante o fallo bulbo-medular terminal.",
+  "explanation": "El cráneo apenas admite volumen de sangre, por lo que el shock rara vez es de origen craneal; la clase enumera tres excepciones concretas. Opción A: es correcta; el gran hematoma subgaleal o epidural del lactante es una de las excepciones, junto al sangrado profuso del cuero cabelludo y la disfunción bulbo-medular terminal. Opción B: en el adulto el volumen intracraneal es insuficiente para causar shock; hay que buscar otra fuente de sangrado. Opción C: las contusiones cerebrales no justifican hipotensión; obligan a buscar hemorragia extracraneal. Opción D: la LAD no produce pérdida de volemia y no explica la hipotensión. Punto de enseñanza: Hipotensión en TCE = buscar hemorragia en otro lugar, salvo cuero cabelludo sangrante, gran hematoma subgaleal o epidural en el lactante o fallo bulbo-medular terminal.",
   "teaching_point": "Hipotensión en TCE = buscar hemorragia en otro lugar, salvo cuero cabelludo sangrante, gran hematoma subgaleal o epidural en el lactante o fallo bulbo-medular terminal.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
   "fuente_clase": {
@@ -649,15 +593,11 @@
    },
    {
     "id": "D",
-    "text": "Lesión de raíces sin afectación medular"
-   },
-   {
-    "id": "E",
     "text": "Lesión completa con nivel neurológico en S4-S5"
    }
   ],
   "correct_answer": "C",
-  "explanation": "La distinción entre lesión medular completa e incompleta depende de que quede algún indicio de función por debajo de la lesión, y la región sacra es la clave. Opción A: la ausencia de función en las piernas no basta; la preservación sacra la convierte en incompleta. Opción B: el shock medular puede dificultar la valoración, pero la función sacra preservada ya indica lesión incompleta. Opción C: es correcta; la clase define la lesión incompleta como cualquier indicio de función motora o sensitiva en miembros inferiores, incluida la sensibilidad perianal y la función de esfínteres. Opción D: la presentación con paraplejía y anestesia no permite atribuirla solo a raíces. Opción E: si hay función en S4-S5 la lesión no puede ser completa. Punto de enseñanza: Cualquier función sacra (sensibilidad perianal, esfínteres, movilidad de los dedos del pie) convierte una lesión medular en incompleta.",
+  "explanation": "La distinción entre lesión medular completa e incompleta depende de que quede algún indicio de función por debajo de la lesión, y la región sacra es la clave. Opción A: la ausencia de función en las piernas no basta; la preservación sacra la convierte en incompleta. Opción B: el shock medular puede dificultar la valoración, pero la función sacra preservada ya indica lesión incompleta. Opción C: es correcta; la clase define la lesión incompleta como cualquier indicio de función motora o sensitiva en miembros inferiores, incluida la sensibilidad perianal y la función de esfínteres. Opción D: si hay función en S4-S5 la lesión no puede ser completa. Punto de enseñanza: Cualquier función sacra (sensibilidad perianal, esfínteres, movilidad de los dedos del pie) convierte una lesión medular en incompleta.",
   "teaching_point": "Cualquier función sacra (sensibilidad perianal, esfínteres, movilidad de los dedos del pie) convierte una lesión medular en incompleta.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo de columna y médula espinal",
   "fuente_clase": {
@@ -669,5 +609,231 @@
    "preservación sacra"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T22-C001",
+  "tema": 22,
+  "bloque": "trauma",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La fisiopatología de la hipertensión intracraneal postraumática se apoya en la doctrina de Monro-Kellie. Enuncie esa doctrina, en un máximo de veinte palabras.",
+  "respuesta_canonica": "El volumen intracraneal es constante, de modo que la presión intracraneal sube cuando aumenta un componente sin compensación.",
+  "aceptadas": [
+   "el volumen intracraneal es constante y un aumento de volumen no compensado eleva la PIC",
+   "el contenido del cráneo tiene volumen constante; si crece sin compensarse sube la presión intracraneal",
+   "volumen intracraneal constante: todo aumento de volumen no compensado aumenta la presión intracraneal",
+   "el cráneo es un continente rígido de volumen constante, y el aumento no compensado de volumen eleva la presión intracraneal"
+  ],
+  "conceptos_clave": [
+   "volumen intracraneal",
+   "constante",
+   "presion intracraneal"
+  ],
+  "max_palabras": 20,
+  "explanation": "El cráneo del adulto es un continente rígido que aloja tres componentes, el parénquima cerebral, la sangre y el líquido cefalorraquídeo. La doctrina de Monro-Kellie, tal como la recoge la clase, afirma que el volumen intracraneal es constante, de modo que si uno de esos componentes crece, por un hematoma o por edema traumático, solo puede compensarse a costa de desplazar los otros. Mientras la compensación funciona, la presión intracraneal se mantiene en su rango normal de 7 a 15 mmHg; agotada la compensación, la presión sube por encima de 20 mmHg y la presión de perfusión cerebral cae. Se considera acertada la respuesta que recoja que el volumen intracraneal es constante y que el aumento no compensado de volumen eleva la presión intracraneal.",
+  "teaching_point": "Monro-Kellie: volumen intracraneal constante; el aumento de volumen no compensado eleva la PIC y reduce la perfusión cerebral.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
+  "fuente_clase": {
+   "archivo": "TCE Y TRM.pdf",
+   "pagina": 15
+  },
+  "tags": [
+   "Monro-Kellie",
+   "hipertensión intracraneal"
+  ]
+ },
+ {
+  "id": "T22-C002",
+  "tema": 22,
+  "bloque": "trauma",
+  "formato": "corta",
+  "categoria": "complicacion",
+  "difficulty": "basica",
+  "stem": "Cuando la presión intracraneal aumenta en el traumatismo craneoencefálico se pone en marcha el reflejo de Cushing. Cite, en un máximo de veinte palabras, los tres signos que lo componen.",
+  "respuesta_canonica": "Hipertensión arterial sistémica, bradicardia y bradipnea.",
+  "aceptadas": [
+   "elevación de la tensión arterial, bradicardia y bradipnea",
+   "hipertensión arterial con bradicardia y respiración lenta",
+   "sube la presión arterial y bajan la frecuencia cardíaca y la respiratoria",
+   "HTA, bradicardia y bradipnea"
+  ],
+  "conceptos_clave": [
+   "hipertension",
+   "bradicardia",
+   "bradipnea"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase describe que, cuando la presión intracraneal aumenta, se eleva la tensión arterial sistémica como respuesta refleja para intentar mantener la presión de perfusión cerebral, que es la diferencia entre la presión arterial media y la presión intracraneal. Esa hipertensión se acompaña de bradicardia y bradipnea, y el conjunto se conoce como reflejo o tríada de Cushing. Su aparición es un signo tardío y grave de hipertensión intracraneal descompensada, que obliga a actuar de inmediato. Es un error frecuente describir taquicardia, como en el shock hemorrágico, cuando precisamente lo característico es la frecuencia cardíaca baja con tensión alta. Recuérdese que la presión intracraneal normal es de 7 a 15 mmHg y se considera anormal por encima de 20 mmHg. Se considera acertada la respuesta que recoja la hipertensión arterial, la bradicardia y la bradipnea.",
+  "teaching_point": "Reflejo de Cushing: hipertensión arterial, bradicardia y bradipnea ante el aumento de la PIC.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
+  "fuente_clase": {
+   "archivo": "TCE Y TRM.pdf",
+   "pagina": 15
+  },
+  "tags": [
+   "reflejo de Cushing",
+   "hipertensión intracraneal"
+  ]
+ },
+ {
+  "id": "T22-C003",
+  "tema": 22,
+  "bloque": "trauma",
+  "formato": "corta",
+  "categoria": "clasificacion",
+  "difficulty": "intermedia",
+  "stem": "Las fracturas de la base del cráneo dan signos clínicos distintos según la fosa afectada. ¿Qué signos puede provocar una fractura frontobasilar, de la fosa anterior? Responda en un máximo de veinte palabras.",
+  "respuesta_canonica": "Equimosis periorbitaria u ojos de mapache, rinorrea y anosmia.",
+  "aceptadas": [
+   "ojos de mapache, rinorrea de líquido cefalorraquídeo y anosmia",
+   "hematoma periorbitario bilateral, rinorrea y pérdida del olfato o anosmia",
+   "equimosis periorbitaria, salida de LCR por la nariz (rinorrea) y anosmia",
+   "ojos de mapache, rinorrea, anosmia"
+  ],
+  "conceptos_clave": [
+   "rinorrea",
+   "anosmia"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase distribuye los signos de las fracturas de la base del cráneo por fosas. Las fracturas frontobasilares, que afectan a la fosa anterior, pueden provocar equimosis periorbitaria, conocida como ojos de mapache, rinorrea por fístula de líquido cefalorraquídeo y anosmia por lesión de los filetes olfatorios a su paso por la lámina cribosa. En cambio, las fracturas de la fosa media se expresan con hemotímpano, otorragia, otorrea, vértigo y signo de Battle, y las de la fosa posterior con ataxia y nistagmo. Confundir los ojos de mapache con el signo de Battle, que es la equimosis retroauricular, es el error típico de este apartado. Se considera acertada la respuesta que recoja, al menos, la rinorrea y la anosmia, y suma valor que mencione la equimosis periorbitaria.",
+  "teaching_point": "Fosa anterior: ojos de mapache, rinorrea y anosmia; fosa media: otorragia, hemotímpano y signo de Battle.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo craneoencefálico",
+  "fuente_clase": {
+   "archivo": "TCE Y TRM.pdf",
+   "pagina": 11
+  },
+  "tags": [
+   "fractura de base de cráneo",
+   "fosa anterior"
+  ]
+ },
+ {
+  "id": "T22-C004",
+  "tema": 22,
+  "bloque": "trauma",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En el traumatismo raquimedular el nivel neurológico no coincide necesariamente con el nivel óseo fracturado. Defina, en un máximo de veinte palabras, qué es el nivel neurológico o medular.",
+  "respuesta_canonica": "El segmento más caudal de la médula con función sensorial y motora (fuerza 3/5) en ambos lados.",
+  "aceptadas": [
+   "segmento medular más caudal con sensibilidad y motilidad conservadas, al menos 3/5, en ambos lados del cuerpo",
+   "el segmento más bajo de la médula con función sensitiva y motora normal bilateral",
+   "el último segmento medular, el más caudal, con función sensorial y motora en los dos lados",
+   "segmento más caudal con función motora 3/5 y sensorial en ambos hemicuerpos"
+  ],
+  "conceptos_clave": [
+   "mas caudal",
+   "sensorial",
+   "motora",
+   "ambos lados"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase define el nivel neurológico o medular como el segmento más caudal de la médula que conserva función sensorial y motora, con una fuerza de al menos 3 sobre 5, en ambos lados del cuerpo. Se determina combinando el examen de los dermatomas, con sus puntos sensoriales clave, y el de los miotomos. La clase subraya que este nivel no se corresponde completamente con el nivel óseo vertebral fracturado, porque la médula es mucho más corta que la columna vertebral, y que el segmento T1 separa la tetraplejía de la paraplejía. Un error habitual es definirlo como el primer segmento afectado en lugar del último sano. Se considera acertada la respuesta que recoja el segmento más caudal con función sensorial y motora en ambos lados.",
+  "teaching_point": "Nivel neurológico: segmento más caudal con función sensitiva y motora (3/5) bilateral; no coincide con el nivel óseo.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo de columna y médula espinal",
+  "fuente_clase": {
+   "archivo": "TCE Y TRM.pdf",
+   "pagina": 30
+  },
+  "tags": [
+   "nivel neurológico",
+   "traumatismo raquimedular"
+  ]
+ },
+ {
+  "id": "T22-L001",
+  "tema": 22,
+  "bloque": "trauma",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 26 años que se precipita desde un quinto piso. Habla de forma incongruente, TA 90/40 mmHg y FC 65 lpm, sin sangrado externo, y no mueve ni siente las cuatro extremidades. Exponga, en un máximo de 350 palabras, el manejo del traumatismo raquimedular: sospecha e inmovilización, vía aérea y ventilación según el nivel, diagnóstico y tratamiento del shock neurogénico frente al shock medular, exploración neurológica, pruebas de imagen y objetivos del tratamiento específico.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Sospecha el TRM en el politraumatizado inconsciente o con clínica sugestiva y mantiene la inmovilización en posición neutra, porque parte de las lesiones se producen en el traslado",
+    "puntos": 0.5,
+    "claves": [
+     "sospecha",
+     "inmovilizacion",
+     "posicion neutra",
+     "traslado"
+    ]
+   },
+   {
+    "elemento": "Relaciona la vía aérea y la ventilación con el nivel: broncoaspiración, nivel C3-C4 con afectación del frénico y ventilación mecánica, C4-C5 con respiración abdominal",
+    "puntos": 0.5,
+    "claves": [
+     "broncoaspiracion",
+     "frenico",
+     "ventilacion mecanica",
+     "respiracion abdominal"
+    ]
+   },
+   {
+    "elemento": "Explica el shock neurogénico por interrupción simpática (hipotensión con bradicardia) y su tratamiento tras excluir la hemorragia: atropina o dopamina con PAS objetivo superior a 90 mmHg",
+    "puntos": 0.5,
+    "claves": [
+     "vias simpaticas",
+     "bradicardia",
+     "hemorragico",
+     "atropina",
+     "90 mmhg"
+    ]
+   },
+   {
+    "elemento": "Distingue el shock medular: flaccidez y pérdida sensitiva durante 6-8 semanas seguidas de hiperreflexia",
+    "puntos": 0.25,
+    "claves": [
+     "flaccidez",
+     "6-8 semanas",
+     "hiperreflexia"
+    ]
+   },
+   {
+    "elemento": "Describe la exploración neurológica por dermatomas y miotomos y la distinción entre lesión completa e incompleta por la preservación sacra",
+    "puntos": 0.5,
+    "claves": [
+     "dermatomas",
+     "miotomos",
+     "completa",
+     "preservacion sacra"
+    ]
+   },
+   {
+    "elemento": "Sitúa las pruebas de imagen: radiografías simples y TC, con la RMN como patrón oro",
+    "puntos": 0.25,
+    "claves": [
+     "radiografias",
+     "tc",
+     "rmn"
+    ]
+   },
+   {
+    "elemento": "Plantea el tratamiento específico: prevenir el daño secundario, descompresión quirúrgica en las primeras 24 horas si procede y rehabilitación",
+    "puntos": 0.5,
+    "claves": [
+     "dano secundario",
+     "descompresion",
+     "24 horas",
+     "rehabilitacion"
+    ]
+   }
+  ],
+  "respuesta_modelo": "Ante una precipitación con tetraplejía debe sospecharse un traumatismo raquimedular, igual que en todo politraumatizado inconsciente, intoxicado o con lesiones distrayentes, con respiración abdominal o con reflejos patológicos como el priapismo. Entre el 3 y el 25 % de las lesiones medulares se producen durante el traslado o después del impacto inicial, por lo que, ante sospecha o duda, se mantiene la inmovilización en posición neutra en paralelo a la secuencia XABCDE. En la vía aérea, la parálisis favorece la broncoaspiración, principal causa de muerte. La ventilación depende del nivel: una lesión C3-C4 afecta al nervio frénico y a la musculatura torácica y requiere ventilación mecánica, mientras que en C4-C5 se conserva el diafragma y aparece respiración abdominal. La hipotensión con bradicardia de esta paciente sugiere shock neurogénico, producido por la alteración de las vías simpáticas descendentes, con pérdida del tono vasomotor y de la inervación simpática del corazón. Primero hay que excluir el origen hemorrágico y después administrar atropina o dopamina, con una presión arterial sistólica objetivo por encima de 90 mmHg. Es distinto del shock medular, que consiste en flaccidez y pérdida sensitiva por debajo de la lesión durante 6-8 semanas, seguidas de hiperreflexia osteotendinosa, reflejos patológicos y disfunción autonómica. La exploración neurológica estudia los dermatomas, con sus puntos sensoriales clave, y los miotomos, graduando la fuerza de 0 a 5, para establecer el nivel neurológico. La lesión es completa si no hay función sensorial ni motora por debajo de ella e incompleta si queda algún indicio de función, incluida la preservación sacra, es decir, sensibilidad perianal, función de esfínteres o movilidad de los dedos del pie. Se solicitan radiografías simples y TC; la RMN es el patrón oro, aunque puede no estar disponible y dar falsos positivos. El objetivo principal del tratamiento específico es prevenir el daño secundario por isquemia, inflamación, hiperexcitabilidad neuronal y radicales libres. Con el lema time is spine, se indica descompresión quirúrgica en las primeras 24 horas si hay hematoma compresivo o inestabilidad con afectación medular, fijación electiva de las fracturas y rehabilitación específica.",
+  "explanation": "La pregunta reproduce el caso clínico con el que cierra la clase y obliga a integrar las dos ideas que más confunden al alumno. La primera es la diferencia entre shock neurogénico y shock medular: el primero es un problema hemodinámico por pérdida del tono simpático, con hipotensión y bradicardia, y el segundo es un fenómeno neurológico de flaccidez y arreflexia transitorias. Muchos alumnos los usan como sinónimos o atribuyen la hipotensión al shock medular. El segundo error típico es tratar la hipotensión con vasopresores sin descartar antes la hemorragia, cuando la clase ordena expresamente ese paso previo. También se penaliza olvidar la relación entre el nivel medular y la ventilación, que justifica intubar a un paciente con lesión C3-C4, y omitir la preservación sacra al clasificar la lesión como completa o incompleta. Se valora que la respuesta recoja la idea de prevenir el daño secundario, que es el eje del tratamiento.",
+  "teaching_point": "En el TRM: inmovilizar ante la duda, ventilar si C3-C4, descartar hemorragia antes de tratar el shock neurogénico y descomprimir en menos de 24 horas.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de traumatismo de columna y médula espinal",
+  "fuente_clase": {
+   "archivo": "TCE Y TRM.pdf",
+   "pagina": 32
+  },
+  "tags": [
+   "traumatismo raquimedular",
+   "shock neurogénico",
+   "shock medular"
+  ]
  }
 ]

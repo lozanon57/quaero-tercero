@@ -10,27 +10,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Fagocitosis leucocitaria"
-   },
-   {
-    "id": "B",
     "text": "Impotencia funcional"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Edema con fóvea persistente"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Fiebre de origen central"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Supuración de la herida"
    }
   ],
-  "correct_answer": "B",
-  "explanation": "La clase repasa la historia de la inflamación: Hipócrates describió la erisipela, Celso los signos cardinales, Galeno añadió la impotencia funcional, John Hunter la entendió como mecanismo de defensa que devuelve la normalidad a los órganos, Metchnikoff describió la fagocitosis y Thomas Lewis la triple respuesta. Opción A: la fagocitosis fue descrita por Metchnikoff, ya en la época moderna, no por Galeno. Opción B: es correcta; Galeno añadió la impotencia funcional a los cuatro signos de Celso. Opción C: el edema corresponde al «tumor» de Celso; el edema con fóvea no es uno de los signos clásicos. Opción D: la fiebre es una manifestación sistémica de la inflamación, no el signo local añadido por Galeno. Opción E: la supuración no figura entre los signos cardinales de la tabla histórica de la clase. Punto de enseñanza: Signos cardinales: rubor, calor, tumor y dolor (Celso) más impotencia funcional (Galeno).",
+  "correct_answer": "A",
+  "explanation": "La clase repasa la historia de la inflamación: Hipócrates describió la erisipela, Celso los signos cardinales, Galeno añadió la impotencia funcional, John Hunter la entendió como mecanismo de defensa que devuelve la normalidad a los órganos, Metchnikoff describió la fagocitosis y Thomas Lewis la triple respuesta. Opción A: es correcta; Galeno añadió la impotencia funcional a los cuatro signos de Celso. Opción B: el edema corresponde al «tumor» de Celso; el edema con fóvea no es uno de los signos clásicos. Opción C: la fiebre es una manifestación sistémica de la inflamación, no el signo local añadido por Galeno. Opción D: la supuración no figura entre los signos cardinales de la tabla histórica de la clase. Punto de enseñanza: Signos cardinales: rubor, calor, tumor y dolor (Celso) más impotencia funcional (Galeno).",
   "teaching_point": "Signos cardinales: rubor, calor, tumor y dolor (Celso) más impotencia funcional (Galeno).",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -67,15 +63,11 @@
    },
    {
     "id": "D",
-    "text": "Fibroblastos de la dermis reticular"
-   },
-   {
-    "id": "E",
     "text": "Macrófagos y mastocitos residentes"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La respuesta inflamatoria aguda arranca en el propio tejido. La clase señala que la primera línea defensiva corresponde a los macrófagos y mastocitos residentes: los mastocitos liberan histamina y los macrófagos producen IL-1, IL-6 y TNF, que atraen neutrófilos y monocitos al foco. Opción A: los linfocitos B pertenecen a la inmunidad adaptativa, más lenta, y producen anticuerpos. Opción B: los linfocitos T son efectores de la inmunidad adaptativa, no la primera línea del tejido agredido. Opción C: las células plasmáticas forman parte del infiltrado mononuclear de la inflamación crónica. Opción D: los fibroblastos participan en la reparación y la fibrosis, no en la puesta en marcha de la respuesta. Opción E: es correcta; los macrófagos y mastocitos residentes son la primera línea y ponen en marcha la inflamación. Punto de enseñanza: Primera línea de la respuesta local: macrófagos y mastocitos residentes en el tejido.",
+  "correct_answer": "D",
+  "explanation": "La respuesta inflamatoria aguda arranca en el propio tejido. La clase señala que la primera línea defensiva corresponde a los macrófagos y mastocitos residentes: los mastocitos liberan histamina y los macrófagos producen IL-1, IL-6 y TNF, que atraen neutrófilos y monocitos al foco. Opción A: los linfocitos B pertenecen a la inmunidad adaptativa, más lenta, y producen anticuerpos. Opción B: los linfocitos T son efectores de la inmunidad adaptativa, no la primera línea del tejido agredido. Opción C: las células plasmáticas forman parte del infiltrado mononuclear de la inflamación crónica. Opción D: es correcta; los macrófagos y mastocitos residentes son la primera línea y ponen en marcha la inflamación. Punto de enseñanza: Primera línea de la respuesta local: macrófagos y mastocitos residentes en el tejido.",
   "teaching_point": "Primera línea de la respuesta local: macrófagos y mastocitos residentes en el tejido.",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -104,23 +96,19 @@
    },
    {
     "id": "B",
-    "text": "Secreción de anticuerpos por linfocitos B"
-   },
-   {
-    "id": "C",
     "text": "Liberación de histamina por los mastocitos"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Formación de células epitelioides"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Síntesis de colágeno por miofibroblastos"
    }
   ],
-  "correct_answer": "C",
-  "explanation": "La inflamación aguda se caracteriza por aumento del flujo sanguíneo, que da rubor y calor, y aumento de la permeabilidad vascular, que permite la extravasación de líquido y células y produce el tumor. La clase atribuye este arranque a los mastocitos, cuya histamina provoca vasodilatación y aumento de la permeabilidad. Opción A: la IL-10 es antiinflamatoria y frena la respuesta; no produce vasodilatación. Opción B: los anticuerpos son la inmunidad humoral adaptativa, que llega más tarde y no explica los signos iniciales. Opción C: es correcta; la histamina de los mastocitos causa vasodilatación, más flujo y más permeabilidad, con extravasación de fluidos. Opción D: las células epitelioides son macrófagos activados propios del granuloma, una forma de inflamación crónica. Opción E: la síntesis de colágeno corresponde a la reparación y a la fibrosis, no a la fase vascular inicial. Punto de enseñanza: Rubor, calor y tumor iniciales: histamina mastocitaria, con vasodilatación y aumento de permeabilidad.",
+  "correct_answer": "B",
+  "explanation": "La inflamación aguda se caracteriza por aumento del flujo sanguíneo, que da rubor y calor, y aumento de la permeabilidad vascular, que permite la extravasación de líquido y células y produce el tumor. La clase atribuye este arranque a los mastocitos, cuya histamina provoca vasodilatación y aumento de la permeabilidad. Opción A: la IL-10 es antiinflamatoria y frena la respuesta; no produce vasodilatación. Opción B: es correcta; la histamina de los mastocitos causa vasodilatación, más flujo y más permeabilidad, con extravasación de fluidos. Opción C: las células epitelioides son macrófagos activados propios del granuloma, una forma de inflamación crónica. Opción D: la síntesis de colágeno corresponde a la reparación y a la fibrosis, no a la fase vascular inicial. Punto de enseñanza: Rubor, calor y tumor iniciales: histamina mastocitaria, con vasodilatación y aumento de permeabilidad.",
   "teaching_point": "Rubor, calor y tumor iniciales: histamina mastocitaria, con vasodilatación y aumento de permeabilidad.",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -158,14 +146,10 @@
    {
     "id": "D",
     "text": "Líquido viscoso formado por neutrófilos muertos y tejido licuado"
-   },
-   {
-    "id": "E",
-    "text": "Fluido extravascular de alto peso específico con detritus celulares"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La salida de líquido, proteínas y células desde los vasos se denomina exudación. El exudado es rico en proteínas y células e indica aumento de la permeabilidad, es decir, inflamación; el trasudado es un ultrafiltrado de plasma pobre en proteínas y casi sin células; y el absceso es pus localizado en una cavidad neoformada. Opción A: es correcta; el trasudado es un ultrafiltrado de plasma con mínima concentración de proteínas, acelular o con muy pocas células. Opción B: esta es la definición de exudado, propio de la inflamación por aumento de la permeabilidad. Opción C: la colección de pus en una cavidad neoformada a expensas de la disgregación tisular es un absceso. Opción D: describe el pus, formado por las proteasas de los neutrófilos y los propios neutrófilos muertos. Opción E: el alto peso específico, las proteínas y los detritus caracterizan al exudado, no al trasudado. Punto de enseñanza: Trasudado: ultrafiltrado pobre en proteínas y células; exudado: rico en ambos e indica inflamación.",
+  "explanation": "La salida de líquido, proteínas y células desde los vasos se denomina exudación. El exudado es rico en proteínas y células e indica aumento de la permeabilidad, es decir, inflamación; el trasudado es un ultrafiltrado de plasma pobre en proteínas y casi sin células; y el absceso es pus localizado en una cavidad neoformada. Opción A: es correcta; el trasudado es un ultrafiltrado de plasma con mínima concentración de proteínas, acelular o con muy pocas células. Opción B: esta es la definición de exudado, propio de la inflamación por aumento de la permeabilidad. Opción C: la colección de pus en una cavidad neoformada a expensas de la disgregación tisular es un absceso. Opción D: describe el pus, formado por las proteasas de los neutrófilos y los propios neutrófilos muertos. Punto de enseñanza: Trasudado: ultrafiltrado pobre en proteínas y células; exudado: rico en ambos e indica inflamación.",
   "teaching_point": "Trasudado: ultrafiltrado pobre en proteínas y células; exudado: rico en ambos e indica inflamación.",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -203,14 +187,10 @@
    {
     "id": "D",
     "text": "Rodamiento, captura, adhesión, extensión y extravasación"
-   },
-   {
-    "id": "E",
-    "text": "Rodamiento, extravasación, captura, extensión y adhesión"
    }
   ],
   "correct_answer": "D",
-  "explanation": "La quimiotaxis del neutrófilo sigue una secuencia ordenada: primero rueda sobre el endotelio, después queda capturado, se adhiere y se activa, se extiende y, finalmente, atraviesa la pared del vaso por diapedesis. Las citoquinas de los macrófagos (IL-1, IL-6, TNF) favorecen esta llegada al área lesionada. Opción A: la adhesión firme no puede preceder al rodamiento, que es el primer contacto con el endotelio. Opción B: la extravasación o diapedesis es el paso final, no el inicial. Opción C: la captura sigue al rodamiento, y la extravasación no puede preceder a la adhesión. Opción D: es correcta; rodamiento, captura, adhesión y activación, extensión y extravasación (diapedesis). Opción E: sitúa la extravasación en segundo lugar, antes de la adhesión, lo que es imposible. Punto de enseñanza: Quimiotaxis del neutrófilo: rodamiento → captura → adhesión y activación → extensión → diapedesis.",
+  "explanation": "La quimiotaxis del neutrófilo sigue una secuencia ordenada: primero rueda sobre el endotelio, después queda capturado, se adhiere y se activa, se extiende y, finalmente, atraviesa la pared del vaso por diapedesis. Las citoquinas de los macrófagos (IL-1, IL-6, TNF) favorecen esta llegada al área lesionada. Opción A: la adhesión firme no puede preceder al rodamiento, que es el primer contacto con el endotelio. Opción B: la extravasación o diapedesis es el paso final, no el inicial. Opción C: la captura sigue al rodamiento, y la extravasación no puede preceder a la adhesión. Opción D: es correcta; rodamiento, captura, adhesión y activación, extensión y extravasación (diapedesis). Punto de enseñanza: Quimiotaxis del neutrófilo: rodamiento → captura → adhesión y activación → extensión → diapedesis.",
   "teaching_point": "Quimiotaxis del neutrófilo: rodamiento → captura → adhesión y activación → extensión → diapedesis.",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -235,27 +215,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Bloquea los receptores tipo Toll de los macrófagos"
-   },
-   {
-    "id": "B",
     "text": "Inhibe la liberación de histamina por los mastocitos"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Impide la diapedesis de los neutrófilos al foco"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Neutraliza la IL-1 y el TNF circulantes en plasma"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Inhibe las ciclooxigenasas 1 y 2 y la síntesis de PGE2"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "Los macrófagos y monocitos del foco inflamatorio, además de liberar citoquinas, metabolizan el ácido araquidónico mediante las ciclooxigenasas COX-1 y COX-2 para producir prostaglandina E2. La clase recuerda que los antiinflamatorios no esteroideos actúan inhibiendo ambas ciclooxigenasas. Opción A: el bloqueo de los receptores tipo Toll no es el mecanismo de los AINE. Opción B: la liberación de histamina por los mastocitos no depende de las ciclooxigenasas que bloquea el ibuprofeno. Opción C: el ibuprofeno no actúa sobre las etapas de adhesión y extravasación de los neutrófilos. Opción D: neutralizar citoquinas es propio de otros fármacos biológicos, no de los AINE. Opción E: es correcta; los AINE inhiben la COX-1 y la COX-2 y reducen la PGE2 derivada del ácido araquidónico. Punto de enseñanza: Los AINE inhiben COX-1 y COX-2 y frenan la síntesis de PGE2 a partir del ácido araquidónico.",
+  "correct_answer": "D",
+  "explanation": "Los macrófagos y monocitos del foco inflamatorio, además de liberar citoquinas, metabolizan el ácido araquidónico mediante las ciclooxigenasas COX-1 y COX-2 para producir prostaglandina E2. La clase recuerda que los antiinflamatorios no esteroideos actúan inhibiendo ambas ciclooxigenasas. Opción A: la liberación de histamina por los mastocitos no depende de las ciclooxigenasas que bloquea el ibuprofeno. Opción B: el ibuprofeno no actúa sobre las etapas de adhesión y extravasación de los neutrófilos. Opción C: neutralizar citoquinas es propio de otros fármacos biológicos, no de los AINE. Opción D: es correcta; los AINE inhiben la COX-1 y la COX-2 y reducen la PGE2 derivada del ácido araquidónico. Punto de enseñanza: Los AINE inhiben COX-1 y COX-2 y frenan la síntesis de PGE2 a partir del ácido araquidónico.",
   "teaching_point": "Los AINE inhiben COX-1 y COX-2 y frenan la síntesis de PGE2 a partir del ácido araquidónico.",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -293,14 +269,10 @@
    {
     "id": "D",
     "text": "La IL-10 de los linfocitos reguladores eleva el punto de ajuste hipotalámico"
-   },
-   {
-    "id": "E",
-    "text": "Las bacterias del absceso producen calor directamente en el foco infeccioso"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La fiebre es un componente del sistema inmunitario innato. Al estimularse los receptores Toll de monocitos y macrófagos se liberan citoquinas, entre ellas IL-1, IL-6 y TNF, que actúan en el hipotálamo: aumentan el metabolismo y la producción de calor y reducen su pérdida mediante vasoconstricción, lo que explica la piel fría y pálida. Opción A: es correcta; las citoquinas pirógenas actúan en el hipotálamo, aumentan la producción de calor y reducen su pérdida por vasoconstricción. Opción B: la vasodilatación aumenta la pérdida de calor; en la fiebre hay vasoconstricción periférica, y la histamina no es el mediador. Opción C: la fiebre pertenece a la inmunidad innata, no a la humoral adaptativa de los linfocitos B. Opción D: la IL-10 es antiinflamatoria; no es una citoquina pirógena. Opción E: el calor procede del metabolismo del huésped regulado por el hipotálamo, no de las bacterias. Punto de enseñanza: Fiebre: TLR de macrófagos → IL-1, IL-6 y TNF → hipotálamo → más producción de calor y vasoconstricción.",
+  "explanation": "La fiebre es un componente del sistema inmunitario innato. Al estimularse los receptores Toll de monocitos y macrófagos se liberan citoquinas, entre ellas IL-1, IL-6 y TNF, que actúan en el hipotálamo: aumentan el metabolismo y la producción de calor y reducen su pérdida mediante vasoconstricción, lo que explica la piel fría y pálida. Opción A: es correcta; las citoquinas pirógenas actúan en el hipotálamo, aumentan la producción de calor y reducen su pérdida por vasoconstricción. Opción B: la vasodilatación aumenta la pérdida de calor; en la fiebre hay vasoconstricción periférica, y la histamina no es el mediador. Opción C: la fiebre pertenece a la inmunidad innata, no a la humoral adaptativa de los linfocitos B. Opción D: la IL-10 es antiinflamatoria; no es una citoquina pirógena. Punto de enseñanza: Fiebre: TLR de macrófagos → IL-1, IL-6 y TNF → hipotálamo → más producción de calor y vasoconstricción.",
   "teaching_point": "Fiebre: TLR de macrófagos → IL-1, IL-6 y TNF → hipotálamo → más producción de calor y vasoconstricción.",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -338,14 +310,10 @@
    {
     "id": "D",
     "text": "Los linfocitos T reguladores detectan el LPS circulante y liberan IL-10"
-   },
-   {
-    "id": "E",
-    "text": "Los fibroblastos reconocen el LPS mediante receptores de TGF-β"
    }
   ],
   "correct_answer": "C",
-  "explanation": "Según la hipótesis del daño de Matzinger, el agente agresor libera moléculas con patrón de daño (DAMP) o de patógeno (PAMP). Las células epiteliales, dendríticas y macrófagos las detectan con receptores de reconocimiento de patrón, sean transmembrana (receptores tipo Toll) o intracelulares (NOD, inflamasomas). El LPS de los gramnegativos es el ejemplo de PAMP de la clase. Opción A: el LPS es una PAMP, no una DAMP, y su reconocimiento inicial no depende de anticuerpos de linfocitos B. Opción B: el complejo mayor de histocompatibilidad presenta antígenos a los linfocitos; no es el receptor de patrón del LPS. Opción C: es correcta; el LPS es una PAMP que estimula receptores tipo Toll de células dendríticas y macrófagos. Opción D: los linfocitos T reguladores controlan y limitan la respuesta; no son los sensores del LPS. Opción E: los fibroblastos participan en la reparación y la fibrosis, no en el reconocimiento de patrones microbianos. Punto de enseñanza: El LPS de gramnegativos es una PAMP reconocida por receptores tipo Toll de macrófagos y células dendríticas.",
+  "explanation": "Según la hipótesis del daño de Matzinger, el agente agresor libera moléculas con patrón de daño (DAMP) o de patógeno (PAMP). Las células epiteliales, dendríticas y macrófagos las detectan con receptores de reconocimiento de patrón, sean transmembrana (receptores tipo Toll) o intracelulares (NOD, inflamasomas). El LPS de los gramnegativos es el ejemplo de PAMP de la clase. Opción A: el LPS es una PAMP, no una DAMP, y su reconocimiento inicial no depende de anticuerpos de linfocitos B. Opción B: el complejo mayor de histocompatibilidad presenta antígenos a los linfocitos; no es el receptor de patrón del LPS. Opción C: es correcta; el LPS es una PAMP que estimula receptores tipo Toll de células dendríticas y macrófagos. Opción D: los linfocitos T reguladores controlan y limitan la respuesta; no son los sensores del LPS. Punto de enseñanza: El LPS de gramnegativos es una PAMP reconocida por receptores tipo Toll de macrófagos y células dendríticas.",
   "teaching_point": "El LPS de gramnegativos es una PAMP reconocida por receptores tipo Toll de macrófagos y células dendríticas.",
   "guideline_ref": "Matzinger P. The danger model: a renewed sense of self. Science 2002;296:301-5",
   "fuente_clase": {
@@ -374,23 +342,19 @@
    },
    {
     "id": "B",
-    "text": "Las amígdalas y las placas de Peyer"
-   },
-   {
-    "id": "C",
     "text": "El timo y el bazo"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "La médula ósea y el timo"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "La médula ósea y los ganglios linfáticos"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "Los linfocitos B adquieren sus características en la médula ósea y los T en el timo; después pasan a la sangre, donde el 80 % de los linfocitos circulantes son T, y a los órganos linfoides secundarios. La clase define la médula ósea y el timo como órganos linfoides primarios. Opción A: bazo y ganglios linfáticos son órganos linfoides secundarios, donde los linfocitos maduros encuentran los antígenos. Opción B: amígdalas y placas de Peyer también son órganos linfoides secundarios. Opción C: el timo es primario, pero el bazo es secundario. Opción D: es correcta; la médula ósea y el timo son los órganos linfoides primarios. Opción E: la médula ósea es primaria, pero los ganglios linfáticos son secundarios. Punto de enseñanza: Órganos linfoides primarios: médula ósea (linfocitos B) y timo (linfocitos T); el resto son secundarios.",
+  "correct_answer": "C",
+  "explanation": "Los linfocitos B adquieren sus características en la médula ósea y los T en el timo; después pasan a la sangre, donde el 80 % de los linfocitos circulantes son T, y a los órganos linfoides secundarios. La clase define la médula ósea y el timo como órganos linfoides primarios. Opción A: bazo y ganglios linfáticos son órganos linfoides secundarios, donde los linfocitos maduros encuentran los antígenos. Opción B: el timo es primario, pero el bazo es secundario. Opción C: es correcta; la médula ósea y el timo son los órganos linfoides primarios. Opción D: la médula ósea es primaria, pero los ganglios linfáticos son secundarios. Punto de enseñanza: Órganos linfoides primarios: médula ósea (linfocitos B) y timo (linfocitos T); el resto son secundarios.",
   "teaching_point": "Órganos linfoides primarios: médula ósea (linfocitos B) y timo (linfocitos T); el resto son secundarios.",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -428,14 +392,10 @@
    {
     "id": "D",
     "text": "Su efector principal son los anticuerpos producidos por linfocitos B"
-   },
-   {
-    "id": "E",
-    "text": "Carece de receptores y actúa solo a través del complemento"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La clase define la inmunidad innata como la que detecta la agresión y constituye la primera línea de defensa, de forma no específica, y que además activa la inmunidad adaptativa. Sus elementos son células epiteliales, macrófagos, células dendríticas, neutrófilos y monocitos, el complemento y los interferones. Opción A: la especificidad y la diferenciación de linfocitos caracterizan a la inmunidad adaptativa. Opción B: es correcta; la innata detecta la agresión, es la primera línea, no es específica y activa la adaptativa. Opción C: la más lenta es la adaptativa; la innata es la respuesta inmediata. Opción D: los anticuerpos constituyen la inmunidad humoral, que es adaptativa. Opción E: la innata dispone de receptores de reconocimiento de patrón (Toll, NOD) además del complemento. Punto de enseñanza: Inmunidad innata: rápida, inespecífica, primera línea y activadora de la adaptativa (lenta y específica).",
+  "explanation": "La clase define la inmunidad innata como la que detecta la agresión y constituye la primera línea de defensa, de forma no específica, y que además activa la inmunidad adaptativa. Sus elementos son células epiteliales, macrófagos, células dendríticas, neutrófilos y monocitos, el complemento y los interferones. Opción A: la especificidad y la diferenciación de linfocitos caracterizan a la inmunidad adaptativa. Opción B: es correcta; la innata detecta la agresión, es la primera línea, no es específica y activa la adaptativa. Opción C: la más lenta es la adaptativa; la innata es la respuesta inmediata. Opción D: los anticuerpos constituyen la inmunidad humoral, que es adaptativa. Punto de enseñanza: Inmunidad innata: rápida, inespecífica, primera línea y activadora de la adaptativa (lenta y específica).",
   "teaching_point": "Inmunidad innata: rápida, inespecífica, primera línea y activadora de la adaptativa (lenta y específica).",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -473,14 +433,10 @@
    {
     "id": "D",
     "text": "Células plasmáticas productoras de IgE y eosinófilos"
-   },
-   {
-    "id": "E",
-    "text": "Tejido de granulación con proliferación de mastocitos activados"
    }
   ],
   "correct_answer": "C",
-  "explanation": "El granuloma es una forma especial de inflamación crónica en la que los macrófagos activados se transforman en células epitelioides y se agrupan rodeados de linfocitos. La clase distingue granulomas infecciosos, por cuerpo extraño, como los de las suturas, e inmunológicos, y enumera sus componentes histológicos. Opción A: el predominio de neutrófilos y la formación de pus caracterizan a la inflamación aguda, no al granuloma. Opción B: las células espumosas son macrófagos cargados de lípidos propios de la placa de arteriosclerosis. Opción C: es correcta; células epitelioides, células gigantes multinucleadas, corona de linfocitos T y fibrosis periférica en fases tardías. Opción D: este infiltrado no figura entre los componentes del granuloma descritos en la clase. Opción E: el tejido de granulación es propio de la reparación de heridas abiertas; los mastocitos actúan en la fase vascular aguda. Punto de enseñanza: Granuloma: células epitelioides, células gigantes multinucleadas, corona de linfocitos T y fibrosis periférica tardía.",
+  "explanation": "El granuloma es una forma especial de inflamación crónica en la que los macrófagos activados se transforman en células epitelioides y se agrupan rodeados de linfocitos. La clase distingue granulomas infecciosos, por cuerpo extraño, como los de las suturas, e inmunológicos, y enumera sus componentes histológicos. Opción A: el predominio de neutrófilos y la formación de pus caracterizan a la inflamación aguda, no al granuloma. Opción B: las células espumosas son macrófagos cargados de lípidos propios de la placa de arteriosclerosis. Opción C: es correcta; células epitelioides, células gigantes multinucleadas, corona de linfocitos T y fibrosis periférica en fases tardías. Opción D: este infiltrado no figura entre los componentes del granuloma descritos en la clase. Punto de enseñanza: Granuloma: células epitelioides, células gigantes multinucleadas, corona de linfocitos T y fibrosis periférica tardía.",
   "teaching_point": "Granuloma: células epitelioides, células gigantes multinucleadas, corona de linfocitos T y fibrosis periférica tardía.",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -513,19 +469,15 @@
    },
    {
     "id": "C",
-    "text": "Carcinoma hepatocelular"
-   },
-   {
-    "id": "D",
     "text": "Carcinoma escamoso"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Melanoma"
    }
   ],
-  "correct_answer": "D",
-  "explanation": "La inflamación crónica favorece la carcinogénesis por estrés oxidativo con mutaciones del ADN, proliferación celular sostenida, factores de crecimiento que estimulan angiogénesis y proliferación, y un microambiente de fibrosis y remodelado. La clase pone ejemplos clásicos, entre ellos las fístulas crónicas y las cicatrices antiguas, que degeneran en carcinoma escamoso. Opción A: el adenocarcinoma se asocia en la clase a la gastritis crónica por Helicobacter pylori o a la colitis ulcerosa. Opción B: el linfoma MALT es el ejemplo ligado a la gastritis crónica por Helicobacter pylori. Opción C: el carcinoma hepatocelular es la consecuencia de la cirrosis por virus B, C o alcohol. Opción D: es correcta; las cicatrices antiguas y las fístulas crónicas se asocian al carcinoma escamoso. Opción E: el melanoma no figura entre los ejemplos de cáncer asociado a inflamación crónica de la clase. Punto de enseñanza: Cicatrices antiguas y fístulas crónicas → carcinoma escamoso (inflamación crónica y cáncer).",
+  "correct_answer": "C",
+  "explanation": "La inflamación crónica favorece la carcinogénesis por estrés oxidativo con mutaciones del ADN, proliferación celular sostenida, factores de crecimiento que estimulan angiogénesis y proliferación, y un microambiente de fibrosis y remodelado. La clase pone ejemplos clásicos, entre ellos las fístulas crónicas y las cicatrices antiguas, que degeneran en carcinoma escamoso. Opción A: el adenocarcinoma se asocia en la clase a la gastritis crónica por Helicobacter pylori o a la colitis ulcerosa. Opción B: el linfoma MALT es el ejemplo ligado a la gastritis crónica por Helicobacter pylori. Opción C: es correcta; las cicatrices antiguas y las fístulas crónicas se asocian al carcinoma escamoso. Opción D: el melanoma no figura entre los ejemplos de cáncer asociado a inflamación crónica de la clase. Punto de enseñanza: Cicatrices antiguas y fístulas crónicas → carcinoma escamoso (inflamación crónica y cáncer).",
   "teaching_point": "Cicatrices antiguas y fístulas crónicas → carcinoma escamoso (inflamación crónica y cáncer).",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -562,15 +514,11 @@
    },
    {
     "id": "D",
-    "text": "Hematíes extravasados y plaquetas"
-   },
-   {
-    "id": "E",
     "text": "Neutrófilos y fibrina sin fibroblastos"
    }
   ],
   "correct_answer": "B",
-  "explanation": "La inflamación aguda tiene predominio de neutrófilos y se resuelve en días. La crónica aparece cuando persiste el estímulo o fallan los mecanismos de resolución, dura semanas o meses y se caracteriza por infiltrado mononuclear, proliferación de fibroblastos y angiogénesis, con daño tisular e intentos de reparación simultáneos. Opción A: los neutrófilos y la resolución en días definen la inflamación aguda. Opción B: es correcta; la crónica muestra infiltrado mononuclear de linfocitos, macrófagos y células plasmáticas. Opción C: la clase no describe un predominio de eosinófilos y mastocitos en la inflamación crónica. Opción D: hematíes y plaquetas corresponden a la hemorragia y la hemostasia, no al infiltrado inflamatorio. Opción E: la fibrina con neutrófilos es propia de la fase aguda; en la crónica proliferan los fibroblastos. Punto de enseñanza: Inflamación aguda: neutrófilos, días. Crónica: linfocitos, macrófagos y células plasmáticas, con fibroblastos y angiogénesis.",
+  "explanation": "La inflamación aguda tiene predominio de neutrófilos y se resuelve en días. La crónica aparece cuando persiste el estímulo o fallan los mecanismos de resolución, dura semanas o meses y se caracteriza por infiltrado mononuclear, proliferación de fibroblastos y angiogénesis, con daño tisular e intentos de reparación simultáneos. Opción A: los neutrófilos y la resolución en días definen la inflamación aguda. Opción B: es correcta; la crónica muestra infiltrado mononuclear de linfocitos, macrófagos y células plasmáticas. Opción C: la clase no describe un predominio de eosinófilos y mastocitos en la inflamación crónica. Opción D: la fibrina con neutrófilos es propia de la fase aguda; en la crónica proliferan los fibroblastos. Punto de enseñanza: Inflamación aguda: neutrófilos, días. Crónica: linfocitos, macrófagos y células plasmáticas, con fibroblastos y angiogénesis.",
   "teaching_point": "Inflamación aguda: neutrófilos, días. Crónica: linfocitos, macrófagos y células plasmáticas, con fibroblastos y angiogénesis.",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -595,27 +543,23 @@
   "options": [
    {
     "id": "A",
-    "text": "Mastocitos → histamina → vasodilatación → edema crónico"
-   },
-   {
-    "id": "B",
     "text": "Neutrófilos → proteasas → licuefacción tisular → pus y absceso"
    },
    {
-    "id": "C",
+    "id": "B",
     "text": "Linfocitos B → anticuerpos → complemento → necrosis"
    },
    {
-    "id": "D",
+    "id": "C",
     "text": "Linfocitos reguladores → IL-10 → apoptosis de los fibroblastos activados"
    },
    {
-    "id": "E",
+    "id": "D",
     "text": "Estímulo crónico → macrófagos → TGF-β → miofibroblastos → colágeno"
    }
   ],
-  "correct_answer": "E",
-  "explanation": "La clase explica la fibrosis como consecuencia de un estímulo crónico que activa a los macrófagos, que secretan TGF-β y otros factores profibróticos. Estos activan fibroblastos y miofibroblastos, que sintetizan colágeno hasta formar una cicatriz fibrosa, con pérdida de la arquitectura y rigidez y disfunción del órgano, como en la cirrosis o la fibrosis pulmonar. Opción A: describe la fase vascular de la inflamación aguda, no el depósito de colágeno. Opción B: es el mecanismo de formación del pus, propio de la inflamación aguda supurada. Opción C: describe la inmunidad humoral, que no es la vía de la fibrosis que presenta la clase. Opción D: la IL-10 es antiinflamatoria y la clase no le atribuye la apoptosis de fibroblastos. Opción E: es correcta; el estímulo crónico activa macrófagos, que liberan TGF-β y activan fibroblastos y miofibroblastos productores de colágeno. Punto de enseñanza: Fibrosis: estímulo crónico → macrófago → TGF-β → fibroblasto o miofibroblasto → colágeno → rigidez y disfunción.",
+  "correct_answer": "D",
+  "explanation": "La clase explica la fibrosis como consecuencia de un estímulo crónico que activa a los macrófagos, que secretan TGF-β y otros factores profibróticos. Estos activan fibroblastos y miofibroblastos, que sintetizan colágeno hasta formar una cicatriz fibrosa, con pérdida de la arquitectura y rigidez y disfunción del órgano, como en la cirrosis o la fibrosis pulmonar. Opción A: es el mecanismo de formación del pus, propio de la inflamación aguda supurada. Opción B: describe la inmunidad humoral, que no es la vía de la fibrosis que presenta la clase. Opción C: la IL-10 es antiinflamatoria y la clase no le atribuye la apoptosis de fibroblastos. Opción D: es correcta; el estímulo crónico activa macrófagos, que liberan TGF-β y activan fibroblastos y miofibroblastos productores de colágeno. Punto de enseñanza: Fibrosis: estímulo crónico → macrófago → TGF-β → fibroblasto o miofibroblasto → colágeno → rigidez y disfunción.",
   "teaching_point": "Fibrosis: estímulo crónico → macrófago → TGF-β → fibroblasto o miofibroblasto → colágeno → rigidez y disfunción.",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -653,14 +597,10 @@
    {
     "id": "D",
     "text": "Células endoteliales con depósitos de colágeno"
-   },
-   {
-    "id": "E",
-    "text": "Mastocitos con gránulos de histamina"
    }
   ],
   "correct_answer": "A",
-  "explanation": "La arteriosclerosis comienza con el depósito de lipoproteínas en el espacio subendotelial, que provoca una reacción inflamatoria con reclutamiento de macrófagos y linfocitos T. Los macrófagos fagocitan las lipoproteínas y forman vacuolas lipídicas; son las células espumosas. Al morir, se rodean de fibrosis que puede ulcerar el endotelio y desencadenar trombosis intraluminal. Opción A: es correcta; las células espumosas son macrófagos que han fagocitado lipoproteínas y acumulan vacuolas de lípidos. Opción B: los linfocitos T se reclutan en la placa, pero no son las células espumosas. Opción C: los neutrófilos y el pus son propios de la inflamación aguda supurada, no de la placa de ateroma. Opción D: las células endoteliales recubren la placa y pueden ulcerarse, pero no se transforman en células espumosas. Opción E: los mastocitos liberan histamina en la fase vascular aguda; no forman las placas. Punto de enseñanza: Células espumosas = macrófagos cargados de lipoproteínas; la fibrosis posterior puede ulcerar el endotelio y trombosar.",
+  "explanation": "La arteriosclerosis comienza con el depósito de lipoproteínas en el espacio subendotelial, que provoca una reacción inflamatoria con reclutamiento de macrófagos y linfocitos T. Los macrófagos fagocitan las lipoproteínas y forman vacuolas lipídicas; son las células espumosas. Al morir, se rodean de fibrosis que puede ulcerar el endotelio y desencadenar trombosis intraluminal. Opción A: es correcta; las células espumosas son macrófagos que han fagocitado lipoproteínas y acumulan vacuolas de lípidos. Opción B: los linfocitos T se reclutan en la placa, pero no son las células espumosas. Opción C: los neutrófilos y el pus son propios de la inflamación aguda supurada, no de la placa de ateroma. Opción D: las células endoteliales recubren la placa y pueden ulcerarse, pero no se transforman en células espumosas. Punto de enseñanza: Células espumosas = macrófagos cargados de lipoproteínas; la fibrosis posterior puede ulcerar el endotelio y trombosar.",
   "teaching_point": "Células espumosas = macrófagos cargados de lipoproteínas; la fibrosis posterior puede ulcerar el endotelio y trombosar.",
   "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
   "fuente_clase": {
@@ -673,5 +613,223 @@
    "inflamación crónica"
   ],
   "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T08-C001",
+  "tema": 8,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "El granuloma es una forma especial de inflamación crónica. Según la clase, ¿qué tres tipos de granuloma se distinguen? Cite un ejemplo de cada uno en un máximo de veinte palabras.",
+  "respuesta_canonica": "Infeccioso (tuberculosis, lepra, micosis), inmunológico (sarcoidosis, Crohn) y por cuerpo extraño (suturas, material quirúrgico)",
+  "aceptadas": [
+   "Infeccioso como la tuberculosis, inmunológico como la sarcoidosis y por cuerpo extraño como las suturas",
+   "Por infección (tuberculosis), por cuerpo extraño (material quirúrgico) e inmunológico (enfermedad de Crohn)",
+   "Infeccioso (lepra), por cuerpo extraño (sutura irreabsorbible) e inmunológico (sarcoidosis)",
+   "Granuloma infeccioso, granuloma por cuerpo extraño y granuloma inmunológico, por ejemplo tuberculosis, suturas y sarcoidosis"
+  ],
+  "conceptos_clave": [
+   "infeccioso",
+   "cuerpo extraño",
+   "inmunológico"
+  ],
+  "max_palabras": 20,
+  "explanation": "El granuloma es una forma especial de inflamación crónica en la que los macrófagos activados se transforman en células epitelioides y se agrupan rodeados de linfocitos. La clase lo clasifica según la causa en tres tipos. El granuloma infeccioso aparece en la tuberculosis, la lepra y las micosis. El granuloma por cuerpo extraño se forma alrededor de suturas o de material quirúrgico no absorbible, y es el que el cirujano encuentra al biopsiar un nódulo en una cicatriz antigua. El granuloma inmunológico es el de la sarcoidosis y la enfermedad de Crohn. Los tres comparten la misma organización histológica: células epitelioides, células gigantes multinucleadas de tipo Langhans o de cuerpo extraño, corona de linfocitos T y, en fases tardías, fibrosis periférica. Se considera acertada la respuesta que recoja los tres tipos, infeccioso, por cuerpo extraño e inmunológico, aunque los ejemplos varíen.",
+  "teaching_point": "Granulomas: infeccioso (tuberculosis, lepra, micosis), por cuerpo extraño (suturas) e inmunológico (sarcoidosis, Crohn).",
+  "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
+  "fuente_clase": {
+   "archivo": "02.- Respuesta local.pdf",
+   "pagina": 19
+  },
+  "tags": [
+   "granuloma",
+   "inflamación crónica",
+   "clasificación"
+  ]
+ },
+ {
+  "id": "T08-C002",
+  "tema": 8,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La inflamación aguda se caracteriza por dos fenómenos vasculares que explican los signos clásicos de rubor, calor y tumor. ¿Cuáles son esos dos fenómenos y qué signos explica cada uno? Responda en un máximo de veinte palabras.",
+  "respuesta_canonica": "Aumento del flujo sanguíneo por vasodilatación (rubor y calor) y aumento de la permeabilidad vascular con edema (tumor)",
+  "aceptadas": [
+   "Vasodilatación con más flujo sanguíneo, que da rubor y calor, y más permeabilidad vascular, que da edema",
+   "Aumento del flujo sanguíneo y aumento de la permeabilidad vascular con extravasación de fluidos",
+   "Hiperemia por vasodilatación (rubor, calor) y extravasación por aumento de permeabilidad (tumor o edema)",
+   "Más flujo sanguíneo (rubor y calor) y mayor permeabilidad de los vasos (tumor)"
+  ],
+  "conceptos_clave": [
+   "flujo sanguíneo",
+   "permeabilidad"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase define la inflamación aguda como la respuesta local a una agresión o invasión microbiana y la caracteriza por dos fenómenos vasculares. El primero es la vasodilatación con aumento del flujo sanguíneo, responsable del rubor y del calor. El segundo es el aumento de la permeabilidad vascular, que permite la extravasación de fluidos, con edema que se manifiesta como tumor, y de células de la inmunidad innata, sobre todo neutrófilos y macrófagos. Ambos fenómenos se ponen en marcha en gran parte por la histamina liberada por los mastocitos residentes. El dolor y la impotencia funcional completan los signos clásicos, pero no son fenómenos vasculares en sí mismos. Un error frecuente es citar solo la vasodilatación y olvidar el cambio de permeabilidad, que es lo que explica el edema. Se considera acertada la respuesta que recoja el aumento del flujo sanguíneo y el aumento de la permeabilidad vascular.",
+  "teaching_point": "Inflamación aguda: más flujo sanguíneo (rubor, calor) y más permeabilidad vascular (edema o tumor, extravasación de células).",
+  "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
+  "fuente_clase": {
+   "archivo": "02.- Respuesta local.pdf",
+   "pagina": 4
+  },
+  "tags": [
+   "inflamación aguda",
+   "fenómenos vasculares",
+   "signos cardinales"
+  ]
+ },
+ {
+  "id": "T08-C003",
+  "tema": 8,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "La inflamación crónica mantenida durante años, como la de una colitis ulcerosa o una cirrosis, favorece la transformación cancerosa. Enumere, en un máximo de veinte palabras, los cuatro mecanismos de carcinogénesis que recoge la clase.",
+  "respuesta_canonica": "Estrés oxidativo con mutaciones del ADN, proliferación celular sostenida, factores de crecimiento que estimulan angiogénesis y fibrosis con remodelado",
+  "aceptadas": [
+   "Estrés oxidativo, proliferación celular mantenida, factores de crecimiento y fibrosis con remodelado tisular",
+   "Radicales libres que mutan el ADN, proliferación sostenida, factores de crecimiento angiogénicos y fibrosis",
+   "Estrés oxidativo crónico, proliferación con errores de replicación, factores de crecimiento (TNF, IL-6, VEGF) y fibrosis",
+   "Estrés oxidativo, proliferación celular, factores de crecimiento y fibrosis"
+  ],
+  "conceptos_clave": [
+   "estrés oxidativo",
+   "proliferación",
+   "factores de crecimiento",
+   "fibrosis"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase explica que la inflamación crónica favorece la carcinogénesis por cuatro mecanismos. El estrés oxidativo crónico genera radicales libres que producen mutaciones en el ADN. La proliferación celular sostenida aumenta el riesgo de errores en la replicación del ADN. Los factores de crecimiento liberados en el foco inflamatorio, como TNF, IL-6, VEGF y TGF-β, estimulan la angiogénesis y la proliferación. Y la fibrosis con remodelado crea un microambiente propicio para la carcinogénesis. Los ejemplos clásicos son la colitis ulcerosa crónica y el cáncer colorrectal, la gastritis por Helicobacter pylori y el adenocarcinoma gástrico o el linfoma MALT, la cirrosis y el carcinoma hepatocelular, y las fístulas crónicas o cicatrices antiguas y el carcinoma escamoso. El error típico es enumerar ejemplos clínicos en lugar de mecanismos. Se considera acertada la respuesta que recoja el estrés oxidativo, la proliferación celular, los factores de crecimiento y la fibrosis.",
+  "teaching_point": "Inflamación crónica y cáncer: estrés oxidativo, proliferación sostenida, factores de crecimiento (angiogénesis) y fibrosis con remodelado.",
+  "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
+  "fuente_clase": {
+   "archivo": "02.- Respuesta local.pdf",
+   "pagina": 24
+  },
+  "tags": [
+   "inflamación crónica",
+   "carcinogénesis",
+   "transformación cancerosa"
+  ]
+ },
+ {
+  "id": "T08-C004",
+  "tema": 8,
+  "bloque": "agresion",
+  "formato": "corta",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "La inmunidad adaptativa aporta una respuesta específica mediante la diferenciación de dos poblaciones de linfocitos. Según la clase, ¿qué función tienen los linfocitos B y qué función tienen los linfocitos T? Responda en un máximo de veinte palabras.",
+  "respuesta_canonica": "Los linfocitos B producen anticuerpos (inmunidad humoral); los T ejercen citotoxicidad contra células infectadas por virus u hongos y tumorales",
+  "aceptadas": [
+   "B: producen anticuerpos, inmunidad humoral. T: citotoxicidad frente a células infectadas o tumorales",
+   "Los B secretan anticuerpos a sangre y linfa (humoral) y los T destruyen células infectadas y tumorales (citotoxicidad)",
+   "Linfocitos B, inmunidad humoral mediante anticuerpos; linfocitos T, citotoxicidad contra células infectadas por virus, hongos o tumorales",
+   "B producen anticuerpos de la inmunidad humoral y T realizan citotoxicidad"
+  ],
+  "conceptos_clave": [
+   "anticuerpos",
+   "humoral",
+   "citotoxicidad"
+  ],
+  "max_palabras": 20,
+  "explanation": "La clase distingue la inmunidad innata, inespecífica y rápida, de la adaptativa, más lenta pero específica gracias a la diferenciación de los linfocitos. Los linfocitos B adquieren sus características en la médula ósea y producen anticuerpos que se secretan a la sangre y a la linfa, lo que constituye la inmunidad humoral. Los linfocitos T adquieren sus propiedades en el timo, son el 80 % de los linfocitos circulantes y atacan a las células infectadas por virus u hongos y a las células tumorales, realizando citotoxicidad contra ellas. Para que se active esta respuesta, las células presentadoras de antígeno, sobre todo las dendríticas y también los macrófagos, ponen en contacto el antígeno con los linfocitos. Un error frecuente es atribuir a los linfocitos T la producción de anticuerpos. Se considera acertada la respuesta que recoja que los B producen anticuerpos de la inmunidad humoral y que los T ejercen citotoxicidad.",
+  "teaching_point": "Linfocitos B: anticuerpos e inmunidad humoral. Linfocitos T: citotoxicidad frente a células infectadas y tumorales.",
+  "guideline_ref": "Robbins y Cotran. Patología estructural y funcional, 10.ª ed., cap. 3: Inflamación y reparación",
+  "fuente_clase": {
+   "archivo": "02.- Respuesta local.pdf",
+   "pagina": 17
+  },
+  "tags": [
+   "inmunidad adaptativa",
+   "linfocitos B",
+   "linfocitos T"
+  ]
+ },
+ {
+  "id": "T08-L001",
+  "tema": 8,
+  "bloque": "agresion",
+  "formato": "larga",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 30 años que se hace una herida inciso-contusa en la mano con un cristal sucio. A las 24 horas la zona está enrojecida, caliente, tumefacta y dolorosa, con algo de pus. Exponga, en un máximo de 350 palabras, la respuesta local a esta agresión: secuencia de acontecimientos, fenómenos vasculares, papel de mastocitos y macrófagos, reclutamiento de neutrófilos y formación de pus, reconocimiento del agresor por la inmunidad innata y qué ocurre si el estímulo persiste.",
+  "max_palabras": 350,
+  "rubrica": [
+   {
+    "elemento": "Ordena la secuencia: hemostasia (vasoconstricción y tapón plaquetario), respuesta inflamatoria, respuesta inmunológica y cicatrización",
+    "puntos": 0.5,
+    "claves": [
+     "hemostasia",
+     "tapón plaquetario",
+     "cicatrización"
+    ]
+   },
+   {
+    "elemento": "Explica los fenómenos vasculares: más flujo (rubor y calor) y más permeabilidad con edema (tumor)",
+    "puntos": 0.5,
+    "claves": [
+     "rubor",
+     "permeabilidad",
+     "edema"
+    ]
+   },
+   {
+    "elemento": "Sitúa la primera línea: mastocitos con histamina y macrófagos con IL-1, IL-6 y TNF",
+    "puntos": 0.5,
+    "claves": [
+     "mastocitos",
+     "histamina",
+     "macrófagos",
+     "TNF"
+    ]
+   },
+   {
+    "elemento": "Describe la quimiotaxis de los neutrófilos y la formación de pus por sus proteasas",
+    "puntos": 0.5,
+    "claves": [
+     "rodamiento",
+     "extravasación",
+     "proteasas",
+     "pus"
+    ]
+   },
+   {
+    "elemento": "Explica el reconocimiento de DAMP/PAMP por receptores tipo Toll y la activación de la inmunidad adaptativa",
+    "puntos": 0.5,
+    "claves": [
+     "PAMP",
+     "receptores tipo Toll",
+     "adaptativa"
+    ]
+   },
+   {
+    "elemento": "Describe la evolución a inflamación crónica si persiste el estímulo: infiltrado mononuclear, granuloma o fibrosis",
+    "puntos": 0.5,
+    "claves": [
+     "crónica",
+     "mononuclear",
+     "fibrosis"
+    ]
+   }
+  ],
+  "respuesta_modelo": "La herida inciso-contusa rompe la piel y la contamina con bacterias. La respuesta local sigue una secuencia: primero la hemostasia, con vasoconstricción y tapón plaquetario; después la respuesta inflamatoria; luego la respuesta inmunológica y, por último, la cicatrización.\n\nLa inflamación aguda se caracteriza por dos fenómenos vasculares. La vasodilatación aumenta el flujo sanguíneo y produce rubor y calor; el aumento de la permeabilidad vascular permite la extravasación de fluidos, que forman edema (tumor), y de células de la inmunidad innata. A ello se suman el dolor y la impotencia funcional.\n\nLa primera línea defensiva son los mastocitos y los macrófagos residentes. Los mastocitos liberan histamina, que causa vasodilatación y salida de fluidos con complemento y PCR. Los macrófagos liberan IL-1, IL-6 y TNF, que atraen por quimiotaxis neutrófilos y monocitos; sus ciclooxigenasas COX-1 y COX-2 producen PGE2, diana de los AINE.\n\nLos neutrófilos salen del vaso pasando por rodamiento, captura, adhesión y activación, extensión y extravasación o diapedesis. En el foco fagocitan las bacterias y liberan proteasas que licúan el tejido circundante: ese líquido viscoso y rico en proteínas, junto con los neutrófilos muertos, forma el pus. Los monocitos extravasados se convierten en macrófagos que fagocitan restos y neutrófilos dañados, presentan antígenos a los linfocitos y segregan factores de crecimiento que ponen en marcha la cicatrización.\n\nEl agresor se reconoce según la hipótesis del daño de Matzinger: los tejidos dañados liberan DAMP y las bacterias liberan PAMP, como el LPS de los gramnegativos, que identifican los receptores tipo Toll de células epiteliales, dendríticas y macrófagos. La inmunidad innata, inespecífica, produce fagocitosis y fiebre y activa la inmunidad adaptativa, más lenta pero específica.\n\nLa inflamación aguda es autolimitada y en ella predominan los neutrófilos. Si el estímulo persiste, por ejemplo un fragmento de cristal retenido o una infección no extinguida, aparece la inflamación crónica, con infiltrado mononuclear de linfocitos, macrófagos y células plasmáticas, proliferación de fibroblastos y angiogénesis; puede organizarse en granuloma o evolucionar a fibrosis.",
+  "explanation": "La pregunta recorre la clase de respuesta local siguiendo el orden en que suceden los acontecimientos tras una herida contaminada, y exige relacionar cada signo clínico del caso con su mecanismo. Los errores más frecuentes son varios. El primero es enumerar los signos cardinales sin explicar que derivan del aumento del flujo sanguíneo y de la permeabilidad vascular. El segundo es atribuir la primera línea defensiva a los linfocitos, cuando corresponde a los mastocitos y macrófagos residentes. El tercero es desordenar las etapas de la quimiotaxis o no explicar que el pus se forma por la licuefacción del tejido por las proteasas de los neutrófilos. El cuarto es confundir DAMP y PAMP o desconocer el papel de los receptores tipo Toll en la hipótesis del daño de Matzinger. Por último, se valora que el alumno sepa qué ocurre si el estímulo persiste, con el paso a inflamación crónica, el cambio de infiltrado y la posible formación de granuloma o fibrosis.",
+  "teaching_point": "Herida contaminada: hemostasia, inflamación (mastocitos, macrófagos, neutrófilos y pus), inmunidad innata por receptores tipo Toll y, si persiste el estímulo, inflamación crónica.",
+  "guideline_ref": "Matzinger P. The danger model: a renewed sense of self. Science 2002;296:301-5",
+  "fuente_clase": {
+   "archivo": "02.- Respuesta local.pdf",
+   "pagina": 7
+  },
+  "tags": [
+   "respuesta local",
+   "inflamación aguda",
+   "neutrófilos",
+   "inflamación crónica"
+  ]
  }
 ]
