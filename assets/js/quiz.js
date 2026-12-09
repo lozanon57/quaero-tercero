@@ -166,13 +166,19 @@ export const haySiguiente = (q) => q.indice < q.preguntas.length - 1
  * exposición del estudio se llenaba de fantasmas. Se penalizaba justo la
  * autorregulación que una herramienta contra la ansiedad debe permitir.
  */
-export function terminar(q) {
+export function terminar(q, { entregaCompleta = false } = {}) {
   const correcciones = { ...q.correcciones }
   const tiempos = { ...q.tiempos }
   const p = preguntaActual(q)
   if (p && !(p.id in tiempos)) tiempos[p.id] = { ms: Date.now() - q.inicioPregunta, msExplicacion: 0 }
 
-  const vistas = q.preguntas.filter((x, i) => i <= q.indice || x.id in q.respuestas)
+  // Cuenta lo que el alumno contestó o tuvo delante. Saltar con la rejilla
+  // hasta la 40 no convierte en vistas las 38 de en medio.
+  // Entregar un examen (o que se acabe el tiempo) es como en el real: lo no
+  // contestado cuenta en blanco. «Dejarlo aquí» solo cierra lo que se vio.
+  const vistas = entregaCompleta
+    ? q.preguntas
+    : q.preguntas.filter((x) => x.id in q.respuestas || x.id in q.correcciones || x.id in tiempos)
   for (const pregunta of vistas) {
     if (!(pregunta.id in correcciones)) {
       correcciones[pregunta.id] = corregirPregunta(pregunta, q.respuestas[pregunta.id])
@@ -205,7 +211,8 @@ export function intentosDe(q) {
       categoria: p.categoria ?? null,
       dificultad: p.difficulty ?? null,
       respuesta: typeof valor === 'string' ? valor.slice(0, 4000) : valor ?? null,
-      en_blanco: !!(r?.enBlanco ?? !r),
+      // Una corta o larga pasada sin escribir es un blanco, no un fallo.
+      en_blanco: !!(c.enBlanco ?? r?.enBlanco ?? !r),
       correcto: c.correcto ?? null,
       puntuacion: c.puntuacion ?? null,
       ms_respuesta: Math.round(t.ms ?? 0),

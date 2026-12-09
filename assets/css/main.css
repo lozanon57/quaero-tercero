@@ -1,5 +1,5 @@
 /* =====================================================================
-   QUAERO — Patología Quirúrgica I
+   QUAERO — Fisiopatología y Propedéutica Quirúrgicas
    Dirección: LA LÁMINA DEL ATLAS.
 
    No es un tablero de puntuación: es una lámina de atlas quirúrgico. Papel
@@ -24,7 +24,7 @@
   --papel-hondo:  #ebe4d5;
   --tinta:        #1f1d18;
   --tinta-media:  #5c574a;
-  --tinta-tenue:  #8f8878;
+  --tinta-tenue:  #6b6557;   /* 4,5:1 sobre el papel (WCAG 1.4.3) */
   --filete:       #d8cfba;
   --filete-fuerte:#bcae91;
 
@@ -44,9 +44,9 @@
   /* --- acierto y fallo: verde botánico y sepia de anotación --- */
   --bien:         #4a6b3f;
   --bien-fondo:   #e8eddf;
-  --mal:          #8a6a4f;   /* deliberadamente NO es rojo de alarma */
+  --mal:          #7a5c43;   /* deliberadamente NO es rojo de alarma */
   --mal-fondo:    #f1e7db;
-  --nota:         #7a6a3f;
+  --nota:         #6e5f36;
   --nota-fondo:   #f2ecd8;
 
   --serif: 'Spectral', ui-serif, Georgia, 'Times New Roman', serif;
@@ -64,7 +64,7 @@
     --papel-hondo:  #121109;
     --tinta:        #ece5d4;
     --tinta-media:  #a49b85;
-    --tinta-tenue:  #6f6858;
+    --tinta-tenue:  #958d79;
     --filete:       #34301f;
     --filete-fuerte:#4a442e;
     --tinta-suave:  #a49b85;
@@ -199,7 +199,7 @@ button, .boton {
 button:hover:not(:disabled) { background: var(--papel-hondo); border-color: var(--tinta-media); }
 button:disabled { opacity: .4; cursor: not-allowed; }
 button.primario {
-  background: var(--minio); border-color: var(--minio); color: #fdf9f2;
+  background: var(--minio); border-color: var(--minio); color: var(--papel);
   letter-spacing: .02em;
 }
 button.primario:hover:not(:disabled) { background: color-mix(in srgb, var(--minio) 84%, black); }
@@ -215,12 +215,12 @@ button.pequeno { padding: .3rem .72rem; font-size: .84rem; }
    ve todo el mundo, y aqui la seleccion es el unico indicio de que la pulsacion
    ha hecho algo. */
 button.elegido:not(.opcion):not(.tema-fila) {
-  background: var(--minio); border-color: var(--minio); color: #fdf9f2; font-weight: 600;
+  background: var(--minio); border-color: var(--minio); color: var(--papel); font-weight: 600;
 }
 button.elegido:not(.opcion):not(.tema-fila):hover:not(:disabled) {
   background: color-mix(in srgb, var(--minio) 84%, black);
   border-color: color-mix(in srgb, var(--minio) 84%, black);
-  color: #fdf9f2;
+  color: var(--papel);
 }
 
 :where(button, a, input, select, textarea, [tabindex]):focus-visible {
@@ -683,3 +683,16 @@ td.num, th.num { text-align: right; font-family: var(--mono); font-variant-numer
   color: var(--tinta);
 }
 .confirmacion .fila { display: flex; flex-wrap: wrap; gap: .6rem; }
+
+/* Aviso de que el navegador no guarda el progreso */
+.aviso-fijo { position: sticky; top: 0; z-index: 50; padding: .7rem 1rem; text-align: center;
+  background: var(--mal-fondo); color: var(--mal); border-bottom: 1px solid var(--mal); font-size: .95rem; }
+
+/* Campos con borde visible (WCAG 1.4.11) y foco sin tapar por la cabecera (2.4.11) */
+input, textarea, select { border-color: #8f8263; }
+@media (prefers-color-scheme: dark) { input, textarea, select { border-color: #7a7052; } }
+html { scroll-padding-top: 4.5rem; }
+.navegador button.en-blanco { border-style: dashed; }
+.tarjeta.quieta { animation: none; }
+.navegador button span { font-size: .7em; margin-left: 1px; }
+.rotulo-campo { font-weight: 600; margin: 0 0 .5rem; }

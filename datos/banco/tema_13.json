@@ -231,7 +231,7 @@
    }
   ],
   "correct_answer": "C",
-  "explanation": "La profilaxis antibiótica debe alcanzar concentraciones tisulares eficaces antes de la incisión. La primera dosis se administra en general entre 15 y 45 minutos antes de incidir, pero la vancomicina y las fluoroquinolonas requieren una infusión más lenta para evitar intolerancias. Ambos fármacos requieren una infusión más lenta para evitar intolerancias. Opción A: es el intervalo general, válido para fármacos como la cefazolina, pero no para la vancomicina. Opción B: al iniciarla en la incisión los niveles tisulares llegarían tarde. Opción C: es correcta; la vancomicina y las fluoroquinolonas se administran entre 60 y 120 minutos antes de la incisión. Opción D: la noche anterior es demasiado pronto y los niveles habrían descendido. Punto de enseñanza: Profilaxis: 15-45 minutos antes de la incisión; vancomicina y fluoroquinolonas, 60-120 minutos antes.",
+  "explanation": "La profilaxis antibiótica debe alcanzar concentraciones tisulares eficaces antes de la incisión. La primera dosis se administra en general entre 15 y 45 minutos antes de incidir, pero la vancomicina y las fluoroquinolonas requieren una infusión más lenta para evitar intolerancias, de modo que hay que adelantar el inicio de la perfusión. Opción A: es el intervalo general, válido para fármacos como la cefazolina, pero no para la vancomicina. Opción B: al iniciarla en la incisión los niveles tisulares llegarían tarde. Opción C: es correcta; la vancomicina y las fluoroquinolonas se administran entre 60 y 120 minutos antes de la incisión. Opción D: la noche anterior es demasiado pronto y los niveles habrían descendido. Punto de enseñanza: Profilaxis: 15-45 minutos antes de la incisión; vancomicina y fluoroquinolonas, 60-120 minutos antes.",
   "teaching_point": "Profilaxis: 15-45 minutos antes de la incisión; vancomicina y fluoroquinolonas, 60-120 minutos antes.",
   "guideline_ref": "Guía de profilaxis antibiótica quirúrgica, CDC 2017",
   "fuente_clase": {
@@ -629,9 +629,8 @@
    "Infección que se adquiere durante el ingreso hospitalario y aparece después de 48 horas, sin estar en incubación al ingresar"
   ],
   "conceptos_clave": [
-   "adquirida",
-   "ingreso",
-   "48 horas"
+   "hospital",
+   "48"
   ],
   "max_palabras": 20,
   "explanation": "El término nosocomial procede del latín nosocomium, que significa hospital, y la clase lo equipara a las infecciones relacionadas con la asistencia sanitaria (IRAS). La definición tiene dos componentes: la infección se adquiere durante la estancia en el hospital y no estaba presente, ni siquiera en periodo de incubación, en el momento del ingreso. Como criterio práctico, las infecciones que aparecen más de 48 horas después del ingreso suelen considerarse nosocomiales. Las más frecuentes son la respiratoria, la quirúrgica, la urinaria y la bacteriemia asociada a catéter vascular, y muchas de ellas están causadas por microorganismos resistentes a antibióticos. Se considera acertada la respuesta que recoja que la infección se adquiere en el hospital, que no estaba presente ni incubándose al ingreso y el umbral de 48 horas.",
@@ -662,7 +661,7 @@
    "Es proporcional a la carga bacteriana y su virulencia e inversamente proporcional a las defensas del huésped"
   ],
   "conceptos_clave": [
-   "contaminación",
+   "bacteriana",
    "virulencia",
    "defensas"
   ],
@@ -696,7 +695,7 @@
   ],
   "conceptos_clave": [
    "probabilidad",
-   "catastróficas"
+   "catastrófica"
   ],
   "max_palabras": 20,
   "explanation": "La profilaxis antibiótica no está indicada en todas las intervenciones: su objetivo es contener el inóculo residual que no se ha podido controlar con la aplicación estricta de los protocolos de asepsia perioperatoria. La clase la justifica en dos situaciones. La primera es cuando la probabilidad de infección es alta, lo que se relaciona con el grado de contaminación de la herida (limpia-contaminada, contaminada) y con los factores de riesgo del paciente. La segunda es cuando las consecuencias de una infección serían catastróficas aunque su probabilidad sea baja, como ocurre en la cirugía limpia con implante de material protésico. En las cirugías sucias el antibiótico deja de ser profilaxis y pasa a ser tratamiento. Se considera acertada la respuesta que recoja la alta probabilidad de infección y las consecuencias catastróficas de esta.",
@@ -728,7 +727,7 @@
   ],
   "conceptos_clave": [
    "inóculo",
-   "resistencia del huésped"
+   "resistencia"
   ],
   "max_palabras": 20,
   "explanation": "Las medidas de prevención se entienden mejor desde la fórmula del riesgo de infección. El primer grupo reduce el inóculo bacteriano en el lugar de la incisión hasta una magnitud que el propio paciente pueda eliminar: ducha con clorhexidina, antisepsia del campo, evitar el rasurado con cuchilla, lavado de manos y guantes, paños estériles y adherencia estricta a la técnica aséptica. El segundo grupo aumenta la resistencia del huésped, es decir, la capacidad de los tejidos para eliminar las bacterias que ya han atravesado la barrera: una técnica quirúrgica cuidadosa que evite espacios muertos, tejidos desvitalizados y hematomas, y la profilaxis antibiótica. La clase recuerda que hasta la mitad de las infecciones del sitio quirúrgico son evitables. Se considera acertada la respuesta que recoja la reducción del inóculo bacteriano y el aumento de la resistencia del huésped.",

@@ -629,9 +629,9 @@
    "Temperatura baja, exposición prolongada, humedad, inmovilización, arteriopatía periférica y heridas abiertas"
   ],
   "conceptos_clave": [
-   "inmovilización",
+   "inmovil",
    "humedad",
-   "exposición prolongada"
+   "exposición"
   ],
   "max_palabras": 20,
   "explanation": "La clase recoge seis factores que influyen en las lesiones por frío: la temperatura, la inmovilización, la exposición prolongada, la humedad, la presencia de enfermedad vascular periférica y las heridas abiertas. El caso de la paciente con fractura de cadera que la propia clase analiza los reúne casi todos: la fractura la inmoviliza, pasa muchas horas expuesta, el césped húmedo acelera la pérdida de calor por conducción y la edad avanzada se asocia a vasculopatía. Por eso ancianos y niños son pacientes de mayor riesgo. La severidad final depende además de las condiciones ambientales, de la cantidad de ropa protectora y del estado general de salud. Reconocer estos factores permite anticipar tanto la hipotermia como las lesiones locales por congelación. Se considera acertada la respuesta que recoja al menos la inmovilización, la humedad y la exposición prolongada junto a la temperatura.",
@@ -662,8 +662,8 @@
    "El ecocardiograma transesofágico, limitado para microburbujas y operador dependiente"
   ],
   "conceptos_clave": [
-   "ecocardiografía",
-   "transesofágica"
+   "transesofágica",
+   "microburbujas"
   ],
   "max_palabras": 20,
   "explanation": "La clase señala la ecocardiografía transesofágica como el método principal para diagnosticar la embolia gaseosa. Puede detectar volúmenes pequeños de aire, pero su sensibilidad es limitada para las microburbujas y depende de la comodidad y la capacidad del operador. Las demás pruebas tienen un papel secundario: la tomografía computarizada no es suficientemente sensible para émbolos pequeños o transitorios, aunque puede mostrar de forma incidental grandes volúmenes de aire en el corazón, la arteria pulmonar o la circulación sistémica; la resonancia es aún menos sensible y no se recomienda en urgencias; y no existe ningún biomarcador de laboratorio específico. Ambas técnicas de imagen sirven para identificar complicaciones o descartar diagnósticos alternativos. Por eso la sospecha clínica en el contexto adecuado es lo que pone en marcha el tratamiento. Se considera acertada la respuesta que nombre la ecocardiografía transesofágica.",
@@ -758,18 +758,18 @@
     "elemento": "Define la hipotermia sin traumatismo por debajo de 35 °C y la gradúa en leve, moderada y grave con sus umbrales",
     "puntos": 0.5,
     "claves": [
-     "35 °C",
-     "32 °C",
-     "30 °C"
+     "35",
+     "32",
+     "30"
     ]
    },
    {
     "elemento": "Recoge la clasificación distinta en el paciente traumatizado, con umbral de 36 °C y grave por debajo de 32 °C",
     "puntos": 0.5,
     "claves": [
-     "traumática",
-     "36 °C",
-     "por debajo de 32"
+     "trauma",
+     "36",
+     "32"
     ]
    },
    {

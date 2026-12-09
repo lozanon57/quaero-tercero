@@ -313,7 +313,7 @@
    }
   ],
   "correct_answer": "B",
-  "explanation": "La terapia celular no modificada emplea células tal como se obtienen del paciente o del donante; la avanzada implica manipulación genética o expansión en el laboratorio. Opción A: ambas son ejemplos de terapia celular no modificada: células utilizadas tal como se obtienen del paciente o del donante. Opción B: es correcta; los tres son ejemplos de terapia celular modificada o avanzada, con manipulación genética o expansión en el laboratorio. Opción C: mezcla un ejemplo no modificado, las mesenquimales autólogas, con otro avanzado, las células editadas. Opción D: son células somáticas o progenitores empleados sin modificación genética, propios de la terapia no modificada. Punto de enseñanza: Terapia celular no modificada: células tal cual (mesenquimales, progenitores hematopoyéticos). Avanzada: CAR-T, iPSC reprogramadas, edición con CRISPR.",
+  "explanation": "La terapia celular no modificada emplea células tal como se obtienen del paciente o del donante; la avanzada implica manipulación genética o expansión en el laboratorio. Opción A: ambas son ejemplos de terapia celular no modificada: células utilizadas tal como se obtienen del paciente o del donante. Opción B: es correcta; los tres son ejemplos de terapia celular modificada o avanzada, con manipulación genética o expansión en el laboratorio. Opción C: mezcla un ejemplo no modificado, las mesenquimales autólogas, con otro avanzado, las células editadas. Opción D: los progenitores hematopoyéticos son el ejemplo de terapia no modificada que da la clase, así que la opción no es íntegramente avanzada. Punto de enseñanza: Terapia celular no modificada: células tal cual (mesenquimales, progenitores hematopoyéticos). Avanzada: CAR-T, iPSC reprogramadas, edición con CRISPR.",
   "teaching_point": "Terapia celular no modificada: células tal cual (mesenquimales, progenitores hematopoyéticos). Avanzada: CAR-T, iPSC reprogramadas, edición con CRISPR.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -539,7 +539,7 @@
   "formato": "test",
   "categoria": "imagen_ap",
   "difficulty": "extrema",
-  "stem": "En la diapositiva de segmentación hepática la clase muestra un esquema del hígado dividido en ocho territorios numerados con cifras romanas, junto al retrato de su autor. ¿A quién y a qué año atribuye la clase esa segmentación?",
+  "stem": "La clase dedica una diapositiva a la segmentación hepática, base de la planificación de las hepatectomías, con los retratos y rótulos de dos autores. ¿A quién y a qué año atribuye la clase la segmentación hepática clásica?",
   "options": [
    {
     "id": "A",
@@ -559,7 +559,7 @@
    }
   ],
   "correct_answer": "C",
-  "explanation": "La planificación de una hepatectomía se apoya en una división del hígado en segmentos con vascularización y drenaje propios, representada en la clase mediante un esquema clásico. Opción A: Starzl realizó el primer trasplante hepático humano, pero no es el autor de la segmentación anatómica del hígado. Opción B: Ton That Tung aparece en la misma diapositiva, pero asociado a 1937 y no a la segmentación de 1957. Opción C: es correcta; la diapositiva atribuye la segmentación hepática a Couinaud en 1957, junto al esquema con los segmentos numerados en cifras romanas. Opción D: Murray realizó el primer trasplante renal con éxito duradero entre gemelos idénticos, no la segmentación hepática. Punto de enseñanza: La segmentación hepática en ocho segmentos se atribuye a Claude Couinaud (1957), base de la planificación de las resecciones.",
+  "explanation": "La planificación de una hepatectomía se apoya en una división del hígado en segmentos con vascularización y drenaje propios, representada en la clase mediante un esquema clásico. Opción A: Starzl realizó el primer trasplante hepático humano, pero no es el autor de la segmentación anatómica del hígado. Opción B: Ton That Tung (Hanói, 1912-1982) aparece en la misma diapositiva junto a un esquema de segmentación y anatomía biliar fechado en 1937, no en 1957. Opción C: es correcta; el rótulo del retrato principal atribuye la segmentación hepática a Claude Couinaud en 1957 (la diapositiva lo escribe «Cuinaud»). Opción D: Murray realizó el primer trasplante renal con éxito duradero entre gemelos idénticos, no la segmentación hepática. Punto de enseñanza: La segmentación hepática en ocho segmentos se atribuye a Claude Couinaud (1957), base de la planificación de las resecciones.",
   "teaching_point": "La segmentación hepática en ocho segmentos se atribuye a Claude Couinaud (1957), base de la planificación de las resecciones.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {

@@ -630,8 +630,8 @@
    "Lo que el hilo resiste, tras anudarlo, antes de romperse"
   ],
   "conceptos_clave": [
-   "romper",
-   "anudado"
+   "romp",
+   "anud"
   ],
   "max_palabras": 20,
   "explanation": "La clase define la fuerza de tensión como la fuerza que el hilo de sutura puede soportar antes de romperse tras ser anudado. El matiz del nudo es importante, porque el nudo es el punto más débil del hilo y la resistencia que interesa en la práctica es la del hilo ya anudado, no la del hilo recto. Esta propiedad, junto con el calibre, viene predeterminada por la capacidad del tejido que se repara para soportar tensión: la fuerza de tensión de la sutura debe ser igual o menor que la del tejido, y se elige el calibre más pequeño que mantenga adecuadamente la reparación. No debe confundirse con la resistencia a la tracción en la unión del hilo con la aguja, que es otra característica distinta. Se considera acertada la respuesta que recoja que es la fuerza que soporta el hilo antes de romperse y que se mide con el hilo anudado.",
@@ -731,8 +731,8 @@
   ],
   "conceptos_clave": [
    "monofilamento",
-   "menor calibre",
-   "intradérmica"
+   "calibre",
+   "intradérmic"
   ],
   "max_palabras": 20,
   "explanation": "Cuando el factor estético es importante, la clase recomienda tres medidas. La primera es usar un monofilamento del menor calibre posible, porque su superficie lisa lesiona menos los tejidos, deja menos cicatriz y tiene menos capilaridad que un multifilamento. La segunda es emplear una sutura intradérmica siempre que sea posible, porque así se evita suturar la epidermis y no quedan marcas de los puntos. La tercera es reforzar la yuxtaposición de los bordes con cinta estéril para la piel. Todo ello busca una aposición prolongada de los tejidos sin irritantes. El error habitual es elegir seda o multifilamento por su buen manejo, olvidando que su superficie rugosa produce más lesión tisular y peor cicatriz. Se considera acertada la respuesta que recoja el monofilamento de menor calibre y la sutura intradérmica; la mención de la cinta estéril completa la respuesta.",
@@ -764,16 +764,16 @@
     "claves": [
      "tensión",
      "eversión",
-     "por planos"
+     "planos"
     ]
    },
    {
     "elemento": "Cierra el plano profundo con punto simple de nudo invertido y material reabsorbible para cerrar espacios muertos",
     "puntos": 0.5,
     "claves": [
-     "nudo invertido",
+     "nudo",
      "reabsorbible",
-     "espacios muertos"
+     "muerto"
     ]
    },
    {
@@ -800,7 +800,7 @@
     "puntos": 0.5,
     "claves": [
      "continua",
-     "impermeabilización",
+     "impermeab",
      "infección",
      "intradérmica"
     ]
@@ -809,7 +809,7 @@
     "elemento": "Sitúa la retirada (8-12 días en extremidades, 7-10 en general, 14-21 las de retención) y el riesgo de retrasarla",
     "puntos": 0.5,
     "claves": [
-     "12 días",
+     "12",
      "retención",
      "cicatriz"
     ]

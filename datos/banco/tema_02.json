@@ -559,7 +559,7 @@
    }
   ],
   "correct_answer": "C",
-  "explanation": "En los hematomas la hemoglobina extravasada se degrada; la clase señala que en los inveterados aparecen cristales de bilirrubina y que la reabsorción de los grandes puede producir un tinte subictérico. Opción A: la infección del hematoma produce abscesificación, con dolor y signos inflamatorios, no un tinte subictérico generalizado. Opción B: la clase cita la oxidación por el aire para explicar que la sangre conjuntival persista roja, no la ictericia. Opción C: es correcta; la hemoglobina se transforma en bilirrubina, y en la reabsorción de grandes hematomas no es infrecuente un tinte subictérico. Opción D: la necrosis de tercer grado produce escara local, no un tinte amarillento de piel y conjuntivas. Punto de enseñanza: La reabsorción de grandes hematomas puede producir un tinte subictérico por transformación de la hemoglobina en bilirrubina.",
+  "explanation": "En los hematomas la hemoglobina extravasada se degrada; la clase señala que en los inveterados aparecen cristales de bilirrubina y que la reabsorción de los grandes puede producir un tinte subictérico. Opción A: la infección del hematoma produce abscesificación, con dolor y signos inflamatorios, no un tinte subictérico generalizado. Opción B: la clase invoca el contacto con el aire (lo llama «oxidación»; en rigor es oxigenación de la hemoglobina) solo para explicar que la sangre conjuntival persista roja, no la ictericia. Opción C: es correcta; la hemoglobina se transforma en bilirrubina, y en la reabsorción de grandes hematomas no es infrecuente un tinte subictérico. Opción D: la necrosis de tercer grado produce escara local, no un tinte amarillento de piel y conjuntivas. Punto de enseñanza: La reabsorción de grandes hematomas puede producir un tinte subictérico por transformación de la hemoglobina en bilirrubina.",
   "teaching_point": "La reabsorción de grandes hematomas puede producir un tinte subictérico por transformación de la hemoglobina en bilirrubina.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
   "fuente_clase": {
@@ -630,7 +630,7 @@
   ],
   "conceptos_clave": [
    "agente externo",
-   "brusca",
+   "brusc",
    "resistencia"
   ],
   "max_palabras": 20,
@@ -661,9 +661,9 @@
    "órganos del cuerpo o naturales, objetos improvisados diseñados para otra cosa y preparados para golpear"
   ],
   "conceptos_clave": [
-   "naturales",
-   "improvisados",
-   "preparados"
+   "natural",
+   "improvisad",
+   "preparad"
   ],
   "max_palabras": 20,
   "explanation": "La clase define los artefactos o instrumentos contundentes como aquellos de superficie roma que causan daño corporal superficial o profundo por un impacto violento por o contra objetos duros, y los divide en tres grupos. Los naturales son órganos del propio cuerpo, y la clase subraya los dientes como ejemplo de agente contundente que a menudo se olvida. Los improvisados son objetos diseñados para otros fines que se utilizan accidentalmente como contundentes, como herramientas, candelabros o un bastón. Los preparados son los diseñados especialmente para producir ese efecto. Esta clasificación se distingue de la de las armas blancas, que lesionan por deslizamiento, si son cortantes, o por compresión, si son punzantes, y de las armas de fuego. Se considera acertada la respuesta que enumere los tres tipos, naturales, improvisados y preparados, aunque los ejemplos varíen.",
@@ -693,10 +693,9 @@
    "bordes irregulares y contundidos, escaso sangrado, necrosis de los bordes y cuerpos extraños como vía de infección"
   ],
   "conceptos_clave": [
-   "irregulares",
-   "magullados",
-   "necrosis",
-   "cuerpos extraños"
+   "irregular",
+   "necros",
+   "extrañ"
   ],
   "max_palabras": 20,
   "explanation": "La herida contusa la produce un agente romo que aplasta los tejidos al romper la piel, de modo que sus bordes son irregulares, magullados y con mortificación. A diferencia de la herida incisa, de bordes limpios, regulares y rectos y muy sangrante, la contusa sangra poco, porque los vasos se aplastan y trombosan en lugar de seccionarse limpiamente. Ese mismo daño de los bordes explica que pueda presentar necrosis. Además, con frecuencia contiene cuerpos extraños, que son una vía importante de infección. Por eso su tratamiento exige una limpieza cuidadosa y la eliminación del tejido desvitalizado, y por eso es la que peor cicatriza. Cuando se combinan ambos mecanismos la clase habla de herida inciso-contusa, a menudo anfractuosa. Se considera acertada la respuesta que recoja los bordes irregulares y magullados, la necrosis y los cuerpos extraños como riesgo de infección.",
@@ -726,8 +725,8 @@
    "apertura controlada de tubo digestivo, vía aérea o urinaria, riesgo del 5 al 15 %, con profilaxis antibiótica"
   ],
   "conceptos_clave": [
-   "apertura",
-   "tubo digestivo",
+   "digestiv",
+   "15",
    "profilaxis"
   ],
   "max_palabras": 20,
@@ -758,8 +757,8 @@
     "elemento": "Define la contusión como traumatismo cerrado sin rotura de la piel",
     "puntos": 0.25,
     "claves": [
-     "traumatismo cerrado",
-     "instrumento romo"
+     "cerrado",
+     "romo"
     ]
    },
    {
@@ -787,7 +786,7 @@
     "claves": [
      "hemoglobina",
      "cáscara fibrosa",
-     "abscesificarse",
+     "absces",
      "bilirrubina"
     ]
    },
@@ -814,8 +813,8 @@
     "elemento": "Recuerda que ante toda contusión deben descartarse lesiones internas",
     "puntos": 0.25,
     "claves": [
-     "lesiones internas",
-     "fracturas"
+     "intern",
+     "fractura"
     ]
    }
   ],

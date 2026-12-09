@@ -10,7 +10,8 @@
 /** Primer intento de cada pregunta, en orden de llegada. */
 function primeros(intentos) {
   const m = new Map()
-  for (const i of intentos) if (!m.has(i.pregunta_id)) m.set(i.pregunta_id, i)
+  // Las preguntas en blanco o solo saltadas no cuentan como hechas ni como fallos.
+  for (const i of intentos) if (!i.en_blanco && !m.has(i.pregunta_id)) m.set(i.pregunta_id, i)
   return [...m.values()]
 }
 

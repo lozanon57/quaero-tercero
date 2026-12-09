@@ -631,9 +631,9 @@
   ],
   "conceptos_clave": [
    "temperatura",
-   "frecuencia cardiaca",
-   "frecuencia respiratoria",
-   "leucocitos"
+   "cardiaca",
+   "respiratoria",
+   "leucocito"
   ],
   "max_palabras": 20,
   "explanation": "El SIRS es la generalización de la respuesta inflamatoria a una agresión y se define por la presencia de dos o más criterios. Según la tabla de la clase, los criterios se refieren a cuatro parámetros: la temperatura, por encima de 38 °C o por debajo de 36 °C; la frecuencia cardiaca, por encima de 90 latidos por minuto; la frecuencia respiratoria, por encima de 20 respiraciones por minuto, o una PaCO₂ inferior a 32 mmHg; y los leucocitos, por encima de 12.000 o por debajo de 4.000 por mm³, o con más del 10 % de formas inmaduras. Inicialmente la respuesta puede ser adaptativa, pero cuando es excesiva o desregulada provoca daño endotelial, alteración microcirculatoria y disfunción orgánica. El error frecuente es incluir la presión arterial, que no forma parte de la tabla. Se considera acertada la respuesta que recoja los cuatro parámetros: temperatura, frecuencia cardiaca, frecuencia respiratoria y leucocitos.",
@@ -665,8 +665,8 @@
    "Anestesia locorregional, analgesia multimodal con menos opioides y reducción del ayuno"
   ],
   "conceptos_clave": [
-   "anestesia regional",
-   "analgesia multimodal",
+   "regional",
+   "multimodal",
    "ayuno"
   ],
   "max_palabras": 20,
@@ -734,7 +734,7 @@
   ],
   "conceptos_clave": [
    "diuresis",
-   "perspiración"
+   "insensib"
   ],
   "max_palabras": 20,
   "explanation": "La clase calcula el aporte básico de las primeras 24 horas de un adulto de 70 kg para que sea similar a sus pérdidas diarias. Esas pérdidas son la diuresis, de unos 1200 cc; la deposición, de unos 200 cc; y la perspiración insensible, de unos 1000 cc. Por eso el aporte básico se aproxima a 2500 cc: 1500 cc de suero glucosado al 5 %, con 75 g de glucosa, y 1000 cc de suero salino, con 154 mEq de sodio, añadiendo 10 mEq de potasio por cada 500 cc. Si se prevé un ayuno de siete días o más se añaden soluciones de aminoácidos, en ayunos más prolongados nutrición parenteral total, y siempre se intenta iniciar cuanto antes la tolerancia oral o enteral y la movilización. El error frecuente es olvidar la perspiración insensible, que supone casi la mitad de las pérdidas. Se considera acertada la respuesta que recoja la diuresis y la perspiración insensible con su orden de magnitud, mejor si añade la deposición.",
@@ -783,15 +783,15 @@
     "puntos": 0.5,
     "claves": [
      "oliguria",
-     "atonía intestinal",
-     "adinámico"
+     "atonía",
+     "adinámic"
     ]
    },
    {
     "elemento": "Describe los cambios metabólicos de la fase de agresión: retención de agua y sodio, hiperglucemia, proteólisis y eosinopenia",
     "puntos": 0.5,
     "claves": [
-     "retención de agua",
+     "retención",
      "hiperglucemia",
      "eosinopenia"
     ]

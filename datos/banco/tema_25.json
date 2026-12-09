@@ -51,7 +51,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Al feto, porque es el paciente más vulnerable y no compensa"
+    "text": "Al feto, porque es el paciente más vulnerable y no puede compensar la hipoxia"
    },
    {
     "id": "B",
@@ -303,7 +303,7 @@
    },
    {
     "id": "C",
-    "text": "El betabloqueante puede impedir la taquicardia y enmascarar el shock"
+    "text": "El betabloqueante impide la taquicardia y enmascara el shock"
    },
    {
     "id": "D",
@@ -462,7 +462,7 @@
    },
    {
     "id": "B",
-    "text": "Escala de Glasgow, frecuencia cardíaca y saturación de oxígeno"
+    "text": "Escala de Glasgow, frecuencia cardíaca y saturación periférica de oxígeno"
    },
    {
     "id": "C",

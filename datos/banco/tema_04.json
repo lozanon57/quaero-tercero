@@ -92,7 +92,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Primera intención; predominan la fibroplasia y una modesta reepitelización"
+    "text": "Es una cicatrización por primera intención, con fibroplasia y modesta reepitelización"
    },
    {
     "id": "B",
@@ -629,7 +629,7 @@
    "reintegrar el tejido a la normalidad funcional, prefiriendo la velocidad a la exactitud anatómica"
   ],
   "conceptos_clave": [
-   "normalidad funcional",
+   "funci",
    "velocidad",
    "exactitud"
   ],
@@ -661,10 +661,10 @@
    "fase hemostática (1-3), inflamatoria (2-5), proliferativa (5-20) y de remodelación (21 días-años)"
   ],
   "conceptos_clave": [
-   "hemostasia",
-   "inflamación",
-   "proliferativa",
-   "remodelación"
+   "hemosta",
+   "inflama",
+   "prolifera",
+   "remodela"
   ],
   "max_palabras": 20,
   "explanation": "La clase, siguiendo el esquema de Witte y Barbul, divide la cicatrización en cuatro fases solapadas. La hemostasia ocupa los días 1 a 3 y comprende el tapón hemostático, la agregación plaquetaria, la coagulación y el andamio de fibrina. La inflamación, entre los días 2 y 5, se caracteriza por vasodilatación, aumento de permeabilidad y llegada sucesiva de neutrófilos, monocitos, macrófagos y fibroblastos. La fase proliferativa, de los días 5 a 20, reúne angiogénesis, fibroplasia, contracción y reepitelización. La remodelación se extiende desde el día 21 hasta años y madura la cicatriz con la sustitución del colágeno III por el I. El solapamiento de las fases explica que los intervalos se superpongan. Se considera acertada la respuesta que enumere las cuatro fases en orden, aunque los intervalos temporales sean aproximados.",
@@ -693,9 +693,9 @@
    "limpian la herida fagocitando detritus y bacterias, secretan proteasas y promueven la angiogénesis"
   ],
   "conceptos_clave": [
-   "fagocitan",
-   "proteasas",
-   "angiogénesis"
+   "fagocit",
+   "proteasa",
+   "angiogén"
   ],
   "max_palabras": 20,
   "explanation": "Tras la hemostasia, el coágulo genera señales celulares y las plaquetas liberan complemento, IL-1, TNFα, TGFβ y PF4, que activan a los neutrófilos polimorfonucleares. Estos son las células predominantes de las fases iniciales y la clase les atribuye cuatro funciones: fagocitan detritus y bacterias, secretan proteasas, eliminan bacterias y estimulan la angiogénesis. Su papel es, por tanto, limpiar el lecho de la herida y preparar el terreno para la proliferación. Entre las 48 y las 96 horas los monocitos se activan en macrófagos, los neutrófilos sufren apoptosis y son fagocitados por los macrófagos, que los reemplazan y mantienen la acción antipatógena. Esta secuencia explica la jerarquía celular que resume la clase: neutrófilos, monocitos, macrófagos y fibroblastos. Se considera acertada la respuesta que recoja la fagocitosis de detritus y bacterias, la secreción de proteasas y el estímulo de la angiogénesis.",
@@ -725,7 +725,7 @@
    "agregación de plaquetas, coagulación, red de fibrina y matriz extracelular inicial con factores de crecimiento PDGF y TGFβ"
   ],
   "conceptos_clave": [
-   "agregación plaquetaria",
+   "plaquet",
    "fibrina",
    "PDGF"
   ],
@@ -765,10 +765,10 @@
     "elemento": "Describe la hemostasia y la inflamación con sus células y mediadores",
     "puntos": 0.75,
     "claves": [
-     "agregación plaquetaria",
+     "plaquet",
      "fibrina",
-     "neutrófilos",
-     "macrófagos",
+     "neutrófil",
+     "macrófag",
      "histamina"
     ]
    },
@@ -778,8 +778,8 @@
     "claves": [
      "angiogénesis",
      "fibroplasia",
-     "miofibroblastos",
-     "queratinocitos"
+     "miofibroblast",
+     "queratinocit"
     ]
    },
    {
@@ -795,8 +795,8 @@
     "elemento": "Expone la curva de resistencia de la cicatriz y que nunca recupera el 100 %",
     "puntos": 0.5,
     "claves": [
-     "30 %",
-     "80 % al año",
+     "30",
+     "80",
      "nunca recupera"
     ]
    },
@@ -815,7 +815,7 @@
     "puntos": 0.25,
     "claves": [
      "diabetes",
-     "tabaco",
+     "taba",
      "isquemia",
      "infección"
     ]

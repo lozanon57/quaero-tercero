@@ -544,7 +544,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Diuresis horaria mantenida en torno a 30 ml/h"
+    "text": "Presión diferencial normal o aumentada"
    },
    {
     "id": "B",
@@ -560,7 +560,7 @@
    }
   ],
   "correct_answer": "B",
-  "explanation": "En la tabla, lo que separa el grado II del grado I con la presión sistólica todavía normal es el estrechamiento de la presión diferencial, junto con el relleno capilar alterado, la taquipnea de 20-30 rpm y la diuresis de 20-30 ml/h. Opción A: una diuresis de 30 ml/h corresponde al grado I; en el grado II baja a 20-30 ml/h. Opción B: es correcta; en el grado II la presión diferencial está disminuida y la prueba de relleno capilar es patológica, mientras que en el grado I la presión diferencial es normal o aumentada y el relleno capilar es normal. Opción C: la confusión con letargia es propia del grado IV; en el grado II el paciente solo está levemente ansioso. Opción D: una frecuencia respiratoria de 14-20 rpm es la del grado I; en el grado II sube a 20-30 rpm. Punto de enseñanza: El grado II (15-30 %) mantiene la PA sistólica normal, pero ya presenta presión diferencial disminuida, relleno capilar alterado, taquipnea y diuresis de 20-30 ml/h.",
+  "explanation": "En la tabla, lo que separa el grado II del grado I con la presión sistólica todavía normal es el estrechamiento de la presión diferencial, junto con el relleno capilar alterado, la taquipnea de 20-30 rpm y la diuresis de 20-30 ml/h. Opción A: la presión diferencial normal o aumentada es propia del grado I; en el grado II ya está disminuida. Opción B: es correcta; en el grado II la presión diferencial está disminuida y la prueba de relleno capilar es patológica, mientras que en el grado I la presión diferencial es normal o aumentada y el relleno capilar es normal. Opción C: la confusión con letargia es propia del grado IV; en el grado II el paciente solo está levemente ansioso. Opción D: una frecuencia respiratoria de 14-20 rpm es la del grado I; en el grado II sube a 20-30 rpm. Punto de enseñanza: El grado II (15-30 %) mantiene la PA sistólica normal, pero ya presenta presión diferencial disminuida, relleno capilar alterado, taquipnea y diuresis de 20-30 ml/h.",
   "teaching_point": "El grado II (15-30 %) mantiene la PA sistólica normal, pero ya presenta presión diferencial disminuida, relleno capilar alterado, taquipnea y diuresis de 20-30 ml/h.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018)",
   "fuente_clase": {
@@ -663,9 +663,9 @@
    "Antecedentes personales y familiares de hemorragia y los tratamientos farmacológicos actuales."
   ],
   "conceptos_clave": [
-   "personales",
-   "familiares",
-   "farmacológicos"
+   "personal",
+   "familiar",
+   "fármaco"
   ],
   "max_palabras": 20,
   "explanation": "La anamnesis es la herramienta más rentable para detectar un trastorno de la hemostasia antes de operar, y de ella depende qué pruebas se piden después. La clase la resume en tres preguntas: si el paciente ha tenido sangrados anómalos, si los tiene algún familiar y qué fármacos toma, pensando sobre todo en los anticoagulantes y antiagregantes. Además señala qué no es normal: el sangrado gingival frecuente, los hemartros y los hematomas musculares. Con una historia negativa, la cirugía menor no necesita pruebas de coagulación y la mayor pide plaquetas y pruebas de coagulación; con una historia sospechosa, el paciente se estudia en hematología antes de la intervención. Se considera acertada la respuesta que recoja los antecedentes personales, los antecedentes familiares y los tratamientos farmacológicos.",
@@ -696,7 +696,7 @@
    "Reacciones hemolíticas agudas, lesión pulmonar aguda (TRALI) y efecto inmunomodulador."
   ],
   "conceptos_clave": [
-   "hemolíticas",
+   "hemolítica",
    "pulmonar",
    "inmunomodulación"
   ],

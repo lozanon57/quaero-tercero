@@ -629,9 +629,8 @@
    "Multiplicación de microorganismos patógenos o potencialmente patógenos en tejidos del huésped"
   ],
   "conceptos_clave": [
-   "multiplicación",
    "microorganismo",
-   "tejidos"
+   "tejido"
   ],
   "max_palabras": 20,
   "explanation": "La clase define la infección como la presencia y multiplicación de un microorganismo en los tejidos del huésped u hospedador, y la amplía como el proceso causado por la invasión de tejidos, fluidos o cavidades del organismo normalmente estériles por microorganismos patógenos o potencialmente patógenos. La palabra clave es multiplicación: la mera presencia de bacterias en la piel, que forma parte de la flora normal, no es infección, del mismo modo que la contaminación de una herida no equivale a su infección. A partir de esta definición, las infecciones se clasifican por su evolución temporal, por el agente microbiológico y por su presentación sindrómica o localización, y las de partes blandas son las que afectan a tejidos blandos no parenquimatosos. Se considera acertada la respuesta que recoja la multiplicación de un microorganismo en los tejidos del huésped.",
@@ -662,9 +661,9 @@
    "Impétigo ulcerado: pequeñas úlceras purulentas en sacabocados, costra gruesa de color marrón y halo rojo"
   ],
   "conceptos_clave": [
-   "impétigo profundo",
+   "impétigo",
    "sacabocados",
-   "costras"
+   "costra"
   ],
   "max_palabras": 20,
   "explanation": "El ectima es la forma ulcerativa del impétigo, por lo que también se denomina impétigo profundo. Comparte con él los agentes causales, el estreptococo del grupo A y Staphylococcus aureus, pero la infección no se queda en la epidermis, sino que alcanza la dermis y deja una úlcera. Las lesiones son úlceras pequeñas y purulentas, con bordes en sacabocados, cubiertas por costras gruesas de color amarronado y rodeadas de un halo eritematoso. Esta morfología lo distingue del impétigo, cuyas lesiones son superficiales, pruriginosas, supuran durante algunos días y se cubren de una costra amarillenta o de color miel. Ambas se clasifican entre las infecciones superficiales de partes blandas. Se considera acertada la respuesta que recoja que es un impétigo profundo o ulcerativo y la lesión en sacabocados con costra.",
@@ -697,7 +696,7 @@
   "conceptos_clave": [
    "necrosis",
    "sepsis",
-   "quirúrgico urgente"
+   "urgente"
   ],
   "max_palabras": 20,
   "explanation": "La clase define las infecciones profundas de partes blandas como infecciones localizadas en cualquiera de los compartimentos de la piel y los tejidos blandos, sea celulitis, fascitis o miositis, en las que se presenta necrosis tisular. Se acompañan de sepsis con disfunción de un sistema u órgano vital, aparecen en pacientes con infecciones insuficiente o inadecuadamente tratadas o con factores predisponentes, no se asocian a abscesos y precisan tratamiento quirúrgico urgente. Algunas formas, como las producidas por estreptococos betahemolíticos del grupo A o por Clostridium, evolucionan con rapidez y tienen una mortalidad del 12 al 50 %. Reconocer estos rasgos es lo que separa una celulitis banal, que se trata con antibiótico, de una infección que exige quirófano. Se considera acertada la respuesta que recoja la necrosis, la sepsis y la necesidad de cirugía urgente.",
@@ -728,7 +727,7 @@
    "Escisión de toda la zona enferma y cobertura del defecto con un colgajo"
   ],
   "conceptos_clave": [
-   "extirpación",
+   "extirpa",
    "colgajo"
   ],
   "max_palabras": 20,

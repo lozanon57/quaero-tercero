@@ -660,7 +660,9 @@
    "Entrada antes de la inducción, pausa antes de la incisión y salida antes de abandonar el quirófano",
    "Antes de la anestesia, antes de la incisión cutánea y antes de salir del quirófano",
    "Entrada, pausa quirúrgica o time-out y salida",
-   "Antes de dormir al paciente, antes de cortar la piel y antes de que se vaya del quirófano"
+   "Antes de dormir al paciente, antes de cortar la piel y antes de que se vaya del quirófano",
+   "Antes de la inducción, antes de la incisión y antes de salir del quirófano",
+   "Antes de anestesiar, antes de cortar la piel y antes de que salga del quirófano"
   ],
   "conceptos_clave": [
    "antes de dormir",
@@ -692,16 +694,15 @@
   "aceptadas": [
    "Retirarlo solo si estorba, con maquinilla y el mismo día; rasurar con cuchilla aumenta la infección",
    "Dejar el vello; si molesta, maquinilla eléctrica el día de la cirugía, porque la cuchilla aumenta las infecciones",
-   "No rasurar; si hace falta, cortapelos el mismo día. La cuchilla empeora la infección del sitio quirúrgico"
+   "No rasurar; si hace falta, cortapelos el mismo día. La cuchilla empeora la infección del sitio quirúrgico",
+   "No quitar el vello; si estorba, maquinilla el mismo día, nunca cuchilla"
   ],
   "conceptos_clave": [
    "maquinilla",
-   "mismo dia",
-   "cuchilla",
-   "aumenta"
+   "mismo dia"
   ],
   "max_palabras": 20,
-  "explanation": "La clase presenta un gráfico de bosque con el efecto de distintas medidas de preparación sobre el riesgo de infección del sitio quirúrgico. La maquinilla comparada con no retirar el vello no cambia el riesgo, pero el rasurado con cuchilla de afeitar lo aumenta de forma clara, porque produce microerosiones de la piel que se colonizan antes de la incisión. Por eso la idea que hay que llevarse es doble: lo mejor es no quitar el vello y, si estorba para operar o para colocar los apósitos, se corta con maquinilla y el mismo día de la cirugía, nunca la noche anterior. Rasurar con cuchilla no solo no ayuda, sino que empeora el resultado. Se considera acertada la respuesta que recoja la maquinilla el mismo día como alternativa y que la cuchilla aumenta la infección.",
+  "explanation": "La clase presenta un gráfico de bosque con el efecto de distintas medidas de preparación sobre el riesgo de infección del sitio quirúrgico. La maquinilla comparada con no retirar el vello no cambia el riesgo, pero el rasurado con cuchilla de afeitar lo aumenta de forma clara, porque produce microerosiones de la piel que se colonizan antes de la incisión. Por eso la idea que hay que llevarse es doble: lo mejor es no quitar el vello y, si estorba para operar o para colocar los apósitos, se corta con maquinilla y el mismo día de la cirugía, nunca la noche anterior. Rasurar con cuchilla no solo no ayuda, sino que empeora el resultado. Se considera acertada la respuesta que recoja no retirar el vello o, si estorba, la maquinilla el mismo día; añadir que la cuchilla aumenta la infección completa la respuesta.",
   "teaching_point": "No quitar el vello; si estorba, maquinilla el mismo día. La cuchilla aumenta la infección del sitio quirúrgico.",
   "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27); OMS, Global guidelines for the prevention of surgical site infection, 2.ª ed., 2018",
   "fuente_clase": {
@@ -760,9 +761,9 @@
     "elemento": "Aplica la regla de ayuno 2-6-8 y rechaza el ayuno desde medianoche",
     "puntos": 0.5,
     "claves": [
-     "2 horas",
-     "6 horas",
-     "8 horas",
+     "2 h",
+     "6 h",
+     "8 h",
      "medianoche"
     ]
    },
@@ -799,7 +800,7 @@
     "elemento": "Administra el antibiótico en la hora previa a la incisión y lo suspende al cerrar",
     "puntos": 0.5,
     "claves": [
-     "menos de 1 hora",
+     "1 hora",
      "incision",
      "suspende",
      "resistencias"

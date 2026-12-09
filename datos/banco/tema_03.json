@@ -293,7 +293,7 @@
   "formato": "test",
   "categoria": "caso_clinico",
   "difficulty": "intermedia",
-  "stem": "Un agricultor de 60 años acude 14 horas después de cortarse con una hoz en la pierna. La herida tiene restos de tierra, sin infección clínica en superficie aún. Siguiendo el esquema clásico de la clase sobre la actitud según el horario, ¿qué se debe hacer?",
+  "stem": "Un agricultor de 60 años acude 14 horas después de cortarse con una hoz en la pierna. La herida tiene restos de tierra. Siguiendo el esquema clásico de la clase sobre la actitud según el horario, ¿qué se debe hacer?",
   "options": [
    {
     "id": "A",
@@ -629,8 +629,9 @@
    "asegurar la cicatrización rápida sin complicaciones ni secuelas, con control del sangrado y recuperación funcional y estética"
   ],
   "conceptos_clave": [
-   "cicatrización rápida",
-   "sin complicaciones"
+   "cicatri",
+   "rápid",
+   "sin complicacion"
   ],
   "max_palabras": 20,
   "explanation": "La clase resume todo el tratamiento de las heridas en un objetivo: asegurar la cicatrización rápida sin complicaciones ni secuelas. De ese objetivo se derivan las metas concretas que enumera a continuación, que son el control de la hemorragia, la recuperación de la funcionalidad y la recuperación estética. Para alcanzarlas hay que tratar la herida respetando las reglas de asepsia y la cronología de las acciones iniciales, identificar qué heridas necesitan sutura y cuáles no, y prevenir el riesgo de infección local, como los abscesos, o general, como la gangrena gaseosa y el tétanos. También forman parte del planteamiento evaluar las lesiones asociadas, decidir el tipo de reparación y comprobar el estado de vacunación antitetánica. Se considera acertada la respuesta que recoja la cicatrización rápida y la ausencia de complicaciones y secuelas como finalidad del tratamiento.",
@@ -664,7 +665,7 @@
    "antisepsia",
    "hemostasia",
    "desbridamiento",
-   "restauración anatómica"
+   "anatómi"
   ],
   "max_palabras": 20,
   "explanation": "Los principios del tratamiento de las heridas que la clase atribuye a Halsted son seis y siguen el orden lógico de la cura. Primero, la analgesia, que permite controlar la situación, explorar e informar al paciente. Segundo, la antisepsia de la herida y del campo, que es la primera medida frente a la contaminación. Tercero, la hemostasia y el desbridamiento, para controlar el sangrado y retirar el tejido desvitalizado y los cuerpos extraños. Cuarto, la restauración anatómica de los planos lesionados. Quinto, los drenajes y apósitos, y sexto, la profilaxis antiinfecciosa, que incluye la valoración del antibiótico y de la vacunación antitetánica. Halsted es además el cirujano asociado al manejo delicado de los tejidos, idea que impregna todos estos pasos. Se considera acertada la respuesta que recoja la analgesia, la antisepsia, la hemostasia con desbridamiento y la restauración anatómica, aunque omita drenajes o profilaxis.",
@@ -727,10 +728,9 @@
    "fractura abierta, lesión articular, nerviosa, tendinosa, vascular sin sangrado activo y visceral por herida penetrante"
   ],
   "conceptos_clave": [
-   "ósea",
-   "articular",
-   "nerviosa",
-   "vascular"
+   "articula",
+   "nervi",
+   "vascul"
   ],
   "max_palabras": 20,
   "explanation": "La clase insiste en que la exploración de una herida debe ser minuciosa, recorriendo toda su extensión y las zonas profundas, valorando trayectos y orificios de entrada y salida, y extrayendo cualquier cuerpo extraño. Para ello hay que conocer la anatomía de la zona y sus zonas de riesgo. Las afectaciones que obliga a buscar son la ósea, que convierte la lesión en una fractura abierta; la articular; la nerviosa o tendinosa, especialmente en la mano y el pie; la vascular, que puede existir aun sin sangrado activo; y la visceral, propia de las heridas penetrantes. Si el dolor o una hemorragia importante impiden explorar bien, la herida puede requerir exploración en quirófano. Pasar por alto estas lesiones es el error que convierte una sutura sencilla en una complicación grave. Se considera acertada la respuesta que recoja al menos la afectación ósea, articular, nerviosa o tendinosa y vascular.",
@@ -767,17 +767,17 @@
     "elemento": "Detalla la anamnesis relevante: alergias, medicación (anticoagulantes, betabloqueantes) y vacunación antitetánica",
     "puntos": 0.5,
     "claves": [
-     "alergias",
+     "alergi",
      "Sintrom",
-     "betabloqueantes",
-     "antitetánica"
+     "betabloq",
+     "antitetán"
     ]
    },
    {
     "elemento": "Describe una exploración minuciosa con búsqueda de cuerpos extraños y lesiones profundas",
     "puntos": 0.25,
     "claves": [
-     "cuerpos extraños",
+     "extrañ",
      "tendinosa",
      "vascular"
     ]
@@ -787,7 +787,7 @@
     "puntos": 0.5,
     "claves": [
      "Friedrich",
-     "seis primeras horas",
+     "seis",
      "intervalo libre"
     ]
    },
@@ -798,7 +798,7 @@
      "primera intención",
      "segunda intención",
      "cuero cabelludo",
-     "mordeduras"
+     "mordedura"
     ]
    },
    {
@@ -807,7 +807,7 @@
     "claves": [
      "mepivacaína",
      "adrenalina",
-     "partes acras"
+     "acra"
     ]
    },
    {

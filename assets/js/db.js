@@ -18,11 +18,30 @@ const uuid = () =>
 
 // ------------------------------------------------------------- local
 function leerLocal() {
+  let bruto = null
   try {
-    // Mezclado con vacio(): un estado guardado antes de que existiera una tabla
-    // no puede dejar sin definir esa tabla, o el primer spread la revienta.
-    return { ...vacio(), ...(JSON.parse(localStorage.getItem(CLAVE)) ?? {}) }
+    bruto = localStorage.getItem(CLAVE)
   } catch {
+    return vacio()
+  }
+  if (!bruto) return vacio()
+  try {
+    const guardado = JSON.parse(bruto)
+    if (!guardado || typeof guardado !== 'object' || Array.isArray(guardado)) throw new Error('forma')
+    // Mezclado con vacio(): un estado guardado antes de que existiera una tabla
+    // no puede dejar sin definir esa tabla, ni una tabla estropeada (null, un
+    // objeto) reventar el primer spread y dejar de guardar respuestas en silencio.
+    const base = vacio()
+    const estado = { ...base, ...guardado }
+    for (const k of Object.keys(base)) if (Array.isArray(base[k]) && !Array.isArray(estado[k])) estado[k] = []
+    return estado
+  } catch {
+    // Ilegible: se aparta una copia antes de que la siguiente escritura lo pise.
+    try {
+      if (!localStorage.getItem(`${CLAVE}.corrupto`)) localStorage.setItem(`${CLAVE}.corrupto`, bruto)
+    } catch {
+      /* sin espacio ni para la copia: no hay nada más que hacer */
+    }
     return vacio()
   }
 }
@@ -35,13 +54,21 @@ const vacio = () => ({
   erratas: [],
   cuestionarios: [],
   marcas: [],
+  // Preguntas que el alumno se apunta para repasar. Distinta de `marcas`, que
+  // es la revisión docente del banco: mezclarlas pisaría el dictamen del revisor.
+  marcadas: [],
 })
 
+const MAX_SESIONES = 50
+
+/** Guarda el estado. Si no cabe (memoria llena, navegación privada) avisa a la app. */
 function escribirLocal(estado) {
   try {
     localStorage.setItem(CLAVE, JSON.stringify(estado))
+    return true
   } catch (e) {
-    console.warn('No se pudo guardar en localStorage:', e.message)
+    dispatchEvent(new CustomEvent('quaero:sin-guardar', { detail: e.message }))
+    return false
   }
 }
 
@@ -115,7 +142,11 @@ const localAdapter = {
   },
 
   async crearSesion(userAgent) {
-    return insertarLocal('sesiones', { inicio: new Date().toISOString(), ms_activos: 0, user_agent: userAgent })
+    // Una fila por carga de página: sin tope, crece sin servir para nada.
+    const estado = leerLocal()
+    const nueva = { id: uuid(), creado_en: new Date().toISOString(), inicio: new Date().toISOString(), ms_activos: 0, user_agent: userAgent }
+    escribirLocal({ ...estado, sesiones: [...estado.sesiones.slice(-(MAX_SESIONES - 1)), nueva] })
+    return nueva
   },
 
   async cerrarSesion(id, msActivos) {
@@ -148,6 +179,33 @@ const localAdapter = {
 
   async misQuizzes() {
     return clon(leerLocal().quizzes)
+  },
+
+  /** Borra las respuestas del alumno: las de un tema o, sin tema, todas. */
+  async borrarProgreso({ tema = null } = {}) {
+    const e = leerLocal()
+    escribirLocal(
+      tema === null
+        ? { ...e, intentos: [], quizzes: [], sesiones: [] }
+        : { ...e, intentos: e.intentos.filter((i) => i.tema !== tema) },
+    )
+  },
+
+  /** Marca o desmarca una pregunta para repasar. Devuelve si queda marcada. */
+  async alternarMarcada(pregunta_id, tema) {
+    const e = leerLocal()
+    const ya = e.marcadas.some((m) => m.pregunta_id === pregunta_id)
+    escribirLocal({
+      ...e,
+      marcadas: ya
+        ? e.marcadas.filter((m) => m.pregunta_id !== pregunta_id)
+        : [...e.marcadas, { pregunta_id, tema, creado_en: new Date().toISOString() }],
+    })
+    return !ya
+  },
+
+  async misMarcadas() {
+    return clon(leerLocal().marcadas)
   },
 
   async misSesiones() {
@@ -294,6 +352,23 @@ function supabaseAdapter(sb) {
     async misQuizzes() {
       const id = await uid()
       return lanzar(await sb.from('quizzes').select('*').eq('perfil_id', id)) ?? []
+    },
+
+    // Requiere una política RLS de borrado sobre las filas propias.
+    async borrarProgreso({ tema = null } = {}) {
+      const id = await uid()
+      let consulta = sb.from('intentos').delete().eq('perfil_id', id)
+      if (tema !== null) consulta = consulta.eq('tema', tema)
+      lanzar(await consulta)
+    },
+
+    // Las marcas de repaso son del dispositivo: no hay tabla en el servidor.
+    async alternarMarcada(pregunta_id, tema) {
+      return localAdapter.alternarMarcada(pregunta_id, tema)
+    },
+
+    async misMarcadas() {
+      return localAdapter.misMarcadas()
     },
 
     async misSesiones() {

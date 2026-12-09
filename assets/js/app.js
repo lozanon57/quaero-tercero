@@ -81,6 +81,13 @@ function pintarNav() {
 }
 
 alPulsar(nav, '[data-ruta]', (b) => {
+  // A mitad de una tanda, salir pasa por «Dejarlo aquí», que guarda lo hecho:
+  // cambiar el hash a secas tiraba las respuestas sin avisar.
+  const abandonar = app.querySelector('#abandonar')
+  if (abandonar) {
+    abandonar.click()
+    return
+  }
   location.hash = b.dataset.ruta
 })
 alPulsar(nav, '#salir', async () => {
@@ -93,9 +100,38 @@ alPulsar(nav, '#salir', async () => {
 /** Guarda un intento, si el alumno consintió la telemetría. */
 const registrar = (intento) => telemetria.registrarIntento({ ...intento, quiz_id: estado.quiz?.id ?? null })
 
+/** Mensaje de error en pantalla, con reintento. Sustituye a alert(), que algunos navegadores integrados suprimen. */
+function pintarError(texto, reintentar = () => enrutar()) {
+  render(
+    app,
+    h`<div class="tarjeta" role="alert"><h1>Algo no ha ido bien</h1>
+       <p>${texto}</p>
+       <div class="fila"><button class="primario" id="reintentar">Reintentar</button>
+       <button class="sutil" id="al-inicio">Volver al temario</button></div></div>`,
+  )
+  alPulsar(app, '#reintentar', reintentar)
+  alPulsar(app, '#al-inicio', () => {
+    if (location.hash === '#/' || !location.hash) enrutar()
+    else location.hash = '#/'
+  })
+}
+
+const SIN_CONEXION = 'No se han podido cargar las preguntas. Comprueba la conexión y vuelve a intentarlo.'
+
+/** Pinta «Preparando…» y ejecuta la carga; si falla, el error en pantalla. */
+async function conCarga(texto, fn) {
+  render(app, h`<div class="vacio" role="status">${texto}</div>`)
+  try {
+    await fn()
+  } catch (e) {
+    console.error(e)
+    pintarError(SIN_CONEXION, () => conCarga(texto, fn))
+  }
+}
+
 async function lanzarQuiz(preguntas, modo, temas, regimen = null, vistas = new Set()) {
   if (!preguntas.length) {
-    alert('No hay preguntas disponibles con esos criterios.')
+    pintarError('No hay preguntas disponibles con esos criterios. Prueba con otros temas o con otro formato.')
     return
   }
   let fila = null
@@ -124,19 +160,23 @@ async function lanzarQuiz(preguntas, modo, temas, regimen = null, vistas = new S
         try {
           await (await db()).cerrarQuiz(fila.id, {
             puntuacion: res.marcador.total,
-            puntuacion_max: preguntas.length,
+            puntuacion_max: res.marcador.maximo,
           })
         } catch { /* el resultado ya se le enseña igual */ }
       }
       vistaResultado(app, q, res, {
+        // Una tanda lanzada desde un tema vuelve a ese tema; si el hash ya es
+        // ese, se repinta a mano (cambiarlo y además enrutar pintaba dos veces).
         alVolver: () => {
-          location.hash = '#/'
-          enrutar()
+          const destino = temas.length === 1 ? `#/tema/${temas[0]}` : '#/'
+          if (location.hash === destino) enrutar()
+          else location.hash = destino
         },
         // Al repasar, las falladas ya están vistas: no vuelven a contar como
-        // primera exposición.
+        // primera exposición. El repaso es siempre en modo estudio, con la
+        // explicación: repasar un simulacro no es hacer otro examen.
         alRepasar: (falladas) =>
-          lanzarQuiz(falladas, modo, temas, regimen, new Set([...vistas, ...falladas.map((p) => p.id)])),
+          lanzarQuiz(falladas, 'estudio', temas, regimen, new Set([...vistas, ...falladas.map((p) => p.id)])),
       })
     },
   })
@@ -144,29 +184,32 @@ async function lanzarQuiz(preguntas, modo, temas, regimen = null, vistas = new S
 
 async function pantallaInicio() {
   await vistaInicio(app, {
-    onEmpezar: async ({ temas, formato, n, modo, adaptar }) => {
+    onEmpezar: ({ temas, formato, n, modo, adaptar }) => conCarga('Preparando las preguntas…', async () => {
       const intentos = await (await db()).misIntentos().catch(() => [])
-      const vistas = new Set(intentos.map((i) => i.pregunta_id))
+      const vistas = new Set(intentos.filter((i) => !i.en_blanco).map((i) => i.pregunta_id))
       // En modo examen no se adapta (el examen real no adapta), y en fase de
       // calibración tampoco: adaptar sesgaría la dificultad que se quiere medir.
       const r = adaptar && modo !== 'examen' && !FASE_CALIBRACION ? regimenDificultad(intentos) : null
       const preguntas = await seleccionar({ temas, formato, n, vistas, regimen: r?.regimen ?? null })
       await lanzarQuiz(preguntas, modo, temas, r?.regimen ?? null, vistas)
-    },
+    }),
     onSimulacro: async (temas) => {
       const empezar = await confirmar(
-        'El simulacro son 90 preguntas en dos horas, con −0,33 por cada fallo de test. ¿Empezamos?',
+        'El simulacro son 90 preguntas en dos horas: 70 de test (−0,33 por fallo, máximo 14 en blanco), ' +
+          '15 cortas y 5 largas. Se aprueba con 50 de 100. ¿Empezamos?',
         { si: 'Empezar el simulacro' },
       )
       if (!empezar) return
-      const previos = await (await db()).misIntentos().catch(() => [])
-      await lanzarQuiz(
-        await simulacroCompleto(temas),
-        'examen',
-        temas,
-        null,
-        new Set(previos.map((i) => i.pregunta_id)),
-      )
+      await conCarga('Preparando el simulacro…', async () => {
+        const previos = await (await db()).misIntentos().catch(() => [])
+        await lanzarQuiz(
+          await simulacroCompleto(temas),
+          'examen',
+          temas,
+          null,
+          new Set(previos.filter((i) => !i.en_blanco).map((i) => i.pregunta_id)),
+        )
+      })
     },
   })
 }
@@ -262,11 +305,11 @@ async function enrutar() {
         onVolver: () => {
           location.hash = '#/'
         },
-        onPracticar: async (opciones) => {
-          // Dos entradas: una lista de preguntas ya resuelta (repasar falladas)
-          // o los criterios para que las elija el banco.
+        onPracticar: (opciones) => conCarga('Preparando las preguntas…', async () => {
+          // Dos entradas: una lista de preguntas ya resuelta (repasar falladas
+          // o marcadas) o los criterios para que las elija el banco.
           const previos = await (await db()).misIntentos().catch(() => [])
-          const vistas = new Set(previos.map((i) => i.pregunta_id))
+          const vistas = new Set(previos.filter((i) => !i.en_blanco).map((i) => i.pregunta_id))
           if (opciones.preguntas) {
             await lanzarQuiz(opciones.preguntas, opciones.modo, opciones.temas, null, vistas)
             return
@@ -279,7 +322,7 @@ async function enrutar() {
             regimen: null,
           })
           await lanzarQuiz(preguntas, opciones.modo, opciones.temas, null, vistas)
-        },
+        }),
       })
       return
     }
@@ -329,8 +372,7 @@ async function arrancar() {
       app,
       h`<div class="tarjeta"><h1>No se pudo cargar la plataforma</h1>
          <p>${e.message}</p>
-         <p class="ayuda">Si acabas de configurar Supabase, comprueba la URL y la clave anónima
-         en <code>assets/js/config.js</code>.</p></div>`,
+         <p class="ayuda">Comprueba la conexión y recarga la página.</p></div>`,
     )
     return
   }
@@ -341,7 +383,12 @@ async function arrancar() {
   // dispositivo: son el progreso del alumno, no datos de un estudio.
   if (SOLO_EXAMEN || estado.consentimiento?.telemetria) await telemetria.iniciar(true)
   if (SOLO_EXAMEN) pedirAlmacenPersistente()
-  await enrutar()
+  try {
+    await enrutar()
+  } catch (e) {
+    console.error(e)
+    pintarError(SIN_CONEXION)
+  }
 }
 
 /**
@@ -372,7 +419,34 @@ function pintarBandaDemo() {
   document.body.insertBefore(banda, document.body.firstChild)
 }
 
-addEventListener('hashchange', enrutar)
+// Al cambiar de pantalla, el foco y la lectura empiezan arriba (WCAG 2.4.3).
+addEventListener('hashchange', async () => {
+  try {
+    await enrutar()
+  } catch (e) {
+    console.error(e)
+    pintarError(SIN_CONEXION)
+    return
+  }
+  scrollTo(0, 0)
+  app.focus({ preventScroll: true })
+})
+
+// Si el navegador no deja guardar (memoria llena, navegación privada), el
+// alumno tiene que saberlo antes de pasarse una tarde contestando.
+addEventListener(
+  'quaero:sin-guardar',
+  () => {
+    const cartel = document.createElement('div')
+    cartel.className = 'aviso-fijo'
+    cartel.setAttribute('role', 'alert')
+    cartel.textContent =
+      'No se ha podido guardar tu progreso en este dispositivo (memoria llena o navegación privada). ' +
+      'Lo que respondas ahora no se conservará.'
+    document.body.prepend(cartel)
+  },
+  { once: true },
+)
 arrancar()
 
 if (MODO_LOCAL && !SOLO_EXAMEN) {

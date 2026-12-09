@@ -92,7 +92,7 @@
   "options": [
    {
     "id": "A",
-    "text": "Más de 30 mmHg mantenidos durante 24 horas"
+    "text": "Más de 30 mmHg tangenciales a la piel durante una hora"
    },
    {
     "id": "B",
@@ -108,7 +108,7 @@
    }
   ],
   "correct_answer": "C",
-  "explanation": "En las úlceras por presión actúan varias fuerzas; la presión perpendicular a la piel es la principal y la clase da un umbral concreto, junto a la fricción tangencial. Opción A: la presión es la correcta, pero la clase habla de una hora, no de un día, lo que subraya la necesidad de cambios posturales frecuentes. Opción B: no es el umbral que da la clase. Opción C: es correcta; una presión perpendicular a la piel de más de 30 mmHg mantenida durante una hora produce oclusión capilar e isquemia. Opción D: las cifras exageran el umbral; con presiones mucho menores ya hay isquemia. Punto de enseñanza: Presión perpendicular > 30 mmHg durante una hora ocluye los capilares; las úlceras por presión son evitables en un 95 %.",
+  "explanation": "En las úlceras por presión actúan varias fuerzas; la presión perpendicular a la piel es la principal y la clase da un umbral concreto, junto a la fricción tangencial. Opción A: las fuerzas tangenciales a la piel son la fricción (roce con las sábanas, deslizamiento); el umbral de 30 mmHg en una hora se refiere a la presión perpendicular. Opción B: no es el umbral que da la clase. Opción C: es correcta; una presión perpendicular a la piel de más de 30 mmHg mantenida durante una hora produce oclusión capilar e isquemia. Opción D: las cifras exageran el umbral; con presiones mucho menores ya hay isquemia. Punto de enseñanza: Presión perpendicular > 30 mmHg durante una hora ocluye los capilares; las úlceras por presión son evitables en un 95 %.",
   "teaching_point": "Presión perpendicular > 30 mmHg durante una hora ocluye los capilares; las úlceras por presión son evitables en un 95 %.",
   "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
   "fuente_clase": {
@@ -630,9 +630,9 @@
   ],
   "conceptos_clave": [
    "presión",
-   "diabéticas",
-   "venosa",
-   "arteriopatía"
+   "diabét",
+   "venos",
+   "arteri"
   ],
   "max_palabras": 20,
   "explanation": "La clase define la herida crónica como aquella que no ha logrado avanzar a lo largo de un proceso reparador ordenado y oportuno para producir una integridad anatómica y funcional en tres meses. Dentro de este concepto agrupa tres tipos de lesión. Las úlceras por presión son lesiones isquémicas de la piel y de los tejidos subyacentes en zonas de apoyo, producidas por presión y fricción. Las úlceras diabéticas asientan sobre la neuropatía y la vasculopatía del diabético. Las úlceras vasculares se deben a insuficiencia venosa o a arteriopatía periférica, es decir, a estasis venosa o a isquemia. Todas comparten un estímulo proinflamatorio mantenido y una hipoxia tisular localizada que impiden que la herida progrese por las fases normales de la cicatrización. Se considera acertada la respuesta que enumere las úlceras por presión, las diabéticas y las de origen vascular, venoso o arterial.",
@@ -665,7 +665,7 @@
    "20",
    "8",
    "95",
-   "evitables"
+   "evitab"
   ],
   "max_palabras": 20,
   "explanation": "La clase recoge tres cifras sobre las úlceras por presión que conviene recordar juntas. Su incidencia es del 20 % en los pacientes críticos y del 8 % en el medio hospitalario general, lo que refleja que el riesgo aumenta con la inmovilidad, la sedación, la inestabilidad hemodinámica y el mal estado nutricional del enfermo crítico. La tercera cifra es la más importante desde el punto de vista práctico: son evitables en un 95 %. Esto convierte la úlcera por presión en un indicador de calidad de los cuidados, porque su prevención depende de medidas sencillas como los cambios posturales, el alivio de la presión en las zonas de apoyo y el control de la fricción con las sábanas o el deslizamiento del paciente. Se considera acertada la respuesta que recoja la mayor incidencia en críticos que en hospitalizados y que la gran mayoría, en torno al 95 %, son evitables.",
@@ -695,10 +695,10 @@
    "estímulos bacterianos, necróticos y cuerpos extraños que activan polimorfonucleares y proteasas y amplifican la inflamación por oxidación"
   ],
   "conceptos_clave": [
-   "colonización bacteriana",
-   "tejido necrótico",
-   "cuerpos extraños",
-   "proteasas"
+   "bacteri",
+   "necr",
+   "extrañ",
+   "proteasa"
   ],
   "max_palabras": 20,
   "explanation": "La clase explica la cronificación de las heridas por dos mecanismos que se suman. El primero es un estímulo proinflamatorio potente y mantenido: la colonización bacteriana, el tejido necrótico y los cuerpos extraños activan a los neutrófilos polimorfonucleares, estos activan proteasas y se genera un estado prooxidante que amplifica la propia inflamación, de modo que la herida queda atrapada en la fase inflamatoria y no progresa a la proliferación. El segundo es la hipoxia tisular localizada, porque el edema aumenta la distancia entre los capilares y reduce la difusión de oxígeno. De ahí se deduce la lógica del tratamiento de la herida crónica: desbridar el tejido necrótico, retirar los cuerpos extraños y controlar la carga bacteriana para romper el círculo. Se considera acertada la respuesta que recoja los tres estímulos y su efecto de activación de neutrófilos y proteasas con amplificación inflamatoria.",
@@ -728,10 +728,10 @@
    "cicatrices de quemaduras, osteomielitis crónica, úlceras por presión o estasis venosa e hidrosadenitis"
   ],
   "conceptos_clave": [
-   "quemaduras",
+   "quemadura",
    "osteomielitis",
-   "estasis venosa",
-   "hidrosadenitis"
+   "venos",
+   "hidr"
   ],
   "max_palabras": 20,
   "explanation": "Las heridas crónicas mantienen durante años un estímulo inflamatorio y proliferativo que favorece la aparición de un carcinoma sobre la cicatriz o la úlcera, conocido como úlcera de Marjolin. La clase enumera las lesiones susceptibles de transformación neoplásica: las cicatrices de quemaduras, la osteomielitis crónica, las úlceras por presión o por estasis venosa y la hidrosadenitis. La consecuencia práctica es que cualquier cambio en el comportamiento de una de estas lesiones de larga evolución, como un crecimiento inesperado, unos bordes evertidos o un aspecto vegetante, obliga a tomar una biopsia antes de plantear cualquier otro tratamiento. Tratar una úlcera de Marjolin como una herida crónica más retrasa el diagnóstico de un tumor potencialmente agresivo. Se considera acertada la respuesta que enumere al menos las quemaduras, la osteomielitis crónica, las úlceras por presión o venosas y la hidrosadenitis.",
@@ -770,37 +770,37 @@
     "elemento": "Describe el queloide: rebasa los bordes, no involuciona, epidemiología y localizaciones",
     "puntos": 0.5,
     "claves": [
-     "más allá de los bordes",
-     "afroamericanos",
-     "asiáticos",
-     "clavículas"
+     "bordes",
+     "afroamerican",
+     "asiátic",
+     "clavícula"
     ]
    },
    {
     "elemento": "Diferencia la histología: colágeno III organizado frente a colágeno I y III desorganizado",
     "puntos": 0.5,
     "claves": [
-     "colágeno tipo III",
+     "organizado",
      "desorganizado",
-     "acelulares"
+     "acelular"
     ]
    },
    {
     "elemento": "Explica la fisiopatología de ambas: TGF-β por tensión en la hipertrófica e IL-3/4 y TGF-β1 de queratinocitos en el queloide",
     "puntos": 0.5,
     "claves": [
-     "TGF-β",
-     "IL-3",
-     "queratinocitos",
-     "miofibroblastos"
+     "TGF",
+     "IL 3",
+     "queratinocit",
+     "miofibroblast"
     ]
    },
    {
     "elemento": "Establece el diagnóstico de queloide en la paciente",
     "puntos": 0.25,
     "claves": [
-     "rebasa la incisión",
-     "corresponde a un queloide"
+     "queloide",
+     "rebasa"
     ]
    },
    {

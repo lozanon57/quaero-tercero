@@ -631,7 +631,7 @@
   "conceptos_clave": [
    "anatomía",
    "dolor",
-   "infecciones",
+   "infecci",
    "hemorragia",
    "quirófano"
   ],
@@ -664,8 +664,8 @@
   ],
   "conceptos_clave": [
    "patología",
-   "tratamiento fundamental",
-   "quirúrgico"
+   "tratamiento",
+   "quirúrgic"
   ],
   "max_palabras": 20,
   "explanation": "La clase distingue dos acepciones. Cirugía, en sentido técnico, son las técnicas de tratamiento de ciertas enfermedades que se realizan por acción directa de la mano o con prolongaciones instrumentales de ella. Ciencia Quirúrgica, en cambio, equivale a Patología Quirúrgica: la parte de la Patología que se encarga del estudio de las enfermedades cuyo tratamiento fundamental es quirúrgico. El criterio que delimita el campo no es la técnica ni el órgano afectado, sino que la cirugía sea el tratamiento principal de la enfermedad. Por eso la clase deja abierta la pregunta de dónde encuadrar las técnicas intervencionistas, que tratan con instrumentos sin ser una operación clásica. Sobre esta base se construye después la definición de Fisiopatología Quirúrgica como parte de la Patología Quirúrgica. Se considera acertada la respuesta que sitúe la Patología Quirúrgica dentro de la Patología y la defina por el tratamiento fundamentalmente quirúrgico de las enfermedades que estudia.",
@@ -695,7 +695,7 @@
    "razonamiento desde casos que no cubren la totalidad; la conclusión no es cierta sino probable"
   ],
   "conceptos_clave": [
-   "casos",
+   "caso",
    "probable"
   ],
   "max_palabras": 20,
@@ -804,8 +804,7 @@
     "elemento": "Aplica el razonamiento al caso: la serie favorable no demuestra la seguridad y una fuga bastaría para refutar la hipótesis",
     "puntos": 0.5,
     "claves": [
-     "veinte animales",
-     "provisionalmente",
+     "provisional",
      "fuga"
     ]
    }

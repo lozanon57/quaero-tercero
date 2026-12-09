@@ -14,7 +14,7 @@
    },
    {
     "id": "B",
-    "text": "Dos o más lesiones graves en regiones distintas, al menos una con riesgo vital"
+    "text": "Lesiones graves en dos o más regiones, al menos una con riesgo vital"
    },
    {
     "id": "C",
@@ -22,7 +22,7 @@
    },
    {
     "id": "D",
-    "text": "Una única lesión con riesgo vital inmediato en cualquier región"
+    "text": "Una única lesión con riesgo vital inmediato en cualquier región del cuerpo"
    }
   ],
   "correct_answer": "B",
@@ -506,7 +506,7 @@
    },
    {
     "id": "B",
-    "text": "Sondar con una sonda de Foley de pequeño calibre"
+    "text": "Sondar con una sonda de Foley de pequeño calibre y bien lubricada"
    },
    {
     "id": "C",

@@ -559,7 +559,7 @@
    }
   ],
   "correct_answer": "C",
-  "explanation": "Entre los problemas que comprometen la vía aérea y la ventilación del gran quemado, la clase enumera la lesión por inhalación, la intoxicación por monóxido de carbono, la obstrucción de la vía aérea superior, que puede aparecer hasta después de 24 horas por edema y necrosis de la mucosa, y la lesión pulmonar por los agentes químicos tóxicos del humo, que es la causa más frecuente de infección en el quemado en forma de neumonía. Opción A: la bacteriemia por catéter tampoco se señala como la más frecuente. Opción B: la excisión precoz de escaras e injertos precoces se hace precisamente para disminuir el riesgo de infección. Opción C: es correcta. Opción D: la sinusitis no se menciona. Punto de enseñanza: La lesión pulmonar por los tóxicos del humo hace de la neumonía la causa más frecuente de infección en el quemado.",
+  "explanation": "Entre los problemas que comprometen la vía aérea y la ventilación del gran quemado, la clase enumera la lesión por inhalación, la intoxicación por monóxido de carbono, la obstrucción de la vía aérea superior, que puede aparecer hasta después de 24 horas por edema y necrosis de la mucosa, y la lesión pulmonar por los agentes químicos tóxicos del humo, que es la causa más frecuente de infección en el quemado en forma de neumonía. Opción A: la clase no señala la bacteriemia por catéter como la causa más frecuente de infección en el quemado. Opción B: la excisión precoz de escaras e injertos precoces se hace precisamente para disminuir el riesgo de infección. Opción C: es correcta. Opción D: la sinusitis no se menciona. Punto de enseñanza: La lesión pulmonar por los tóxicos del humo hace de la neumonía la causa más frecuente de infección en el quemado.",
   "teaching_point": "La lesión pulmonar por los tóxicos del humo hace de la neumonía la causa más frecuente de infección en el quemado.",
   "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de lesiones térmicas",
   "fuente_clase": {
@@ -629,9 +629,9 @@
    "Es seca, blanquecina cérea y forma escara"
   ],
   "conceptos_clave": [
-   "escaras",
+   "escara",
    "seca",
-   "blanco céreo"
+   "blanco"
   ],
   "max_palabras": 20,
   "explanation": "La clase divide las quemaduras de segundo grado en superficiales y profundas según su aspecto. Las superficiales presentan edema y ampollas, son exudativas y muy dolorosas, porque conservan las terminaciones nerviosas de la dermis. Las profundas forman escaras, son secas y tienen un color blanco céreo, ya que la lesión alcanza capas más profundas de la dermis. Distinguirlas importa porque la profundidad sirve para evaluar la gravedad, establecer el plan de tratamiento y predecir el resultado funcional y cosmético; las profundas se benefician de la excisión precoz de las escaras y de injertos precoces. En el extremo están las de tercer grado o espesor total, de color oscuro como el cuero e indoloras, y en el otro las de primer grado, que solo afectan a la epidermis. Se considera acertada la respuesta que recoja la escara, el aspecto seco y el color blanco céreo.",
@@ -662,8 +662,8 @@
    "Mantener una diuresis horaria de 30-50 ml, con sonda urinaria para medirla"
   ],
   "conceptos_clave": [
-   "diuresis",
    "30",
+   "50",
    "sonda"
   ],
   "max_palabras": 20,
@@ -695,9 +695,7 @@
    "Efecto térmico que quema y efecto de neuroestimulación que tetaniza el músculo y puede causar fibrilación"
   ],
   "conceptos_clave": [
-   "térmicos",
-   "Joule",
-   "neuroestimulación",
+   "térmico",
    "fibrilación"
   ],
   "max_palabras": 20,
@@ -729,9 +727,9 @@
    "Sistémicos profilácticos: no de entrada. Tópicos: únicamente en las quemaduras profundas"
   ],
   "conceptos_clave": [
-   "sistémicos",
-   "tópicos",
-   "profundas"
+   "sistémico",
+   "tópico",
+   "profunda"
   ],
   "max_palabras": 20,
   "explanation": "El quemado tiene un riesgo elevado de infección porque pierde la barrera cutánea, pero la clase es clara en que los antibióticos sistémicos profilácticos no están indicados inicialmente, ya que no previenen la infección y seleccionan resistencias. Los antibióticos tópicos solo se suelen emplear en las quemaduras profundas. La prevención de la infección se apoya en otras medidas: los cuidados locales, la excisión precoz de las escaras y los injertos precoces, que reducen el riesgo de infección, y la inmunización antitetánica. Además, la causa más frecuente de infección en el quemado no es la herida, sino la neumonía por la lesión pulmonar que producen los tóxicos del humo, que se tratará con antibióticos cuando aparezca. Se considera acertada la respuesta que recoja que los sistémicos profilácticos no están indicados de entrada y que los tópicos se reservan para las quemaduras profundas.",

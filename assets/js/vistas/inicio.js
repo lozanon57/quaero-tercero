@@ -11,7 +11,7 @@
  * declarado del proyecto es reducir la ansiedad, y eso empieza por cómo se
  * enseña el propio progreso.
  */
-import { h, crudo, render, alPulsar, diasHasta, esc, nuevaVista } from '../ui.js'
+import { h, crudo, render, alPulsar, diasHasta, esc, nuevaVista, confirmar } from '../ui.js'
 import { CONFIG, FASE_CALIBRACION, SOLO_EXAMEN } from '../config.js'
 import { inventario, regimenDificultad } from '../banco.js'
 import { db } from '../db.js'
@@ -101,7 +101,7 @@ export async function vistaInicio(destino, { onEmpezar, onSimulacro }) {
              ${g.aciertos + g.fallos} corregidas · ${g.temasEmpezados} de
              ${disponibles.length} temas empezados${
                g.temasTerminados ? `, ${g.temasTerminados} completos` : ''
-             }.</p>`
+             }. <button class="sutil pequeno peligro" id="de-cero">Borrar mi progreso y empezar de cero</button></p>`
           : `<h1>Empieza por donde quieras</h1>
              <p>Hay <strong>${g.total} preguntas</strong> repartidas por los
              ${disponibles.length} temas del programa. Cada una lleva su explicación: por qué esa
@@ -123,28 +123,28 @@ export async function vistaInicio(destino, { onEmpezar, onSimulacro }) {
         <summary>Preparar una tanda a medida</summary>
 
         <div class="campo">
-          <label>Modo</label>
-          <div class="rejilla dos" id="modos">
+          <p class="rotulo-campo" id="lbl-modo">Modo</p>
+          <div class="rejilla dos" id="modos" role="group" aria-labelledby="lbl-modo">
             <button type="button" class="opcion elegida" data-modo="${MODOS.ESTUDIO}">
               <span class="letra">E</span>
               <span><strong>Estudio</strong><br>
-                <small>Corrige al momento y enseña la explicación antes de pasar.</small>
+                <small>Eliges, compruebas y ves la explicación antes de pasar. Sin penalización ni reloj.</small>
               </span>
             </button>
             <button type="button" class="opcion" data-modo="${MODOS.EXAMEN}">
-              <span class="letra">X</span>
+              <span class="letra">Ex</span>
               <span><strong>Examen</strong><br>
                 <small>Sin corrección hasta el final${
-                  penaliza ? `, con ${String(reglasTest.fallo).replace('.', ',')} por fallo` : '; los fallos no restan'
-                }, como en el examen real.</small>
+                  penaliza ? `, con ${String(reglasTest.fallo).replace('.', ',').replace('-', '−')} por fallo` : '; los fallos no restan'
+                }, máximo ${reglasTest.maxBlanco} en blanco por cada ${reglasTest.n} y reloj proporcional, como en el examen real.</small>
               </span>
             </button>
           </div>
         </div>
 
         <div class="campo" ${variosFormatos ? '' : 'hidden'}>
-          <label>Formato</label>
-          <div class="fila" id="formatos">
+          <p class="rotulo-campo" id="lbl-formato">Formato</p>
+          <div class="fila" id="formatos" role="group" aria-labelledby="lbl-formato">
             <button type="button" class="pequeno" data-formato="test">Test (${totalTest})</button>
             <button type="button" class="pequeno" data-formato="corta">Cortas (${totalCorta})</button>
             <button type="button" class="pequeno" data-formato="larga">Largas (${totalLarga})</button>
@@ -153,8 +153,8 @@ export async function vistaInicio(destino, { onEmpezar, onSimulacro }) {
         </div>
 
         <div class="campo">
-          <label>Número de preguntas</label>
-          <div class="fila" id="longitudes">
+          <p class="rotulo-campo" id="lbl-n">Número de preguntas</p>
+          <div class="fila" id="longitudes" role="group" aria-labelledby="lbl-n">
             ${crudo(
               LONGITUDES.map((n) => `<button type="button" class="pequeno" data-n="${n}">${n}</button>`).join(''),
             )}
@@ -173,12 +173,12 @@ export async function vistaInicio(destino, { onEmpezar, onSimulacro }) {
 
         <div class="campo">
           <div class="fila" style="margin-bottom:.5rem">
-            <label style="margin:0">Temas</label>
+            <p class="rotulo-campo" id="lbl-temas" style="margin:0">Temas</p>
             <button type="button" class="sutil pequeno" id="todos">Todos</button>
             <button type="button" class="sutil pequeno" id="ninguno">Ninguno</button>
             <button type="button" class="sutil pequeno" id="flojos">Donde fallo más</button>
           </div>
-          <div class="lista-temas" id="temas">
+          <div class="lista-temas" id="temas" role="group" aria-labelledby="lbl-temas">
             ${crudo(
               filas
                 .map(
@@ -209,8 +209,10 @@ export async function vistaInicio(destino, { onEmpezar, onSimulacro }) {
         <span class="ayuda">Dos horas</span>
       </div>
       <p style="color:var(--tinta-suave)">
-        La estructura exacta del examen: 70 preguntas de test con penalización, 15 cortas de
-        20 palabras y 5 largas de 350, repartidas por todo el temario.
+        La estructura exacta del examen, repartida por todo el temario: 70 preguntas de test
+        (+1 por acierto, −0,33 por fallo, 0 en blanco y como mucho 14 en blanco), 15 cortas de
+        hasta 20 palabras (1 punto cada una) y 5 largas de hasta 350 palabras (3 puntos cada una).
+        Se aprueba con 50 de 100. Las largas te las puntúas tú al final con la rúbrica.
       </p>
       <button id="simulacro" ${disponibles.length < 5 ? 'disabled' : ''}>Hacer el simulacro</button>
       ${crudo(
@@ -222,8 +224,8 @@ export async function vistaInicio(destino, { onEmpezar, onSimulacro }) {
              sale de él: nadie más lo ve. Si cambias de móvil o borras los datos del navegador,
              empiezas de cero.</p>
              <p class="ayuda">Preguntas elaboradas por el Prof. Pablo Lozano Lominchar con ayuda de
-             inteligencia artificial a partir de las clases de la asignatura. Aun así puede haber
-             algún error: ante la duda, manda la clase.</p>`
+             inteligencia artificial a partir de las clases de la asignatura, pendientes de revisión
+             por el profesorado. Puede haber algún error: ante la duda, manda la clase.</p>`
           : '',
       )}
       ${crudo(
@@ -327,9 +329,14 @@ export async function vistaInicio(destino, { onEmpezar, onSimulacro }) {
   })
   alPulsar(nodo, '#flojos', () => {
     const ordenados = disponibles
-      .map((t) => ({ n: t.n, tasa: t.acierto === null ? 1 : 1 - t.acierto }))
+      .filter((t) => t.acierto !== null)
+      .map((t) => ({ n: t.n, tasa: 1 - t.acierto }))
       .sort((a, b) => b.tasa - a.tasa)
       .slice(0, 6)
+    if (!ordenados.length) {
+      nodo.querySelector('#resumen-seleccion').textContent = 'Aún no hay temas corregidos: responde alguno primero'
+      return
+    }
     elegidos.clear()
     ordenados.forEach((t) => elegidos.add(t.n))
     pintarTemas()
@@ -337,6 +344,15 @@ export async function vistaInicio(destino, { onEmpezar, onSimulacro }) {
 
   alPulsar(nodo, '#empezar', () => onEmpezar({ temas: [...elegidos], formato, n, modo, adaptar }))
   alPulsar(nodo, '#simulacro', () => onSimulacro(disponibles.map((t) => t.n)))
+  alPulsar(nodo, '#de-cero', async () => {
+    const ok = await confirmar(
+      `Se borran todas tus respuestas (${g.hechas}) de todos los temas. Las preguntas marcadas para repasar se conservan. No se puede deshacer.`,
+      { si: 'Borrar todo', no: 'Cancelar' },
+    )
+    if (!ok) return
+    await capa.borrarProgreso()
+    await vistaInicio(destino, { onEmpezar, onSimulacro })
+  })
 
   elegirUno('#modos', nodo.querySelector(`[data-modo="${modo}"]`))
   elegirUno('#formatos', nodo.querySelector(`[data-formato="${formato}"]`))

@@ -630,9 +630,9 @@
    "Granuloma infeccioso, granuloma por cuerpo extraño y granuloma inmunológico, por ejemplo tuberculosis, suturas y sarcoidosis"
   ],
   "conceptos_clave": [
-   "infeccioso",
-   "cuerpo extraño",
-   "inmunológico"
+   "infecci",
+   "extrañ",
+   "inmun"
   ],
   "max_palabras": 20,
   "explanation": "El granuloma es una forma especial de inflamación crónica en la que los macrófagos activados se transforman en células epitelioides y se agrupan rodeados de linfocitos. La clase lo clasifica según la causa en tres tipos. El granuloma infeccioso aparece en la tuberculosis, la lepra y las micosis. El granuloma por cuerpo extraño se forma alrededor de suturas o de material quirúrgico no absorbible, y es el que el cirujano encuentra al biopsiar un nódulo en una cicatriz antigua. El granuloma inmunológico es el de la sarcoidosis y la enfermedad de Crohn. Los tres comparten la misma organización histológica: células epitelioides, células gigantes multinucleadas de tipo Langhans o de cuerpo extraño, corona de linfocitos T y, en fases tardías, fibrosis periférica. Se considera acertada la respuesta que recoja los tres tipos, infeccioso, por cuerpo extraño e inmunológico, aunque los ejemplos varíen.",
@@ -664,8 +664,8 @@
    "Más flujo sanguíneo (rubor y calor) y mayor permeabilidad de los vasos (tumor)"
   ],
   "conceptos_clave": [
-   "flujo sanguíneo",
-   "permeabilidad"
+   "rubor",
+   "permeab"
   ],
   "max_palabras": 20,
   "explanation": "La clase define la inflamación aguda como la respuesta local a una agresión o invasión microbiana y la caracteriza por dos fenómenos vasculares. El primero es la vasodilatación con aumento del flujo sanguíneo, responsable del rubor y del calor. El segundo es el aumento de la permeabilidad vascular, que permite la extravasación de fluidos, con edema que se manifiesta como tumor, y de células de la inmunidad innata, sobre todo neutrófilos y macrófagos. Ambos fenómenos se ponen en marcha en gran parte por la histamina liberada por los mastocitos residentes. El dolor y la impotencia funcional completan los signos clásicos, pero no son fenómenos vasculares en sí mismos. Un error frecuente es citar solo la vasodilatación y olvidar el cambio de permeabilidad, que es lo que explica el edema. Se considera acertada la respuesta que recoja el aumento del flujo sanguíneo y el aumento de la permeabilidad vascular.",
@@ -697,9 +697,9 @@
    "Estrés oxidativo, proliferación celular, factores de crecimiento y fibrosis"
   ],
   "conceptos_clave": [
-   "estrés oxidativo",
-   "proliferación",
-   "factores de crecimiento",
+   "oxidativ",
+   "prolifera",
+   "crecimiento",
    "fibrosis"
   ],
   "max_palabras": 20,
@@ -732,9 +732,9 @@
    "B producen anticuerpos de la inmunidad humoral y T realizan citotoxicidad"
   ],
   "conceptos_clave": [
-   "anticuerpos",
+   "anticuerpo",
    "humoral",
-   "citotoxicidad"
+   "citotóx"
   ],
   "max_palabras": 20,
   "explanation": "La clase distingue la inmunidad innata, inespecífica y rápida, de la adaptativa, más lenta pero específica gracias a la diferenciación de los linfocitos. Los linfocitos B adquieren sus características en la médula ósea y producen anticuerpos que se secretan a la sangre y a la linfa, lo que constituye la inmunidad humoral. Los linfocitos T adquieren sus propiedades en el timo, son el 80 % de los linfocitos circulantes y atacan a las células infectadas por virus u hongos y a las células tumorales, realizando citotoxicidad contra ellas. Para que se active esta respuesta, las células presentadoras de antígeno, sobre todo las dendríticas y también los macrófagos, ponen en contacto el antígeno con los linfocitos. Un error frecuente es atribuir a los linfocitos T la producción de anticuerpos. Se considera acertada la respuesta que recoja que los B producen anticuerpos de la inmunidad humoral y que los T ejercen citotoxicidad.",
@@ -782,9 +782,9 @@
     "elemento": "Sitúa la primera línea: mastocitos con histamina y macrófagos con IL-1, IL-6 y TNF",
     "puntos": 0.5,
     "claves": [
-     "mastocitos",
+     "mastocit",
      "histamina",
-     "macrófagos",
+     "macrófag",
      "TNF"
     ]
    },
@@ -793,8 +793,8 @@
     "puntos": 0.5,
     "claves": [
      "rodamiento",
-     "extravasación",
-     "proteasas",
+     "extravasa",
+     "proteasa",
      "pus"
     ]
    },
@@ -803,7 +803,7 @@
     "puntos": 0.5,
     "claves": [
      "PAMP",
-     "receptores tipo Toll",
+     "Toll",
      "adaptativa"
     ]
    },

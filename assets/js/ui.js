@@ -159,3 +159,39 @@ export function descargarCSV(nombre, filas) {
   a.remove()
   URL.revokeObjectURL(url)
 }
+
+/**
+ * La explicación de una pregunta, en párrafos: introducción, una por opción en
+ * orden A-D y el punto de enseñanza en su caja. Antes era un bloque de 150
+ * palabras con el punto de enseñanza repetido debajo.
+ */
+export function explicacionHTML(p) {
+  const tp = String(p.teaching_point ?? '').trim()
+  let texto = String(p.explanation ?? '')
+  const punto = texto.match(/\s*Punto de enseñanza:\s*([\s\S]*)$/)
+  texto = texto.replace(/\s*Punto de enseñanza:[\s\S]*$/, '')
+  const perla = tp || punto?.[1]?.trim() || ''
+  const orden = (t) => {
+    const m = t.match(/^Opci[oó]n ([A-E]):/)
+    return m ? m.index + m[1].charCodeAt(0) : 0
+  }
+  const parrafos = texto
+    .split(/\s(?=Opci[oó]n [A-E]:)/)
+    .map((t) => t.trim())
+    .filter(Boolean)
+    .sort((a, b) => orden(a) - orden(b))
+    .map((t) => {
+      const m = t.match(/^(Opci[oó]n [A-E]:)([\s\S]*)$/)
+      return m ? `<p><strong>${esc(m[1])}</strong>${esc(m[2])}</p>` : `<p>${esc(t)}</p>`
+    })
+    .join('')
+  return parrafos + (perla ? `<div class="perla"><strong>Punto de enseñanza.</strong> ${esc(perla)}</div>` : '')
+}
+
+/** Lee un mensaje al lector de pantalla por la región viva de index.html. */
+export function anunciar(texto) {
+  const r = document.querySelector('#anuncio')
+  if (!r) return
+  r.textContent = ''
+  setTimeout(() => { r.textContent = texto }, 30)
+}

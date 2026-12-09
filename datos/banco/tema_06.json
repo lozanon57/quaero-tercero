@@ -334,7 +334,7 @@
   "formato": "test",
   "categoria": "caso_clinico",
   "difficulty": "intermedia",
-  "stem": "Mujer de 45 años, jardinera, con una herida punzante en la mano por un rastrillo con tierra; no hay gran destrucción tisular. Recibió 3 dosis de vacuna antitetánica y la última hace 7 años. Según la tabla de la clase, ¿qué profilaxis le corresponde?",
+  "stem": "Mujer de 45 años, jardinera, con una herida punzante en la mano por un rastrillo manchado de tierra; no hay gran contaminación ni tejido desvitalizado. Recibió 3 dosis de vacuna antitetánica y la última hace 7 años. Según la tabla de la clase, ¿qué profilaxis le corresponde?",
   "options": [
    {
     "id": "A",
@@ -630,9 +630,9 @@
    "Características de la herida, número de dosis de vacuna y tiempo desde la última dosis"
   ],
   "conceptos_clave": [
-   "tetanígeno",
+   "herida",
    "dosis",
-   "última dosis"
+   "última"
   ],
   "max_palabras": 20,
   "explanation": "La clase resume la profilaxis antitetánica en tres preguntas que hay que hacerse ante toda herida. La primera es si la herida tiene o no riesgo tetanígeno: una herida limpia no precisa inmunoglobulina, mientras que las heridas punzantes, contaminadas con tierra o cuerpos extraños, con tejido desvitalizado, las mordeduras o las fracturas abiertas sí lo tienen. La segunda es cuántas dosis de vacuna ha recibido el paciente, porque la tabla separa a los no vacunados o con menos de tres dosis de los que tienen tres o cuatro y de los que tienen cinco o más. La tercera es el tiempo transcurrido desde la última dosis, que decide si hace falta un recuerdo con Td. Solo combinando los tres datos se puede leer la tabla de actuación. Se considera acertada la respuesta que recoja el riesgo tetanígeno de la herida, el número de dosis previas y el tiempo desde la última dosis.",
@@ -697,8 +697,8 @@
   ],
   "conceptos_clave": [
    "12",
-   "cuerpos extraños",
-   "contaminación"
+   "extrañ",
+   "contamin"
   ],
   "max_palabras": 20,
   "explanation": "El éxito del tratamiento de una herida depende de una técnica meticulosa, del conocimiento de su bacteriología y de un seguimiento atento, y cerrar una herida que va a infectarse es uno de los errores más frecuentes. La clase enumera como contraindicaciones de la sutura primaria las heridas de más de 12 horas de evolución, las infectadas, las contaminadas por cuerpos extraños como virutas o tierra, las que presentan severa atrición con contaminación telúrica, como las de asta de toro o arma de fuego, y aquellas en las que se presume una contaminación importante, como las mordeduras o las producidas en un medio séptico. En estos casos se deja la herida abierta para un cierre por segunda intención o diferido. Se considera acertada la respuesta que recoja el límite de las 12 horas, la presencia de cuerpos extraños y la contaminación importante, con o sin infección establecida.",
@@ -762,8 +762,8 @@
     "elemento": "Valora la situación anatómica de la herida: afectación ósea, articular, nerviosa o tendinosa y vascular",
     "puntos": 0.5,
     "claves": [
-     "ósea",
-     "nerviosa",
+     "articular",
+     "nervi",
      "vascular"
     ]
    },
@@ -781,7 +781,7 @@
     "puntos": 0.5,
     "claves": [
      "desbridamiento",
-     "tejido desvitalizado",
+     "desvitaliz",
      "quirúrgico"
     ]
    },
@@ -789,7 +789,7 @@
     "elemento": "Contraindica la sutura primaria (más de 12 horas, contaminación telúrica) y propone cierre por segunda o tercera intención, describiendo ambos",
     "puntos": 0.75,
     "claves": [
-     "12 horas",
+     "12",
      "telúrica",
      "segunda intención",
      "tercera intención"
@@ -802,14 +802,14 @@
      "tetanígena",
      "Td",
      "IGT",
-     "lugar diferente"
+     "lugar"
     ]
    },
    {
     "elemento": "Ajusta la IGT a 500 UI por alto riesgo de contaminación y recuerda que su protección dura como máximo 4 semanas",
     "puntos": 0.25,
     "claves": [
-     "500 UI",
+     "500",
      "4 semanas"
     ]
    }

@@ -6,7 +6,7 @@
  * justo al revés de lo que hace falta — lo que más enseña de una tanda es
  * releer las que fallaste, y releerlas sabiendo qué contestaste tú.
  */
-import { h, crudo, render, alPulsar, esc, nuevaVista } from '../ui.js'
+import { h, crudo, render, alPulsar, esc, nuevaVista, confirmar, explicacionHTML } from '../ui.js'
 import { cargarTemaAlumno, cargarTemario } from '../banco.js'
 import { db } from '../db.js'
 import { MODOS } from '../quiz.js'
@@ -34,7 +34,7 @@ function claveDe(p) {
   return esc(p.respuesta_modelo ?? '—')
 }
 
-function filaHecha(p, intento) {
+export function filaHecha(p, intento, { primero = null, marcada = false } = {}) {
   const ok = intento.correcto === true
   const sinCorregir = intento.correcto === null || intento.correcto === undefined
   const marca = sinCorregir
@@ -47,19 +47,20 @@ function filaHecha(p, intento) {
     <summary>
       ${marca}
       <span class="resumen">${esc(p.stem ?? '')}</span>
+      ${marcada ? '<span class="pildora aviso" title="Marcada para repasar">☆ marcada</span>' : ''}
+      ${primero?.correcto === false && ok ? '<span class="pildora">fallada a la primera</span>' : ''}
       <span class="pildora">${esc(FORMATO[p.formato] ?? p.formato)}</span>
     </summary>
     <div class="detalle">
       <p class="enunciado">${esc(p.stem ?? '')}</p>
       <dl class="cotejo">
-        <dt>Contestaste</dt><dd class="${ok ? 'ac' : 'fa'}">${respuestaDada(p, intento)}</dd>
+        <dt>Contestaste</dt><dd class="${sinCorregir ? '' : ok ? 'ac' : 'fa'}">${respuestaDada(p, intento)}</dd>
         <dt>${p.formato === 'test' ? 'La respuesta era' : 'Respuesta de referencia'}</dt>
         <dd>${claveDe(p)}</dd>
       </dl>
       <div class="explicacion">
         <h3>Explicación</h3>
-        <p>${esc(p.explanation ?? '')}</p>
-        ${p.teaching_point ? `<div class="perla">${esc(p.teaching_point)}</div>` : ''}
+        ${explicacionHTML(p)}
       </div>
     </div>
   </details>`
@@ -78,21 +79,32 @@ export async function vistaTema(destino, n, { onPracticar, onVolver }) {
   render(destino, h`<div class="vacio">Cargando el tema…</div>`)
 
   const capa = await db()
-  const [preguntas, temario, intentos] = await Promise.all([
+  const [preguntas, temario, intentos, marcadasTodas] = await Promise.all([
     cargarTemaAlumno(n),
     cargarTemario().catch(() => ({ temas: [] })),
     capa.misIntentos().catch(() => []),
+    capa.misMarcadas?.().catch(() => []) ?? [],
   ])
   const meta = (temario.temas ?? []).find((t) => t.n === n) ?? { n, titulo: `Tema ${n}` }
 
-  // Primer intento de cada pregunta: es el que cuenta y el que se enseña.
+  // El primer intento da la cifra de aciertos (repetir lo ya explicado no la
+  // infla); el último da el estado de cada pregunta, para que lo que se fallo
+  // y luego se acierta deje de pedir repaso. Lo dejado en blanco no cuenta.
   const primeros = new Map()
-  for (const i of intentos) if (!primeros.has(i.pregunta_id)) primeros.set(i.pregunta_id, i)
+  const ultimos = new Map()
+  for (const i of intentos) {
+    if (i.en_blanco) continue
+    if (!primeros.has(i.pregunta_id)) primeros.set(i.pregunta_id, i)
+    ultimos.set(i.pregunta_id, i)
+  }
+  const idsMarcadas = new Set((marcadasTodas ?? []).map((m) => m.pregunta_id))
 
   const hechas = preguntas.filter((p) => primeros.has(p.id))
   const pendientes = preguntas.filter((p) => !primeros.has(p.id))
   const aciertos = hechas.filter((p) => primeros.get(p.id).correcto === true).length
   const fallos = hechas.filter((p) => primeros.get(p.id).correcto === false).length
+  const porRepasar = hechas.filter((p) => ultimos.get(p.id).correcto === false)
+  const marcadas = preguntas.filter((p) => idsMarcadas.has(p.id))
 
   const nodo = render(
     destino,
@@ -109,7 +121,7 @@ export async function vistaTema(destino, n, { onPracticar, onVolver }) {
         <div class="cifra"><span class="numero">${pendientes.length}</span><span>pendientes</span></div>
         <div class="cifra"><span class="numero">${aciertos}<i class="barra-cifra">/</i>${
           aciertos + fallos
-        }</span><span>aciertos</span></div>
+        }</span><span>aciertos a la primera</span></div>
       </div>
 
       <div class="fila" style="margin-top:1.4rem">
@@ -117,11 +129,23 @@ export async function vistaTema(destino, n, { onPracticar, onVolver }) {
           ${pendientes.length ? `Practicar ${Math.min(POR_TANDA, pendientes.length)} que faltan` : 'No queda ninguna'}
         </button>
         ${crudo(
-          fallos
-            ? `<button id="repasar-fallos">Repasar las ${fallos} falladas</button>`
+          porRepasar.length
+            ? `<button id="repasar-fallos">Repasar ${porRepasar.length === 1 ? 'la fallada' : `las ${porRepasar.length} falladas`}</button>`
+            : '',
+        )}
+        ${crudo(
+          marcadas.length
+            ? `<button id="repasar-marcadas">Repasar ${marcadas.length === 1 ? 'la marcada' : `las ${marcadas.length} marcadas`}</button>`
             : '',
         )}
       </div>
+      ${crudo(
+        hechas.length
+          ? `<p class="ayuda" style="margin-top:1rem">
+               <button class="sutil pequeno peligro" id="borrar-tema">Borrar mi progreso de este tema</button>
+             </p>`
+          : '',
+      )}
     </section>
 
     <section class="tarjeta">
@@ -131,7 +155,9 @@ export async function vistaTema(destino, n, { onPracticar, onVolver }) {
       </div>
       ${crudo(
         hechas.length
-          ? `<div class="preguntas">${hechas.map((p) => filaHecha(p, primeros.get(p.id))).join('')}</div>`
+          ? `<div class="preguntas">${hechas
+              .map((p) => filaHecha(p, ultimos.get(p.id), { primero: primeros.get(p.id), marcada: idsMarcadas.has(p.id) }))
+              .join('')}</div>`
           : '<p class="ayuda">Todavía ninguna. En cuanto respondas alguna aparece aquí con tu respuesta y la explicación.</p>',
       )}
     </section>
@@ -160,10 +186,18 @@ export async function vistaTema(destino, n, { onPracticar, onVolver }) {
     }),
   )
   alPulsar(nodo, '#repasar-fallos', () =>
-    onPracticar({
-      preguntas: hechas.filter((p) => primeros.get(p.id).correcto === false),
-      temas: [n],
-      modo: MODOS.ESTUDIO,
-    }),
+    onPracticar({ preguntas: porRepasar, temas: [n], modo: MODOS.ESTUDIO }),
   )
+  alPulsar(nodo, '#repasar-marcadas', () =>
+    onPracticar({ preguntas: marcadas, temas: [n], modo: MODOS.ESTUDIO }),
+  )
+  alPulsar(nodo, '#borrar-tema', async () => {
+    const ok = await confirmar(
+      `Se borran tus respuestas del tema ${n} (${hechas.length}) y vuelve a quedar sin empezar. No se puede deshacer.`,
+      { si: 'Borrar', no: 'Cancelar' },
+    )
+    if (!ok) return
+    await capa.borrarProgreso({ tema: n })
+    await vistaTema(destino, n, { onPracticar, onVolver })
+  })
 }

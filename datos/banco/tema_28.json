@@ -267,11 +267,11 @@
    },
    {
     "id": "C",
-    "text": "Amplificación del gen HER2"
+    "text": "Amplificación del gen HER2 en el cromosoma 17"
    },
    {
     "id": "D",
-    "text": "Mutación germinal de TP53"
+    "text": "Mutación germinal de TP53 en el cromosoma 17"
    }
   ],
   "correct_answer": "A",

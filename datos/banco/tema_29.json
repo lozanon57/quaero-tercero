@@ -785,7 +785,7 @@
     "claves": [
      "excisional",
      "margen estrecho",
-     "1-3 mm"
+     "3 mm"
     ]
    },
    {
@@ -802,8 +802,8 @@
     "puntos": 0.5,
     "claves": [
      "in situ",
-     "0,5-1 cm",
-     "1-2 cm",
+     "0,5",
+     "1 cm",
      "2 cm"
     ]
    },
