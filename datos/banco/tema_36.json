@@ -1,0 +1,677 @@
+[
+ {
+  "id": "T36-M001",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "La clase clasifica los riesgos laborales del personal de quirófano en biológicos, químicos y físicos. ¿Cuál de las siguientes exposiciones se incluye entre los riesgos químicos?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Los desinfectantes irritantes como el glutaraldehído"
+   },
+   {
+    "id": "B",
+    "text": "Los accidentes con agujas y otro material cortopunzante"
+   },
+   {
+    "id": "C",
+    "text": "La radiación ionizante de la radioscopia intraoperatoria"
+   },
+   {
+    "id": "D",
+    "text": "El ruido y la vibración de los equipos"
+   },
+   {
+    "id": "E",
+    "text": "Las caídas por suelos mojados o cables"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La diapositiva sobre los riesgos para el personal agrupa las exposiciones en tres bloques. Los biológicos incluyen la exposición a sangre y fluidos por accidentes cortopunzantes, los aerosoles y salpicaduras y las infecciones como hepatitis B o C y VIH. Los químicos incluyen los anestésicos inhalatorios que escapan del circuito, los desinfectantes irritantes como el glutaraldehído o el formaldehído, el láser y el humo quirúrgico. Los físicos incluyen la radiación ionizante, el ruido, la vibración, la fatiga postural, el riesgo eléctrico y las caídas. Opción A: es correcta; el glutaraldehído es un desinfectante irritante y se clasifica como riesgo químico. Opción B: el accidente cortopunzante es un riesgo biológico. Opción C: la radiación ionizante es un riesgo físico. Opción D: el ruido y la vibración son riesgos físicos. Opción E: las caídas por suelos mojados o cables también son riesgos físicos. Punto de enseñanza: Riesgos del personal: biológicos (sangre, cortopunzantes), químicos (gases, desinfectantes, humo, láser) y físicos (radiación, ruido, electricidad, caídas).",
+  "teaching_point": "Riesgos del personal: biológicos (sangre, cortopunzantes), químicos (gases, desinfectantes, humo, láser) y físicos (radiación, ruido, electricidad, caídas).",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 4
+  },
+  "tags": [
+   "riesgos laborales",
+   "riesgo químico",
+   "personal de quirófano"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M002",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Entre los fallos de organización del quirófano, la clase cita la cirugía en el lado equivocado como ejemplo de «never event». ¿Qué herramienta propone la clase para prevenir este tipo de errores?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La declaración obligatoria de errores al juzgado"
+   },
+   {
+    "id": "B",
+    "text": "La rotación diaria del personal de enfermería"
+   },
+   {
+    "id": "C",
+    "text": "La resonancia magnética sistemática al terminar"
+   },
+   {
+    "id": "D",
+    "text": "La lista de verificación quirúrgica de la OMS"
+   },
+   {
+    "id": "E",
+    "text": "La firma del consentimiento informado por duplicado"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La diapositiva sobre la organización del quirófano recoge cuatro fallos típicos: la falta de identificación del paciente, la cirugía en el lado equivocado (never events), la falta de verificación del material, con agujas y compresas olvidadas, y los errores en el momento de la profilaxis antibiótica. Frente a todos ellos propone como herramienta de prevención la lista de verificación de la OMS (WHO Surgical Safety Checklist). Opción A: la clase pide comunicar los errores a la organización para estudiarlos, no a un juzgado. Opción B: la rotación del personal no aparece como medida de prevención. Opción C: la resonancia sistemática no es una herramienta de prevención y la clase no la propone para ningún fallo de organización. Opción D: es correcta; la lista de verificación de la OMS es la herramienta que propone la clase. Opción E: el consentimiento es necesario, pero no evita por sí solo operar el lado equivocado. Punto de enseñanza: Identificación, lateralidad, recuento de material y momento del antibiótico se protegen con la lista de verificación quirúrgica de la OMS.",
+  "teaching_point": "Identificación, lateralidad, recuento de material y momento del antibiótico se protegen con la lista de verificación quirúrgica de la OMS.",
+  "guideline_ref": "Lista OMS de verificación de la seguridad de la cirugía (2009)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 5
+  },
+  "tags": [
+   "never events",
+   "lateralidad",
+   "lista de verificación"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M003",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En 1847, Ignaz Semmelweis observó que la fiebre puerperal era mucho más frecuente en unas salas de maternidad que en otras. ¿Qué observación le llevó a introducir el lavado de manos y qué resultado obtuvo?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Las salas con más partos al día tenían más fiebre; la mortalidad bajó a la mitad tras el cambio"
+   },
+   {
+    "id": "B",
+    "text": "Más fiebre en salas de médicos que hacían autopsias; la mortalidad cayó a menos del 2 %"
+   },
+   {
+    "id": "C",
+    "text": "Las salas con peor ventilación tenían más fiebre; la mortalidad bajó al 10 % al abrir ventanas"
+   },
+   {
+    "id": "D",
+    "text": "Las salas atendidas por comadronas tenían más fiebre; la mortalidad cayó al 5 %"
+   },
+   {
+    "id": "E",
+    "text": "Las salas con instrumental sin hervir tenían más fiebre; la mortalidad no cambió"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La clase sitúa a Semmelweis en el nacimiento de la antisepsia. Observó que la fiebre puerperal era mucho más frecuente en las salas atendidas por médicos que realizaban autopsias, atribuyó la infección a «partículas cadavéricas», en lo que fue un primer razonamiento microbiano anterior a Pasteur, e introdujo el lavado de manos. La mortalidad cayó del 18-20 % a menos del 2 %, pero fue ignorado y ridiculizado durante décadas. Opción A: la diferencia no dependía del número de partos y la caída fue mucho mayor que la mitad. Opción B: es correcta; recoge la observación y el resultado. Opción C: la ventilación corresponde a la teoría de los miasmas, no a su hallazgo. Opción D: invierte la observación; eran las salas de los médicos las que tenían más fiebre. Opción E: la esterilización del instrumental llegó después, con Bergmann. Punto de enseñanza: Semmelweis (1847): más fiebre puerperal en salas de médicos que hacían autopsias; con el lavado de manos la mortalidad bajó del 18-20 % a menos del 2 %.",
+  "teaching_point": "Semmelweis (1847): más fiebre puerperal en salas de médicos que hacían autopsias; con el lavado de manos la mortalidad bajó del 18-20 % a menos del 2 %.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 7
+  },
+  "tags": [
+   "Semmelweis",
+   "antisepsia",
+   "historia de la cirugía"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M004",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Joseph Lister, inspirado por los trabajos de Pasteur, estableció entre 1865 y 1870 las bases de la antisepsia quirúrgica moderna. ¿Qué sustancia utilizó para limpiar heridas, desinfectar instrumentos y vaporizar el quirófano?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hipoclorito sódico"
+   },
+   {
+    "id": "B",
+    "text": "Povidona yodada"
+   },
+   {
+    "id": "C",
+    "text": "Alcohol etílico"
+   },
+   {
+    "id": "D",
+    "text": "Vapor de agua a presión"
+   },
+   {
+    "id": "E",
+    "text": "Ácido carbólico (fenol)"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "Según la clase, Lister estableció que las infecciones quirúrgicas son causadas por gérmenes ambientales e introdujo el ácido carbólico, es decir, el fenol, para limpiar heridas, desinfectar el instrumental, lavarse las manos y vaporizarlo en el quirófano, lo que creó el quirófano antiséptico y redujo drásticamente la sepsis operatoria. Opción A: el hipoclorito no es la sustancia asociada a Lister en la clase. Opción B: la povidona yodada es un antiséptico moderno y no forma parte de esta etapa histórica. Opción C: el alcohol no es la sustancia que caracteriza la antisepsia de Lister. Opción D: el vapor a presión es la esterilización por autoclave que introdujo Bergmann en 1886, ya dentro de la asepsia. Opción E: es correcta; Lister utilizó el ácido carbólico o fenol. Punto de enseñanza: Lister (1865-1870): antisepsia quirúrgica con ácido carbólico (fenol) sobre heridas, instrumentos, manos y ambiente.",
+  "teaching_point": "Lister (1865-1870): antisepsia quirúrgica con ácido carbólico (fenol) sobre heridas, instrumentos, manos y ambiente.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 9
+  },
+  "tags": [
+   "Lister",
+   "fenol",
+   "antisepsia"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M005",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "extrema",
+  "stem": "Entre finales del siglo XIX y principios del XX se pasó de la antisepsia a la asepsia gracias a varias aportaciones concretas. Según la clase, ¿qué aportación corresponde a Johann von Mikulicz-Radecki?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La esterilización del instrumental con vapor en autoclave"
+   },
+   {
+    "id": "B",
+    "text": "Los guantes quirúrgicos de goma"
+   },
+   {
+    "id": "C",
+    "text": "La mascarilla quirúrgica y el lavado de manos reglado"
+   },
+   {
+    "id": "D",
+    "text": "Las primeras bandejas esterilizadoras para gasas y campos"
+   },
+   {
+    "id": "E",
+    "text": "La teoría microbiana de la putrefacción"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La clase atribuye a cada autor una pieza de la asepsia. Ernst von Bergmann (1886) introdujo la esterilización por vapor del instrumental en autoclave y el concepto moderno de material estéril. Schimmelbusch (década de 1890) diseñó las primeras bandejas esterilizadoras y métodos para gasas, campos y textiles, sistematizando la asepsia. Mikulicz-Radecki introdujo la mascarilla quirúrgica en 1897, desarrolló un lavado de manos más prolongado y reglado y estandarizó la colocación secuencial de guantes y batas estériles. Halsted (1890) introdujo los guantes de goma. Opción A: es la aportación de Bergmann. Opción B: es la de Halsted. Opción C: es correcta; la mascarilla y el lavado reglado son de Mikulicz. Opción D: corresponde a Schimmelbusch. Opción E: la teoría microbiana es de Pasteur. Punto de enseñanza: Bergmann autoclave, Schimmelbusch bandejas y textiles, Mikulicz mascarilla y lavado reglado, Halsted guantes de goma.",
+  "teaching_point": "Bergmann autoclave, Schimmelbusch bandejas y textiles, Mikulicz mascarilla y lavado reglado, Halsted guantes de goma.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 10
+  },
+  "tags": [
+   "asepsia",
+   "Mikulicz",
+   "historia de la cirugía"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M006",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Durante un seminario sobre la historia de la cirugía, un alumno afirma que antisepsia y asepsia son sinónimos y que pueden usarse indistintamente. Según la clase, ¿qué diferencia fundamental existe entre ambos conceptos?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La antisepsia busca destruir los gérmenes y la asepsia busca su ausencia"
+   },
+   {
+    "id": "B",
+    "text": "La antisepsia se aplica al instrumental y la asepsia solo a la piel"
+   },
+   {
+    "id": "C",
+    "text": "La asepsia es anterior a la antisepsia en la historia de la cirugía"
+   },
+   {
+    "id": "D",
+    "text": "La antisepsia usa calor y la asepsia emplea sustancias químicas"
+   },
+   {
+    "id": "E",
+    "text": "La asepsia elimina gérmenes de las heridas y la antisepsia del aire"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase define el paso de la antisepsia a la asepsia a finales del siglo XIX: la antisepsia busca destruir los gérmenes, como hacía Lister con el fenol, mientras que la asepsia busca la ausencia de gérmenes mediante material estéril, esterilización por vapor, ropa y guantes estériles y separación del entorno quirúrgico. Opción A: es correcta; recoge la definición de la diapositiva. Opción B: ambas filosofías se aplicaron tanto al instrumental como a la piel y al ambiente. Opción C: invierte la cronología; primero llegó la antisepsia (Lister, 1865-1870) y después la asepsia (Bergmann, Schimmelbusch, Mikulicz, Halsted). Opción D: también invierte los medios; la asepsia incorporó el calor del autoclave, mientras que la antisepsia de Lister era química. Opción E: no se corresponde con ninguna definición de la clase. Punto de enseñanza: Antisepsia: destruir los gérmenes; asepsia: impedir que estén, con material estéril y un entorno controlado.",
+  "teaching_point": "Antisepsia: destruir los gérmenes; asepsia: impedir que estén, con material estéril y un entorno controlado.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 10
+  },
+  "tags": [
+   "asepsia",
+   "antisepsia",
+   "conceptos"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M007",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 68 años al que se realiza una hemicolectomía con bisturí eléctrico monopolar. Al retirar los campos se descubre una quemadura en la cara posterior del muslo, justo donde se había colocado la placa neutra, que estaba parcialmente despegada. ¿Qué explica esta lesión?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La corriente pasa solo entre las dos ramas de la pinza"
+   },
+   {
+    "id": "B",
+    "text": "La onda de corte es pulsada y de alto voltaje"
+   },
+   {
+    "id": "C",
+    "text": "El generador emite la corriente por la placa hacia el lápiz"
+   },
+   {
+    "id": "D",
+    "text": "La quemadura se debe a la radiación del láser cercano"
+   },
+   {
+    "id": "E",
+    "text": "La corriente atraviesa el cuerpo y sale por la placa de retorno"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase explica el circuito del bisturí monopolar: la corriente sale del generador al activar el lápiz, atraviesa el cuerpo del paciente, sale por la placa neutra o de retorno, colocada en un muslo, el glúteo o la espalda, y vuelve al generador, cerrando el circuito. Si la placa está mal adherida, la superficie de salida se reduce, la corriente se concentra y puede quemar. Opción A: describe el bisturí bipolar, que no necesita placa. Opción B: la onda pulsada y de alto voltaje es la de coagulación; la de corte es continua y de bajo voltaje. Opción C: invierte el sentido del circuito; la corriente sale por el lápiz y vuelve por la placa. Opción D: en el caso no se usa láser. Opción E: es correcta; la placa es el punto de salida de la corriente y su mala colocación explica la quemadura. Punto de enseñanza: Monopolar: generador, lápiz, cuerpo del paciente, placa neutra y vuelta al generador; una placa mal adherida puede quemar.",
+  "teaching_point": "Monopolar: generador, lápiz, cuerpo del paciente, placa neutra y vuelta al generador; una placa mal adherida puede quemar.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 12
+  },
+  "tags": [
+   "bisturí monopolar",
+   "placa neutra",
+   "quemadura"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M008",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "Con el bisturí monopolar se puede trabajar en modo corte o en modo coagulación. Según la clase, ¿por qué el modo coagulación conlleva más riesgo de quemadura en los tejidos cercanos?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Usa onda continua de bajo voltaje que penetra más en profundidad"
+   },
+   {
+    "id": "B",
+    "text": "Usa onda pulsada de alto voltaje que produce arcos y dispersa el calor"
+   },
+   {
+    "id": "C",
+    "text": "Usa onda continua de alto voltaje que concentra el calor en la punta"
+   },
+   {
+    "id": "D",
+    "text": "Usa onda pulsada de bajo voltaje que necesita más tiempo de aplicación"
+   },
+   {
+    "id": "E",
+    "text": "Usa la misma onda que el corte, pero con la placa más alejada"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La clase detalla los dos modos del bisturí monopolar. En coagulación la onda es pulsada y de alto voltaje, produce arcos eléctricos y dispersión del calor, por lo que tiene más riesgo de quemadura en los tejidos cercanos. En corte la onda es continua y de bajo voltaje, con menos potencia, menos dispersión y menos riesgo de daño. En ambos casos la energía se concentra en la punta activa y alcanza temperaturas muy altas. Opción A: la onda continua de bajo voltaje corresponde al corte, que tiene menos riesgo. Opción B: es correcta; la onda pulsada de alto voltaje genera arcos y dispersa el calor. Opción C: mezcla las características; la onda continua no es la de alto voltaje. Opción D: la coagulación no es de bajo voltaje. Opción E: los dos modos usan ondas distintas y la distancia a la placa no es la explicación de la clase. Punto de enseñanza: Coagulación: onda pulsada, alto voltaje, arcos y más dispersión térmica; corte: onda continua, bajo voltaje y menos daño lateral.",
+  "teaching_point": "Coagulación: onda pulsada, alto voltaje, arcos y más dispersión térmica; corte: onda continua, bajo voltaje y menos daño lateral.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 12
+  },
+  "tags": [
+   "electrocirugía",
+   "coagulación",
+   "corte"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M009",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 47 años intervenida de un tumor de la base del cráneo por neurocirugía y otorrinolaringología. Se necesita coagular pequeños vasos junto a estructuras nerviosas delicadas sin que la corriente recorra el cuerpo. ¿Qué instrumento es el indicado según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bisturí monopolar en modo coagulación"
+   },
+   {
+    "id": "B",
+    "text": "Bisturí monopolar en modo corte"
+   },
+   {
+    "id": "C",
+    "text": "Láser quirúrgico de alta potencia"
+   },
+   {
+    "id": "D",
+    "text": "Bisturí bipolar"
+   },
+   {
+    "id": "E",
+    "text": "Bisturí monopolar con dos placas neutras"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La clase describe el bisturí bipolar como un instrumento con dos ramas, como unas pinzas, en el que la corriente pasa solo entre las dos puntas sin recorrer el cuerpo del paciente. Por ello es mucho más seguro, no necesita placa de retorno y resulta ideal en neurocirugía y otorrinolaringología. Opción A: el monopolar en coagulación hace que la corriente atraviese el cuerpo y además genera arcos y dispersión del calor. Opción B: el modo corte del monopolar dispersa menos, pero la corriente sigue recorriendo el cuerpo hasta la placa. Opción C: el láser no es la herramienta que la clase propone para esta situación y añade sus propios riesgos. Opción D: es correcta; el bipolar limita la corriente al tejido entre sus puntas. Opción E: añadir placas no cambia el hecho de que la corriente atraviese al paciente. Punto de enseñanza: Bipolar: la corriente pasa solo entre las dos puntas, no necesita placa y es de elección en neurocirugía y otorrinolaringología.",
+  "teaching_point": "Bipolar: la corriente pasa solo entre las dos puntas, no necesita placa y es de elección en neurocirugía y otorrinolaringología.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 13
+  },
+  "tags": [
+   "bisturí bipolar",
+   "neurocirugía",
+   "electrocirugía"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M010",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "En un hospital, una enfermera de 38 años presencia un error de medicación en quirófano, pero no lo comunica porque en su servicio quien declara errores suele ser señalado y sancionado. Según la clasificación de factores de la clase, ¿a qué tipo de factor corresponde esta situación?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Factor humano por falta de conocimiento"
+   },
+   {
+    "id": "B",
+    "text": "Factor técnico por fallo de dispositivos"
+   },
+   {
+    "id": "C",
+    "text": "Factor organizativo por falta de cultura de seguridad"
+   },
+   {
+    "id": "D",
+    "text": "Factor relacionado con el paciente por comunicación limitada"
+   },
+   {
+    "id": "E",
+    "text": "Factor humano por cansancio y estrés"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La clase agrupa las causas de los errores médicos en factores humanos, organizativos, técnicos y relacionados con el paciente. Entre los organizativos incluye el entorno físico inadecuado, la falta de protocolos y de listas de verificación, la carga de trabajo excesiva y la falta de cultura de seguridad, es decir, organizaciones que no priorizan la prevención o donde el personal teme comunicar los errores. Opción A: la falta de conocimiento es un factor humano y no explica el silencio de la enfermera. Opción B: no hay ningún dispositivo implicado. Opción C: es correcta; el miedo a declarar errores refleja la falta de cultura de seguridad de la organización. Opción D: la comunicación limitada del paciente se refiere a la información que aporta el propio enfermo. Opción E: el cansancio y el estrés son factores humanos que aumentan los errores, pero aquí el problema es el clima del servicio. Punto de enseñanza: El miedo a comunicar errores es un factor organizativo: falta de cultura de seguridad.",
+  "teaching_point": "El miedo a comunicar errores es un factor organizativo: falta de cultura de seguridad.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 18
+  },
+  "tags": [
+   "cultura de seguridad",
+   "factores organizativos",
+   "errores médicos"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M011",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Tras un evento adverso grave en quirófano, el jefe de servicio pide identificar inmediatamente al responsable para sancionarlo y cerrar el asunto. Según el enfoque de la clase, ¿cuál sería la respuesta adecuada?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sancionar al responsable para que el resto del equipo sea más cuidadoso"
+   },
+   {
+    "id": "B",
+    "text": "Mantener el error en secreto para evitar reclamaciones legales"
+   },
+   {
+    "id": "C",
+    "text": "Atribuirlo a la mala suerte si el profesional tiene buena formación"
+   },
+   {
+    "id": "D",
+    "text": "Repetir la formación técnica solo del profesional implicado"
+   },
+   {
+    "id": "E",
+    "text": "Comunicarlo a la organización y analizar los factores que lo causaron"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase explica que, cuando ocurre un error, la reacción inicial más común es buscar un culpable, pero que el personal sanitario está muy cualificado y no se trata de malas personas: hay que construir un sistema sanitario más seguro. Identificar los factores que contribuyen al error permite modificarlos y prevenirlos, y los errores deben comunicarse a la organización para su estudio. Opción A: buscar un culpable es precisamente la reacción que la clase desaconseja, y además fomenta que los errores se oculten. Opción B: ocultar el error impide aprender de él y contradice la necesidad de comunicarlo. Opción C: no se trata de mala suerte; los errores tienen factores contribuyentes identificables. Opción D: la formación es una estrategia, pero limitarla a una persona ignora los factores organizativos y técnicos. Opción E: es correcta; comunicar y analizar las causas es el enfoque de seguridad. Punto de enseñanza: Ante un error no se busca un culpable: se comunica a la organización y se analizan sus factores para hacer el sistema más seguro.",
+  "teaching_point": "Ante un error no se busca un culpable: se comunica a la organización y se analizan sus factores para hacer el sistema más seguro.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 16
+  },
+  "tags": [
+   "errores médicos",
+   "cultura de seguridad",
+   "notificación"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M012",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Según los datos de la Organización Mundial de la Salud que recoge la clase, ¿qué proporción de pacientes hospitalizados en países desarrollados sufre un evento adverso y qué parte de esos eventos es evitable?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hasta 1 de cada 100; alrededor del 10 % evitables"
+   },
+   {
+    "id": "B",
+    "text": "Hasta 1 de cada 10; alrededor del 50 % evitables"
+   },
+   {
+    "id": "C",
+    "text": "Hasta 1 de cada 3; alrededor del 90 % evitables"
+   },
+   {
+    "id": "D",
+    "text": "Hasta 1 de cada 1.000; alrededor del 50 % evitables"
+   },
+   {
+    "id": "E",
+    "text": "Hasta 1 de cada 10; alrededor del 10 % evitables"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La clase cita a la OMS: hasta 1 de cada 10 pacientes experimenta un evento adverso mientras recibe atención hospitalaria en países desarrollados, con tasas más altas en entornos quirúrgicos y de cuidados intensivos, y aproximadamente el 50 % de esos eventos son evitables. Añade que en los países de ingresos bajos y medios se producen 134 millones de eventos adversos al año, con unos 2,6 millones de muertes. Opción A: subestima tanto la frecuencia como la proporción evitable. Opción B: es correcta; recoge las dos cifras de la OMS. Opción C: sobreestima la frecuencia y la proporción evitable. Opción D: subestima la frecuencia diez veces, aunque la proporción evitable sea la correcta. Opción E: la frecuencia es correcta, pero la proporción evitable es mucho mayor. La propia clase coincide en que en torno al 50 % de los eventos adversos podrían encuadrarse dentro de errores médicos. Punto de enseñanza: OMS: hasta 1 de cada 10 pacientes hospitalizados sufre un evento adverso y aproximadamente la mitad son evitables.",
+  "teaching_point": "OMS: hasta 1 de cada 10 pacientes hospitalizados sufre un evento adverso y aproximadamente la mitad son evitables.",
+  "guideline_ref": "OMS. Global Patient Safety Action Plan 2021-2030",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 19
+  },
+  "tags": [
+   "eventos adversos",
+   "OMS",
+   "epidemiología"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M013",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 64 años al que se realiza una colonoscopia indicada correctamente y con técnica adecuada. Durante la exploración se produce una perforación del colon que requiere cirugía. ¿Cómo se clasifica este suceso según las definiciones de la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Efecto adverso de la atención, no atribuible a error"
+   },
+   {
+    "id": "B",
+    "text": "Error médico en la ejecución técnica de la exploración"
+   },
+   {
+    "id": "C",
+    "text": "Negligencia por falta de aplicación de la técnica"
+   },
+   {
+    "id": "D",
+    "text": "Complicación atribuible a la enfermedad de base del paciente"
+   },
+   {
+    "id": "E",
+    "text": "Efecto adverso prevenible por error de indicación"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase define el efecto adverso como un daño o lesión no intencionada que ocurre como resultado de la atención médica y no por la enfermedad del paciente; puede surgir durante el diagnóstico, y pone como ejemplo la perforación en una colonoscopia. El error médico es un fallo en el diagnóstico, en la indicación o en la ejecución. Un efecto adverso atribuible a error es prevenible, y la negligencia es el efecto adverso por error que entra en la tipificación legal de descuido. Opción A: es correcta; hubo daño causado por la atención, pero sin fallo de indicación ni de técnica. Opción B: el enunciado descarta un fallo en la ejecución. Opción C: sin error no puede haber negligencia. Opción D: la perforación la causa la exploración, no la enfermedad. Opción E: la indicación era correcta, así que no es un efecto adverso por error. Punto de enseñanza: Efecto adverso es el daño causado por la atención y no por la enfermedad; solo si hay error es prevenible, y solo si además encaja en el descuido legal es negligencia.",
+  "teaching_point": "Efecto adverso es el daño causado por la atención y no por la enfermedad; solo si hay error es prevenible, y solo si además encaja en el descuido legal es negligencia.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 22
+  },
+  "tags": [
+   "efecto adverso",
+   "error médico",
+   "definiciones"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M014",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "La clase distingue con precisión entre efecto adverso, error médico, efecto adverso prevenible y negligencia, cuatro conceptos que a menudo se confunden. ¿Cuál es la definición correcta de negligencia según la diapositiva?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Todo efecto adverso grave ocurrido durante una intervención quirúrgica"
+   },
+   {
+    "id": "B",
+    "text": "Todo fallo en el diagnóstico, aunque no cause daño al paciente"
+   },
+   {
+    "id": "C",
+    "text": "Todo efecto adverso que se considera prevenible por el equipo"
+   },
+   {
+    "id": "D",
+    "text": "Un efecto adverso por error que encaja en el descuido legalmente tipificado"
+   },
+   {
+    "id": "E",
+    "text": "Un daño no intencionado debido a la enfermedad del paciente"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La diapositiva de definiciones escalona los conceptos. El efecto adverso es un daño o lesión no intencionada que resulta de la atención médica y no de la enfermedad. El error médico es un fallo en el diagnóstico, en la indicación del tratamiento o en su ejecución. El efecto adverso atribuible a error es un efecto adverso prevenible. Y la negligencia es un efecto adverso por error que entra en la tipificación legal de descuido o falta de aplicación. Opción A: muchos efectos adversos quirúrgicos, como algunas dehiscencias o infecciones, no se deben a error ni son negligencias. Opción B: describe el error médico, que además puede no causar daño. Opción C: describe el efecto adverso prevenible, que no tiene por qué cumplir la tipificación legal. Opción D: es correcta; es la definición literal de la clase. Opción E: el daño por la propia enfermedad no es siquiera un efecto adverso. Punto de enseñanza: Efecto adverso, error, efecto adverso prevenible y negligencia son escalones distintos; la negligencia exige error y encaje legal de descuido.",
+  "teaching_point": "Efecto adverso, error, efecto adverso prevenible y negligencia son escalones distintos; la negligencia exige error y encaje legal de descuido.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 22
+  },
+  "tags": [
+   "negligencia",
+   "efecto adverso prevenible",
+   "definiciones"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T36-M015",
+  "tema": 36,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 58 años que va a ser operada de una gastrectomía. Con la paciente ya anestesiada y antes de la incisión cutánea, el equipo se detiene para comprobar distintos puntos de la lista de la OMS. ¿Cuál de estos puntos corresponde a esta fase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Confirmar con la paciente su identidad y su consentimiento"
+   },
+   {
+    "id": "B",
+    "text": "Comprobar que se ha colocado el pulsioxímetro y funciona"
+   },
+   {
+    "id": "C",
+    "text": "Confirmar la profilaxis antibiótica en los últimos 60 minutos"
+   },
+   {
+    "id": "D",
+    "text": "Revisar el recuento final de instrumentos, gasas y agujas"
+   },
+   {
+    "id": "E",
+    "text": "Leer en voz alta el etiquetado de las muestras"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La lista de verificación de la OMS tiene tres fases. La entrada, antes de la inducción, confirma con el paciente su identidad, el sitio, el procedimiento y el consentimiento, el marcado del sitio, la comprobación del equipo de anestesia, el pulsioxímetro y los riesgos de alergia, vía aérea difícil y hemorragia. La pausa quirúrgica, antes de la incisión cutánea, confirma la presentación del equipo, la identidad, el sitio y el procedimiento, la profilaxis antibiótica en los últimos 60 minutos, la previsión de eventos críticos y las imágenes esenciales. La salida, antes de abandonar el quirófano, revisa el recuento, las muestras y los planes postoperatorios. Opción A: se confirma con la paciente despierta, en la entrada. Opción B: también pertenece a la entrada. Opción C: es correcta; la profilaxis antibiótica se comprueba en la pausa. Opción D: el recuento es de la salida. Opción E: el etiquetado de muestras es de la salida. Punto de enseñanza: Entrada: identidad, consentimiento, equipo de anestesia; pausa: presentación, antibiótico en 60 minutos y eventos críticos; salida: recuento, muestras y plan.",
+  "teaching_point": "Entrada: identidad, consentimiento, equipo de anestesia; pausa: presentación, antibiótico en 60 minutos y eventos críticos; salida: recuento, muestras y plan.",
+  "guideline_ref": "Lista OMS de verificación de la seguridad de la cirugía (2009)",
+  "fuente_clase": {
+   "archivo": "35.- Seguridad paciente quirúrgico.pdf",
+   "pagina": 24
+  },
+  "tags": [
+   "lista de verificación",
+   "pausa quirúrgica",
+   "profilaxis antibiótica"
+  ],
+  "tiempo_objetivo_s": 45
+ }
+]

@@ -1,0 +1,677 @@
+[
+ {
+  "id": "T20-M001",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "En un servicio de urgencias de un hospital español se revisan los traumatismos penetrantes atendidos durante un año. Según la clase, ¿qué causa de traumatismo penetrante cabe esperar que sea la más frecuente en nuestro medio?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Heridas por arma de fuego de caza"
+   },
+   {
+    "id": "B",
+    "text": "Heridas por asta de toro"
+   },
+   {
+    "id": "C",
+    "text": "Heridas por metralla de explosión"
+   },
+   {
+    "id": "D",
+    "text": "Heridas por arma blanca"
+   },
+   {
+    "id": "E",
+    "text": "Heridas por empalamiento accidental"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La epidemiología del trauma penetrante varía mucho entre países; en España, a diferencia de otros entornos, predominan las agresiones y accidentes con objetos cortantes o punzantes. Opción A: las armas largas de caza son las armas de fuego más implicadas en nuestro medio, pero las heridas por arma de fuego son mucho menos frecuentes que las de arma blanca. Opción B: las cornadas son un problema característico en España, pero suponen unos 20 a 25 lesionados graves al año, muy lejos de las heridas por arma blanca. Opción C: las lesiones por explosión son excepcionales fuera de los atentados y los conflictos armados. Opción D: es correcta; la clase afirma que las heridas por arma blanca son la causa de traumatismo penetrante más frecuente en nuestro medio, y lo repite en los mensajes finales. Opción E: los empalamientos son raros y la clase no los presenta como causa principal. Punto de enseñanza: En nuestro medio, la causa más frecuente de traumatismo penetrante es el arma blanca; pueden ser heridas múltiples y asociarse a lesiones contusas.",
+  "teaching_point": "En nuestro medio, la causa más frecuente de traumatismo penetrante es el arma blanca; pueden ser heridas múltiples y asociarse a lesiones contusas.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 3
+  },
+  "tags": [
+   "arma blanca",
+   "epidemiología",
+   "trauma penetrante"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M002",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "Varón de 50 años agredido con un hacha de leña poco afilada. Presenta una herida en el antebrazo con bordes irregulares, contundidos y gran componente de aplastamiento. Según la clasificación de las heridas por arma blanca de la clase, ¿de qué tipo es?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Herida punzante"
+   },
+   {
+    "id": "B",
+    "text": "Herida inciso-contusa"
+   },
+   {
+    "id": "C",
+    "text": "Herida incisa"
+   },
+   {
+    "id": "D",
+    "text": "Herida inciso-punzante"
+   },
+   {
+    "id": "E",
+    "text": "Herida defensiva punzante"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "Las heridas por arma blanca se clasifican según la parte del instrumento que actúa (punta, filo o ambos) y su peso: punzantes, incisas, inciso-punzantes e inciso-contusas, a las que se añaden las defensivas por su interés médico-legal. Opción A: la producen instrumentos con punta y sin filo, como agujas o punzones; dejan un orificio pequeño, no una herida contusa amplia. Opción B: es correcta; la produce el filo poco afilado de un instrumento pesado, y el ejemplo típico de la clase es el «hachazo». Opción C: la produce el filo de un instrumento cortante, como el cuchillo jamonero; los bordes son limpios, sin componente contuso. Opción D: la produce la punta de un instrumento con filo; es la «puñalada» típica. Opción E: las heridas defensivas suelen ser incisas y se producen al intentar parar el arma; además, la herida descrita no es punzante. Punto de enseñanza: Punzante = punta sin filo (punzón); incisa = filo (cuchillo); inciso-punzante = punta con filo (puñalada); inciso-contusa = filo poco afilado de instrumento pesado (hachazo).",
+  "teaching_point": "Punzante = punta sin filo (punzón); incisa = filo (cuchillo); inciso-punzante = punta con filo (puñalada); inciso-contusa = filo poco afilado de instrumento pesado (hachazo).",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 5
+  },
+  "tags": [
+   "arma blanca",
+   "clasificación",
+   "hachazo"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M003",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 27 años, hemodinámicamente estable y sin peritonismo, con una herida por arma blanca de 2 cm en el flanco abdominal anterior. Se explora la herida bajo anestesia local y asepsia: la fascia anterior está atravesada, pero la posterior y el peritoneo están íntegros. ¿Qué conclusión es correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La herida es penetrante y requiere laparotomía exploradora"
+   },
+   {
+    "id": "B",
+    "text": "Debe completarse el estudio con laparoscopia obligatoria"
+   },
+   {
+    "id": "C",
+    "text": "La herida es penetrante, pero puede tratarse sin cirugía"
+   },
+   {
+    "id": "D",
+    "text": "La exploración no es válida y debe repetirse con TC"
+   },
+   {
+    "id": "E",
+    "text": "La herida no es penetrante y permite un alta precoz"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La exploración local de la herida es una herramienta del paciente estable con herida abdominal anterior; su valor está en descartar la penetración en la cavidad. Opción A: la clase exige la penetración de la fascia anterior, de la posterior y del peritoneo para considerar penetrante la herida; aquí no se cumple. Opción B: la laparoscopia se reserva para la sospecha de lesión gastrointestinal o diafragmática, que aquí no existe. Opción C: la herida no es penetrante, ya que la fascia posterior y el peritoneo están intactos. Opción D: la exploración se ha hecho correctamente con exposición adecuada, anestesia local y asepsia; no es necesario repetirla. Opción E: es correcta; si la exploración es negativa permite un alta precoz, reduce la estancia, evita la radiación del TC y el riesgo de una cirugía innecesaria. Punto de enseñanza: Una herida abdominal solo es penetrante si atraviesa la fascia anterior, la posterior y el peritoneo; si la exploración local es negativa, permite el alta precoz.",
+  "teaching_point": "Una herida abdominal solo es penetrante si atraviesa la fascia anterior, la posterior y el peritoneo; si la exploración local es negativa, permite el alta precoz.",
+  "guideline_ref": "Como NT, et al. Practice management guidelines for selective nonoperative management of penetrating abdominal trauma (EAST). J Trauma 2010;68:721-733",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 8
+  },
+  "tags": [
+   "exploración local",
+   "arma blanca",
+   "abdomen"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M004",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Las heridas por arma de fuego son lesiones de alta energía con gran capacidad destructiva. Según la fórmula de la energía cinética que se recoge en la clase, ¿qué factor del proyectil aumenta más su energía?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La velocidad, porque la energía aumenta con su cuadrado"
+   },
+   {
+    "id": "B",
+    "text": "La masa, porque la energía aumenta con su cuadrado"
+   },
+   {
+    "id": "C",
+    "text": "El calibre, porque determina la forma del orificio de salida"
+   },
+   {
+    "id": "D",
+    "text": "La forma de la bala, porque determina la trayectoria"
+   },
+   {
+    "id": "E",
+    "text": "El material de la vaina, porque determina la carga de pólvora"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La energía cinética es la mitad del producto de la masa por la velocidad al cuadrado (EC = ½ mv²), por eso la evolución de las armas ha buscado aumentar la velocidad de salida del proyectil. Opción A: es correcta; la energía crece con el cuadrado de la velocidad, y por eso hoy se aumenta con pólvoras más eficaces y cañones más largos, que dan mayor velocidad de salida. Opción B: la masa influye de forma lineal, no al cuadrado; aumentar el calibre fue el primer recurso histórico, pero es menos eficaz. Opción C: el calibre se relaciona con la masa de la bala y con el tamaño del orificio de entrada, pero no es el factor que más aumenta la energía. Opción D: la forma del proyectil puede influir en su comportamiento, pero no figura en la fórmula de la energía cinética. Opción E: la vaina no interviene en la fórmula; la pólvora importa porque aumenta la velocidad de salida. Punto de enseñanza: EC = ½ mv²: la velocidad del proyectil es el determinante principal de la energía y de la destrucción tisular.",
+  "teaching_point": "EC = ½ mv²: la velocidad del proyectil es el determinante principal de la energía y de la destrucción tisular.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 14
+  },
+  "tags": [
+   "arma de fuego",
+   "energía cinética",
+   "balística"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M005",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 31 años con una herida por arma blanca en el sexto espacio intercostal derecho, línea axilar anterior. Está estable, eupneica y con murmullo vesicular conservado. Según la clase, ¿cuál es la conducta inicial adecuada?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Explorar la herida bajo anestesia local para ver si es penetrante"
+   },
+   {
+    "id": "B",
+    "text": "Dar el alta si la radiografía de tórax es normal, sin más estudio"
+   },
+   {
+    "id": "C",
+    "text": "Radiografía de tórax con eco FAST o TC, y valorar lesión abdominal"
+   },
+   {
+    "id": "D",
+    "text": "Laparotomía exploradora inmediata por herida toracoabdominal"
+   },
+   {
+    "id": "E",
+    "text": "Colocar un drenaje torácico profiláctico antes de cualquier prueba"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "En las heridas torácicas penetrantes del paciente estable, lo primero es descartar las lesiones de riesgo vital inminente. Además, como el diafragma asciende y desciende con la respiración, una herida baja del tórax puede alcanzar el abdomen. Opción A: la clase es tajante: la exploración local de la herida nunca está indicada en las heridas torácicas. Opción B: una radiografía normal no basta en una herida por debajo del quinto espacio intercostal, porque puede haber lesión de vísceras abdominales. Opción C: es correcta; se hace radiografía de tórax con eco FAST (cardiac box) o TC con contraste, y se considera la afectación abdominal porque el diafragma desciende más de 5 cm en espiración y desde el quinto espacio puede haber lesión intraabdominal. Opción D: la laparotomía inmediata no está indicada en una paciente estable sin peritonismo ni hallazgos de imagen. Opción E: el drenaje torácico tiene indicaciones concretas (neumotórax o hemotórax), no se coloca de forma profiláctica. Punto de enseñanza: Herida torácica penetrante estable: no explorar la herida; radiografía de tórax ± eco FAST o TC; desde el quinto espacio intercostal pensar también en lesión abdominal.",
+  "teaching_point": "Herida torácica penetrante estable: no explorar la herida; radiografía de tórax ± eco FAST o TC; desde el quinto espacio intercostal pensar también en lesión abdominal.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 10
+  },
+  "tags": [
+   "herida torácica",
+   "toracoabdominal",
+   "diafragma"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M006",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "En el paciente estable con herida por arma blanca en el tronco, la exploración local de la herida tiene limitaciones. Dejando aparte las heridas torácicas, ¿en qué situación considera la clase que esta exploración no es posible, y no solo difícil?",
+  "options": [
+   {
+    "id": "A",
+    "text": "En el paciente con obesidad importante"
+   },
+   {
+    "id": "B",
+    "text": "En la herida con hematoma de pared asociado"
+   },
+   {
+    "id": "C",
+    "text": "En el paciente intoxicado y agitado"
+   },
+   {
+    "id": "D",
+    "text": "En la herida supraumbilical de la pared anterior"
+   },
+   {
+    "id": "E",
+    "text": "En la herida localizada en la región posterior"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La exploración local exige exponer bien todo el trayecto hasta el peritoneo bajo anestesia local y asepsia; su rendimiento depende de las condiciones del paciente y de la localización. Opción A: la clase incluye la obesidad entre las circunstancias que dificultan la exploración, pero no la impiden. Opción B: el hematoma de pared complica la valoración de las capas, pero según la clase es una dificultad, no una imposibilidad. Opción C: el paciente intoxicado y agitado también figura entre los casos difíciles, no entre los imposibles. Opción D: la pared anterior es justamente donde la exploración local resulta útil, porque permite identificar fascia anterior, posterior y peritoneo. Opción E: es correcta; la clase señala que la exploración local no es posible en las lesiones posteriores, a diferencia de las otras situaciones, que solo la dificultan. Punto de enseñanza: La exploración local es difícil en obesos, con hematomas o en pacientes intoxicados y agitados, no es posible en las heridas posteriores y nunca se hace en las torácicas.",
+  "teaching_point": "La exploración local es difícil en obesos, con hematomas o en pacientes intoxicados y agitados, no es posible en las heridas posteriores y nunca se hace en las torácicas.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 8
+  },
+  "tags": [
+   "exploración local",
+   "limitaciones",
+   "arma blanca"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M007",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 38 años que llega a urgencias con un cuchillo clavado en el hipocondrio izquierdo. Está consciente, con TA 125/80 mmHg y FC 90 lpm. Sus acompañantes preguntan por qué no se le ha retirado ya el arma. Según la clase, ¿cuál es la conducta correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Retirarlo en urgencias y explorar el trayecto con el dedo"
+   },
+   {
+    "id": "B",
+    "text": "Retirarlo en urgencias tras realizar una TC con contraste"
+   },
+   {
+    "id": "C",
+    "text": "Retirarlo en quirófano, bajo control quirúrgico"
+   },
+   {
+    "id": "D",
+    "text": "Dejarlo colocado y mantener observación clínica 24 horas"
+   },
+   {
+    "id": "E",
+    "text": "Retirarlo con tracción suave tras infiltrar anestesia local"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "El arma in situ puede estar taponando una lesión vascular o visceral; retirarla sin control puede desencadenar una hemorragia masiva. Por eso, junto con la evisceración, figura entre las indicaciones quirúrgicas urgentes. Opción A: retirar el arma fuera del quirófano expone a una hemorragia incontrolable; la exploración digital del trayecto no está indicada. Opción B: la TC puede ayudar a planificar, pero no cambia el principio de que la extracción debe hacerse bajo control quirúrgico. Opción C: es correcta; la extracción debe realizarse bajo control quirúrgico, y en tórax y abdomen puede hacerse por laparoscopia o toracoscopia, porque no siempre hay lesión visceral. Opción D: el arma no se deja indefinidamente; es indicación quirúrgica urgente. Opción E: la tracción en urgencias, aunque sea suave y con anestesia local, tiene el mismo riesgo de sangrado sin control. Punto de enseñanza: El arma blanca in situ se extrae siempre bajo control quirúrgico (a veces por laparoscopia o toracoscopia), nunca en urgencias.",
+  "teaching_point": "El arma blanca in situ se extrae siempre bajo control quirúrgico (a veces por laparoscopia o toracoscopia), nunca en urgencias.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 9
+  },
+  "tags": [
+   "arma in situ",
+   "indicación quirúrgica",
+   "laparoscopia"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M008",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "La evisceración tras una herida abdominal por arma blanca se considera habitualmente una indicación de laparotomía inmediata. Según la clase, ¿qué matiz existe respecto a la salida de epiplón?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Es más discutida, porque hasta un 30 % no tiene lesiones intraabdominales"
+   },
+   {
+    "id": "B",
+    "text": "Obliga a laparotomía porque la lesión visceral es casi constante"
+   },
+   {
+    "id": "C",
+    "text": "Contraindica la laparoscopia y obliga a reintroducir el epiplón"
+   },
+   {
+    "id": "D",
+    "text": "Permite el alta tras reintroducirlo si la eco FAST es negativa"
+   },
+   {
+    "id": "E",
+    "text": "Equivale a una herida no penetrante tratable con cierre primario"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "Hay consenso en que la evisceración es indicación de laparotomía inmediata, pero cuando lo que sale es solo epiplón la decisión es más discutida, porque no siempre existen lesiones internas. Opción A: es correcta; la clase señala que la salida de epiplón es más controvertida, porque algunos grupos han encontrado hasta un 30 % de pacientes sin lesiones intraabdominales. Opción B: es el razonamiento clásico, pero la clase lo matiza; precisamente la ausencia de lesiones en una parte de los pacientes alimenta la controversia. Opción C: la clase no lo afirma; además, reintroducir el epiplón en urgencias no está indicado. Opción D: la eco FAST tiene una alta tasa de falsos negativos en el trauma penetrante y no es fiable para descartar lesiones; no permite el alta. Opción E: si sale epiplón, el peritoneo está abierto y la herida es penetrante por definición. Punto de enseñanza: Evisceración = laparotomía inmediata por consenso; la salida aislada de epiplón es más discutida (hasta un 30 % sin lesiones).",
+  "teaching_point": "Evisceración = laparotomía inmediata por consenso; la salida aislada de epiplón es más discutida (hasta un 30 % sin lesiones).",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 9
+  },
+  "tags": [
+   "evisceración",
+   "epiplón",
+   "laparotomía"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M009",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En un hospital con todos los recursos se valora a un paciente estable con una herida abdominal penetrante por arma blanca. Según la clase, ¿qué afirmación sobre las pruebas diagnósticas es correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La eco FAST es la técnica de elección para descartar lesiones intraabdominales"
+   },
+   {
+    "id": "B",
+    "text": "La exploración física seriada carece de valor en el trauma penetrante"
+   },
+   {
+    "id": "C",
+    "text": "La laparoscopia está indicada de rutina en toda herida penetrante"
+   },
+   {
+    "id": "D",
+    "text": "La TC con contraste intravenoso es la técnica de elección, con un VPN del 100 %"
+   },
+   {
+    "id": "E",
+    "text": "La TC no permite valorar las heridas penetrantes por los artefactos del trayecto"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "En el paciente estable con herida abdominal penetrante, el objetivo es identificar con seguridad a quien necesita cirugía sin someter a laparotomías innecesarias al resto. Opción A: la clase señala que la eco FAST, propuesta para cribar hemoperitoneo, tiene una alta tasa de falsos negativos y no es fiable para diagnosticar lesiones intraabdominales. Opción B: al contrario, la exploración clínica seriada es uno de los pilares del manejo del paciente estable. Opción C: la laparoscopia exploradora se indica cuando se sospecha lesión gastrointestinal o diafragmática, no de forma sistemática. Opción D: es correcta; la TC con contraste intravenoso, con un valor predictivo negativo del 100 %, es la técnica de elección en centros con elevados recursos. Opción E: la TC es útil en el trauma penetrante y la clase la considera de elección en centros con recursos. Punto de enseñanza: Herida abdominal penetrante estable: exploración seriada, TC con contraste (VPN 100 %) como técnica de elección y laparoscopia si se sospecha lesión GI o diafragmática; la eco FAST no es fiable.",
+  "teaching_point": "Herida abdominal penetrante estable: exploración seriada, TC con contraste (VPN 100 %) como técnica de elección y laparoscopia si se sospecha lesión GI o diafragmática; la eco FAST no es fiable.",
+  "guideline_ref": "Como NT, et al. Practice management guidelines for selective nonoperative management of penetrating abdominal trauma (EAST). J Trauma 2010;68:721-733",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 11
+  },
+  "tags": [
+   "TC",
+   "eco FAST",
+   "diagnóstico"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M010",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 33 años con una herida por arma blanca en la región glútea derecha. Está estable (TA 118/72 mmHg, FC 96 lpm) y la TC con contraste muestra extravasación activa de contraste de una rama arterial profunda, sin lesión visceral. ¿Qué opción terapéutica es la más adecuada según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Exploración quirúrgica abierta de la región glútea"
+   },
+   {
+    "id": "B",
+    "text": "Angioembolización"
+   },
+   {
+    "id": "C",
+    "text": "Compresión externa y observación sin más medidas"
+   },
+   {
+    "id": "D",
+    "text": "Laparotomía exploradora urgente"
+   },
+   {
+    "id": "E",
+    "text": "Ligadura de la arteria ilíaca interna por vía abdominal"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "En los centros con todos los medios el manejo no operatorio de las heridas del tronco es seguro, igual que en el trauma cerrado, y la radiología intervencionista es una pieza clave. Opción A: la cirugía abierta en una región de difícil acceso es más agresiva y menos eficaz en un paciente estable con un sangrado localizado. Opción B: es correcta; la clase indica la angioembolización en lesiones con sangrado activo y la considera especialmente útil en lesiones vasculares de difícil acceso, como el retroperitoneo, la región paravertebral o la glútea. Opción C: con extravasación activa de contraste no basta con observar; hay un sangrado que tratar. Opción D: no hay lesión intraabdominal ni inestabilidad que justifique una laparotomía. Opción E: es una medida agresiva e innecesaria cuando la embolización selectiva controla el sangrado. Punto de enseñanza: Angioembolización: sangrado activo en víscera sólida y lesiones vasculares de difícil acceso (retroperitoneo, paravertebral, glútea) en el paciente estable.",
+  "teaching_point": "Angioembolización: sangrado activo en víscera sólida y lesiones vasculares de difícil acceso (retroperitoneo, paravertebral, glútea) en el paciente estable.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 12
+  },
+  "tags": [
+   "angioembolización",
+   "glúteo",
+   "manejo no operatorio"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M011",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Un varón de 30 años sufre una cornada en el muslo durante un festejo taurino popular. Según la clase, ¿qué principio general se aplica a todas las heridas por asta de toro?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Se consideran infectadas: antitetánica, antibiótico amplio y desbridamiento"
+   },
+   {
+    "id": "B",
+    "text": "Se consideran limpias y admiten cierre primario sin antibioterapia"
+   },
+   {
+    "id": "C",
+    "text": "Precisan antibiótico solo si la herida mide más de 10 cm"
+   },
+   {
+    "id": "D",
+    "text": "Precisan antitetánica, pero debe evitarse el antibiótico empírico"
+   },
+   {
+    "id": "E",
+    "text": "Se tratan igual que una herida incisa por cuchillo de cocina"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "Las heridas por asta de toro causan unos 20 a 25 lesionados graves y varios muertos al año en España, sobre todo en festejos populares, y combinan gran destrucción tisular, cuerpos extraños e inoculación masiva de gérmenes. Opción A: es correcta; la clase afirma que siempre se consideran infectadas, y que precisan profilaxis antitetánica, antibioterapia de amplio espectro y, a menudo, desbridamiento quirúrgico. Opción B: es lo contrario; la contaminación masiva impide considerarlas limpias. Opción C: la clase no fija ningún umbral de longitud; todas se consideran infectadas. Opción D: el antibiótico de amplio espectro forma parte del tratamiento estándar, junto con la profilaxis antitetánica. Opción E: la cornada tiene trayectos múltiples, destrucción tisular y contaminación que la diferencian por completo de una herida incisa limpia. Punto de enseñanza: Toda herida por asta de toro se considera infectada: profilaxis antitetánica, antibiótico de amplio espectro y desbridamiento quirúrgico frecuente.",
+  "teaching_point": "Toda herida por asta de toro se considera infectada: profilaxis antitetánica, antibiótico de amplio espectro y desbridamiento quirúrgico frecuente.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 21
+  },
+  "tags": [
+   "asta de toro",
+   "infección",
+   "profilaxis"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M012",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "imagen_ap",
+  "difficulty": "intermedia",
+  "stem": "Varón de 25 años herido de bala en el muslo. En la cara anterior presenta un orificio pequeño y redondeado, de diámetro similar al calibre de la bala; en la cara posterior, una herida mayor, irregular y de aspecto estrellado. ¿Qué interpretación es correcta según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "El orificio pequeño es de salida, porque el proyectil pierde energía al atravesar"
+   },
+   {
+    "id": "B",
+    "text": "Son dos orificios de entrada, porque tienen aspecto distinto"
+   },
+   {
+    "id": "C",
+    "text": "El orificio pequeño indica un disparo a quemarropa"
+   },
+   {
+    "id": "D",
+    "text": "El orificio estrellado y mayor es el de salida"
+   },
+   {
+    "id": "E",
+    "text": "El orificio de entrada es siempre mayor que el calibre"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La morfología de los orificios permite reconstruir el trayecto del proyectil, uniendo mentalmente entrada y salida con el paciente colocado en la posición que tenía al ser herido. Opción A: la clase indica lo contrario: el orificio de entrada es igual o menor que el calibre, y el de salida es mayor. Opción B: la diferencia de tamaño y forma es justamente la que distingue la entrada de la salida; no indica dos disparos. Opción C: el disparo a quemarropa se caracteriza por quemaduras con tatuaje de pólvora, y en él la entrada es algo mayor que el proyectil. Opción D: es correcta; el orificio de salida es mayor que el de entrada, habitualmente estrellado, y mucho mayor si el proyectil ha tenido acción explosiva. Opción E: con bala corriente y a menos de mil metros, el orificio de entrada es igual o menor que el calibre; solo a muy corta distancia es algo mayor. Punto de enseñanza: Entrada: igual o menor que el calibre; salida: mayor y estrellada. Para el trayecto, orificios más balas deben sumar un número par.",
+  "teaching_point": "Entrada: igual o menor que el calibre; salida: mayor y estrellada. Para el trayecto, orificios más balas deben sumar un número par.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 16
+  },
+  "tags": [
+   "arma de fuego",
+   "orificios",
+   "balística"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M013",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 22 años con una herida por arma de fuego en sedal en la pantorrilla izquierda, con orificios de entrada y salida limpios. A las 6 horas refiere dolor desproporcionado, la pantorrilla está tensa y el dolor aumenta con la extensión pasiva del pie. ¿Qué complicación sospechar y cómo tratarla?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Trombosis venosa profunda; anticoagulación"
+   },
+   {
+    "id": "B",
+    "text": "Síndrome compartimental por hematoma; fasciotomía"
+   },
+   {
+    "id": "C",
+    "text": "Infección por gas; desbridamiento y oxígeno hiperbárico"
+   },
+   {
+    "id": "D",
+    "text": "Lesión nerviosa por la onda de choque; observación"
+   },
+   {
+    "id": "E",
+    "text": "Rotura del tendón de Aquiles; inmovilización"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "Las heridas en sedal suelen ser túneles limpios con poca destrucción que no precisan cirugía específica: basta desinfectar los orificios, elevar la región y reposo. La clase señala, sin embargo, las situaciones que sí son quirúrgicas. Opción A: la trombosis venosa no explica un cuadro tan precoz de dolor con tensión y empeoramiento a la extensión pasiva. Opción B: es correcta; en los sedales de la pantorrilla puede formarse un hematoma en un estuche aponeurótico inextensible que causa un síndrome compartimental, que se trata con fasciotomía. Opción C: la infección por gas no aparece a las pocas horas en una herida limpia y no es lo que describe la clase. Opción D: una lesión nerviosa no produce pantorrilla tensa ni dolor a la extensión pasiva; observar retrasaría un tratamiento urgente. Opción E: la rotura del tendón no produce tensión del compartimento ni dolor creciente; no encaja con el cuadro. Punto de enseñanza: Herida en sedal: generalmente tratamiento conservador, salvo penetración en cavidad, sospecha de lesión vascular o síndrome compartimental (fasciotomía).",
+  "teaching_point": "Herida en sedal: generalmente tratamiento conservador, salvo penetración en cavidad, sospecha de lesión vascular o síndrome compartimental (fasciotomía).",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 18
+  },
+  "tags": [
+   "herida en sedal",
+   "síndrome compartimental",
+   "fasciotomía"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M014",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Al comparar el manejo de las heridas abdominales por arma de fuego con el de las heridas por arma blanca en el paciente estable, ¿qué afirmación es correcta según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Las heridas por arma de fuego se tratan con exploración local de la herida"
+   },
+   {
+    "id": "B",
+    "text": "El manejo no operatorio es la norma en las heridas por arma de fuego"
+   },
+   {
+    "id": "C",
+    "text": "El manejo no operatorio de las heridas por arma de fuego no suele estar indicado"
+   },
+   {
+    "id": "D",
+    "text": "Las heridas por arma de fuego requieren menos cirugía que el trauma cerrado"
+   },
+   {
+    "id": "E",
+    "text": "En las heridas por arma de fuego el trayecto es siempre recto y predecible"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "Las heridas por arma de fuego transfieren mucha más energía que las de arma blanca y su trayecto puede cambiar bruscamente al chocar con estructuras duras, como el esqueleto, lo que dificulta predecir qué órganos se han lesionado. Opción A: la exploración local de la herida se describe para el arma blanca abdominal anterior, no para el arma de fuego. Opción B: es lo contrario; el manejo no operatorio en el arma de fuego solo se ha mostrado seguro en algunas series de casos. Opción C: es correcta; aunque algunas series lo consideran seguro, la clase indica que el manejo no operatorio de las lesiones por arma de fuego no suele estar indicado. Opción D: la clase concluye que los traumatismos penetrantes precisan tratamiento quirúrgico con más frecuencia que el trauma cerrado. Opción E: la clase advierte de cambios bruscos de dirección al chocar con estructuras de mayor resistencia, como las óseas. Punto de enseñanza: En las heridas por arma de fuego el trayecto es impredecible y el manejo no operatorio no suele estar indicado; la mayoría acaban en cirugía.",
+  "teaching_point": "En las heridas por arma de fuego el trayecto es impredecible y el manejo no operatorio no suele estar indicado; la mayoría acaban en cirugía.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 19
+  },
+  "tags": [
+   "arma de fuego",
+   "manejo no operatorio",
+   "trayectoria"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T20-M015",
+  "tema": 20,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "extrema",
+  "stem": "Varón de 45 años volteado por un toro en un encierro. La piel del periné y de la región inguinal está íntegra, sin heridas, pero presenta dolor intenso, tumefacción creciente y taquicardia progresiva. Según la clase, ¿qué tipo de lesión debe sospecharse?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Herida despistante, porque la lesión está lejos del punto de impacto"
+   },
+   {
+    "id": "B",
+    "text": "Contusión superficial sin riesgo, al no existir solución de continuidad"
+   },
+   {
+    "id": "C",
+    "text": "Cornada típica con un único trayecto y escasa destrucción"
+   },
+   {
+    "id": "D",
+    "text": "Herida incisa limpia susceptible de cierre primario"
+   },
+   {
+    "id": "E",
+    "text": "Cornada envainada o cerrada, con posibles lesiones internas graves"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La cornada típica es una herida incisa con gran destrucción y varios trayectos, pero el asta también puede lesionar planos profundos sin romper la piel, y esas lesiones son las que más fácilmente pasan inadvertidas. Opción A: la herida despistante está a distancia de la puerta de entrada o queda eclipsada por otra más aparatosa; aquí no hay puerta de entrada. Opción B: la piel íntegra no descarta lesiones graves; la tumefacción creciente y la taquicardia sugieren hemorragia profunda. Opción C: la cornada típica rompe la piel y tiene varios trayectos en abanico; no es el caso. Opción D: no hay ninguna herida abierta que cerrar, y las heridas por asta nunca se consideran limpias. Opción E: es correcta; la cornada envainada o cerrada mantiene la piel íntegra pero afecta a planos profundos, puede pasar desapercibida y asocia lesiones internas muy graves. Punto de enseñanza: Cornada envainada: piel íntegra con lesiones profundas graves que pueden pasar inadvertidas; la integridad cutánea no tranquiliza.",
+  "teaching_point": "Cornada envainada: piel íntegra con lesiones profundas graves que pueden pasar inadvertidas; la integridad cutánea no tranquiliza.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "trauma penetrante.pdf",
+   "pagina": 24
+  },
+  "tags": [
+   "asta de toro",
+   "cornada envainada",
+   "lesión oculta"
+  ],
+  "tiempo_objetivo_s": 45
+ }
+]

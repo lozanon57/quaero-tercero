@@ -1,0 +1,685 @@
+/* =====================================================================
+   QUAERO — Patología Quirúrgica I
+   Dirección: LA LÁMINA DEL ATLAS.
+
+   No es un tablero de puntuación: es una lámina de atlas quirúrgico. Papel
+   cálido, filetes de tinta, número de lámina en el margen, serif de lectura
+   para el enunciado. La decisión no es estética sino de fondo: el objetivo
+   declarado del proyecto es reducir la ansiedad, y una revisión concluyó que
+   la interfaz anterior estaba enteramente enmarcada en pérdida — cronómetro
+   que se enrojece mientras piensas, cuenta atrás de días, «0/30».
+
+   Un atlas no te juzga: te enseña. De ahí todo lo demás, incluido que el
+   fallo se pinte en sepia de anotación y no en rojo de alarma.
+   ===================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root {
+  color-scheme: light dark;
+
+  /* --- el papel y la tinta --- */
+  --papel:        #f4efe4;
+  --papel-alto:   #faf7f0;   /* lámina, ligeramente más clara que el fondo */
+  --papel-hondo:  #ebe4d5;
+  --tinta:        #1f1d18;
+  --tinta-media:  #5c574a;
+  --tinta-tenue:  #8f8878;
+  --filete:       #d8cfba;
+  --filete-fuerte:#bcae91;
+
+  /* --- el rojo de las láminas anatómicas, usado con cuentagotas --- */
+  --tinta-suave:  #5c574a;   /* se usa en las vistas; sin esto salia a tinta plena */
+
+  --minio:        #a5402f;
+  --minio-suave:  #f0e2dc;
+  --aviso:        var(--minio);   /* contador de palabras pasado del límite */
+
+  /* Profundidad de papel: una sombra larga y casi invisible, nunca un borde
+     gris. Lo que separa una lamina de una tarjeta de aplicacion es que la
+     lamina reposa sobre el papel en vez de flotar sobre una pantalla. */
+  --reposo: 0 1px 1px rgb(31 29 24 / 3%), 0 6px 18px -12px rgb(31 29 24 / 18%);
+  --alzada: 0 1px 1px rgb(31 29 24 / 4%), 0 10px 26px -14px rgb(31 29 24 / 26%);
+
+  /* --- acierto y fallo: verde botánico y sepia de anotación --- */
+  --bien:         #4a6b3f;
+  --bien-fondo:   #e8eddf;
+  --mal:          #8a6a4f;   /* deliberadamente NO es rojo de alarma */
+  --mal-fondo:    #f1e7db;
+  --nota:         #7a6a3f;
+  --nota-fondo:   #f2ecd8;
+
+  --serif: 'Spectral', ui-serif, Georgia, 'Times New Roman', serif;
+  --sans:  'IBM Plex Sans', ui-sans-serif, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono:  'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --margen: 9rem;            /* columna de marginalia, como en la lámina */
+  --ancho:  46rem;           /* medida de lectura */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papel:        #17160f;
+    --papel-alto:   #1e1c14;
+    --papel-hondo:  #121109;
+    --tinta:        #ece5d4;
+    --tinta-media:  #a49b85;
+    --tinta-tenue:  #6f6858;
+    --filete:       #34301f;
+    --filete-fuerte:#4a442e;
+    --tinta-suave:  #a49b85;
+    --minio:        #d4705c;
+    --minio-suave:  #2b1d17;
+    --reposo: 0 1px 1px rgb(0 0 0 / 22%), 0 8px 22px -14px rgb(0 0 0 / 55%);
+    --alzada: 0 1px 1px rgb(0 0 0 / 26%), 0 12px 30px -16px rgb(0 0 0 / 65%);
+    --bien:         #93b481;
+    --bien-fondo:   #1c2417;
+    --mal:          #c29a76;
+    --mal-fondo:    #261d14;
+    --nota:         #cbb26a;
+    --nota-fondo:   #241f10;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--tinta);
+  background: var(--papel);
+  /* grano de papel: dos gradientes muy tenues, sin imagen externa */
+  background-image:
+    repeating-linear-gradient(0deg, rgb(0 0 0 / 1.2%) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgb(0 0 0 / 0.8%) 0 1px, transparent 1px 4px);
+  -webkit-font-smoothing: antialiased;
+}
+@media (prefers-color-scheme: dark) {
+  body { background-image:
+    repeating-linear-gradient(0deg, rgb(255 255 255 / 1.5%) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgb(255 255 255 / 1%) 0 1px, transparent 1px 4px); }
+}
+
+h1, h2, h3 {
+  font-family: var(--serif);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.012em;
+  margin: 0 0 .55em;
+}
+h1 { font-size: clamp(1.55rem, 1.1rem + 1.6vw, 2.1rem); }
+h2 { font-size: 1.28rem; }
+h3 { font-size: 1.02rem; }
+p { margin: 0 0 1em; }
+a { color: var(--minio); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+/* --------------------------------------------------- cabecera de lámina */
+.cabecera {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: baseline; gap: 1rem;
+  padding: .85rem 1.5rem .7rem;
+  background: color-mix(in srgb, var(--papel) 92%, transparent);
+  backdrop-filter: saturate(140%) blur(10px);
+  border-bottom: 1px solid var(--filete);
+}
+.cabecera .marca {
+  font-family: var(--serif); font-weight: 600; font-size: 1.12rem;
+  letter-spacing: .16em; text-transform: uppercase;
+  display: flex; align-items: baseline; gap: .7rem;
+}
+.cabecera .marca small {
+  font-family: var(--sans); font-weight: 400; font-size: .72rem;
+  letter-spacing: .04em; text-transform: none; color: var(--tinta-tenue);
+}
+.cabecera nav { margin-left: auto; display: flex; gap: .1rem; flex-wrap: wrap; }
+
+main { max-width: 76rem; margin: 0 auto; padding: 2.2rem 1.5rem 6rem; }
+
+/* ----------------------------------------------------------- la lámina */
+/* Asimétrica: marginalia estrecha a la izquierda, texto a la derecha.
+   Es la composición de una plancha de atlas, no una tarjeta centrada. */
+.tarjeta {
+  background: var(--papel-alto);
+  border: 1px solid var(--filete);
+  border-left: 3px solid var(--filete-fuerte);
+  padding: 1.7rem 1.9rem;
+  position: relative;
+  box-shadow: var(--reposo);
+  animation: asentar .42s cubic-bezier(.2, .7, .3, 1) both;
+}
+.tarjeta + .tarjeta { margin-top: 1.4rem; animation-delay: .07s; }
+.tarjeta + .tarjeta + .tarjeta { animation-delay: .14s; }
+
+@keyframes asentar {
+  from { opacity: 0; transform: translateY(9px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* Número de lámina en el margen, como la numeración grabada del atlas. */
+.lamina { display: grid; grid-template-columns: var(--margen) minmax(0, 1fr); gap: 2.2rem; }
+.lamina > .margen {
+  font-family: var(--mono); font-size: .74rem; line-height: 1.7;
+  color: var(--tinta-tenue); text-align: right;
+  border-right: 1px solid var(--filete); padding-right: 1.1rem;
+}
+.lamina > .margen .numero {
+  font-family: var(--serif); font-size: 2.5rem; font-weight: 300;
+  color: var(--minio); display: block; line-height: 1; margin-bottom: .35rem;
+  font-variant-numeric: oldstyle-nums;
+}
+.lamina > .cuerpo { min-width: 0; max-width: var(--ancho); }
+
+@media (max-width: 760px) {
+  .lamina { grid-template-columns: 1fr; gap: .9rem; }
+  .lamina > .margen {
+    text-align: left; border-right: 0; border-bottom: 1px solid var(--filete);
+    padding: 0 0 .7rem; display: flex; align-items: baseline; gap: .8rem;
+  }
+  .lamina > .margen .numero { font-size: 1.6rem; margin: 0; }
+}
+
+.rejilla { display: grid; gap: 1.2rem; }
+.rejilla.dos  { grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
+.rejilla.tres { grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); }
+.fila { display: flex; gap: .7rem; align-items: center; flex-wrap: wrap; }
+.empuja { margin-left: auto; }
+
+/* ----------------------------------------------------------- controles */
+button, .boton {
+  font-family: var(--sans); font-size: .93rem; font-weight: 500;
+  padding: .58rem 1.15rem;
+  border: 1px solid var(--filete-fuerte);
+  border-radius: 2px;                 /* casi recto: filete, no pastilla */
+  background: transparent; color: var(--tinta);
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease, color .15s ease;
+}
+button:hover:not(:disabled) { background: var(--papel-hondo); border-color: var(--tinta-media); }
+button:disabled { opacity: .4; cursor: not-allowed; }
+button.primario {
+  background: var(--minio); border-color: var(--minio); color: #fdf9f2;
+  letter-spacing: .02em;
+}
+button.primario:hover:not(:disabled) { background: color-mix(in srgb, var(--minio) 84%, black); }
+button.sutil { border-color: transparent; color: var(--tinta-media); padding-inline: .7rem; }
+button.sutil:hover:not(:disabled) { background: var(--papel-hondo); color: var(--tinta); }
+button.peligro { color: var(--minio); border-color: color-mix(in srgb, var(--minio) 40%, transparent); }
+button.pequeno { padding: .3rem .72rem; font-size: .84rem; }
+
+/* Filtro elegido. Va DESPUES de la regla de :hover a proposito: las dos tienen
+   la misma especificidad y gana la ultima, asi que al reves el hover borraria
+   la marca de seleccion justo cuando el raton esta encima.
+   Se invierte el contraste ademas de cambiar el color: un cambio de tono no lo
+   ve todo el mundo, y aqui la seleccion es el unico indicio de que la pulsacion
+   ha hecho algo. */
+button.elegido:not(.opcion):not(.tema-fila) {
+  background: var(--minio); border-color: var(--minio); color: #fdf9f2; font-weight: 600;
+}
+button.elegido:not(.opcion):not(.tema-fila):hover:not(:disabled) {
+  background: color-mix(in srgb, var(--minio) 84%, black);
+  border-color: color-mix(in srgb, var(--minio) 84%, black);
+  color: #fdf9f2;
+}
+
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--minio); outline-offset: 2px;
+}
+
+/* --------------------------------------------------------- formulario */
+label { display: block; font-weight: 500; font-size: .89rem; margin-bottom: .32rem; }
+input[type=text], input[type=email], input[type=number], select, textarea {
+  font: inherit; width: 100%;
+  padding: .6rem .75rem;
+  border: 1px solid var(--filete-fuerte); border-radius: 2px;
+  background: var(--papel); color: var(--tinta);
+}
+textarea { resize: vertical; min-height: 8rem; line-height: 1.65; font-family: var(--serif); }
+.campo { margin-bottom: 1.25rem; }
+.ayuda { font-size: .85rem; color: var(--tinta-media); margin-top: .32rem; line-height: 1.5; }
+
+.casilla { display: flex; gap: .75rem; align-items: flex-start; margin-bottom: .95rem; cursor: pointer; }
+.casilla input { margin-top: .3rem; width: 1.02rem; height: 1.02rem; flex: none; accent-color: var(--minio); }
+.casilla span { font-weight: 400; }
+
+/* ----------------------------------------------------------- etiquetas */
+.pildora {
+  display: inline-flex; align-items: center; gap: .35rem;
+  font-family: var(--mono); font-size: .7rem; font-weight: 500;
+  letter-spacing: .07em; text-transform: uppercase;
+  padding: .2rem .55rem; border-radius: 2px;
+  background: transparent; color: var(--tinta-media);
+  border: 1px solid var(--filete);
+}
+.pildora.acento { color: var(--minio); border-color: color-mix(in srgb, var(--minio) 35%, transparent); background: var(--minio-suave); }
+.pildora.bien   { color: var(--bien); border-color: color-mix(in srgb, var(--bien) 35%, transparent); background: var(--bien-fondo); }
+.pildora.mal    { color: var(--mal);  border-color: color-mix(in srgb, var(--mal) 35%, transparent);  background: var(--mal-fondo); }
+.pildora.aviso  { color: var(--nota); border-color: color-mix(in srgb, var(--nota) 35%, transparent); background: var(--nota-fondo); }
+
+/* -------------------------------------------------------- estadística */
+.metrica .valor {
+  font-family: var(--serif); font-size: 2.4rem; font-weight: 300; line-height: 1;
+  font-variant-numeric: oldstyle-nums tabular-nums; letter-spacing: -.02em;
+}
+.metrica .etiqueta {
+  font-size: .77rem; color: var(--tinta-media); margin-top: .3rem;
+  letter-spacing: .02em;
+}
+
+/* La escala graduada del atlas, no una barra de carga. */
+.barra { height: 1px; background: var(--filete); position: relative; margin: .5rem 0; }
+.barra > span {
+  display: block; height: 3px; margin-top: -1px; background: var(--minio);
+  transition: width .5s cubic-bezier(.2,.7,.3,1);
+}
+
+/* --------------------------------------------------------------- quiz */
+.quiz-cabecera {
+  display: flex; align-items: center; gap: .7rem; flex-wrap: wrap;
+  padding-bottom: .85rem; margin-bottom: 1.4rem;
+  border-bottom: 1px solid var(--filete);
+}
+.cronometro { font-family: var(--mono); font-size: .82rem; color: var(--tinta-tenue); }
+.cronometro.pasado { color: var(--nota); }
+
+.enunciado {
+  font-family: var(--serif); font-size: 1.19rem; line-height: 1.68;
+  margin-bottom: 1.6rem; text-wrap: pretty;
+}
+
+/* Opciones como entradas de índice, con su letra en el margen. */
+.opciones { display: grid; gap: 0; margin-bottom: 1.3rem; border-top: 1px solid var(--filete); }
+.opcion {
+  display: grid; grid-template-columns: 2.4rem 1fr; align-items: baseline; gap: .9rem;
+  padding: .92rem .6rem .92rem .2rem;
+  border: 0; border-bottom: 1px solid var(--filete); border-radius: 0;
+  background: transparent; text-align: left; width: 100%;
+  font: inherit; color: inherit; cursor: pointer;
+  transition: background .13s ease, padding-left .13s ease;
+}
+.opcion:hover:not(:disabled) { background: var(--papel-hondo); padding-left: .55rem; }
+.opcion .letra {
+  font-family: var(--serif); font-size: 1rem; font-weight: 600;
+  color: var(--tinta-tenue); text-align: center;
+  border: 1px solid var(--filete); border-radius: 50%;
+  width: 1.85rem; height: 1.85rem; display: grid; place-items: center;
+  transition: all .13s ease;
+}
+.opcion.elegida { background: var(--minio-suave); }
+.opcion.elegida .letra { border-color: var(--minio); color: var(--minio); }
+
+/* Acierto y fallo: color MÁS una marca. El color solo excluye a quien no lo
+   distingue, y la retroalimentación es el núcleo de la aplicación. */
+.opcion.correcta { background: var(--bien-fondo); }
+.opcion.correcta .letra { background: var(--bien); border-color: var(--bien); color: var(--papel-alto); }
+.opcion.correcta .letra::after { content: '✓'; position: absolute; margin-left: 2.6rem; color: var(--bien); font-size: .95rem; }
+.opcion.incorrecta { background: var(--mal-fondo); }
+.opcion.incorrecta .letra { background: var(--mal); border-color: var(--mal); color: var(--papel-alto); }
+.opcion.incorrecta .letra::after { content: '✕'; position: absolute; margin-left: 2.6rem; color: var(--mal); font-size: .95rem; }
+.opcion:disabled { cursor: default; opacity: 1; }
+
+/* En la revision del banco las opciones no se pulsan: se leen. Un div con
+   cursor de mano y desplazamiento al pasar por encima promete una accion que
+   no existe. */
+div.opcion { cursor: default; }
+div.opcion:hover { padding-left: .2rem; background: transparent; }
+div.opcion.correcta, div.opcion.correcta:hover { background: var(--bien-fondo); }
+
+/* ---------------------------------------------------------- anotación */
+/* La explicación es la nota al pie de la lámina, no una caja de alerta. */
+.explicacion {
+  border-top: 2px solid var(--filete-fuerte);
+  padding-top: 1.2rem; margin-top: 1.5rem;
+  font-family: var(--serif); font-size: 1.02rem; line-height: 1.68;
+}
+.explicacion h3 {
+  font-family: var(--sans); font-size: .7rem; font-weight: 600;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--tinta-tenue);
+  margin-bottom: .8rem;
+}
+.explicacion p { margin-bottom: .85rem; }
+.perla {
+  border-left: 3px solid var(--minio); background: var(--minio-suave);
+  padding: .8rem 1rem; margin-top: 1rem; font-style: italic;
+}
+.fuentes {
+  display: flex; gap: .5rem; flex-wrap: wrap; align-items: center;
+  margin-top: 1.2rem; padding-top: .9rem; border-top: 1px solid var(--filete);
+  font-family: var(--sans);
+}
+
+/* ------------------------------------------------------------ índice */
+.navegador { display: flex; flex-wrap: wrap; gap: .22rem; margin: 1.2rem 0; }
+.navegador button {
+  width: 2rem; height: 2rem; padding: 0; border-radius: 2px;
+  font-family: var(--mono); font-size: .74rem;
+  display: grid; place-items: center; color: var(--tinta-tenue);
+}
+.navegador button.respondida { border-color: var(--minio); color: var(--minio); background: var(--minio-suave); }
+.navegador button.en-blanco { border-color: var(--nota); color: var(--nota); }
+.navegador button.actual { outline: 2px solid var(--minio); outline-offset: 1px; }
+
+/* ------------------------------------------------------------ tablas */
+table { width: 100%; border-collapse: collapse; font-size: .89rem; }
+th, td { padding: .55rem .65rem; text-align: left; border-bottom: 1px solid var(--filete); }
+th {
+  font-family: var(--sans); font-weight: 600; font-size: .71rem;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--tinta-tenue);
+  border-bottom: 1px solid var(--filete-fuerte);
+}
+td.num, th.num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.tabla-scroll { overflow-x: auto; }
+
+/* ------------------------------------------------------------- avisos */
+.aviso-caja {
+  border-left: 3px solid var(--filete-fuerte); background: var(--papel-hondo);
+  padding: .9rem 1.1rem; margin-bottom: 1.2rem; font-size: .93rem;
+}
+.aviso-caja.info { border-left-color: var(--minio); background: var(--minio-suave); }
+.aviso-caja.atencion { border-left-color: var(--nota); background: var(--nota-fondo); }
+
+.vacio {
+  text-align: center; padding: 4rem 1rem; color: var(--tinta-tenue);
+  font-family: var(--serif); font-style: italic; font-size: 1.05rem;
+}
+
+/* ------------------------------------------------------------- temas */
+.lista-temas { display: grid; gap: 0; border-top: 1px solid var(--filete); }
+.tema-fila {
+  display: grid; grid-template-columns: 2.6rem 1fr auto; align-items: baseline; gap: .9rem;
+  padding: .72rem .5rem .72rem .15rem;
+  border: 0; border-bottom: 1px solid var(--filete); border-radius: 0;
+  background: transparent; cursor: pointer; text-align: left; width: 100%;
+  transition: background .13s ease, padding-left .13s ease;
+}
+.tema-fila:hover { background: var(--papel-hondo); padding-left: .5rem; }
+.tema-fila.elegido { background: var(--minio-suave); box-shadow: inset 3px 0 0 var(--minio); }
+.tema-fila .n {
+  font-family: var(--serif); font-size: 1.05rem; color: var(--tinta-tenue);
+  font-variant-numeric: oldstyle-nums; text-align: right;
+}
+.tema-fila.elegido .n { color: var(--minio); }
+.tema-fila .titulo { min-width: 0; font-size: .95rem; }
+.tema-fila .titulo small { display: block; color: var(--tinta-tenue); font-size: .79rem; margin-top: .1rem; }
+
+.oculto { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (max-width: 640px) {
+  main { padding: 1.3rem .95rem 4rem; }
+  .tarjeta { padding: 1.2rem 1.1rem; }
+  .enunciado { font-size: 1.08rem; }
+  .cabecera { padding: .7rem .95rem; }
+  .cabecera .marca { font-size: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, .tarjeta { animation: none !important; transition: none !important; }
+}
+
+
+/* =====================================================================
+   ÍNDICE DEL TEMARIO Y CUENTAS
+   El eje de la pantalla de inicio. Todo lo que aquí se cuenta va en cifras
+   tabulares: en una columna de números, una cifra que baila delata la
+   plantilla y hace ilegible la comparación entre filas.
+   ===================================================================== */
+
+.rotulo {
+  font-family: var(--sans); font-size: .71rem; font-weight: 600;
+  letter-spacing: .17em; text-transform: uppercase;
+  color: var(--tinta-tenue);
+  margin: 0 0 1rem;
+}
+
+.titular { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 1rem; }
+.titular h2 { margin: 0; }
+.titular .ayuda { margin: 0 0 0 auto; text-align: right; }
+
+/* --- la portada de progreso --- */
+/* La rejilla vive en .cifras y no en .portada: la ficha del tema usa el mismo
+   bloque, y colgarlo del contenedor lo dejaba en una columna. */
+.cifras {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.6rem; margin-bottom: 1.3rem;
+}
+.cifra { display: flex; flex-direction: column; gap: .15rem; }
+.cifra .numero {
+  font-family: var(--serif); font-weight: 300;
+  font-size: clamp(2.1rem, 1.3rem + 2.6vw, 3.1rem);
+  line-height: .95; letter-spacing: -.02em;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--tinta);
+}
+.cifra > span:last-child {
+  font-size: .78rem; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--tinta-tenue);
+}
+.cifra:first-child .numero { color: var(--minio); }
+
+/* --- la regla de avance: un filete que se llena --- */
+.regla {
+  height: 2px; background: var(--filete); overflow: hidden;
+  border-radius: 1px;
+}
+.regla i {
+  display: block; height: 100%; background: var(--minio);
+  transition: width .5s cubic-bezier(.2, .7, .3, 1);
+}
+
+/* --- el índice --- */
+.indice { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--filete); }
+.indice li { border-bottom: 1px solid var(--filete); }
+/* Áreas con nombre y no posición implícita: la fila tiene cinco piezas y en
+   móvil tres columnas, y dejar que la rejilla las colocara sola mandaba el
+   «17 preguntas» a la columna del número, en dos líneas, debajo. */
+.tema {
+  display: grid;
+  grid-template-columns: 2.9rem minmax(0, 1fr) auto auto;
+  grid-template-areas: "n titulo marcas estado" ". regla regla regla";
+  align-items: baseline;
+  gap: .25rem 1rem;
+  width: 100%; text-align: left;
+  padding: .95rem .55rem .7rem .2rem;
+  border: 0; border-radius: 0; background: transparent;
+  font: inherit; color: inherit; cursor: pointer;
+  transition: background .14s ease, padding-left .14s ease;
+}
+.tema:hover:not(:disabled) { background: var(--papel-hondo); padding-left: .55rem; }
+.tema:disabled { cursor: default; opacity: .45; }
+.tema .n {
+  font-family: var(--serif); font-size: 1.15rem; font-weight: 300;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--tinta-tenue); text-align: right;
+}
+.tema .titulo { min-width: 0; font-size: .96rem; }
+.tema .titulo small {
+  display: block; color: var(--tinta-tenue); font-size: .77rem; margin-top: .1rem;
+}
+/* La medida del tema arranca bajo el título, no bajo el número: a lo ancho de
+   toda la fila se leía como un subrayado, no como una medida. Y sin raíl: en
+   una lámina lo que no se ha hecho no se dibuja. */
+.tema > .n { grid-area: n; }
+.tema > .titulo { grid-area: titulo; }
+.tema > .marcas { grid-area: marcas; }
+.tema > .cuenta, .tema > .pildora { grid-area: estado; justify-self: end; white-space: nowrap; }
+.tema > .regla { grid-area: regla; background: transparent; }
+
+.cuenta { font-variant-numeric: lining-nums tabular-nums; font-size: .9rem; color: var(--tinta-tenue); }
+.cuenta b { font-weight: 600; color: var(--tinta); }
+.cuenta.suave { color: var(--tinta-tenue); font-size: .84rem; }
+.cuenta i { font-style: normal; }
+
+/* Aciertos y fallos. La marca va antes del número y no solo el color: quien no
+   distingue el verde del sepia tiene que poder leer la fila igual. */
+.marcas { display: flex; gap: .7rem; font-variant-numeric: lining-nums tabular-nums; font-size: .86rem; }
+.marcas .ac::before { content: '✓ '; }
+.marcas .fa::before { content: '✕ '; }
+.marcas .ac { color: var(--bien); }
+.marcas .fa { color: var(--mal); }
+.marcas.vacia { min-width: 0; }
+.pildora.hecho { border-color: var(--bien); color: var(--bien); }
+
+@media (max-width: 640px) {
+  .cifras { gap: .9rem; }
+  .tema {
+    grid-template-columns: 2.2rem minmax(0, 1fr) auto;
+    grid-template-areas: "n titulo estado" ". marcas marcas" ". regla regla";
+    gap: .2rem .6rem;
+  }
+  .tema > .marcas.vacia { display: none; }
+  /* En un móvil el subtítulo de la cabecera ocupaba tres líneas fijas encima
+     de todo lo demás. La marca basta para saber dónde estás. */
+  .cabecera .marca small { display: none; }
+}
+
+/* --- las opciones finas, plegadas --- */
+.avanzado > summary {
+  cursor: pointer; list-style: none;
+  font-family: var(--serif); font-size: 1.28rem; font-weight: 600;
+  letter-spacing: -.012em;
+  display: flex; align-items: center; gap: .6rem;
+}
+.avanzado > summary::-webkit-details-marker { display: none; }
+.avanzado > summary::after {
+  content: '+'; margin-left: auto;
+  font-family: var(--sans); font-weight: 400; font-size: 1.3rem;
+  color: var(--tinta-tenue);
+}
+.avanzado[open] > summary::after { content: '–'; }
+.avanzado[open] > summary { margin-bottom: 1.4rem; }
+.avanzado > summary:focus-visible { outline: 2px solid var(--minio); outline-offset: 4px; }
+
+
+/* =====================================================================
+   HOJA DE INFORMACIÓN
+   Escrita para leerse, no para disuadir. Sin caja de scroll interior —una
+   ventanita con barra dentro de una pantalla dice «esto es letra pequeña»—,
+   con medida de lectura corta y apartados separados por aire, no por filetes.
+   ===================================================================== */
+
+.hoja { max-width: 42rem; }
+.hoja h1 { margin-top: .3rem; }
+.hoja .entrada {
+  font-family: var(--serif); font-size: 1.08rem; line-height: 1.55;
+  color: var(--tinta-media);
+  padding-bottom: 1.2rem; border-bottom: 1px solid var(--filete);
+}
+.hoja .apartado { margin-top: 1.7rem; }
+.hoja .apartado h3 {
+  font-family: var(--sans); font-size: .74rem; font-weight: 600;
+  letter-spacing: .15em; text-transform: uppercase;
+  color: var(--tinta-tenue); margin-bottom: .5rem;
+}
+.hoja .apartado p { font-family: var(--serif); font-size: 1.01rem; line-height: 1.68; }
+.hoja .apartado p:last-child { margin-bottom: 0; }
+
+.decision { margin-top: 1.8rem; gap: .7rem; }
+.decision button { width: 100%; }
+
+.detalles { margin-top: 1.6rem; border-top: 1px solid var(--filete); padding-top: 1rem; }
+.detalles > summary {
+  font-family: var(--sans); font-size: .78rem; font-weight: 600;
+  letter-spacing: .1em; text-transform: uppercase; color: var(--tinta-tenue);
+}
+.detalles > summary::after { font-size: 1.1rem; }
+.detalles p { font-size: .88rem; line-height: 1.62; color: var(--tinta-media); margin-top: .9rem; }
+.detalles ul { margin: 1rem 0 0; padding-left: 1.1rem; font-size: .86rem; color: var(--tinta-media); }
+.detalles li { margin-bottom: .35rem; }
+
+/* =====================================================================
+   UN TEMA POR DENTRO
+   La lista de preguntas del tema. Las hechas se abren y enseñan lo que
+   contestaste al lado de la clave: releer una fallada sabiendo qué pusiste
+   es lo que más enseña de una tanda, y hasta ahora no se podía.
+   ===================================================================== */
+
+.preguntas { border-top: 1px solid var(--filete); list-style: none; margin: 0; padding: 0; }
+
+.pregunta { border-bottom: 1px solid var(--filete); }
+.pregunta > summary {
+  display: grid; grid-template-columns: 1.9rem minmax(0, 1fr) auto;
+  align-items: baseline; gap: .85rem;
+  padding: .82rem .5rem .82rem .15rem;
+  cursor: pointer; list-style: none;
+  transition: background .13s ease, padding-left .13s ease;
+}
+.pregunta > summary::-webkit-details-marker { display: none; }
+.pregunta > summary:hover { background: var(--papel-hondo); padding-left: .5rem; }
+.pregunta > summary:focus-visible { outline: 2px solid var(--minio); outline-offset: -2px; }
+.pregunta[open] > summary { background: var(--papel-hondo); }
+
+/* El sello va antes del texto y lleva forma, no solo color. */
+.sello {
+  font-family: var(--serif); font-size: 1rem; text-align: center;
+  color: var(--tinta-tenue);
+}
+.sello.ac { color: var(--bien); }
+.sello.fa { color: var(--mal); }
+
+.pregunta .resumen,
+.pendiente .resumen {
+  min-width: 0; font-size: .93rem; line-height: 1.45;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.pregunta[open] .resumen { -webkit-line-clamp: unset; color: var(--tinta-media); }
+
+.pregunta .detalle { padding: .4rem .5rem 1.4rem 2.75rem; }
+.pregunta .detalle .enunciado { margin-bottom: 1.1rem; }
+
+.cotejo { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: .45rem 1rem; margin: 0 0 1.3rem; }
+.cotejo dt {
+  font-size: .73rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--tinta-tenue); padding-top: .18rem;
+}
+.cotejo dd { margin: 0; font-family: var(--serif); font-size: 1rem; line-height: 1.55; }
+.cotejo dd.ac { color: var(--bien); }
+.cotejo dd.fa { color: var(--mal); }
+
+.sin-hacer .pendiente {
+  display: grid; grid-template-columns: 1.9rem minmax(0, 1fr) auto;
+  align-items: baseline; gap: .85rem;
+  padding: .72rem .5rem .72rem .15rem;
+  border-bottom: 1px solid var(--filete);
+  color: var(--tinta-media);
+}
+
+/* La cifra de aciertos es una fracción: la barra no debe pesar como un dígito. */
+.barra-cifra { font-style: normal; color: var(--tinta-tenue); padding: 0 .06em; }
+
+@media (max-width: 640px) {
+  .pregunta .detalle { padding-left: .4rem; }
+  .cotejo { grid-template-columns: 1fr; gap: .15rem; }
+  .cotejo dd { margin-bottom: .7rem; }
+}
+
+/* ---------------------------------------------------------------------
+   Confirmación dentro de la página (sustituye a confirm(), que los
+   navegadores integrados suprimen sin avisar).
+   --------------------------------------------------------------------- */
+.velo {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgb(31 29 24 / 38%);
+}
+.confirmacion {
+  width: min(26rem, 100%);
+  padding: 1.4rem 1.5rem 1.2rem;
+  background: var(--papel-alto);
+  border: 1px solid var(--filete-fuerte);
+  border-radius: 4px;
+  box-shadow: var(--alzada);
+}
+.confirmacion p {
+  margin: 0 0 1.1rem;
+  font-family: var(--serif);
+  font-size: 1.08rem;
+  line-height: 1.5;
+  color: var(--tinta);
+}
+.confirmacion .fila { display: flex; flex-wrap: wrap; gap: .6rem; }

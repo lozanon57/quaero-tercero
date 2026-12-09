@@ -1,0 +1,677 @@
+[
+ {
+  "id": "T33-M001",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Durante una prostatectomía robótica un estudiante pregunta qué hace exactamente el robot quirúrgico. Según la idea central del bloque de robótica de la clase, ¿cuál es la respuesta correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ejecuta los pasos estandarizados mientras el cirujano supervisa"
+   },
+   {
+    "id": "B",
+    "text": "Elige el plano de disección a partir de la imagen del campo"
+   },
+   {
+    "id": "C",
+    "text": "Reproduce los movimientos del cirujano en la consola"
+   },
+   {
+    "id": "D",
+    "text": "Corrige los movimientos del cirujano cuando se aproxima a un vaso"
+   },
+   {
+    "id": "E",
+    "text": "Sustituye al ayudante junto al paciente durante la intervención"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La clase insiste en que el robot quirúrgico es un sistema de telemanipulación: el cirujano se sienta en una consola situada a unos metros del paciente y el robot reproduce sus movimientos. Opción A: describiría una autonomía de tarea, un escalón al que hoy no llega ningún robot que opere pacientes. Opción B: atribuye al robot una decisión quirúrgica que, según la clase, sigue siendo íntegramente del cirujano. Opción C: es correcta; la clase resume que el robot no decide nada, sino que repite lo que el cirujano ejecuta desde la consola. Opción D: sería una función de autonomía condicional, que la clase sitúa fuera de lo que hoy opera pacientes. Opción E: ocurre lo contrario: como el cirujano está en la consola de espaldas, hace falta siempre alguien junto al paciente. Punto de enseñanza: El robot quirúrgico no opera ni decide: repite los movimientos que el cirujano realiza en la consola.",
+  "teaching_point": "El robot quirúrgico no opera ni decide: repite los movimientos que el cirujano realiza en la consola.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 5
+  },
+  "tags": [
+   "robótica",
+   "consola",
+   "definición"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M002",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "En la diapositiva que compara lo que el robot sí aporta y lo que no ha demostrado, ¿cuál de las siguientes parejas reproduce correctamente esa distinción?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sí aporta visión 3D y aumentada; no ha demostrado que el paciente viva más"
+   },
+   {
+    "id": "B",
+    "text": "Sí aporta menos complicaciones; no ha demostrado mejor acceso a la pelvis"
+   },
+   {
+    "id": "C",
+    "text": "Sí aporta mejor supervivencia oncológica; no ha demostrado eliminar el temblor"
+   },
+   {
+    "id": "D",
+    "text": "Sí aporta sensación táctil fina; no ha demostrado reducir el coste del proceso"
+   },
+   {
+    "id": "E",
+    "text": "Sí aporta menor recidiva tumoral; no ha demostrado pinzas articuladas"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase separa de forma explícita las ventajas técnicas reales del robot de los beneficios clínicos que todavía no se han demostrado. Opción A: es correcta; la visión en 3D y aumentada figura entre las ventajas reales, y la mayor supervivencia entre lo no demostrado. Opción B: invierte la columna: el mejor acceso a la pelvis es una ventaja real y la reducción de complicaciones no está demostrada. Opción C: invierte igualmente ambos extremos: el temblor sí se elimina y la supervivencia no ha mejorado. Opción D: la falta de tacto es precisamente la limitación que la clase subraya en el bloque de robótica. Opción E: las pinzas que giran como la muñeca son una ventaja real y la menor recidiva está entre lo no demostrado. Punto de enseñanza: El robot aporta visión 3D, pinzas articuladas, ausencia de temblor y mejor acceso pélvico; no ha demostrado más supervivencia, menos recidiva ni menos complicaciones.",
+  "teaching_point": "El robot aporta visión 3D, pinzas articuladas, ausencia de temblor y mejor acceso pélvico; no ha demostrado más supervivencia, menos recidiva ni menos complicaciones.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 9
+  },
+  "tags": [
+   "robótica",
+   "ventajas",
+   "evidencia"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M003",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 67 años con cáncer de recto pregunta en consulta: «Doctor, ¿me opero con el robot y me curo mejor del cáncer?». Siguiendo la respuesta que la propia clase da a esta pregunta, ¿qué debe contestarle?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Que con robot está demostrado que el cáncer recidiva menos"
+   },
+   {
+    "id": "B",
+    "text": "Que el robot no aporta nada y responde solo a una estrategia comercial"
+   },
+   {
+    "id": "C",
+    "text": "Que da igual, porque el robot opera solo y siempre lo hace igual"
+   },
+   {
+    "id": "D",
+    "text": "Que ayuda al cirujano en sitios difíciles, pero no se ha demostrado que cure más"
+   },
+   {
+    "id": "E",
+    "text": "Que la decisión depende solo del coste del procedimiento para el hospital"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La clase cierra el tema con esta pregunta y señala cuál es la respuesta correcta: reconocer lo que el robot sí aporta sin prometer lo que no está demostrado. Opción A: es justamente lo que la clase considera no demostrado, de modo que prometerlo sería engañar al paciente. Opción B: niega las ventajas técnicas reales que la clase sí reconoce, como la visión 3D o el acceso a la pelvis. Opción C: es falsa de raíz, según la propia clase: el robot no opera solo ni decide nada. Opción D: es correcta; la clase marca esta como respuesta válida porque reconoce las ventajas reales sin prometer un beneficio oncológico no demostrado. Opción E: elude la pregunta del paciente y no refleja el contenido de la diapositiva. Punto de enseñanza: Al paciente se le explica lo que el robot sí aporta (visión 3D, muñeca, acceso a sitios estrechos) sin prometer un beneficio oncológico no demostrado.",
+  "teaching_point": "Al paciente se le explica lo que el robot sí aporta (visión 3D, muñeca, acceso a sitios estrechos) sin prometer un beneficio oncológico no demostrado.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 19
+  },
+  "tags": [
+   "información al paciente",
+   "robótica",
+   "oncología"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M004",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "complicacion",
+  "difficulty": "intermedia",
+  "stem": "Un residente comenta que en la cirugía robótica ve mucho mejor que en la laparoscopia, pero que le cuesta calcular cuánta fuerza aplica sobre los tejidos. ¿Qué limitación del robot, señalada expresamente en la clase, explica esta impresión?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La imagen bidimensional obliga a estimar la profundidad"
+   },
+   {
+    "id": "B",
+    "text": "La ausencia de retroalimentación táctil impide notar lo que se toca"
+   },
+   {
+    "id": "C",
+    "text": "El temblor fisiológico se amplifica al transmitirse a los brazos"
+   },
+   {
+    "id": "D",
+    "text": "La articulación de las pinzas es menor que la de la mano humana"
+   },
+   {
+    "id": "E",
+    "text": "La latencia entre la consola y los brazos retrasa cada movimiento"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "Entre las limitaciones actuales de la cirugía robótica, la clase dedica una diapositiva completa a una que no se compensa con la calidad de la imagen. Opción A: no corresponde al robot, cuya visión es tridimensional y aumentada, sino a la laparoscopia convencional. Opción B: es correcta; la clase resume que en la consola se ve perfectamente, pero no se nota lo que se está tocando. Opción C: el sistema elimina el temblor del cirujano, que figura entre las ventajas reales del robot. Opción D: las pinzas giran como la muñeca y ese es otro de los aspectos que la clase sitúa entre las ventajas. Opción E: no es la limitación que destaca la clase, que se centra en la falta de sensación táctil. Punto de enseñanza: La gran limitación actual del robot es la falta de retroalimentación táctil: se ve perfectamente, pero no se nota lo que se toca.",
+  "teaching_point": "La gran limitación actual del robot es la falta de retroalimentación táctil: se ve perfectamente, pero no se nota lo que se toca.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 8
+  },
+  "tags": [
+   "robótica",
+   "tacto",
+   "limitaciones"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M005",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Un algoritmo se ha entrenado con miles de colonoscopias en las que un endoscopista marcó previamente cada pólipo. Según la clasificación del aprendizaje automático que presenta la clase, ¿de qué tipo de modelo se trata y qué implica?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No supervisado: busca patrones en datos sin etiquetar y por eso es más objetivo"
+   },
+   {
+    "id": "B",
+    "text": "Por refuerzo: aprende por ensayo y error con una recompensa clínica"
+   },
+   {
+    "id": "C",
+    "text": "Supervisado: ha adquirido conocimiento médico propio e independiente del humano"
+   },
+   {
+    "id": "D",
+    "text": "No supervisado: reproduce el criterio del endoscopista que etiquetó las imágenes"
+   },
+   {
+    "id": "E",
+    "text": "Supervisado: copia el criterio de quien etiquetó los ejemplos, sesgos incluidos"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase distingue tres formas de aprendizaje, supervisado, no supervisado y por refuerzo, y advierte de lo que realmente aprende un modelo entrenado con ejemplos etiquetados. Opción A: el aprendizaje no supervisado trabaja con datos sin etiquetar, y aquí los ejemplos estaban etiquetados por un humano. Opción B: el aprendizaje por refuerzo se basa en recompensas tras ensayo y error, no en ejemplos previamente marcados. Opción C: es supervisado, pero la clase insiste en que un modelo supervisado no sabe medicina. Opción D: mezcla la etiqueta correcta con una categoría equivocada, pues etiquetar implica supervisión. Opción E: es correcta; la clase resume que el modelo supervisado no sabe medicina, sino que reproduce el criterio humano que lo entrenó. Punto de enseñanza: Un modelo supervisado no sabe medicina: aprende a copiar el criterio de quien etiquetó sus ejemplos, con sus aciertos y sus sesgos.",
+  "teaching_point": "Un modelo supervisado no sabe medicina: aprende a copiar el criterio de quien etiquetó sus ejemplos, con sus aciertos y sus sesgos.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 10
+  },
+  "tags": [
+   "inteligencia artificial",
+   "aprendizaje supervisado",
+   "sesgos"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M006",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "imagen_ap",
+  "difficulty": "intermedia",
+  "stem": "La clase muestra una reconstrucción en la que se ven la pelvis ósea en color hueso y una masa redondeada verde en su interior, obtenida con un programa de segmentación. ¿Cuál es la utilidad de esta herramienta según la diapositiva?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Reconstruir pelvis y tumor en 3D desde el TAC y ensayar el abordaje"
+   },
+   {
+    "id": "B",
+    "text": "Superponer sobre el vídeo quirúrgico un mapa de las estructuras que no deben cortarse"
+   },
+   {
+    "id": "C",
+    "text": "Marcar en tiempo real sobre la imagen los vasos y las zonas peligrosas"
+   },
+   {
+    "id": "D",
+    "text": "Calcular de forma automática el riesgo de recidiva del tumor pélvico"
+   },
+   {
+    "id": "E",
+    "text": "Permitir que el robot planifique por sí mismo la resección"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "El bloque de inteligencia artificial empieza por la planificación preoperatoria a partir de las imágenes del propio paciente. Opción A: es correcta; la clase explica que a partir del TAC se reconstruyen pelvis y tumor en 3D y se ensaya el abordaje antes de operar. Opción B: corresponde a la diapositiva de realidad aumentada intraoperatoria, no a la planificación previa. Opción C: describe el reconocimiento automático sobre el vídeo durante la intervención, no la reconstrucción preoperatoria. Opción D: la clase no atribuye a esta herramienta ninguna estimación pronóstica. Opción E: contradice la idea central del tema: ningún robot decide ni planifica la intervención. Punto de enseñanza: A partir del TAC se reconstruyen en 3D la pelvis y el tumor, lo que permite ensayar el abordaje antes de entrar al quirófano.",
+  "teaching_point": "A partir del TAC se reconstruyen en 3D la pelvis y el tumor, lo que permite ensayar el abordaje antes de entrar al quirófano.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 11
+  },
+  "tags": [
+   "planificación",
+   "reconstrucción 3D",
+   "pelvis"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M007",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Durante una resección compleja se proyecta sobre la imagen laparoscópica real un modelo con los vasos y los órganos del paciente. ¿Qué aporta esta tecnología según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sustituye la disección anatómica porque identifica los planos de forma automática"
+   },
+   {
+    "id": "B",
+    "text": "Permite que el sistema detenga el instrumento si se acerca a un vaso"
+   },
+   {
+    "id": "C",
+    "text": "Superpone sobre la imagen real un mapa de las estructuras que no se deben cortar"
+   },
+   {
+    "id": "D",
+    "text": "Reconstruye la pelvis en 3D a partir del TAC para ensayar el abordaje"
+   },
+   {
+    "id": "E",
+    "text": "Devuelve al cirujano la sensación táctil que pierde en la consola"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La clase presenta como «ver lo que no se ve» la superposición de un modelo anatómico sobre la imagen quirúrgica real. Opción A: la clase no plantea que sustituya la disección; es una ayuda visual, no una decisión quirúrgica. Opción B: sería una forma de autonomía condicional que hoy no está presente en los robots que operan pacientes. Opción C: es correcta; así describe la clase la realidad aumentada intraoperatoria. Opción D: corresponde a la planificación preoperatoria, que se realiza antes de entrar al quirófano. Opción E: la falta de tacto sigue siendo una limitación no resuelta por la imagen aumentada. Punto de enseñanza: La realidad aumentada superpone sobre la imagen quirúrgica real un mapa de las estructuras que no deben cortarse.",
+  "teaching_point": "La realidad aumentada superpone sobre la imagen quirúrgica real un mapa de las estructuras que no deben cortarse.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 12
+  },
+  "tags": [
+   "realidad aumentada",
+   "navegación",
+   "estructuras de riesgo"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M008",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En un vídeo de disección colorrectal el sistema va rotulando sobre la imagen los vasos, los órganos y las zonas peligrosas a medida que el cirujano opera. ¿Cómo describe la clase esta aplicación de la inteligencia artificial?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Como una forma de autonomía de tarea, en la que el sistema ejecuta pasos"
+   },
+   {
+    "id": "B",
+    "text": "Como un sistema que mira a la vez que el cirujano y rotula lo que ve"
+   },
+   {
+    "id": "C",
+    "text": "Como una reconstrucción preoperatoria del campo quirúrgico"
+   },
+   {
+    "id": "D",
+    "text": "Como una herramienta que corrige automáticamente la trayectoria del instrumento"
+   },
+   {
+    "id": "E",
+    "text": "Como un sustituto del ayudante que permanece junto al paciente"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "Además de planificar y de superponer modelos, la inteligencia artificial puede analizar el vídeo quirúrgico a la vez que lo mira el cirujano. Opción A: el reconocimiento de estructuras no implica ejecutar ningún paso quirúrgico. Opción B: es correcta; la clase lo presenta como «que la máquina mire a la vez que tú», marcando vasos, órganos y zonas peligrosas. Opción C: la reconstrucción a partir del TAC pertenece a la planificación previa a la intervención. Opción D: corregir trayectorias supondría un grado de autonomía que hoy no existe en clínica. Opción E: la clase insiste en que siempre hace falta alguien junto al paciente mientras el cirujano está en la consola. Punto de enseñanza: La visión por ordenador puede rotular en tiempo real vasos, órganos y zonas peligrosas sobre el vídeo, pero no sustituye el criterio del cirujano.",
+  "teaching_point": "La visión por ordenador puede rotular en tiempo real vasos, órganos y zonas peligrosas sobre el vídeo, pero no sustituye el criterio del cirujano.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 13
+  },
+  "tags": [
+   "visión por ordenador",
+   "intraoperatorio",
+   "ayuda"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M009",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Una unidad de endoscopia incorpora un sistema de detección automática de pólipos y revisa sus resultados. ¿Qué cambio observó, según los datos que recoge la clase, en la tasa de detección de adenomas y en la de neoplasia avanzada?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ambas aumentaron de forma proporcional y paralela"
+   },
+   {
+    "id": "B",
+    "text": "La detección de adenomas no cambió y la de neoplasia avanzada subió"
+   },
+   {
+    "id": "C",
+    "text": "Ambas se mantuvieron sin cambios respecto a la colonoscopia estándar"
+   },
+   {
+    "id": "D",
+    "text": "Los adenomas pasaron del 36,7 % al 44,7 % y la neoplasia avanzada, de 0,15 a 0,16"
+   },
+   {
+    "id": "E",
+    "text": "La detección de adenomas bajó al 22,4 % por exceso de confianza en el sistema"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La clase compara dos indicadores en colonoscopia con y sin ayuda de la inteligencia artificial para distinguir lo que mejora de lo que de verdad importa. Opción A: los datos de la clase muestran un aumento claro en adenomas y prácticamente ninguno en neoplasia avanzada. Opción B: invierte los resultados: lo que aumenta es la detección de adenomas. Opción C: ignora el aumento de la detección de adenomas del 36,7 % al 44,7 % que muestra la diapositiva. Opción D: es correcta; son las cifras exactas de la clase, que resume que se encuentran más pólipos pequeños pero no más de los que acaban en cáncer. Opción E: esa cifra corresponde al fenómeno de pérdida de destreza al explorar sin la ayuda, no a la exploración asistida. Punto de enseñanza: La IA mejora lo fácil de medir (adenomas, del 36,7 % al 44,7 %) y no lo que importa: la neoplasia avanzada pasa solo de 0,15 a 0,16.",
+  "teaching_point": "La IA mejora lo fácil de medir (adenomas, del 36,7 % al 44,7 %) y no lo que importa: la neoplasia avanzada pasa solo de 0,15 a 0,16.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 14
+  },
+  "tags": [
+   "inteligencia artificial",
+   "colonoscopia",
+   "detección de adenomas"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M010",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "complicacion",
+  "difficulty": "extrema",
+  "stem": "Tras tres meses usando la detección automática de pólipos, los mismos endoscopistas explorando sin la ayuda pasaron de una tasa de detección del 28,4 % al 22,4 %. ¿Cómo interpreta la clase este hallazgo?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Como una prueba causal de que la IA deteriora la técnica endoscópica"
+   },
+   {
+    "id": "B",
+    "text": "Como un sesgo de selección de los pacientes explorados sin ayuda"
+   },
+   {
+    "id": "C",
+    "text": "Como una mejora, porque se detectan menos lesiones irrelevantes"
+   },
+   {
+    "id": "D",
+    "text": "Como un error de medición sin trascendencia clínica"
+   },
+   {
+    "id": "E",
+    "text": "Como deskilling o pérdida de destreza, en un estudio observacional sin causalidad"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase presenta este dato como un efecto inesperado del uso continuado de la ayuda automática, y matiza expresamente el diseño del estudio. Opción A: el estudio es observacional y la propia diapositiva advierte de que no demuestra causalidad. Opción B: la clase no atribuye el descenso a la selección de pacientes, sino a la pérdida de destreza por delegación. Opción C: un descenso de la tasa de detección no se interpreta como una mejora en la clase. Opción D: la diapositiva no lo descarta como artefacto: lo presenta como un efecto que nadie esperaba. Opción E: es correcta; la clase nombra el fenómeno, cuantifica la caída en seis puntos y advierte de que el diseño observacional no demuestra causalidad. Punto de enseñanza: Deskilling: la delegación continuada en la IA se asoció a una caída de seis puntos en la detección sin ayuda, en un estudio observacional sin valor causal.",
+  "teaching_point": "Deskilling: la delegación continuada en la IA se asoció a una caída de seis puntos en la detección sin ayuda, en un estudio observacional sin valor causal.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 15
+  },
+  "tags": [
+   "deskilling",
+   "estudio observacional",
+   "endoscopia"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M011",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La clase resume la evolución de la cirugía en cuatro etapas desde 1900 hasta 2020, cada una con una pregunta propia. ¿Cuál es la pregunta que define la etapa actual, la llamada cirugía 4.0?",
+  "options": [
+   {
+    "id": "A",
+    "text": "¿Puedo resecar la lesión por completo?"
+   },
+   {
+    "id": "B",
+    "text": "¿Puedo reconstruir lo que he extirpado?"
+   },
+   {
+    "id": "C",
+    "text": "¿Puedo llegar a la lesión sin destrozar al paciente?"
+   },
+   {
+    "id": "D",
+    "text": "¿Puedo hacerlo igual siempre?"
+   },
+   {
+    "id": "E",
+    "text": "¿Puedo operar sin cirujano en el quirófano?"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "Cada etapa resolvió el problema que había dejado abierto la anterior: resecar, reconstruir, llegar sin destrozar y, por último, la etapa de hoy. Opción A: corresponde a la etapa 1.0, la de la anatomía, hacia 1900. Opción B: es la pregunta de la etapa 2.0, en torno a 1950. Opción C: define la etapa 3.0, la del acceso mínimamente invasivo, hacia 1990. Opción D: es correcta; la etapa 4.0 se centra en la variabilidad, y la promesa no es superar al mejor cirujano sino que su peor día se parezca a su mejor día. Opción E: no corresponde a ninguna de las cuatro etapas: la clase subraya que no hay pacientes operados de forma autónoma. Punto de enseñanza: Las cuatro etapas: anatomía (resecar), reconstrucción, acceso y variabilidad; la promesa actual es que el peor día del cirujano se parezca a su mejor día.",
+  "teaching_point": "Las cuatro etapas: anatomía (resecar), reconstrucción, acceso y variabilidad; la promesa actual es que el peor día del cirujano se parezca a su mejor día.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 4
+  },
+  "tags": [
+   "evolución",
+   "etapas",
+   "variabilidad"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M012",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "basica",
+  "stem": "Durante una intervención robótica, la enfermera pregunta si puede ausentarse del quirófano mientras el cirujano trabaja en la consola. Según la organización del quirófano robótico que describe la clase, ¿qué debe responderse?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No: debe quedar alguien junto al paciente mientras el cirujano opera"
+   },
+   {
+    "id": "B",
+    "text": "Sí, si el robot está en modo de asistencia robótica activa"
+   },
+   {
+    "id": "C",
+    "text": "Sí, porque el sistema detiene los brazos ante cualquier incidencia"
+   },
+   {
+    "id": "D",
+    "text": "Solo si la consola dispone de visión tridimensional del campo"
+   },
+   {
+    "id": "E",
+    "text": "Solo durante la fase de colocación de los puertos"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "En el quirófano robótico el cirujano opera desde una consola, sentado y de espaldas al campo, a unos metros del paciente. Opción A: es correcta; la clase subraya que, por estar el cirujano de espaldas en la consola, hace falta siempre personal junto al paciente. Opción B: la asistencia robótica no implica vigilancia autónoma del paciente ni exime de la presencia física. Opción C: la clase no atribuye al robot capacidad de decisión ni de reacción autónoma ante incidencias. Opción D: la calidad de la imagen en la consola no sustituye la presencia de personal junto al paciente. Opción E: la colocación de los puertos es un momento crítico, pero la presencia junto al paciente se mantiene toda la intervención. Punto de enseñanza: En cirugía robótica el cirujano opera de espaldas desde la consola: siempre debe haber personal junto al paciente.",
+  "teaching_point": "En cirugía robótica el cirujano opera de espaldas desde la consola: siempre debe haber personal junto al paciente.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 6
+  },
+  "tags": [
+   "quirófano robótico",
+   "equipo",
+   "seguridad"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M013",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Antes de una resección rectal robótica, el cirujano dedica varios minutos a marcar sobre el abdomen la posición de los puertos. Un alumno pregunta si ese paso es realmente relevante. ¿Qué le responde la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Es poco relevante, porque los brazos del robot corrigen una colocación subóptima"
+   },
+   {
+    "id": "B",
+    "text": "Es relevante solo en pacientes obesos, por el grosor de la pared"
+   },
+   {
+    "id": "C",
+    "text": "Es indiferente, porque siempre se emplea la misma distribución estándar"
+   },
+   {
+    "id": "D",
+    "text": "Es útil solo para orientar al ayudante que permanece junto al paciente"
+   },
+   {
+    "id": "E",
+    "text": "Es determinante: la operación se gana o se pierde antes de la primera incisión"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase dedica una diapositiva completa al momento previo a la primera incisión en una operación robótica. Opción A: la clase no atribuye al sistema ninguna capacidad de compensar una mala colocación. Opción B: la diapositiva no restringe la importancia de los puertos a un tipo de paciente. Opción C: la marca se individualiza en cada paciente y en cada intervención, no es una plantilla fija. Opción D: reduce a una cuestión de orientación lo que la clase considera determinante del resultado. Opción E: es correcta; así lo formula literalmente la clase al hablar de la colocación de los puertos. Punto de enseñanza: En cirugía robótica la colocación de los puertos condiciona toda la intervención: se gana o se pierde antes de la primera incisión.",
+  "teaching_point": "En cirugía robótica la colocación de los puertos condiciona toda la intervención: se gana o se pierde antes de la primera incisión.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 7
+  },
+  "tags": [
+   "robótica",
+   "puertos",
+   "planificación"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M014",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "extrema",
+  "stem": "La clase presenta una escala de autonomía quirúrgica con seis niveles, del 0 al 5. ¿Qué afirmación sobre esa escala y su situación actual es correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Todo lo que opera pacientes hoy alcanza al menos la autonomía de tarea, el nivel 2"
+   },
+   {
+    "id": "B",
+    "text": "La autonomía condicional, nivel 3, ya se aplica en cirugía de tejidos blandos"
+   },
+   {
+    "id": "C",
+    "text": "Lo que opera pacientes hoy está en los niveles 0 y 1, y los operados por un robot autónomo son cero"
+   },
+   {
+    "id": "D",
+    "text": "El nivel 5, autonomía completa, ya se ha alcanzado en procedimientos sencillos"
+   },
+   {
+    "id": "E",
+    "text": "La escala solo tiene tres niveles: sin autonomía, asistencia robótica y autonomía completa"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La escala va de la ausencia de autonomía a la autonomía completa, y la clase marca con claridad dónde está hoy la cirugía sobre pacientes. Opción A: la clase sitúa toda la actividad clínica actual en los dos primeros escalones, por debajo de la autonomía de tarea. Opción B: los escalones intermedios solo se han explorado en tejido duro, no en tejido blando. Opción C: es correcta; la clase marca los dos primeros escalones como la realidad de hoy y cifra en cero los pacientes operados de forma autónoma. Opción D: ningún procedimiento sobre pacientes ha alcanzado la autonomía completa según la clase. Opción E: la escala de la clase comprende seis niveles, del 0 al 5. Punto de enseñanza: Escala de autonomía 0-5: todo lo que opera pacientes hoy está en los niveles 0 y 1, y los operados por un robot autónomo son cero.",
+  "teaching_point": "Escala de autonomía 0-5: todo lo que opera pacientes hoy está en los niveles 0 y 1, y los operados por un robot autónomo son cero.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 16
+  },
+  "tags": [
+   "autonomía",
+   "niveles",
+   "robótica"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T33-M015",
+  "tema": 33,
+  "bloque": "trasplante",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "extrema",
+  "stem": "Un hospital quiere incorporar un programa de inteligencia artificial que marque estructuras durante la cirugía. Según el bloque de límites de la clase, ¿qué marco regula hoy ese sistema y quién responde si se produce un daño?",
+  "options": [
+   {
+    "id": "A",
+    "text": "El AI Act gobierna hoy cualquier robot quirúrgico y responsabiliza al fabricante"
+   },
+   {
+    "id": "B",
+    "text": "El MDR gobierna hoy el producto, el AI Act lo ve de alto riesgo y responde el cirujano"
+   },
+   {
+    "id": "C",
+    "text": "El AI Act considera de riesgo mínimo la mayoría de las aplicaciones clínicas de la IA"
+   },
+   {
+    "id": "D",
+    "text": "El MDR exime de responsabilidad al cirujano cuando el sistema está certificado"
+   },
+   {
+    "id": "E",
+    "text": "La responsabilidad se reparte a partes iguales entre el hospital y el desarrollador"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La clase distingue dos marcos normativos, uno que gobierna hoy los productos sanitarios y otro que clasifica la inteligencia artificial por nivel de riesgo. Opción A: confunde los dos marcos: es el MDR el que gobierna hoy el producto, y la responsabilidad recae en el cirujano. Opción B: es correcta; la clase resume que el MDR rige hoy cualquier robot o software quirúrgico, que casi toda IA clínica es de alto riesgo y que el cirujano responde íntegramente. Opción C: la clase afirma lo contrario: casi toda la inteligencia artificial clínica es de alto riesgo. Opción D: la certificación del producto no desplaza la responsabilidad, que sigue siendo del cirujano. Opción E: la clase no plantea ese reparto: hoy el que responde es el cirujano, íntegramente. Punto de enseñanza: El MDR gobierna hoy cualquier robot o software quirúrgico, el AI Act clasifica casi toda IA clínica como de alto riesgo y el cirujano responde íntegramente.",
+  "teaching_point": "El MDR gobierna hoy cualquier robot o software quirúrgico, el AI Act clasifica casi toda IA clínica como de alto riesgo y el cirujano responde íntegramente.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf",
+   "pagina": 17
+  },
+  "tags": [
+   "MDR",
+   "AI Act",
+   "responsabilidad"
+  ],
+  "tiempo_objetivo_s": 45
+ }
+]

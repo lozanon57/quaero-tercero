@@ -1,0 +1,534 @@
+{
+ "temas": [
+  {
+   "n": 1,
+   "titulo": "Introducción y concepto de cirugía",
+   "descripcion": "Concepto de cirugía, hitos históricos, fisiopatología quirúrgica y método experimental",
+   "bloque": "fundamentos",
+   "bloque_nombre": "Fundamentos de la cirugía",
+   "fuentes": [
+    "Introduccion y concepto 2024 V2.pdf"
+   ],
+   "paginas": 52,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 2,
+   "titulo": "Contusiones y heridas",
+   "descripcion": "Traumatismo mecánico, contusiones por grados, Morel-Lavallée y tipos de heridas",
+   "bloque": "heridas",
+   "bloque_nombre": "Heridas, cicatrización y técnica quirúrgica",
+   "fuentes": [
+    "1.- CONTUSIONES Y HERIDAS DUJOVNE 2026-2027.pptx"
+   ],
+   "paginas": 53,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 3,
+   "titulo": "Principios del tratamiento de las heridas",
+   "descripcion": "Intervalo de Friedrich, anestesia local, asepsia, antisepsia, esterilización y valoración de la herida",
+   "bloque": "heridas",
+   "bloque_nombre": "Heridas, cicatrización y técnica quirúrgica",
+   "fuentes": [
+    "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx"
+   ],
+   "paginas": 49,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 4,
+   "titulo": "Cicatrización",
+   "descripcion": "Fases de la cicatrización, mediadores, resistencia tensil, factores y tipos de intención",
+   "bloque": "heridas",
+   "bloque_nombre": "Heridas, cicatrización y técnica quirúrgica",
+   "fuentes": [
+    "Tema 3. Cicatrización.pdf"
+   ],
+   "paginas": 27,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 5,
+   "titulo": "Cicatriz patológica",
+   "descripcion": "Cicatriz hipertrófica, queloide y retráctil; heridas crónicas, úlceras por presión y Marjolin",
+   "bloque": "heridas",
+   "bloque_nombre": "Heridas, cicatrización y técnica quirúrgica",
+   "fuentes": [
+    "Tema 4. Cicatriz patológica.pdf"
+   ],
+   "paginas": 31,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 6,
+   "titulo": "Incisiones quirúrgicas",
+   "descripcion": "Diseño de incisiones, hemostasia, desbridamiento, intenciones de cicatrización, colgajos y terapia de vacío",
+   "bloque": "heridas",
+   "bloque_nombre": "Heridas, cicatrización y técnica quirúrgica",
+   "fuentes": [
+    "3.- INCISIONES QUIRURGICAS 2026-2027.pdf"
+   ],
+   "paginas": 56,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 7,
+   "titulo": "Técnicas quirúrgicas básicas: suturas y drenajes",
+   "descripcion": "Materiales de sutura, agujas, elección y retirada de puntos, tipos de punto y drenajes",
+   "bloque": "heridas",
+   "bloque_nombre": "Heridas, cicatrización y técnica quirúrgica",
+   "fuentes": [
+    "4.- TÉCNICAS QUIRÚRGICAS BÁSICAS 2026-2027.pdf"
+   ],
+   "paginas": 86,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 8,
+   "titulo": "Respuesta local a la agresión",
+   "descripcion": "Inflamación aguda y crónica, inmunidad innata y adaptativa, granuloma y fibrosis",
+   "bloque": "agresion",
+   "bloque_nombre": "Respuesta a la agresión, hemorragia y shock",
+   "fuentes": [
+    "02.- Respuesta local.pdf"
+   ],
+   "paginas": 25,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 9,
+   "titulo": "Respuesta general a la agresión",
+   "descripcion": "Respuesta neuroendocrina, inmunitaria y metabólica; SIRS/CARS, anestesia y fluidoterapia",
+   "bloque": "agresion",
+   "bloque_nombre": "Respuesta a la agresión, hemorragia y shock",
+   "fuentes": [
+    "23.- Respuesta general.pdf"
+   ],
+   "paginas": 17,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 10,
+   "titulo": "Hemorragia",
+   "descripcion": "Grados de hemorragia, valoración de la hemostasia, transfusión y shock hipovolémico",
+   "bloque": "agresion",
+   "bloque_nombre": "Respuesta a la agresión, hemorragia y shock",
+   "fuentes": [
+    "Hemorragia 2026.pdf"
+   ],
+   "paginas": 79,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 11,
+   "titulo": "Shock: generalidades",
+   "descripcion": "Definición y fisiopatología del shock, microcirculación, acidosis y tipos de shock",
+   "bloque": "agresion",
+   "bloque_nombre": "Respuesta a la agresión, hemorragia y shock",
+   "fuentes": [
+    "2023 Shock Generalidades.pdf"
+   ],
+   "paginas": 52,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 12,
+   "titulo": "Shock cardiogénico y monitorización",
+   "descripcion": "Shock cardiogénico, monitorización, drogas vasoactivas, fluidoterapia y hemoderivados",
+   "bloque": "agresion",
+   "bloque_nombre": "Respuesta a la agresión, hemorragia y shock",
+   "fuentes": [
+    "2023 Shock Cardiogenico_Monitorizacion.pdf"
+   ],
+   "paginas": 77,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 13,
+   "titulo": "Infección quirúrgica",
+   "descripcion": "Infección del sitio quirúrgico: clasificación CDC, fiebre postoperatoria, profilaxis y tratamiento",
+   "bloque": "infeccion",
+   "bloque_nombre": "Infección quirúrgica",
+   "fuentes": [
+    "INFECCION QUIRÚRGICA 2026-2027.pdf"
+   ],
+   "paginas": 67,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 14,
+   "titulo": "Infecciones de piel y tejidos blandos",
+   "descripcion": "Absceso, celulitis, fascitis necrotizante y gangrena gaseosa: diagnóstico y desbridamiento",
+   "bloque": "infeccion",
+   "bloque_nombre": "Infección quirúrgica",
+   "fuentes": [
+    "INFECCION PIEL Y TEJIDOS BLANDOS 2026.pdf"
+   ],
+   "paginas": 56,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 15,
+   "titulo": "Quemaduras",
+   "descripcion": "Profundidad y extensión, reposición de volumen, inhalación, quemaduras químicas y eléctricas",
+   "bloque": "agentes_fisicos",
+   "bloque_nombre": "Lesiones por agentes físicos",
+   "fuentes": [
+    "Quemaduras 2026.pdf"
+   ],
+   "paginas": 62,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 16,
+   "titulo": "Lesiones por frío e hipotermia",
+   "descripcion": "Congelación, pie de trinchera, hipotermia, embolismo aéreo y embolia grasa",
+   "bloque": "agentes_fisicos",
+   "bloque_nombre": "Lesiones por agentes físicos",
+   "fuentes": [
+    "Congelaciones.pdf"
+   ],
+   "paginas": 69,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 17,
+   "titulo": "Traumatismos biológicos y radiaciones ionizantes",
+   "descripcion": "Mordeduras, rabia, serpientes, picaduras y lesiones por radiaciones ionizantes",
+   "bloque": "agentes_fisicos",
+   "bloque_nombre": "Lesiones por agentes físicos",
+   "fuentes": [
+    "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf"
+   ],
+   "paginas": 34,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 18,
+   "titulo": "Epidemiología del trauma y biomecánica",
+   "descripcion": "Carga epidemiológica del trauma, sistemas de trauma, mecanismos lesivos y biomecánica",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "fuentes": [
+    "epidemiología del trauma y principios biomecánicos.pdf"
+   ],
+   "paginas": 44,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 19,
+   "titulo": "Politraumatismo",
+   "descripcion": "Hora de oro, secuencia XABCDE, Glasgow, pruebas iniciales y triaje START",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "fuentes": [
+    "Politraumatismo 2026.pdf"
+   ],
+   "paginas": 59,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 20,
+   "titulo": "Trauma penetrante",
+   "descripcion": "Heridas por arma blanca y de fuego, balística, orificios y asta de toro",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "fuentes": [
+    "trauma penetrante.pdf"
+   ],
+   "paginas": 26,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 21,
+   "titulo": "Traumatismos torácicos, abdominales y pélvicos",
+   "descripcion": "Lesiones torácicas letales, trauma abdominal y pélvico, control de daños",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "fuentes": [
+    "Traumatismos tx-abd-pelvis.pptx"
+   ],
+   "paginas": 35,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 22,
+   "titulo": "Traumatismo craneoencefálico y raquimedular",
+   "descripcion": "TCE: tipos de lesión, Glasgow, PIC y herniación; traumatismo raquimedular y shock neurogénico",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "fuentes": [
+    "TCE Y TRM.pdf"
+   ],
+   "paginas": 37,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 23,
+   "titulo": "Trauma musculoesquelético",
+   "descripcion": "Hemorragia pélvica, fracturas abiertas, síndrome compartimental, aplastamiento y embolia grasa",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "fuentes": [
+    "Trauma musculoesqueletico 2026.pdf"
+   ],
+   "paginas": 60,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 24,
+   "titulo": "Lesiones del nervio periférico",
+   "descripcion": "Anatomía del nervio, clasificaciones de Seddon y Sunderland, reparación y síndromes compresivos",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "fuentes": [
+    "2023 Nervio periferico.pdf"
+   ],
+   "paginas": 54,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 25,
+   "titulo": "Trauma en situaciones especiales",
+   "descripcion": "Trauma en el niño, el anciano y la embarazada; escalas de gravedad",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "fuentes": [
+    "26 OCTB TRAUMA situaciones ESP.pdf"
+   ],
+   "paginas": 16,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 26,
+   "titulo": "Fisiopatología arterial",
+   "descripcion": "Hemodinámica, aterosclerosis, isquemia aguda y crónica, Fontaine, Rutherford e índice tobillo-brazo",
+   "bloque": "vascular",
+   "bloque_nombre": "Fisiopatología vascular",
+   "fuentes": [
+    "Temas 25-26 - Fisiopatologia arterial (alumnos).pdf"
+   ],
+   "paginas": 27,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 27,
+   "titulo": "Fisiopatología venosa y linfática",
+   "descripcion": "Hemodinámica venosa, CEAP, úlcera venosa, trombosis venosa profunda y linfedema",
+   "bloque": "vascular",
+   "bloque_nombre": "Fisiopatología vascular",
+   "fuentes": [
+    "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf"
+   ],
+   "paginas": 25,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 28,
+   "titulo": "Cirugía oncológica",
+   "descripcion": "Biología tumoral, metástasis, cáncer hereditario, biopsias y ganglio centinela",
+   "bloque": "oncologia",
+   "bloque_nombre": "Oncología quirúrgica",
+   "fuentes": [
+    "24.-Cirugía Oncológica.pdf"
+   ],
+   "paginas": 20,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 29,
+   "titulo": "Tumores de la piel",
+   "descripcion": "Carcinoma basocelular y epidermoide, melanoma: Breslow, estadificación, márgenes y tratamiento",
+   "bloque": "oncologia",
+   "bloque_nombre": "Oncología quirúrgica",
+   "fuentes": [
+    "32.A. Tumores de la piel.pdf"
+   ],
+   "paginas": 18,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 30,
+   "titulo": "Sarcomas de partes blandas",
+   "descripcion": "Sarcomas de partes blandas: diagnóstico, biopsia, estadificación, cirugía y radioterapia",
+   "bloque": "oncologia",
+   "bloque_nombre": "Oncología quirúrgica",
+   "fuentes": [
+    "32.B.- Sarcomas de partes blandas.pdf"
+   ],
+   "paginas": 20,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 31,
+   "titulo": "Fisiopatología de los trasplantes",
+   "descripcion": "Transfusión, inmunología del rechazo, inmunosupresión, preservación de órganos y donación",
+   "bloque": "trasplante",
+   "bloque_nombre": "Trasplante, terapia celular y tecnología",
+   "fuentes": [
+    "31.- Fisiopatología de trasplantes.pdf"
+   ],
+   "paginas": 21,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 32,
+   "titulo": "Terapia celular",
+   "descripcion": "Células madre, médula ósea, CAR-T, ingeniería tisular y regeneración hepática",
+   "bloque": "trasplante",
+   "bloque_nombre": "Trasplante, terapia celular y tecnología",
+   "fuentes": [
+    "33.- Terapia celular.pdf"
+   ],
+   "paginas": 19,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 33,
+   "titulo": "Tecnología avanzada en cirugía",
+   "descripcion": "Cirugía robótica, inteligencia artificial, niveles de autonomía y responsabilidad",
+   "bloque": "trasplante",
+   "bloque_nombre": "Trasplante, terapia celular y tecnología",
+   "fuentes": [
+    "Tema 32 - Tecnologia avanzada en cirugia (alumnos).pdf"
+   ],
+   "paginas": 20,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 34,
+   "titulo": "Bloque quirúrgico y periodo perioperatorio",
+   "descripcion": "Lista de verificación, anestesia, asepsia, hoja quirúrgica, dolor postoperatorio y URPA",
+   "bloque": "proceso",
+   "bloque_nombre": "Proceso quirúrgico y seguridad del paciente",
+   "fuentes": [
+    "Bloque quirúrgico.pdf"
+   ],
+   "paginas": 71,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 35,
+   "titulo": "Periodo intraoperatorio",
+   "descripcion": "Anestesia, monitorización, ayuno, normotermia, preparación del campo, profilaxis y colocación",
+   "bloque": "proceso",
+   "bloque_nombre": "Proceso quirúrgico y seguridad del paciente",
+   "fuentes": [
+    "Tema 39 - Intraoperatorio (alumnos).pdf"
+   ],
+   "paginas": 20,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 36,
+   "titulo": "Seguridad del paciente quirúrgico",
+   "descripcion": "Riesgos en quirófano, asepsia, eventos adversos y lista de verificación de la OMS",
+   "bloque": "proceso",
+   "bloque_nombre": "Proceso quirúrgico y seguridad del paciente",
+   "fuentes": [
+    "35.- Seguridad paciente quirúrgico.pdf"
+   ],
+   "paginas": 25,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  },
+  {
+   "n": 37,
+   "titulo": "Gestión y calidad del proceso quirúrgico",
+   "descripcion": "Gestión por procesos, ciclo PDCA, gestión de riesgos, lista de espera y cirugía mayor ambulatoria",
+   "bloque": "proceso",
+   "bloque_nombre": "Proceso quirúrgico y seguridad del paciente",
+   "fuentes": [
+    "Gestion y calidad del proceso quirúrgico.pdf"
+   ],
+   "paginas": 50,
+   "test": 15,
+   "cortas": 0,
+   "largas": 0
+  }
+ ],
+ "bloques": {
+  "fundamentos": "Fundamentos de la cirugía",
+  "heridas": "Heridas, cicatrización y técnica quirúrgica",
+  "agresion": "Respuesta a la agresión, hemorragia y shock",
+  "infeccion": "Infección quirúrgica",
+  "agentes_fisicos": "Lesiones por agentes físicos",
+  "trauma": "Traumatismos",
+  "vascular": "Fisiopatología vascular",
+  "oncologia": "Oncología quirúrgica",
+  "trasplante": "Trasplante, terapia celular y tecnología",
+  "proceso": "Proceso quirúrgico y seguridad del paciente"
+ }
+}

@@ -1,0 +1,679 @@
+[
+ {
+  "id": "T27-M001",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "En el retorno venoso de la extremidad inferior explicado en clase, ¿qué proporción aproximada de la sangre vuelve al corazón por el sistema venoso profundo, el que discurre dentro del compartimento muscular?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Alrededor del 50 %"
+   },
+   {
+    "id": "B",
+    "text": "Alrededor del 90 %"
+   },
+   {
+    "id": "C",
+    "text": "Alrededor del 10 %"
+   },
+   {
+    "id": "D",
+    "text": "Alrededor del 64 %"
+   },
+   {
+    "id": "E",
+    "text": "Alrededor del 30 %"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "El retorno venoso de la pierna depende de dos sistemas, superficial y profundo, comunicados por perforantes, y de tres mecanismos: bomba muscular, válvulas y bomba abdómino-torácica. Opción A: no es la cifra de la clase; el reparto entre sistemas no es equitativo, el profundo predomina claramente. Opción B: es correcta; el 90 % del retorno va por el sistema profundo, dentro del músculo, donde la bomba del sóleo lo exprime. Opción C: el 10 % es lo que corresponde al sistema superficial, no al profundo. Opción D: el 64 % es la fracción de la volemia que está en venas y vénulas (capacitancia), un dato de otra clase que no se refiere al retorno de la pierna. Opción E: no se corresponde con ningún dato de la clase y subestima el papel del sistema profundo. Punto de enseñanza: El 90 % del retorno venoso de la pierna va por el sistema profundo, intramuscular; el superficial lleva el 10 %.",
+  "teaching_point": "El 90 % del retorno venoso de la pierna va por el sistema profundo, intramuscular; el superficial lleva el 10 %.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 4
+  },
+  "tags": [
+   "retorno venoso",
+   "sistema profundo",
+   "bomba muscular"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M002",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Se mide la presión venosa en el tobillo de una persona sana y de un paciente con insuficiencia venosa crónica, primero en bipedestación quieta y después caminando. ¿Qué resultado describe la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "El enfermo tiene más presión en reposo y la misma que el sano al caminar"
+   },
+   {
+    "id": "B",
+    "text": "Ambos aumentan la presión del tobillo al andar por la contracción muscular"
+   },
+   {
+    "id": "C",
+    "text": "El sano mantiene la presión al andar y el enfermo la reduce"
+   },
+   {
+    "id": "D",
+    "text": "Igual en reposo; al andar el sano baja a 20-30 mmHg y el enfermo apenas"
+   },
+   {
+    "id": "E",
+    "text": "La presión al andar es igual en ambos y solo difiere la cantidad de edema"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La clase insiste en que la insuficiencia venosa no se define por lo que se ve sino por un número: la presión venosa ambulatoria en el tobillo. Opción A: es la inversa de lo que muestra la curva; en reposo las presiones son iguales y la diferencia aparece al andar. Opción B: al andar, la bomba muscular vacía las venas y la presión en el tobillo baja, no sube; los picos de más de 200 mmHg se dan dentro del compartimento, no en el tobillo. Opción C: invierte el papel de los dos sujetos; quien consigue bajar la presión al andar es el sano. Opción D: es correcta; en reposo ambos tienen la misma presión y al andar el sano cae a 20-30 mmHg mientras que en la insuficiencia venosa apenas baja. Opción E: precisamente la diferencia definitoria está en la presión al caminar; el edema es una consecuencia. Punto de enseñanza: En reposo el sano y el enfermo tienen la misma presión; la insuficiencia venosa se define porque la presión del tobillo no baja al andar.",
+  "teaching_point": "En reposo el sano y el enfermo tienen la misma presión; la insuficiencia venosa se define porque la presión del tobillo no baja al andar.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 5
+  },
+  "tags": [
+   "presión venosa ambulatoria",
+   "insuficiencia venosa"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M003",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 69 años con varices de larga evolución y una úlcera de 3 cm encima del maléolo interno derecho, con piel pigmentada alrededor. Es diabética y fumadora. Antes de iniciar el tratamiento de base, ¿qué debe hacerse primero según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Medir el índice tobillo-brazo para descartar isquemia"
+   },
+   {
+    "id": "B",
+    "text": "Iniciar compresión elástica fuerte sin más estudios"
+   },
+   {
+    "id": "C",
+    "text": "Indicar safenectomía urgente"
+   },
+   {
+    "id": "D",
+    "text": "Pautar reposo en cama con la pierna elevada durante semanas"
+   },
+   {
+    "id": "E",
+    "text": "Solicitar biopsia de la úlcera para descartar linfangiosarcoma"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La úlcera venosa aparece encima del maléolo interno, donde desembocan las perforantes del tobillo. Su tratamiento de base es la compresión, pero comprimir una pierna isquémica puede ser peligroso. Opción A: es correcta; lo primero es el ITB para descartar isquemia, y después la compresión con vendaje multicapa, sumando el cierre de la vena si hay reflujo superficial. Opción B: la compresión es la base, pero la clase pone antes el ITB; en una diabética fumadora comprimir sin descartar isquemia es un error. Opción C: la safenectomía es el último recurso, solo si no hay otra opción, y no es lo primero ante una úlcera. Opción D: la clase no propone reposo prolongado; elevar ayuda contra el edema, pero no es el primer paso diagnóstico. Opción E: el linfangiosarcoma (Stewart-Treves) aparece sobre un linfedema antiguo como mancha violácea, no como úlcera supramaleolar venosa. Punto de enseñanza: Ante una úlcera venosa: primero ITB para descartar isquemia; después compresión multicapa, que es la base de todo.",
+  "teaching_point": "Ante una úlcera venosa: primero ITB para descartar isquemia; después compresión multicapa, que es la base de todo.",
+  "guideline_ref": "Guía ESVS 2022 de enfermedad venosa crónica de miembros inferiores (Eur J Vasc Endovasc Surg)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 9
+  },
+  "tags": [
+   "úlcera venosa",
+   "índice tobillo-brazo",
+   "compresión"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M004",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "Varón de 58 años con varices visibles en la pierna izquierda y edema maleolar vespertino, sin cambios de color en la piel, sin endurecimiento y sin antecedentes de úlcera. ¿Qué categoría clínica CEAP le corresponde?",
+  "options": [
+   {
+    "id": "A",
+    "text": "C1"
+   },
+   {
+    "id": "B",
+    "text": "C2"
+   },
+   {
+    "id": "C",
+    "text": "C4a"
+   },
+   {
+    "id": "D",
+    "text": "C5"
+   },
+   {
+    "id": "E",
+    "text": "C3"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clasificación CEAP es la escala internacional que sitúa al paciente según el signo clínico más avanzado que presenta, además de etiología, anatomía y fisiopatología. Opción A: C1 son las telangiectasias; el paciente tiene varices y, además, edema. Opción B: C2 son las varices; el edema es un signo más avanzado y es el que clasifica. Opción C: C4a es la pigmentación; el paciente no tiene cambios de color en la piel. Opción D: C5 es la úlcera curada; no tiene antecedentes de úlcera. Opción E: es correcta; el signo más avanzado es el edema, que define el grado C3. Punto de enseñanza: CEAP clínica: C0 sin signos, C1 telangiectasias, C2 varices, C3 edema, C4 cambios cutáneos, C5 úlcera curada, C6 úlcera abierta.",
+  "teaching_point": "CEAP clínica: C0 sin signos, C1 telangiectasias, C2 varices, C3 edema, C4 cambios cutáneos, C5 úlcera curada, C6 úlcera abierta.",
+  "guideline_ref": "Clasificación CEAP revisada (Lurie F, et al. J Vasc Surg Venous Lymphat Disord 2020)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 10
+  },
+  "tags": [
+   "CEAP",
+   "edema",
+   "insuficiencia venosa"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M005",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "Al analizar la relación entre la presión venosa ambulatoria medida en el tobillo y la aparición de úlcera venosa, según la gráfica mostrada en clase, ¿cuál de las siguientes afirmaciones es correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La úlcera depende de que el reflujo afecte al sistema profundo"
+   },
+   {
+    "id": "B",
+    "text": "La úlcera depende sobre todo del tamaño de las varices visibles"
+   },
+   {
+    "id": "C",
+    "text": "Ninguna úlcera bajo 30 mmHg y úlcera en todos por encima de 90 mmHg"
+   },
+   {
+    "id": "D",
+    "text": "La úlcera aparece cuando la presión en reposo supera los 90 mmHg"
+   },
+   {
+    "id": "E",
+    "text": "El riesgo de úlcera es similar con cualquier presión venosa ambulatoria"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La clase resume que la variz es el síntoma y la enfermedad es la presión. La incidencia de úlcera aumenta de forma casi lineal con la presión venosa al andar. Opción A: la clase subraya que da igual si el problema está en las venas de fuera o en las de dentro; lo que predice la úlcera es la presión. Opción B: la variz es lo que se ve, pero no es lo que predice la úlcera; lo hace la presión. Opción C: es correcta; ninguna úlcera por debajo de 30 mmHg y el 100 % con úlcera por encima de 90 mmHg de presión venosa al andar. Opción D: la variable es la presión al andar, no en reposo; en reposo sano y enfermo tienen valores similares. Opción E: la curva muestra un aumento progresivo del porcentaje de úlceras con la presión; no es un riesgo constante. Punto de enseñanza: Lo que predice la úlcera es la presión al andar, venga de venas superficiales o profundas: ninguna por debajo de 30 mmHg, todas por encima de 90.",
+  "teaching_point": "Lo que predice la úlcera es la presión al andar, venga de venas superficiales o profundas: ninguna por debajo de 30 mmHg, todas por encima de 90.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 8
+  },
+  "tags": [
+   "úlcera venosa",
+   "presión venosa",
+   "fisiopatología"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M006",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 52 años con varices sintomáticas por reflujo de la safena interna que no mejora tras meses de medias de compresión y medidas posturales. Según la clase, ¿cuál es hoy la técnica de elección para tratar la vena enferma?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Safenectomía mediante extracción completa de la vena safena"
+   },
+   {
+    "id": "B",
+    "text": "Ligadura del cayado y fleboextracción por incisiones"
+   },
+   {
+    "id": "C",
+    "text": "Cierre térmico endovenoso con láser o radiofrecuencia"
+   },
+   {
+    "id": "D",
+    "text": "Derivación venosa con una prótesis sintética de PTFE"
+   },
+   {
+    "id": "E",
+    "text": "Anticoagulación oral indefinida para frenar la progresión"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La clase ordena el tratamiento de las varices en cuatro pasos: medias de compresión, andar y no estar quieto de pie, cerrar la vena enferma y, solo si no hay otra opción, quitarla. Solo 4 de cada 100 necesitan intervención. Opción A: la safenectomía queda como último escalón, solo si no hay otra opción. Opción B: es una variante de la cirugía abierta de extracción; la clase insiste en que hoy la vena enferma no se quita. Opción C: es correcta; la vena enferma se cierra con calor desde dentro, con láser o radiofrecuencia, sin abrir la pierna. Opción D: no es un tratamiento de las varices; los bypass pertenecen a la cirugía arterial. Opción E: la anticoagulación es el tratamiento de la trombosis venosa profunda, no de las varices por reflujo. Punto de enseñanza: Hoy la vena enferma no se quita: se cierra con calor desde dentro (láser o radiofrecuencia). La safenectomía, solo si no hay otra opción.",
+  "teaching_point": "Hoy la vena enferma no se quita: se cierra con calor desde dentro (láser o radiofrecuencia). La safenectomía, solo si no hay otra opción.",
+  "guideline_ref": "Guía ESVS 2022 de enfermedad venosa crónica de miembros inferiores (Eur J Vasc Endovasc Surg)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 11
+  },
+  "tags": [
+   "varices",
+   "ablación térmica",
+   "láser",
+   "radiofrecuencia"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M007",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Enfermera de 45 años que trabaja turnos de 12 horas de pie en quirófano y refiere pesadez y edema vespertino en ambas piernas. Pregunta qué medidas puede tomar. ¿Cuál de los siguientes consejos es el que da la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Medias por la mañana, mover las pantorrillas y elevar las piernas al descansar"
+   },
+   {
+    "id": "B",
+    "text": "Ponerse las medias por la noche, cuando las piernas están más hinchadas y doloridas"
+   },
+   {
+    "id": "C",
+    "text": "Evitar caminar durante la jornada para no cansar la musculatura"
+   },
+   {
+    "id": "D",
+    "text": "Mantener las piernas a la altura de la cadera al descansar tras cada turno"
+   },
+   {
+    "id": "E",
+    "text": "Tomar diuréticos de forma preventiva antes de cada turno"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "Para quien trabaja de pie, la clase da tres medidas: medias, moverse y elevar. El problema no es andar, sino estar quieto de pie. Opción A: es correcta; medias de compresión puestas por la mañana con la pierna deshinchada, cambiar de postura y mover las pantorrillas, y elevar las piernas por encima del corazón al descansar. Opción B: la clase indica ponérselas por la mañana, con la pierna deshinchada; por la noche el edema ya está establecido. Opción C: es al revés; lo malo es estar quieto de pie, y mover las pantorrillas activa la bomba muscular. Opción D: la clase indica elevarlas por encima del corazón, que es lo que vacía las venas y lo más rápido contra el edema. Opción E: la clase no recomienda diuréticos; el edema venoso se trata con medidas físicas y compresión. Punto de enseñanza: Si trabajas de pie: medias por la mañana, moverse (bomba muscular) y elevar las piernas por encima del corazón. Lo malo es estar quieto.",
+  "teaching_point": "Si trabajas de pie: medias por la mañana, moverse (bomba muscular) y elevar las piernas por encima del corazón. Lo malo es estar quieto.",
+  "guideline_ref": "Guía ESVS 2022 de enfermedad venosa crónica de miembros inferiores (Eur J Vasc Endovasc Surg)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 12
+  },
+  "tags": [
+   "prevención",
+   "medias de compresión",
+   "bipedestación"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M008",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Mujer de 29 años, portadora de una mutación del factor V Leiden, que pregunta por su riesgo de trombosis. Según la tríada de Virchow presentada en clase, ¿a qué vértice pertenece esta alteración?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Estasis sanguínea"
+   },
+   {
+    "id": "B",
+    "text": "Lesión endotelial"
+   },
+   {
+    "id": "C",
+    "text": "Disfunción de la bomba muscular"
+   },
+   {
+    "id": "D",
+    "text": "Hipercoagulabilidad"
+   },
+   {
+    "id": "E",
+    "text": "Insuficiencia valvular"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "Virchow describió en 1856 tres factores que favorecen la trombosis: estasis, lesión endotelial e hipercoagulabilidad. Toda la profilaxis hospitalaria ataca alguno de estos vértices. Opción A: la estasis incluye encamamiento, cirugía, viajes largos y escayola, no las alteraciones genéticas de la coagulación. Opción B: la lesión endotelial incluye catéteres, traumatismos y cirugía sobre la vena. Opción C: no es un vértice de la tríada; la bomba muscular forma parte de la fisiología del retorno venoso. Opción D: es correcta; el factor V Leiden, junto con el cáncer, los anticonceptivos y el embarazo, es un ejemplo de hipercoagulabilidad. Opción E: la insuficiencia valvular explica las varices y el síndrome postrombótico, pero no forma parte de la tríada. Punto de enseñanza: Tríada de Virchow: estasis (encamamiento, escayola), lesión endotelial (catéter, trauma) e hipercoagulabilidad (cáncer, anticonceptivos, factor V Leiden, embarazo).",
+  "teaching_point": "Tríada de Virchow: estasis (encamamiento, escayola), lesión endotelial (catéter, trauma) e hipercoagulabilidad (cáncer, anticonceptivos, factor V Leiden, embarazo).",
+  "guideline_ref": "Virchow R, 1856; Guía ESVS 2021 de trombosis venosa (Eur J Vasc Endovasc Surg)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 13
+  },
+  "tags": [
+   "Virchow",
+   "trombosis venosa",
+   "hipercoagulabilidad"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M009",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 34 años con molestias en la pantorrilla izquierda tras un vuelo de 3 horas. Edema mínimo, sin otros hallazgos. La puntuación de Wells es de 0. Se solicita dímero D, que resulta negativo. ¿Qué se hace a continuación?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Eco-Doppler venoso urgente para confirmar"
+   },
+   {
+    "id": "B",
+    "text": "Se descarta la trombosis venosa profunda"
+   },
+   {
+    "id": "C",
+    "text": "Anticoagular de forma empírica durante tres meses"
+   },
+   {
+    "id": "D",
+    "text": "Repetir el dímero D cada 24 horas durante una semana"
+   },
+   {
+    "id": "E",
+    "text": "Angio-TC de tórax para descartar embolia pulmonar"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "El diagnóstico de la TVP empieza por estimar la probabilidad clínica con la escala de Wells. El dímero D tiene un uso concreto: descartar. Opción A: el eco-Doppler está indicado si la probabilidad es alta (2 o más puntos) o si el dímero D es positivo; aquí no se cumple ninguna de las dos condiciones. Opción B: es correcta; con Wells de 1 o menos (improbable) y dímero D negativo, la trombosis se descarta. Opción C: no hay diagnóstico que justifique anticoagular; anticoagular sin indicación expone a hemorragias. Opción D: el algoritmo de la clase no prevé repetir el dímero; con probabilidad baja y dímero negativo el proceso termina. Opción E: no hay síntomas respiratorios ni sospecha de embolia; la pregunta es sobre la trombosis de la pierna. Punto de enseñanza: Wells improbable + dímero D negativo = TVP descartada. El dímero D solo sirve para descartar; si es positivo o Wells ≥ 2, eco-Doppler.",
+  "teaching_point": "Wells improbable + dímero D negativo = TVP descartada. El dímero D solo sirve para descartar; si es positivo o Wells ≥ 2, eco-Doppler.",
+  "guideline_ref": "Guía ESVS 2021 de trombosis venosa (Eur J Vasc Endovasc Surg)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 14
+  },
+  "tags": [
+   "Wells",
+   "dímero D",
+   "trombosis venosa profunda",
+   "diagnóstico"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M010",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 57 años con trombosis venosa profunda femoropoplítea confirmada por eco-Doppler, hemodinámicamente estable, sin insuficiencia renal ni riesgo hemorrágico. Pregunta si debe quedarse en cama. ¿Qué pauta corresponde al tratamiento actual expuesto en clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ingreso hospitalario, reposo en cama y heparina intravenosa en perfusión continua"
+   },
+   {
+    "id": "B",
+    "text": "Acenocumarol con controles y reposo hasta que ceda el dolor"
+   },
+   {
+    "id": "C",
+    "text": "Trombólisis con catéter para disolver el trombo"
+   },
+   {
+    "id": "D",
+    "text": "Reposo domiciliario con la pierna elevada y antiagregación"
+   },
+   {
+    "id": "E",
+    "text": "ACOD mínimo 3 meses, compresión, andar y tratamiento domiciliario"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase compara el tratamiento de antes (reposo, heparina intravenosa, acenocumarol, ingreso) con el de hoy, y concluye que el reposo no protege de nada. Opción A: es el esquema de antes; hoy se usa heparina de bajo peso o ACOD y el reposo en cama no evita la embolia. Opción B: el acenocumarol con controles y el reposo también corresponden al esquema antiguo. Opción C: deshacer el trombo con catéter no ha demostrado evitar el síndrome postrombótico y causa más hemorragias; no es el tratamiento estándar. Opción D: la antiagregación no es el tratamiento de la TVP y el reposo no aporta beneficio. Opción E: es correcta; anticoagulante oral directo un mínimo de 3 meses, compresión, mandarle andar y en casa si no hay complicaciones. Punto de enseñanza: TVP hoy: anticoagular (HBPM o ACOD, mínimo 3 meses), comprimir, mandar andar y tratar en casa si no hay complicaciones.",
+  "teaching_point": "TVP hoy: anticoagular (HBPM o ACOD, mínimo 3 meses), comprimir, mandar andar y tratar en casa si no hay complicaciones.",
+  "guideline_ref": "Guía ESVS 2021 de trombosis venosa (Eur J Vasc Endovasc Surg)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 15
+  },
+  "tags": [
+   "trombosis venosa profunda",
+   "anticoagulantes orales directos",
+   "tratamiento ambulatorio"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M011",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "Sobre la finalidad de la anticoagulación en la trombosis venosa profunda y sus consecuencias a largo plazo, según la clase, ¿cuál de las siguientes afirmaciones es correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La anticoagulación disuelve el trombo y previene el síndrome postrombótico"
+   },
+   {
+    "id": "B",
+    "text": "La complicación que más mata es el síndrome postrombótico"
+   },
+   {
+    "id": "C",
+    "text": "La recurrencia se limita a la pierna afectada al inicio"
+   },
+   {
+    "id": "D",
+    "text": "Se anticoagula para que el trombo no crezca ni se suelte, no para disolverlo"
+   },
+   {
+    "id": "E",
+    "text": "El síndrome postrombótico se debe a una embolia pulmonar silente"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "Un trombo en una vena profunda puede soltarse (embolia pulmonar), quedarse (síndrome postrombótico) o volver (recurrencia). La anticoagulación tiene un objetivo concreto que la clase enfatiza. Opción A: los anticoagulantes no disuelven el trombo; el síndrome postrombótico se produce porque el trombo que se queda destruye las válvulas. Opción B: la que mata es la embolia pulmonar; el síndrome postrombótico produce una pierna hinchada y dura. Opción C: la recurrencia puede aparecer en esa pierna o en la otra. Opción D: es correcta; se anticoagula para que el trombo no crezca ni se suelte, no para disolverlo. Opción E: el síndrome postrombótico es una consecuencia local: el trombo destruye las válvulas de la vena profunda. Punto de enseñanza: Se anticoagula para que el trombo no crezca ni se suelte, no para disolverlo. Lo que mata es la embolia pulmonar; lo que queda, el síndrome postrombótico.",
+  "teaching_point": "Se anticoagula para que el trombo no crezca ni se suelte, no para disolverlo. Lo que mata es la embolia pulmonar; lo que queda, el síndrome postrombótico.",
+  "guideline_ref": "Guía ESVS 2021 de trombosis venosa (Eur J Vasc Endovasc Surg)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 16
+  },
+  "tags": [
+   "anticoagulación",
+   "embolia pulmonar",
+   "síndrome postrombótico"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M012",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "Recién nacido con edema duro de ambas piernas presente desde el nacimiento. Su padre y su abuela paterna tuvieron un cuadro igual. ¿Qué forma de linfedema es la más probable?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Enfermedad de Meige"
+   },
+   {
+    "id": "B",
+    "text": "Enfermedad de Milroy"
+   },
+   {
+    "id": "C",
+    "text": "Linfedema primario tardío"
+   },
+   {
+    "id": "D",
+    "text": "Linfedema por filariasis"
+   },
+   {
+    "id": "E",
+    "text": "Síndrome de Stewart-Treves"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "Los linfedemas se dividen en secundarios (cirugía y radioterapia del cáncer aquí, filariasis en el mundo) y primarios, que se clasifican por la edad de aparición: congénito, precoz y tardío. Opción A: Meige es el primario precoz, que aparece hacia la pubertad, no desde el nacimiento. Opción B: es correcta; linfedema desde el nacimiento, hereditario y autosómico dominante es la enfermedad de Milroy. Opción C: el primario tardío aparece después de los 35 años. Opción D: la filariasis es la primera causa mundial de linfedema, pero es secundaria a un parásito tropical y no hereditaria. Opción E: Stewart-Treves es el linfangiosarcoma que aparece sobre un linfedema de muchos años, no una forma de linfedema. Punto de enseñanza: Linfedema primario familiar, autosómico dominante y desde el nacimiento: Milroy. Hacia la pubertad: Meige. Después de los 35 años: tardío.",
+  "teaching_point": "Linfedema primario familiar, autosómico dominante y desde el nacimiento: Milroy. Hacia la pubertad: Meige. Después de los 35 años: tardío.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 19
+  },
+  "tags": [
+   "linfedema primario",
+   "Milroy",
+   "Meige"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M013",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 48 años con edema crónico de la pierna derecha tras linfadenectomía inguinal por melanoma. La piel del dorso del pie está engrosada, con hiperqueratosis, dedos en salchicha y sin úlceras. ¿Qué hallazgo exploratorio apoya el origen linfático?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pigmentación ocre extensa en el tercio distal de la pierna"
+   },
+   {
+    "id": "B",
+    "text": "Mejoría importante del edema al elevar la pierna"
+   },
+   {
+    "id": "C",
+    "text": "Úlcera abierta por encima del maléolo interno con fondo limpio"
+   },
+   {
+    "id": "D",
+    "text": "Dorso del pie y dedos respetados por completo por el edema"
+   },
+   {
+    "id": "E",
+    "text": "No poder pellizcar la piel del dorso del segundo dedo"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase compara edema venoso y linfedema por varios rasgos: fóvea, contenido proteico, piel, dorso del pie, signo de Stemmer y respuesta a la elevación. Opción A: la pigmentación ocre y la úlcera son propias del edema venoso. Opción B: el edema venoso mejora mucho al elevar; el linfedema mejora poco. Opción C: la úlcera es típica del edema venoso; el linfedema da hiperqueratosis sin úlcera. Opción D: en el edema venoso el dorso del pie está respetado; en el linfedema aparecen los dedos en salchicha. Opción E: es correcta; el signo de Stemmer positivo, no poder pellizcar la piel del dorso del segundo dedo, indica linfedema. Punto de enseñanza: Signo de Stemmer positivo (no se pellizca la piel del dorso del segundo dedo), hiperqueratosis sin úlcera y dedos en salchicha: linfedema.",
+  "teaching_point": "Signo de Stemmer positivo (no se pellizca la piel del dorso del segundo dedo), hiperqueratosis sin úlcera y dedos en salchicha: linfedema.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 20
+  },
+  "tags": [
+   "linfedema",
+   "Stemmer",
+   "diagnóstico diferencial"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M014",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "complicacion",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 71 años con linfedema del brazo derecho desde una mastectomía con vaciamiento axilar hace 15 años. Consulta por una mancha violácea en el antebrazo que no recuerda haberse golpeado. ¿Qué actitud es la correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Biopsiar la lesión por sospecha de angiosarcoma"
+   },
+   {
+    "id": "B",
+    "text": "Tranquilizar a la paciente y revisar en seis meses como hematoma"
+   },
+   {
+    "id": "C",
+    "text": "Iniciar antibiótico oral antiestreptocócico por linfangitis"
+   },
+   {
+    "id": "D",
+    "text": "Aplicar drenaje linfático manual intensivo"
+   },
+   {
+    "id": "E",
+    "text": "Aumentar la compresión elástica del brazo"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "El linfedema tiene dos complicaciones: la linfangitis, frecuente, y el síndrome de Stewart-Treves, raro y grave. La clase da una regla práctica sobre las manchas violáceas. Opción A: es correcta; una mancha violácea en un brazo con linfedema antiguo sugiere un síndrome de Stewart-Treves (linfangiosarcoma) y se biopsia. Opción B: la clase advierte que esa mancha no es un hematoma hasta que se demuestre; esperar retrasaría el diagnóstico de un tumor grave. Opción C: la linfangitis se presenta con fiebre, escalofríos y una línea roja que sube, no con una mancha violácea aislada. Opción D: el masaje no trata ni diagnostica una lesión sospechosa de malignidad. Opción E: la compresión reduce el volumen del linfedema, pero no es la respuesta ante una lesión sospechosa. Punto de enseñanza: Mancha violácea sobre un linfedema antiguo (clásicamente brazo tras mastectomía): sospechar Stewart-Treves y biopsiar.",
+  "teaching_point": "Mancha violácea sobre un linfedema antiguo (clásicamente brazo tras mastectomía): sospechar Stewart-Treves y biopsiar.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 22
+  },
+  "tags": [
+   "Stewart-Treves",
+   "angiosarcoma",
+   "linfedema",
+   "complicación"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T27-M015",
+  "tema": 27,
+  "bloque": "vascular",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "Mujer de 55 años con linfedema de la pierna izquierda de pocos meses de evolución tras una linfadenectomía inguinal. El edema deja fóvea al presionarlo. Según la clase, ¿cómo debe interpretarse este hallazgo?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Descarta el linfedema, porque el edema linfático no deja fóvea"
+   },
+   {
+    "id": "B",
+    "text": "Indica que el líquido es pobre en proteínas y el origen es venoso"
+   },
+   {
+    "id": "C",
+    "text": "Es compatible con un linfedema en fase inicial, todavía no fibrosado"
+   },
+   {
+    "id": "D",
+    "text": "Indica que el linfangión ha recuperado su contractilidad"
+   },
+   {
+    "id": "E",
+    "text": "Obliga a descartar un síndrome de Stewart-Treves"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "En la comparación entre edema venoso y linfedema, la fóvea es un criterio que suele memorizarse mal. La clase advierte expresamente de ello. Opción A: es el error que la clase quiere evitar; al principio el linfedema sí deja fóvea. Opción B: la fóvea no indica por sí sola un origen venoso; el linfedema inicial también la deja, aunque su líquido sea rico en proteínas. Opción C: es correcta; el linfedema deja fóvea al principio y deja de hacerlo cuando ya está fibrosado, es decir, cuando se llega tarde. Opción D: el linfangión es la unidad contráctil del vaso linfático; la fóvea no informa sobre su función. Opción E: el Stewart-Treves se sospecha ante una mancha violácea sobre un linfedema antiguo, no por la presencia de fóvea. Punto de enseñanza: El linfedema sí deja fóvea al principio; que no la deje significa que ya está fibrosado, es decir, que se llega tarde.",
+  "teaching_point": "El linfedema sí deja fóvea al principio; que no la deje significa que ya está fibrosado, es decir, que se llega tarde.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Tema 27 - Fisiopatologia venosa y linfatica (alumnos).pdf",
+   "pagina": 20
+  },
+  "tags": [
+   "linfedema",
+   "fóvea",
+   "fibrosis"
+  ],
+  "tiempo_objetivo_s": 45
+ }
+]

@@ -1,0 +1,677 @@
+[
+ {
+  "id": "T15-M001",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "imagen_ap",
+  "difficulty": "basica",
+  "stem": "En la exploración de un paciente quemado se observa una zona de piel de color oscuro, de aspecto acartonado como el cuero, que el paciente refiere que no le duele al tocarla. ¿Qué profundidad de quemadura indica este hallazgo?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Primer grado"
+   },
+   {
+    "id": "B",
+    "text": "Segundo grado superficial"
+   },
+   {
+    "id": "C",
+    "text": "Tercer grado o espesor total"
+   },
+   {
+    "id": "D",
+    "text": "Segundo grado con ampollas"
+   },
+   {
+    "id": "E",
+    "text": "Eritema solar extenso"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La profundidad de la quemadura es importante para evaluar su gravedad, planificar el tratamiento y predecir los resultados funcionales y estéticos. La clase describe la quemadura de primer grado limitada a la epidermis; la de segundo grado superficial, exudativa, con edema, ampollas y muy dolorosa; la de segundo grado profunda, con escaras secas de color blanco céreo; y la de tercer grado, de color oscuro como el cuero e indolora. Opción A: la de primer grado solo afecta a la epidermis y produce eritema doloroso. Opción B: la de segundo grado superficial es exudativa y muy dolorosa. Opción C: es correcta; el aspecto de cuero y la ausencia de dolor definen el espesor total. Opción D: las ampollas indican segundo grado superficial. Opción E: el eritema solar es una quemadura de primer grado. Punto de enseñanza: Tercer grado: color oscuro, aspecto de cuero e indolora; segundo grado superficial: ampollas, exudado y mucho dolor.",
+  "teaching_point": "Tercer grado: color oscuro, aspecto de cuero e indolora; segundo grado superficial: ampollas, exudado y mucho dolor.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de lesiones térmicas",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 11
+  },
+  "tags": [
+   "profundidad",
+   "tercer grado",
+   "exploración"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M002",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Según la clase, ¿a partir de qué extensión y profundidad se considera que un paciente adulto es un gran quemado, con las consiguientes alteraciones hemodinámicas y respiratorias?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Más del 20 % de superficie con segundo o tercer grado"
+   },
+   {
+    "id": "B",
+    "text": "Más del 10 % de superficie con primer grado"
+   },
+   {
+    "id": "C",
+    "text": "Más del 50 % de superficie con cualquier profundidad"
+   },
+   {
+    "id": "D",
+    "text": "Cualquier extensión de primer grado si afecta a la cara"
+   },
+   {
+    "id": "E",
+    "text": "Más del 5 % de superficie con tercer grado exclusivamente"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La superficie corporal quemada se estima con la regla de los nueves de Wallace o, en quemaduras poco extensas, con la regla de la palma de la mano. La clase define al gran quemado como el que tiene más del 20 % de superficie corporal quemada con quemaduras de segundo o tercer grado, y es en él donde aparecen el shock por aumento de la permeabilidad capilar y los problemas respiratorios. Opción A: es correcta. Opción B: las quemaduras de primer grado no se incluyen en el cálculo de superficie quemada. Opción C: el 50 % no es el umbral definido. Opción D: la profundidad de primer grado no confiere gravedad aunque esté en la cara. Opción E: el 5 % no es el umbral de gran quemado. Punto de enseñanza: Gran quemado: más del 20 % de superficie corporal con quemaduras de segundo o tercer grado.",
+  "teaching_point": "Gran quemado: más del 20 % de superficie corporal con quemaduras de segundo o tercer grado.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de lesiones térmicas",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 15
+  },
+  "tags": [
+   "gran quemado",
+   "superficie corporal quemada",
+   "definición"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M003",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Varón de 30 años con quemaduras tras una explosión doméstica: eritema doloroso sin ampollas en toda la cara y la cara anterior del tronco, y ampollas exudativas en todo el brazo derecho. Para calcular la superficie corporal quemada, ¿qué zonas deben computarse?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cara, tronco anterior y brazo derecho"
+   },
+   {
+    "id": "B",
+    "text": "Solo la cara y el tronco anterior"
+   },
+   {
+    "id": "C",
+    "text": "La cara y el brazo derecho"
+   },
+   {
+    "id": "D",
+    "text": "Solo el tronco anterior y el brazo derecho"
+   },
+   {
+    "id": "E",
+    "text": "Solo el brazo derecho"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "Las quemaduras de primer grado afectan únicamente a la epidermis, no ponen en peligro la vida y no generan una respuesta inflamatoria significativa, por lo que no necesitan reanimación ni tratamiento específico y no se incluyen en el cálculo de la superficie quemada. Aquí la cara y el tronco tienen eritema sin ampollas, es decir, primer grado; el brazo, con ampollas exudativas, tiene segundo grado superficial. Opción A: incluye zonas de primer grado, lo que sobrestimaría la superficie y la fluidoterapia. Opción B: precisamente computa solo las zonas que deben excluirse. Opción C: incluye la cara, que es de primer grado. Opción D: incluye el tronco, que también es de primer grado. Opción E: es correcta; solo el brazo, con quemadura de segundo grado, entra en el cálculo. Punto de enseñanza: Las quemaduras de primer grado no se incluyen en el cálculo de la superficie corporal quemada.",
+  "teaching_point": "Las quemaduras de primer grado no se incluyen en el cálculo de la superficie corporal quemada.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de lesiones térmicas",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 24
+  },
+  "tags": [
+   "primer grado",
+   "superficie corporal quemada",
+   "cálculo"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M004",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Las quemaduras químicas suponen el 3 % de las quemaduras pero el 30 % de las muertes. Según la clase, ¿por qué las causticaciones por álcalis son más graves que las producidas por ácidos?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Porque producen necrosis por coagulación que retiene el producto"
+   },
+   {
+    "id": "B",
+    "text": "Porque penetran más profundamente al licuar el tejido necrótico"
+   },
+   {
+    "id": "C",
+    "text": "Porque generan más calor por reacción exotérmica con el agua"
+   },
+   {
+    "id": "D",
+    "text": "Porque se absorben y provocan toxicidad hepática inmediata"
+   },
+   {
+    "id": "E",
+    "text": "Porque no pueden eliminarse con irrigación de agua"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "En las quemaduras químicas influyen la duración del contacto, la concentración y la cantidad del producto. Se clasifican en ácidas y alcalinas: los ácidos producen necrosis por coagulación de los tejidos, que limita en parte su penetración, mientras que los álcalis son más graves porque penetran más profundamente por la licuefacción del tejido necrótico. Opción A: la necrosis por coagulación es propia de los ácidos. Opción B: es correcta; la necrosis por licuefacción permite al álcali seguir profundizando. Opción C: la reacción exotérmica no es el argumento de la clase. Opción D: la toxicidad hepática inmediata no se menciona como mecanismo. Opción E: la irrigación rápida y copiosa con agua es muy eficaz también en los álcalis, incluso en los ojos. Punto de enseñanza: Ácidos: necrosis por coagulación; álcalis: necrosis por licuefacción, más profunda y más grave.",
+  "teaching_point": "Ácidos: necrosis por coagulación; álcalis: necrosis por licuefacción, más profunda y más grave.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de quemaduras",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 34
+  },
+  "tags": [
+   "quemadura química",
+   "álcalis",
+   "licuefacción"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M005",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 40 años y 80 kg con quemaduras de segundo y tercer grado que afectan al 30 % de la superficie corporal. Aplicando la fórmula de la clase para el adulto, ¿qué ritmo inicial de Ringer lactato debe pautarse?",
+  "options": [
+   {
+    "id": "A",
+    "text": "150 ml por hora"
+   },
+   {
+    "id": "B",
+    "text": "200 ml por hora"
+   },
+   {
+    "id": "C",
+    "text": "600 ml por hora"
+   },
+   {
+    "id": "D",
+    "text": "300 ml por hora"
+   },
+   {
+    "id": "E",
+    "text": "1200 ml por hora"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "En el gran quemado la lesión celular libera sustancias vasoactivas y citocinas que aumentan la permeabilidad capilar, con pérdida de líquido y proteínas, edema, descenso del volumen plasmático y shock. La reposición se calcula en el adulto con 2 ml de Ringer lactato por kilogramo y por porcentaje de superficie quemada, dividido entre 16, lo que da el ritmo horario. Aquí: 2 × 80 × 30 = 4800; 4800/16 = 300 ml por hora. El objetivo es una diuresis de 0,5 ml/kg/h (30-50 ml/h), controlada con sonda vesical. Opción A: corresponde a la mitad del cálculo. Opción B: no se ajusta a la fórmula. Opción C: duplica el resultado, como si se usaran 4 ml/kg. Opción D: es correcta. Opción E: multiplica por cuatro el ritmo y causaría sobrecarga hídrica. Punto de enseñanza: Ritmo inicial en el adulto: 2 ml × kg × % superficie quemada / 16 por hora, ajustado a una diuresis de 0,5 ml/kg/h.",
+  "teaching_point": "Ritmo inicial en el adulto: 2 ml × kg × % superficie quemada / 16 por hora, ajustado a una diuresis de 0,5 ml/kg/h.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de lesiones térmicas",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 60
+  },
+  "tags": [
+   "reposición de volumen",
+   "fórmula",
+   "gran quemado"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M006",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 45 años rescatada de un incendio en su vivienda cerrada. Presenta cefalea y confusión; el pulsioxímetro marca una saturación del 99 %. ¿Cuál es la actitud correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dar de alta tras observación por la saturación normal"
+   },
+   {
+    "id": "B",
+    "text": "Administrar oxígeno en gafas nasales a 2 litros por minuto"
+   },
+   {
+    "id": "C",
+    "text": "Solicitar una tomografía craneal y esperar el resultado"
+   },
+   {
+    "id": "D",
+    "text": "Iniciar antibioterapia por posible neumonía por humo"
+   },
+   {
+    "id": "E",
+    "text": "Realizar gasometría arterial y administrar oxígeno al 100 %"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La intoxicación por monóxido de carbono debe asumirse cuando el incendio se produce en un lugar cerrado y sospecharse ante cefalea, confusión o coma. El CO desplaza al oxígeno de la hemoglobina por su gran afinidad, y la saturación medida por pulsioximetría puede ser normal sin reflejar la cifra real. Por eso hay que realizar siempre una gasometría arterial y administrar oxígeno al 100 %, que reduce la vida media del CO de unas 4 horas a 40-50 minutos. Opción A: la saturación normal no excluye la intoxicación. Opción B: el oxígeno a bajo flujo no acelera suficientemente la eliminación. Opción C: retrasa el tratamiento de una causa evidente. Opción D: la antibioterapia profiláctica no está indicada inicialmente. Opción E: es correcta. Punto de enseñanza: Incendio en lugar cerrado: asumir intoxicación por CO; la pulsioximetría engaña; gasometría arterial y oxígeno al 100 %.",
+  "teaching_point": "Incendio en lugar cerrado: asumir intoxicación por CO; la pulsioximetría engaña; gasometría arterial y oxígeno al 100 %.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de lesiones térmicas",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 23
+  },
+  "tags": [
+   "monóxido de carbono",
+   "pulsioximetría",
+   "oxígeno al 100 %"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M007",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 50 años rescatado de un incendio con quemaduras faciales, cejas y vibrisas chamuscadas, esputo carbonáceo, voz ronca y estridor inspiratorio. Está consciente y con saturación aceptable. ¿Cuál es la medida prioritaria?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Asegurar precozmente la vía aérea mediante intubación"
+   },
+   {
+    "id": "B",
+    "text": "Nebulizar broncodilatadores y reevaluar en 24 horas"
+   },
+   {
+    "id": "C",
+    "text": "Calcular la superficie quemada antes de cualquier otra medida"
+   },
+   {
+    "id": "D",
+    "text": "Aplicar compresas frías en la cara para reducir el edema"
+   },
+   {
+    "id": "E",
+    "text": "Iniciar corticoides intravenosos y observar en planta"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La lesión por inhalación se sospecha ante esputo carbonáceo, quemaduras faciales, pelo, pestañas y cejas chamuscados, orofaringe inflamada y voz ronca o estridor. En el gran quemado la prioridad tras detener el proceso de la quemadura es asegurar la vía aérea y la ventilación, porque el edema y la necrosis de la mucosa pueden obstruir la vía aérea superior incluso pasadas 24 horas. Opción A: es correcta; con estridor y ronquera la vía aérea debe asegurarse precozmente, antes de que el edema impida la intubación. Opción B: esperar 24 horas expone a una obstrucción progresiva. Opción C: la vía aérea precede a la valoración de la superficie. Opción D: la clase desaconseja las compresas frías. Opción E: los corticoides no forman parte del tratamiento expuesto y la observación en planta es insegura. Punto de enseñanza: Signos de lesión por inhalación con estridor o ronquera: asegurar precozmente la vía aérea antes de que el edema la cierre.",
+  "teaching_point": "Signos de lesión por inhalación con estridor o ronquera: asegurar precozmente la vía aérea antes de que el edema la cierre.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de lesiones térmicas",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 21
+  },
+  "tags": [
+   "lesión por inhalación",
+   "vía aérea",
+   "intubación"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M008",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 33 años con una quemadura de tercer grado circunferencial en el antebrazo derecho. A las 6 horas presenta dolor creciente, frialdad de la mano y pulsos distales débiles. ¿Qué medida está indicada?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Elevación del miembro y analgesia"
+   },
+   {
+    "id": "B",
+    "text": "Antibiótico tópico bajo vendaje compresivo"
+   },
+   {
+    "id": "C",
+    "text": "Escarotomía del antebrazo"
+   },
+   {
+    "id": "D",
+    "text": "Amputación precoz del antebrazo"
+   },
+   {
+    "id": "E",
+    "text": "Injerto cutáneo inmediato sin desbridar"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "En las quemaduras circunferenciales de extremidades la escara de espesor total es inextensible y, al acumularse edema bajo ella, aumenta la presión intersticial y compromete la circulación distal, por lo que debe evaluarse la circulación distal y realizar escarotomías. Opción A: la elevación y la analgesia no alivian la presión bajo una escara rígida cuando ya hay compromiso vascular. Opción B: un vendaje compresivo empeoraría la isquemia, y los antibióticos tópicos solo se emplean en quemaduras profundas, sin efecto sobre la presión. Opción C: es correcta; la escarotomía alivia el aumento de presión intersticial. Opción D: la amputación no está indicada en un miembro recuperable. Opción E: la excisión precoz de escaras con injerto disminuye el riesgo de infección, pero no resuelve la urgencia vascular inmediata. Punto de enseñanza: Quemadura circunferencial con compromiso distal: escarotomía para liberar la presión bajo la escara.",
+  "teaching_point": "Quemadura circunferencial con compromiso distal: escarotomía para liberar la presión bajo la escara.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de lesiones térmicas",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 31
+  },
+  "tags": [
+   "escarotomía",
+   "quemadura circunferencial",
+   "isquemia distal"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M009",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "En un hospital comarcal se atienden varios adultos sanos con quemaduras. Según los criterios de traslado a un centro de quemados recogidos en la clase, ¿cuál de ellos debe ser derivado?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Quemadura de primer grado del 25 % por exposición solar"
+   },
+   {
+    "id": "B",
+    "text": "Quemadura de segundo grado del 2 % en la palma de una mano"
+   },
+   {
+    "id": "C",
+    "text": "Quemadura de segundo grado superficial del 6 % en la espalda"
+   },
+   {
+    "id": "D",
+    "text": "Quemadura de segundo grado del 8 % en un muslo"
+   },
+   {
+    "id": "E",
+    "text": "Quemadura de segundo grado del 5 % en el antebrazo"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "Los criterios de traslado a un centro de quemados incluyen las quemaduras de segundo o tercer grado de más del 10 % en cualquier paciente; las de segundo o tercer grado en cara, ojos, orejas, manos, pies, genitales, periné o grandes articulaciones; las de tercer grado de cualquier tamaño; las eléctricas y químicas significativas; las asociadas a otras lesiones o a inhalación; las menos graves en pacientes con enfermedades graves; y los niños atendidos en centros sin medios. Opción A: el primer grado no computa ni es criterio. Opción B: es correcta; la mano es una localización especial con independencia de la extensión. Opción C: el 6 % en la espalda no alcanza el 10 % ni es localización especial. Opción D: el 8 % en el muslo tampoco. Opción E: el 5 % en el antebrazo no cumple criterios. Punto de enseñanza: Las quemaduras de segundo o tercer grado en cara, manos, pies, genitales, periné o grandes articulaciones se derivan a un centro de quemados aunque sean pequeñas.",
+  "teaching_point": "Las quemaduras de segundo o tercer grado en cara, manos, pies, genitales, periné o grandes articulaciones se derivan a un centro de quemados aunque sean pequeñas.",
+  "guideline_ref": "American Burn Association. Guidelines for Burn Patient Referral (criterios de derivación a centros de quemados)",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 51
+  },
+  "tags": [
+   "centro de quemados",
+   "criterios de traslado",
+   "localizaciones especiales"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M010",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 28 años con una quemadura de segundo grado superficial en el antebrazo por agua hirviendo, con ampollas íntegras. Según los cuidados locales que recoge la clase, ¿qué medida es correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Romper las ampollas y aplicar povidona yodada"
+   },
+   {
+    "id": "B",
+    "text": "Aplicar compresas frías durante una hora"
+   },
+   {
+    "id": "C",
+    "text": "Iniciar antibiótico sistémico profiláctico"
+   },
+   {
+    "id": "D",
+    "text": "Cubrir con paños, sin romper ampollas, y profilaxis antitetánica"
+   },
+   {
+    "id": "E",
+    "text": "Arrancar la ropa adherida a la piel y lavar con jabón antiséptico"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "En la quemadura de segundo grado superficial la clase indica retirar por completo la ropa sin arrancar la que esté adherida a la piel y aplicar cuidados locales: cubrir con paños, no romper las ampollas ni aplicar antisépticos, no aplicar compresas frías y comprobar la inmunización antitetánica. Opción A: romper ampollas y aplicar antisépticos está expresamente desaconsejado. Opción B: la clase indica no aplicar compresas frías. Opción C: los antibióticos profilácticos sistémicos no están indicados inicialmente en el quemado. Opción D: es correcta; reúne los cuidados locales recomendados. Opción E: la ropa adherida a la piel no debe retirarse, porque se arrancaría el tejido subyacente, y tampoco se aplican antisépticos. Punto de enseñanza: Segundo grado superficial: cubrir con paños, no romper ampollas, sin antisépticos ni compresas frías, y profilaxis antitetánica.",
+  "teaching_point": "Segundo grado superficial: cubrir con paños, no romper ampollas, sin antisépticos ni compresas frías, y profilaxis antitetánica.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de lesiones térmicas",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 27
+  },
+  "tags": [
+   "cuidados locales",
+   "segundo grado superficial",
+   "ampollas"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M011",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Obrero de 42 años al que le cae sobre las piernas un producto cáustico en polvo. Llega a urgencias a los 10 minutos con el polvo aún adherido a la piel. ¿Cuál es el tratamiento inicial indicado en la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aplicar un agente neutralizante ácido sobre la zona"
+   },
+   {
+    "id": "B",
+    "text": "Cubrir con apósitos secos y trasladar sin lavar la zona"
+   },
+   {
+    "id": "C",
+    "text": "Aplicar compresas frías con suero hipertónico"
+   },
+   {
+    "id": "D",
+    "text": "Lavar con una pequeña cantidad de alcohol"
+   },
+   {
+    "id": "E",
+    "text": "Cepillar el producto y lavar con abundante agua tibia"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "En las quemaduras químicas el médico puede modificar la duración del contacto, que junto con la concentración y la cantidad del producto determina la lesión. Por eso hay que cepillar el producto sólido y luego lavar con grandes cantidades de agua tibia durante 20 a 30 minutos; la irrigación rápida y copiosa con agua o suero fisiológico es muy eficaz, hasta 8 horas en los ojos, y los agentes neutralizantes no son superiores al agua. Opción A: los neutralizantes no son superiores al agua y su reacción puede añadir daño. Opción B: no lavar prolonga el contacto. Opción C: las compresas frías no sustituyen a la irrigación abundante. Opción D: una pequeña cantidad de líquido no diluye el producto. Opción E: es correcta; además, el polvo debe cepillarse antes de mojarlo. Punto de enseñanza: Quemadura química: cepillar el producto sólido y lavar con abundante agua tibia 20-30 minutos; los neutralizantes no superan al agua.",
+  "teaching_point": "Quemadura química: cepillar el producto sólido y lavar con abundante agua tibia 20-30 minutos; los neutralizantes no superan al agua.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de quemaduras",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 37
+  },
+  "tags": [
+   "quemadura química",
+   "irrigación",
+   "cepillado"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M012",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Electricista de 35 años que sufre una descarga de 10 000 voltios. Está consciente, con marcas eléctricas pequeñas en la mano y el pie y ECG inicial normal. Refiere dolor sordo en hombros y tórax. ¿Cuál es la actitud correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Monitorización cardiaca prolongada y control renal"
+   },
+   {
+    "id": "B",
+    "text": "Alta tras ECG normal, dada la escasa superficie quemada"
+   },
+   {
+    "id": "C",
+    "text": "Curas ambulatorias de las marcas de entrada y salida"
+   },
+   {
+    "id": "D",
+    "text": "Antibiótico sistémico profiláctico y alta a las 6 horas"
+   },
+   {
+    "id": "E",
+    "text": "Ingreso en planta sin monitorización por el dolor torácico"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La corriente eléctrica produce efectos térmicos por efecto Joule y efectos de neuroestimulación, como tetanización muscular y fibrilación ventricular. Debe hacerse un ECG a todos los pacientes y monitorizar de forma prolongada a los que presentan quemaduras graves, pérdida de conocimiento, exposición a alto voltaje (1000 V o más) o anomalías del ritmo inicial, además de vigilar el desarrollo de fallo renal. El dolor sordo en hombros y tórax aparece en la mitad de los supervivientes por miositis traumática. Opción A: es correcta. Opción B: el ECG normal no basta; la exposición a alto voltaje exige monitorización prolongada, y las lesiones eléctricas son más graves de lo que parece en superficie. Opción C: infravalora el daño profundo. Opción D: el antibiótico no está indicado. Opción E: el alto voltaje exige monitorización. Punto de enseñanza: Lesión por alto voltaje: ECG, monitorización cardiaca prolongada y vigilancia renal, aunque la superficie quemada sea mínima.",
+  "teaching_point": "Lesión por alto voltaje: ECG, monitorización cardiaca prolongada y vigilancia renal, aunque la superficie quemada sea mínima.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de lesiones térmicas",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 47
+  },
+  "tags": [
+   "lesión eléctrica",
+   "alto voltaje",
+   "monitorización"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M013",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "extrema",
+  "stem": "Lactante de 10 meses que se vuelca un cazo de agua hirviendo y sufre quemaduras de segundo grado en toda la cabeza. Según la regla de los nueves adaptada al lactante que muestra la clase, ¿qué porcentaje de superficie corporal supone la cabeza?",
+  "options": [
+   {
+    "id": "A",
+    "text": "9 %"
+   },
+   {
+    "id": "B",
+    "text": "18 %"
+   },
+   {
+    "id": "C",
+    "text": "14 %"
+   },
+   {
+    "id": "D",
+    "text": "4,5 %"
+   },
+   {
+    "id": "E",
+    "text": "27 %"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La regla de los nueves de Wallace asigna en el adulto un 9 % a la cabeza, un 9 % a cada miembro superior, un 18 % a cada miembro inferior, un 18 % a la cara anterior del tronco, un 18 % a la posterior y un 1 % al periné. En el lactante la proporción cambia porque la cabeza es mayor y las piernas, menores: la cabeza supone un 18 % y cada miembro inferior un 14 %. Opción A: el 9 % es el valor del adulto. Opción B: es correcta; en el lactante la cabeza equivale al 18 %. Opción C: el 14 % corresponde a cada miembro inferior del lactante. Opción D: el 4,5 % es la cara anterior o posterior de un miembro superior del adulto. Opción E: el 27 % no corresponde a ningún segmento. Punto de enseñanza: Regla de los nueves en el lactante: cabeza 18 % y cada pierna 14 %, frente a 9 % y 18 % en el adulto.",
+  "teaching_point": "Regla de los nueves en el lactante: cabeza 18 % y cada pierna 14 %, frente a 9 % y 18 % en el adulto.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de lesiones térmicas",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 13
+  },
+  "tags": [
+   "regla de los nueves",
+   "lactante",
+   "superficie corporal quemada"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M014",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "complicacion",
+  "difficulty": "extrema",
+  "stem": "Gran quemado de 38 años rescatado de un incendio con inhalación de humo, que al 5.º día de ingreso presenta fiebre e infiltrados pulmonares. Según la clase, ¿cuál es la causa más frecuente de infección en el quemado?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Infección urinaria asociada a la sonda vesical"
+   },
+   {
+    "id": "B",
+    "text": "Bacteriemia por catéter venoso central"
+   },
+   {
+    "id": "C",
+    "text": "Infección de los injertos cutáneos"
+   },
+   {
+    "id": "D",
+    "text": "Neumonía por lesión pulmonar del humo"
+   },
+   {
+    "id": "E",
+    "text": "Sinusitis por sonda nasogástrica"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "Entre los problemas que comprometen la vía aérea y la ventilación del gran quemado, la clase enumera la lesión por inhalación, la intoxicación por monóxido de carbono, la obstrucción de la vía aérea superior, que puede aparecer hasta después de 24 horas por edema y necrosis de la mucosa, y la lesión pulmonar por los agentes químicos tóxicos del humo, que es la causa más frecuente de infección en el quemado en forma de neumonía. Opción A: la infección urinaria por sonda es posible, pero no es la más frecuente según la clase. Opción B: la bacteriemia por catéter tampoco se señala como la más frecuente. Opción C: la excisión precoz de escaras e injertos precoces se hace precisamente para disminuir el riesgo de infección. Opción D: es correcta. Opción E: la sinusitis no se menciona. Punto de enseñanza: La lesión pulmonar por los tóxicos del humo hace de la neumonía la causa más frecuente de infección en el quemado.",
+  "teaching_point": "La lesión pulmonar por los tóxicos del humo hace de la neumonía la causa más frecuente de infección en el quemado.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de lesiones térmicas",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 30
+  },
+  "tags": [
+   "neumonía",
+   "lesión pulmonar",
+   "infección en el quemado"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T15-M015",
+  "tema": 15,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "Las lesiones eléctricas suelen ser más graves de lo que aparentan en superficie. Según la clase, ¿qué afirmación sobre la conductividad de los tejidos explica este fenómeno?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La piel es el mejor conductor y concentra todo el daño térmico"
+   },
+   {
+    "id": "B",
+    "text": "El esqueleto conduce la corriente mejor que el músculo"
+   },
+   {
+    "id": "C",
+    "text": "Vasos, músculos y nervios conducen; piel y hueso resisten"
+   },
+   {
+    "id": "D",
+    "text": "La corriente sigue siempre el trayecto más largo entre entrada y salida"
+   },
+   {
+    "id": "E",
+    "text": "Un sujeto aislado sufre el mismo daño aunque no se cierre el circuito"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La corriente produce lesión solo si se cierra el circuito, con un punto de entrada y otro de retorno; un sujeto convenientemente aislado podría tocar un conductor de alta tensión sin sufrir daño. Dentro del cuerpo la corriente sigue el trayecto de menor resistencia, habitualmente el más corto, y a través de los tejidos que mejor conducen: los vasos por su contenido líquido y los músculos y nervios. La piel y el esqueleto ofrecen mucha resistencia, de modo que la lesión cutánea puede ser pequeña con un daño profundo extenso. Opción A: la piel ofrece mucha resistencia, no es el mejor conductor. Opción B: el esqueleto es mal conductor. Opción C: es correcta. Opción D: sigue el de menor resistencia, habitualmente el más corto. Opción E: sin cierre del circuito no hay lesión. Punto de enseñanza: La corriente recorre vasos, músculos y nervios; piel y hueso resisten, por eso el daño profundo supera al visible.",
+  "teaching_point": "La corriente recorre vasos, músculos y nervios; piel y hueso resisten, por eso el daño profundo supera al visible.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de quemaduras",
+  "fuente_clase": {
+   "archivo": "Quemaduras 2026.pdf",
+   "pagina": 42
+  },
+  "tags": [
+   "lesión eléctrica",
+   "conductividad",
+   "fisiopatología"
+  ],
+  "tiempo_objetivo_s": 45
+ }
+]

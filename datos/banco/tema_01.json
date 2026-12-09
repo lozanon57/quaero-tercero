@@ -1,0 +1,677 @@
+[
+ {
+  "id": "T01-M001",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Según la definición que se da en la presentación de la asignatura, la Fisiopatología Quirúrgica es la parte de la Patología Quirúrgica que estudia las alteraciones funcionales del proceso patológico. ¿Qué la caracteriza frente a otras ramas de la Patología?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Su fuente propia de conocimiento es el enfermo y su método, la exploración clínica"
+   },
+   {
+    "id": "B",
+    "text": "Su fuente propia de conocimiento es el cadáver y su método, la disección anatómica"
+   },
+   {
+    "id": "C",
+    "text": "Su fuente propia de conocimiento es el animal de experimentación y su método, el experimental"
+   },
+   {
+    "id": "D",
+    "text": "Su fuente propia de conocimiento es la pieza quirúrgica y su método, el estudio histológico"
+   },
+   {
+    "id": "E",
+    "text": "Su fuente propia de conocimiento es la literatura y su método, la revisión sistemática"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La clase define la Fisiopatología Quirúrgica por su objeto (las alteraciones funcionales durante el proceso patológico) y, sobre todo, por su fuente de conocimiento y su método, que la separan de la clínica y de la anatomía patológica. Opción A: confunde la fisiopatología con la clínica, cuya fuente de conocimiento es el hombre enfermo según la división de Casas. Opción B: describe la anatomía patológica, que trabaja sobre el cadáver y ofrece «fotos fijas» de la enfermedad, no la función. Opción C: es correcta; la definición literal de la diapositiva señala el animal de experimentación como fuente propia y el método experimental como método fundamental. Opción D: la pieza quirúrgica y la histología pertenecen al terreno de la anatomía patológica, no al estudio funcional del proceso. Opción E: la revisión de la literatura es una herramienta general de cualquier disciplina y no define a la fisiopatología en la clase. Punto de enseñanza: La Fisiopatología Quirúrgica estudia la función alterada y tiene como fuente propia el animal de experimentación y como método el experimental.",
+  "teaching_point": "La Fisiopatología Quirúrgica estudia la función alterada y tiene como fuente propia el animal de experimentación y como método el experimental.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 25
+  },
+  "tags": [
+   "fisiopatología quirúrgica",
+   "definición",
+   "método experimental"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M002",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "Casas divide la Patología según sus fuentes de conocimiento en clínica, anatomía patológica y fisiopatología. ¿Cuál de los siguientes emparejamientos entre la rama y su fuente de conocimiento es el que recoge la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Anatomía patológica y cadáver"
+   },
+   {
+    "id": "B",
+    "text": "Clínica y animal de experimentación"
+   },
+   {
+    "id": "C",
+    "text": "Fisiopatología y hombre enfermo"
+   },
+   {
+    "id": "D",
+    "text": "Fisiopatología y cadáver"
+   },
+   {
+    "id": "E",
+    "text": "Clínica y pieza de autopsia"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La división de Casas (Patología General de Balcells, Carmena y Casas) asigna a cada rama de la Patología una fuente de conocimiento distinta: la clínica estudia al hombre enfermo, la anatomía patológica el cadáver y la fisiopatología el animal de experimentación. Opción A: es correcta; la anatomía patológica obtiene su conocimiento del cadáver, como figura en la diapositiva de la aproximación conceptual. Opción B: el animal de experimentación es la fuente de la fisiopatología; la clínica se basa en el hombre enfermo. Opción C: invierte los términos: el hombre enfermo es la fuente de la clínica, no de la fisiopatología. Opción D: el cadáver corresponde a la anatomía patológica; la fisiopatología necesita estudiar la función en el ser vivo. Opción E: la autopsia es material de la anatomía patológica; la clínica se ocupa del enfermo vivo. Punto de enseñanza: Casas: clínica, hombre enfermo; anatomía patológica, cadáver; fisiopatología, animal de experimentación.",
+  "teaching_point": "Casas: clínica, hombre enfermo; anatomía patológica, cadáver; fisiopatología, animal de experimentación.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 23
+  },
+  "tags": [
+   "Casas",
+   "patología",
+   "fuentes de conocimiento"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M003",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "En la historia del método científico, la clase contrapone a dos pensadores del siglo XVII. Uno de ellos publicó «Novum Organum» en 1620 y sostuvo que solo es cierto aquello que se repite sistemáticamente. ¿Qué corriente y método se le atribuyen?",
+  "options": [
+   {
+    "id": "A",
+    "text": "René Descartes, padre del racionalismo y del método deductivo"
+   },
+   {
+    "id": "B",
+    "text": "Karl Popper, padre del falsacionismo y crítico de la inducción"
+   },
+   {
+    "id": "C",
+    "text": "Aristóteles, base de la escolástica y del silogismo"
+   },
+   {
+    "id": "D",
+    "text": "Santo Tomás, defensor de la lógica escolástica medieval"
+   },
+   {
+    "id": "E",
+    "text": "Francis Bacon, padre del empirismo y del método inductivo"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "En el siglo XVII se pone en duda la lógica aristotélica y se buscan criterios de verdad: Descartes consagra la razón y Bacon la experiencia como fuente principal del conocimiento. Opción A: Descartes escribió el «Discurso del método» (1637) y consagra la razón, no la experiencia; es el padre del método deductivo. Opción B: Popper vivió en el siglo XX y precisamente critica el razonamiento inductivo que defiende el autor del enunciado. Opción C: Aristóteles es la base de la escolástica medieval y del silogismo, que el siglo XVII empieza a cuestionar. Opción D: Santo Tomás pertenece a la escolástica del siglo XIII, no al empirismo del siglo XVII. Opción E: es correcta; Francis Bacon publicó «Novum Organum» en 1620, consagra la experiencia y es el padre del empirismo y del método inductivo. Punto de enseñanza: Bacon: experiencia, empirismo, inducción; Descartes: razón, racionalismo, deducción.",
+  "teaching_point": "Bacon: experiencia, empirismo, inducción; Descartes: razón, racionalismo, deducción.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 31
+  },
+  "tags": [
+   "Bacon",
+   "empirismo",
+   "método inductivo"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M004",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Entre los hitos de la lucha contra la hemorragia, la transfusión sanguínea se inicia a principios del siglo XX. ¿Qué descubrimiento permitió ponerla a punto, según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La ligadura vascular propuesta por Ambroise Paré en el siglo XVI"
+   },
+   {
+    "id": "B",
+    "text": "Los grupos sanguíneos ABO, descritos por Karl Landsteiner en 1901"
+   },
+   {
+    "id": "C",
+    "text": "El autoclave, que permitió esterilizar el material de transfusión"
+   },
+   {
+    "id": "D",
+    "text": "La penicilina, descubierta por Alexander Fleming en 1928"
+   },
+   {
+    "id": "E",
+    "text": "Las pinzas hemostáticas diseñadas tras la cauterización medieval"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La lucha contra la hemorragia tiene dos frentes en la clase: la hemostasia (ligaduras, pinzas) y la reposición de sangre mediante transfusión, que solo fue segura al conocerse la compatibilidad de grupos. Opción A: la ligadura de Paré es un hito de la hemostasia, pero no tiene relación con la transfusión de sangre. Opción B: es correcta; la transfusión se puso a punto con el descubrimiento de los grupos ABO por Karl Landsteiner en 1901. Opción C: el autoclave pertenece a la lucha contra la infección y no resolvió el problema de la incompatibilidad sanguínea. Opción D: la penicilina es un hito de la batalla contra la infección y es posterior al inicio de la transfusión. Opción E: las pinzas hemostáticas se diseñaron en la época de Paré y sirven para controlar el sangrado, no para transfundir. Punto de enseñanza: La transfusión sanguínea se hizo posible con el descubrimiento de los grupos ABO por Landsteiner en 1901.",
+  "teaching_point": "La transfusión sanguínea se hizo posible con el descubrimiento de los grupos ABO por Landsteiner en 1901.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 18
+  },
+  "tags": [
+   "hemostasia",
+   "transfusión",
+   "Landsteiner"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M005",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Una parturienta de 22 años ingresa en 1847 en una maternidad de Viena donde la fiebre puerperal causa estragos. Ese año el médico responsable introduce una medida que reduce la fiebre puerperal del 12,34 % al 3,04 %. ¿Cuál fue esa medida?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La pulverización del aire del paritorio con ácido carbólico"
+   },
+   {
+    "id": "B",
+    "text": "La esterilización del instrumental con chorros de vapor"
+   },
+   {
+    "id": "C",
+    "text": "La administración de penicilina a todas las puérperas"
+   },
+   {
+    "id": "D",
+    "text": "El lavado de manos con una sustancia clorada"
+   },
+   {
+    "id": "E",
+    "text": "La separación de los flujos limpio y sucio del paritorio"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La batalla contra la infección empieza antes de conocerse los gérmenes: Semmelweis, en 1847, relacionó la fiebre puerperal con las manos de quienes atendían los partos y actuó sobre ellas. Opción A: la pulverización con ácido carbólico es la propuesta de Joseph Lister, inspirada en Pasteur y posterior a 1847. Opción B: el efecto de los chorros de vapor sobre bacterias y esporas lo describió Robert Koch, base del autoclave. Opción C: la penicilina no se descubrió hasta 1928, por Alexander Fleming, ochenta años después. Opción D: es correcta; Semmelweis implantó en 1847 el lavado de manos con una sustancia clorada y la fiebre puerperal bajó del 12,34 % al 3,04 %. Opción E: la separación de flujos limpio-sucio es una idea del siglo XX atribuida a Paul Nelson, ligada al quirófano moderno. Punto de enseñanza: Semmelweis (1847): lavado de manos con sustancia clorada y caída de la fiebre puerperal del 12,34 % al 3,04 %.",
+  "teaching_point": "Semmelweis (1847): lavado de manos con sustancia clorada y caída de la fiebre puerperal del 12,34 % al 3,04 %.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 17
+  },
+  "tags": [
+   "Semmelweis",
+   "asepsia",
+   "fiebre puerperal"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M006",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Un varón de 30 años acude en 1844 a un dentista de Connecticut para extraerse una muela. El dentista le hace inhalar un gas antes de la extracción, en lo que la clase considera el primer uso documentado de este agente para ese fin. ¿Qué agente utilizó?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Éter sulfúrico"
+   },
+   {
+    "id": "B",
+    "text": "Óxido nitroso"
+   },
+   {
+    "id": "C",
+    "text": "Halotano"
+   },
+   {
+    "id": "D",
+    "text": "Cloroformo"
+   },
+   {
+    "id": "E",
+    "text": "Éter clorhídrico"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La verdadera anestesia nace en el siglo XIX con el descubrimiento de los gases, y la clase distingue a dos dentistas pioneros: Horace Wells en 1844 y William Morton en 1846. Opción A: el éter sulfúrico fue el agente de Morton en 1846 y el usado en la primera cirugía del Hospital General de Massachusetts. Opción B: es correcta; se atribuye a Horace Wells, dentista de Connecticut, el primer uso de óxido nitroso para extraer piezas dentarias en 1844. Opción C: el halotano es un agente inhalatorio de mediados del siglo XX, después sustituido por el enflurano. Opción D: el cloroformo no figura en la secuencia histórica que expone la clase y no se asocia a Wells. Opción E: el éter clorhídrico lo probó Morton antes de pasar al sulfúrico, ya en 1846. Punto de enseñanza: Wells (1844): óxido nitroso en extracciones dentales; Morton (1846): éter, primera cirugía en el Massachusetts General.",
+  "teaching_point": "Wells (1844): óxido nitroso en extracciones dentales; Morton (1846): éter, primera cirugía en el Massachusetts General.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 16
+  },
+  "tags": [
+   "anestesia",
+   "Horace Wells",
+   "óxido nitroso"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M007",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Una mujer de 45 años va a ser operada hoy de una colecistectomía programada bajo anestesia general. El anestesiólogo emplea para la inducción el agente intravenoso que, según la clase, es el más utilizado en la actualidad y que sustituyó al tiopental. ¿Cuál es?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fenobarbital"
+   },
+   {
+    "id": "B",
+    "text": "Barbital"
+   },
+   {
+    "id": "C",
+    "text": "Desflurano"
+   },
+   {
+    "id": "D",
+    "text": "Sevoflurano"
+   },
+   {
+    "id": "E",
+    "text": "Propofol"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase traza dos líneas paralelas en la historia de la anestesia: los agentes inhalatorios (éter, halotano, enflurano, sevoflurano y desflurano) y los intravenosos (barbitúricos, tiopental y propofol). Opción A: el fenobarbital es uno de los barbitúricos de principios del siglo XX, hoy sin papel en la inducción anestésica. Opción B: el barbital, como el fenobarbital, pertenece a los primeros barbitúricos y fue superado por el tiopental. Opción C: el desflurano es un agente inhalatorio actual, no intravenoso, aunque también se use hoy. Opción D: el sevoflurano es inhalatorio; sustituyó al enflurano, no al tiopental. Opción E: es correcta; el propofol sustituyó al tiopental (pentotal sódico, 1934) y es el agente intravenoso más utilizado en la actualidad. Punto de enseñanza: Intravenosos: barbitúricos, tiopental (1934) y hoy propofol; inhalatorios: halotano, enflurano y hoy sevoflurano y desflurano.",
+  "teaching_point": "Intravenosos: barbitúricos, tiopental (1934) y hoy propofol; inhalatorios: halotano, enflurano y hoy sevoflurano y desflurano.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 16
+  },
+  "tags": [
+   "anestesia intravenosa",
+   "propofol",
+   "tiopental"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M008",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Un soldado de 25 años sufre en el siglo XVI una herida que obliga a amputarle la pierna. Hasta entonces el muñón sangrante se trataba con hierro candente. ¿Qué alternativa postuló Ambroise Paré (1510-1590) para controlar la hemorragia?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La ligadura vascular"
+   },
+   {
+    "id": "B",
+    "text": "La transfusión de sangre compatible"
+   },
+   {
+    "id": "C",
+    "text": "La compresión con vendaje de cal"
+   },
+   {
+    "id": "D",
+    "text": "El taponamiento con ácido carbólico"
+   },
+   {
+    "id": "E",
+    "text": "La aplicación de frío intenso local"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La lucha contra la hemorragia avanza desde las ligaduras de los griegos y el «hombre hemostático» egipcio hasta Paré, que en el Renacimiento defendió la ligadura frente a la cauterización. Opción A: es correcta; Paré postuló la ligadura vascular frente a la cauterización, y a raíz de ello se diseñaron nuevas pinzas hemostáticas. Opción B: la transfusión no fue posible hasta el siglo XX, con el descubrimiento de los grupos ABO por Landsteiner. Opción C: la cal clorada se asocia al lavado de manos de Semmelweis en el siglo XIX, no a la hemostasia. Opción D: el ácido carbólico es el antiséptico de Lister, introducido en el siglo XIX contra la infección. Opción E: el frío se usó desde la antigüedad para aliviar el dolor, no como método de hemostasia de Paré. Punto de enseñanza: Paré sustituyó la cauterización por la ligadura vascular, impulsando el diseño de pinzas hemostáticas.",
+  "teaching_point": "Paré sustituyó la cauterización por la ligadura vascular, impulsando el diseño de pinzas hemostáticas.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 18
+  },
+  "tags": [
+   "Paré",
+   "ligadura vascular",
+   "hemostasia"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M009",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Un investigador observa en 200 cerdos que una técnica de anastomosis nunca se dehisce y concluye que la técnica es infalible. Según el falsacionismo de Karl Popper expuesto en la clase, ¿qué valor tiene esa conclusión?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Es cierta, porque 200 casos concordantes convierten la hipótesis en ley"
+   },
+   {
+    "id": "B",
+    "text": "Es cierta si el estudio se repite de forma sistemática con idéntico resultado"
+   },
+   {
+    "id": "C",
+    "text": "Es válida mientras la experiencia no la contradiga; un caso contrario la refuta"
+   },
+   {
+    "id": "D",
+    "text": "Es falsa, porque toda conclusión obtenida en animales carece de validez"
+   },
+   {
+    "id": "E",
+    "text": "Es válida solo si se deduce de una premisa mayor universal previa"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "Popper critica el razonamiento inductivo: no hay justificación lógica para pasar de muchos casos particulares a un enunciado universal, pero basta un caso contrario para refutarlo. Opción A: contradice a Popper; para aceptar un enunciado universal no basta con que lo confirmen muchos casos particulares. Opción B: describe el criterio de Bacon, «solo es cierto aquello que se repite sistemáticamente», que Popper critica. Opción C: es correcta; toda hipótesis se tiene por válida mientras la experiencia no la contradiga, y un solo caso contrario basta para refutarla; el conocimiento es probable, no cierto. Opción D: el problema no es el modelo animal, que es la fuente propia de la fisiopatología, sino el salto inductivo. Opción E: apela al silogismo aristotélico, que precisamente se pone en duda desde el siglo XVII. Punto de enseñanza: Popper: el conocimiento científico es probable, no cierto; un solo caso contrario refuta un enunciado universal.",
+  "teaching_point": "Popper: el conocimiento científico es probable, no cierto; un solo caso contrario refuta un enunciado universal.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 32
+  },
+  "tags": [
+   "Popper",
+   "falsacionismo",
+   "método científico"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M010",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En el método hipotético-deductivo descrito en la clase, tras detectar un problema y formular una o varias hipótesis explicativas, llega «el momento deductivo de la ciencia empírica». ¿En qué consiste ese paso?",
+  "options": [
+   {
+    "id": "A",
+    "text": "En aceptar la hipótesis como ley tras comprobarla en cierto número de casos"
+   },
+   {
+    "id": "B",
+    "text": "En unificar varias leyes mediante una teoría general"
+   },
+   {
+    "id": "C",
+    "text": "En observar un problema no resuelto por el saber disponible"
+   },
+   {
+    "id": "D",
+    "text": "En deducir de las hipótesis consecuencias contrastables por la experiencia"
+   },
+   {
+    "id": "E",
+    "text": "En someter las consecuencias a verificación y falsación experimental"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La clase enumera seis pasos del método hipotético-deductivo: problema, hipótesis, deducción de consecuencias contrastables, contrastación experimental, aceptación como ley y unificación en una teoría. Opción A: la aceptación como ley es el quinto paso, posterior a la contrastación. Opción B: la unificación en una teoría general es el sexto y último paso. Opción C: la detección del problema mediante observación o experimentación es el punto de partida, el primer paso. Opción D: es correcta; el tercer paso, deducir de las hipótesis consecuencias que puedan contrastarse, es lo que la diapositiva llama el momento deductivo. Opción E: la contrastación mediante verificación y falsación es el cuarto paso, que sigue a la deducción de consecuencias. Punto de enseñanza: Paso 3 del método hipotético-deductivo: deducir consecuencias contrastables; es el momento deductivo de la ciencia empírica.",
+  "teaching_point": "Paso 3 del método hipotético-deductivo: deducir consecuencias contrastables; es el momento deductivo de la ciencia empírica.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 35
+  },
+  "tags": [
+   "método hipotético-deductivo",
+   "hipótesis",
+   "contrastación"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M011",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Al diseñar el bloque quirúrgico de un hospital nuevo, el arquitecto separa los circuitos de material estéril y de residuos para que nunca se crucen. ¿A quién atribuye la clase este principio del quirófano moderno?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A Paul Nelson, que en el siglo XX propone separar los flujos limpio y sucio"
+   },
+   {
+    "id": "B",
+    "text": "A Joseph Lister, que propone pulverizar el quirófano con fenol"
+   },
+   {
+    "id": "C",
+    "text": "A Robert Koch, que describe el efecto del vapor sobre las esporas"
+   },
+   {
+    "id": "D",
+    "text": "A Ignaz Semmelweis, que propone el lavado de manos clorado"
+   },
+   {
+    "id": "E",
+    "text": "A Louis Pasteur, que demuestra el origen microbiano de la putrefacción y la infección"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "El quirófano moderno es el último gran hito antes de la cirugía actual: el espacio quirúrgico se diseña al detalle para que sea «a prueba de gérmenes». Opción A: es correcta; en el siglo XX Paul Nelson propone la separación de flujos limpio-sucio y el quirófano a prueba de gérmenes adquiere carácter técnico. Opción B: Lister actuó sobre el ambiente y las heridas con antisépticos, no sobre el diseño arquitectónico de circulaciones. Opción C: Koch aportó la base física de la esterilización por vapor, no el diseño del bloque quirúrgico. Opción D: Semmelweis actuó sobre las manos del personal, no sobre la organización del espacio. Opción E: Pasteur inspiró a Lister, pero la clase no le atribuye ningún principio de diseño del quirófano. Punto de enseñanza: Quirófano moderno: Paul Nelson y la separación de flujos limpio-sucio en el siglo XX.",
+  "teaching_point": "Quirófano moderno: Paul Nelson y la separación de flujos limpio-sucio en el siglo XX.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 19
+  },
+  "tags": [
+   "quirófano moderno",
+   "Paul Nelson",
+   "flujos"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M012",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "La clase presenta la Fisiopatología como prototipo de las «ciencias puente» y parafrasea el término «investigación traslacional» para definir las dos partes de la asignatura. ¿Qué emparejamiento es el correcto?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fisiopatología quirúrgica, habilidad traslacional; propedéutica, conocimiento traslacional"
+   },
+   {
+    "id": "B",
+    "text": "Fisiopatología quirúrgica, investigación básica; propedéutica, práctica clínica"
+   },
+   {
+    "id": "C",
+    "text": "Fisiopatología quirúrgica, ciencia formal; propedéutica, ciencia natural"
+   },
+   {
+    "id": "D",
+    "text": "Fisiopatología quirúrgica, conocimiento traslacional; propedéutica, habilidad traslacional"
+   },
+   {
+    "id": "E",
+    "text": "Fisiopatología quirúrgica, anatomía funcional; propedéutica, técnica operatoria"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La asignatura se sitúa entre las ciencias básicas preclínicas y el ciclo clínico; la clase lo expresa con dos fórmulas paralelas para sus dos componentes. Opción A: invierte los términos; la habilidad corresponde a la propedéutica, que desarrolla metodología y destrezas clínicas e instrumentales. Opción B: la fisiopatología no se presenta como investigación básica pura, sino como nexo entre ciencias básicas y clínica quirúrgica. Opción C: las ciencias formales son la lógica y las matemáticas, que usan sobre todo el método deductivo; nada tienen que ver aquí. Opción D: es correcta; la fisiopatología quirúrgica es «conocimiento traslacional» y la propedéutica quirúrgica es «habilidad traslacional». Opción E: no son las fórmulas de la clase; la propedéutica abarca habilidades clínicas e instrumentales, no solo la técnica operatoria. Punto de enseñanza: Fisiopatología quirúrgica, conocimiento traslacional; propedéutica quirúrgica, habilidad traslacional.",
+  "teaching_point": "Fisiopatología quirúrgica, conocimiento traslacional; propedéutica quirúrgica, habilidad traslacional.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 37
+  },
+  "tags": [
+   "ciencias puente",
+   "conocimiento traslacional",
+   "propedéutica"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M013",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "Sobre la historia de la disección de cadáveres humanos, considerada por la clase la base del avance de la cirugía, ¿cuál de las siguientes afirmaciones coincide con lo expuesto en la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La ley romana permitía la autopsia, y Galeno diseccionó cadáveres humanos"
+   },
+   {
+    "id": "B",
+    "text": "Las primeras disecciones humanas las hicieron médicos griegos en el siglo III a. C."
+   },
+   {
+    "id": "C",
+    "text": "La Europa cristiana prohibió universalmente la disección hasta el Renacimiento"
+   },
+   {
+    "id": "D",
+    "text": "Los médicos árabes practicaron de forma documentada disecciones humanas sistemáticas"
+   },
+   {
+    "id": "E",
+    "text": "Leonardo da Vinci realizó las primeras disecciones humanas de la historia"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "El avance de la cirugía va ligado a la posibilidad de diseccionar cadáveres, y la clase recorre esa historia desde Grecia hasta el Renacimiento con varios matices que se prestan a confusión. Opción A: la ley romana prohibía la disección y la autopsia humanas; por eso Galeno diseccionó macacos y otros primates. Opción B: es correcta; la clase sitúa las primeras disecciones humanas en médicos griegos a principios del siglo III antes de Cristo. Opción C: la clase afirma lo contrario: la Europa cristiana no ejerció una prohibición universal y se disecaba regularmente al menos desde el siglo XIII. Opción D: la clase dice que no se sabe si los médicos árabes disecaban; solo que eruditos como Al-Ghazali apoyaban la práctica. Opción E: Leonardo destaca entre los primeros anatomistas del Renacimiento, muy posterior a las disecciones griegas. Punto de enseñanza: Primeras disecciones humanas: médicos griegos, siglo III a. C.; Roma las prohibió (Galeno disecó primates) y la Europa cristiana no las prohibió universalmente.",
+  "teaching_point": "Primeras disecciones humanas: médicos griegos, siglo III a. C.; Roma las prohibió (Galeno disecó primates) y la Europa cristiana no las prohibió universalmente.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 15
+  },
+  "tags": [
+   "anatomía",
+   "disección",
+   "historia"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M014",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "imagen_ap",
+  "difficulty": "extrema",
+  "stem": "En el experimento de tono vascular con hipotermia mostrado en la clase, el enfriamiento relaja los anillos de aorta de rata y contrae la arteria renal de cerdo. Tras incubar los vasos con BAPTA-AM en solución sin calcio, ¿qué se observa?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Se abolen tanto la relajación aórtica como la contracción renal"
+   },
+   {
+    "id": "B",
+    "text": "Se mantienen ambas respuestas sin cambios significativos"
+   },
+   {
+    "id": "C",
+    "text": "Se suprime la relajación aórtica y se conserva la contracción renal"
+   },
+   {
+    "id": "D",
+    "text": "Ambas arterias pasan a contraerse con el enfriamiento"
+   },
+   {
+    "id": "E",
+    "text": "Se conserva la relajación aórtica y desaparece la contracción renal"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase ilustra el método experimental con un estudio en baño de órganos con registro de tensión isométrica: la respuesta al frío difiere entre arterias y depende de mecanismos distintos. Opción A: la depleción de calcio intracelular no inhibió la relajación de la aorta; solo afectó a la arteria renal. Opción B: la contracción de la arteria renal desapareció por completo tras el BAPTA, con diferencia significativa. Opción C: invierte el resultado: es la respuesta aórtica la que persiste y la renal la que se suprime. Opción D: ninguna gráfica muestra que la aorta pase a contraerse; su respuesta al frío sigue siendo la relajación. Opción E: es correcta; la depleción del calcio intracelular no inhibió la relajación aórtica y abolió por completo la contracción de la arteria renal de cerdo. Punto de enseñanza: La contracción por frío de la arteria renal depende del calcio intracelular; la relajación aórtica no, y se atribuye a su componente elástico.",
+  "teaching_point": "La contracción por frío de la arteria renal depende del calcio intracelular; la relajación aórtica no, y se atribuye a su componente elástico.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27), diapositivas de investigación experimental en hipotermia",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 47
+  },
+  "tags": [
+   "hipotermia",
+   "tono vascular",
+   "calcio intracelular"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T01-M015",
+  "tema": 1,
+  "bloque": "fundamentos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "La clase recorre los nombres propios de la batalla contra la infección quirúrgica. ¿A quién atribuye el descubrimiento del efecto destructor de los chorros de vapor sobre bacterias y esporas, antecedente del autoclave?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A Louis Pasteur"
+   },
+   {
+    "id": "B",
+    "text": "A Joseph Lister"
+   },
+   {
+    "id": "C",
+    "text": "A Robert Koch"
+   },
+   {
+    "id": "D",
+    "text": "A Ignaz Semmelweis"
+   },
+   {
+    "id": "E",
+    "text": "A Alexander Fleming"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "En la diapositiva sobre asepsia y antisepsia se encadenan cinco aportaciones: el lavado clorado de Semmelweis, los hallazgos de Pasteur, la antisepsia de Lister, el vapor de Koch con el autoclave y la penicilina de Fleming. Opción A: los hallazgos de Pasteur inspiraron a Lister, pero la clase no le atribuye el efecto del vapor. Opción B: Lister propuso pulverizar el espacio quirúrgico con ácido carbólico y fenólico, un método químico y no físico. Opción C: es correcta; Robert Koch descubrió el efecto destructor de los chorros de vapor sobre bacterias y esporas, base del autoclave. Opción D: Semmelweis introdujo el lavado de manos con sustancia clorada en 1847. Opción E: Fleming descubrió la penicilina en 1928, un antibiótico, no un método de esterilización. Punto de enseñanza: Koch: vapor contra bacterias y esporas (autoclave); Lister: antisepsia con ácido carbólico; Fleming: penicilina (1928).",
+  "teaching_point": "Koch: vapor contra bacterias y esporas (autoclave); Lister: antisepsia con ácido carbólico; Fleming: penicilina (1928).",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Introduccion y concepto 2024 V2.pdf",
+   "pagina": 17
+  },
+  "tags": [
+   "Koch",
+   "esterilización",
+   "asepsia"
+  ],
+  "tiempo_objetivo_s": 45
+ }
+]

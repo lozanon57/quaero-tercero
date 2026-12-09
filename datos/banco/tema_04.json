@@ -1,0 +1,677 @@
+[
+ {
+  "id": "T04-M001",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La clase diferencia la cicatrización, que restaura la integridad mediante tejido conectivo, de la regeneración, que restablece perfectamente la arquitectura previa sin cicatriz. ¿En qué situaciones se consigue la regeneración según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "En la piel del adulto cuando la herida se sutura por primera intención"
+   },
+   {
+    "id": "B",
+    "text": "En cualquier tejido del adulto siempre que la herida sea limpia, pequeña y bien suturada"
+   },
+   {
+    "id": "C",
+    "text": "En el músculo esquelético y el miocardio tras una lesión aguda"
+   },
+   {
+    "id": "D",
+    "text": "En las heridas que cicatrizan por segunda intención con buena granulación"
+   },
+   {
+    "id": "E",
+    "text": "En el desarrollo embrionario, en el hígado y el hueso, y en organismos inferiores"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La reparación del adulto prioriza la rapidez sobre la exactitud («velocidad > exactitud»), por lo que lo habitual es una cicatriz de tejido conectivo; la regeneración perfecta es excepcional. Opción A: la sutura por primera intención acelera la reparación, pero deja una cicatriz; no regenera la arquitectura previa. Opción B: el tamaño o la limpieza de la herida no permiten regenerar; la piel adulta siempre repara con cicatriz. Opción C: la clase no incluye el músculo ni el miocardio entre los tejidos que regeneran. Opción D: la granulación de la segunda intención termina en cicatriz, a menudo mayor que en la primera intención. Opción E: es correcta; la regeneración solo se consigue en el desarrollo embrionario, en el hígado y el hueso, y en organismos inferiores. Punto de enseñanza: Regeneración (sin cicatriz) solo en embrión, hígado y hueso, y organismos inferiores; en el resto se repara con tejido conectivo.",
+  "teaching_point": "Regeneración (sin cicatriz) solo en embrión, hígado y hueso, y organismos inferiores; en el resto se repara con tejido conectivo.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 4
+  },
+  "tags": [
+   "regeneración",
+   "reparación",
+   "cicatrización"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M002",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "La cicatrización se divide en cuatro fases solapadas: hemostasia, inflamación, proliferación y remodelación. ¿Qué intervalo temporal asigna la clase a la fase proliferativa y qué procesos la definen?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Días 1-3; tapón plaquetario y andamio de fibrina"
+   },
+   {
+    "id": "B",
+    "text": "Días 2-5; vasodilatación, aumento de permeabilidad y quimiotaxis"
+   },
+   {
+    "id": "C",
+    "text": "Días 5-20; angiogénesis, fibroplasia, contracción y reepitelización"
+   },
+   {
+    "id": "D",
+    "text": "Desde el día 21 hasta años; maduración del colágeno"
+   },
+   {
+    "id": "E",
+    "text": "Días 5-20; agregación plaquetaria, coagulación y andamio de fibrina"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "Cada fase de la cicatrización tiene un intervalo aproximado y unos procesos característicos; recordar ambos permite situar cualquier hallazgo en el tiempo. Opción A: corresponde a la fase de hemostasia, con tapón hemostático y andamio de fibrina. Opción B: corresponde a la fase de inflamación, con vasodilatación, aumento de permeabilidad y activación celular. Opción C: es correcta; la fase proliferativa abarca los días 5-20 e incluye angiogénesis, fibroplasia, contracción y reepitelización, con producción de colágeno III y luego I. Opción D: corresponde a la fase de remodelación, que va de los 21 días a años. Opción E: el intervalo es el de la proliferación, pero la agregación plaquetaria y la coagulación son de la hemostasia. Punto de enseñanza: Hemostasia 1-3 días, inflamación 2-5, proliferación 5-20 (angiogénesis, fibroplasia, contracción, reepitelización) y remodelación de 21 días a años.",
+  "teaching_point": "Hemostasia 1-3 días, inflamación 2-5, proliferación 5-20 (angiogénesis, fibroplasia, contracción, reepitelización) y remodelación de 21 días a años.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 12
+  },
+  "tags": [
+   "fases de la cicatrización",
+   "fase proliferativa",
+   "cronología"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M003",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Tras una apendicectomía no complicada, la incisión se cierra con sutura y bordes bien aproximados. ¿Qué caracteriza a este tipo de cicatrización según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Primera intención; predominan la fibroplasia y una modesta reepitelización"
+   },
+   {
+    "id": "B",
+    "text": "Es una cicatrización por segunda intención, con relleno por tejido de granulación"
+   },
+   {
+    "id": "C",
+    "text": "Es una cicatrización por tercera intención, con cierre diferido a los pocos días"
+   },
+   {
+    "id": "D",
+    "text": "Es una regeneración completa, sin formación de tejido conectivo"
+   },
+   {
+    "id": "E",
+    "text": "Es una cicatrización por segunda intención, dominada por la contracción"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase describe tres tipos de cicatrización según cómo se maneje la herida: primera, segunda y tercera intención, y en cada una pesan procesos distintos. Opción A: es correcta; en las heridas limpias no contaminadas con bordes aproximados mediante sutura, lo más importante es la fibroplasia y una modesta regeneración epitelial. Opción B: la herida no se deja abierta ni se rellena de granulación; eso es la segunda intención. Opción C: no hay cierre diferido; la herida se ha suturado en el mismo acto quirúrgico. Opción D: la piel adulta no regenera; toda incisión cicatriza con tejido conectivo. Opción E: la contracción es importante en la segunda intención, pero aquí los bordes ya están aproximados. Punto de enseñanza: Primera intención: herida limpia con bordes aproximados por sutura; predomina la fibroplasia con modesta reepitelización.",
+  "teaching_point": "Primera intención: herida limpia con bordes aproximados por sutura; predomina la fibroplasia con modesta reepitelización.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 24
+  },
+  "tags": [
+   "primera intención",
+   "sutura",
+   "fibroplasia"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M004",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "En la fase de remodelación de la cicatriz, que se extiende desde los 21 días hasta años, cambia la composición del colágeno. ¿Qué ocurre según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "El colágeno tipo I se degrada y se sustituye por colágeno tipo III, más resistente"
+   },
+   {
+    "id": "B",
+    "text": "El colágeno tipo III pasa a ser el 80-90 % del total de la cicatriz"
+   },
+   {
+    "id": "C",
+    "text": "Aumenta la angiogénesis y con ella la resistencia de la cicatriz"
+   },
+   {
+    "id": "D",
+    "text": "El colágeno III se degrada por colagenasas y lo sustituye el tipo I (80-90 %)"
+   },
+   {
+    "id": "E",
+    "text": "Desaparece todo el colágeno y la cicatriz queda formada por fibrina"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La remodelación es la fase más larga: la cicatriz se contrae y madura, disminuye la angiogénesis y el colágeno inicial se sustituye por otro que aumenta la resistencia. Opción A: invierte el proceso: es el tipo III el que se degrada y el tipo I el que lo sustituye. Opción B: el colágeno que alcanza el 80-90 % en la cicatriz madura es el tipo I. Opción C: en la remodelación disminuye la angiogénesis; la resistencia depende del colágeno. Opción D: es correcta; las colagenasas degradan el colágeno tipo III, que se sustituye por tipo I (80-90 %) y aumenta la resistencia de la cicatriz. Opción E: la fibrina forma el andamio inicial de la fase de hemostasia; la cicatriz madura es colágeno. Punto de enseñanza: Remodelación: colágeno III degradado por colagenasas y sustituido por colágeno I (80-90 %), que aumenta la resistencia.",
+  "teaching_point": "Remodelación: colágeno III degradado por colagenasas y sustituido por colágeno I (80-90 %), que aumenta la resistencia.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 17
+  },
+  "tags": [
+   "remodelación",
+   "colágeno tipo I",
+   "colagenasas"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M005",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Un varón de 42 años, operado de una laparotomía hace tres semanas con buena evolución, pregunta si puede volver a levantar cargas pesadas en su trabajo. Según la curva de resistencia de las heridas de la clase, ¿qué porcentaje aproximado de su resistencia original tiene ahora la cicatriz?",
+  "options": [
+   {
+    "id": "A",
+    "text": "En torno al 3 %"
+   },
+   {
+    "id": "B",
+    "text": "En torno al 30 %"
+   },
+   {
+    "id": "C",
+    "text": "En torno al 50 %"
+   },
+   {
+    "id": "D",
+    "text": "En torno al 80 %"
+   },
+   {
+    "id": "E",
+    "text": "Prácticamente el 100 %"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La resistencia de una herida la determinan la calidad y la cantidad del colágeno, y la clase da una curva orientativa de su recuperación a lo largo del tiempo. Opción A: el 3 % es la resistencia aproximada al final de la primera semana. Opción B: es correcta; hacia la tercera semana la herida tiene en torno al 30 % de la resistencia original, por lo que aún no conviene someterla a grandes esfuerzos. Opción C: el 50 % se alcanza hacia los tres meses. Opción D: el 80 % se alcanza aproximadamente al año. Opción E: la clase subraya que la cicatriz nunca recupera el 100 % de la resistencia original. Punto de enseñanza: Resistencia de la herida: 3 % la 1.ª semana, 30 % la 3.ª, 50 % a los 3 meses y 80 % al año; nunca el 100 %.",
+  "teaching_point": "Resistencia de la herida: 3 % la 1.ª semana, 30 % la 3.ª, 50 % a los 3 meses y 80 % al año; nunca el 100 %.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 19
+  },
+  "tags": [
+   "resistencia tensil",
+   "colágeno",
+   "postoperatorio"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M006",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Una mujer de 29 años es intervenida de un absceso glúteo extenso; tras el drenaje y el desbridamiento, la cavidad se deja abierta con curas diarias. Semanas después está rellena de tejido rojo granular. ¿Qué tipo de cicatrización es y qué procesos predominan?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Primera intención; predominan la fibroplasia y una modesta reepitelización"
+   },
+   {
+    "id": "B",
+    "text": "Tercera intención; predomina el cierre quirúrgico diferido"
+   },
+   {
+    "id": "C",
+    "text": "Segunda intención; angiogénesis, fibroplasia, reepitelización y contracción"
+   },
+   {
+    "id": "D",
+    "text": "Regeneración; el tejido se restituye sin cicatriz"
+   },
+   {
+    "id": "E",
+    "text": "Primera intención retardada; predomina la hemostasia"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La segunda intención se reserva para heridas con alto riesgo de infección o con gran pérdida de tejido: la herida permanece abierta y se rellena de tejido de granulación. Opción A: la primera intención exige bordes aproximados con sutura en una herida limpia, lo que no ocurre aquí. Opción B: en la tercera intención el cirujano cierra la herida tras dejarla abierta unos días; aquí no se ha cerrado. Opción C: es correcta; en la segunda intención la herida se rellena de tejido de granulación, y son fundamentales la angiogénesis, la fibroplasia, la regeneración epitelial y la contracción. Opción D: una cavidad abierta del adulto no regenera; cicatriza con tejido conectivo. Opción E: la hemostasia es una fase inicial común a todas las heridas, no el rasgo predominante semanas después. Punto de enseñanza: Segunda intención: herida abierta, rellena de granulación; angiogénesis, fibroplasia, reepitelización y contracción son clave.",
+  "teaching_point": "Segunda intención: herida abierta, rellena de granulación; angiogénesis, fibroplasia, reepitelización y contracción son clave.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 25
+  },
+  "tags": [
+   "segunda intención",
+   "tejido de granulación",
+   "contracción"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M007",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Un varón de 51 años es operado de una peritonitis por perforación de colon. La piel y el tejido subcutáneo se dejan abiertos y, al quinto día, con la herida limpia y granulando, el cirujano la sutura. ¿Cómo se denomina este tipo de cicatrización?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Primera intención"
+   },
+   {
+    "id": "B",
+    "text": "Segunda intención"
+   },
+   {
+    "id": "C",
+    "text": "Regeneración tisular"
+   },
+   {
+    "id": "D",
+    "text": "Cicatrización patológica retráctil"
+   },
+   {
+    "id": "E",
+    "text": "Tercera intención"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La tercera intención combina las otras dos: la herida tiene características de cierre por segunda intención, pero el cirujano la manipula para cerrarla después. Opción A: la primera intención supone cerrar en el mismo acto una herida limpia, no una contaminada dejada abierta. Opción B: en la segunda intención la herida se deja cicatrizar abierta hasta el final, sin cierre quirúrgico. Opción C: la regeneración no se produce en la piel del adulto. Opción D: la cicatriz retráctil es una complicación de la cicatrización, no un tipo de cierre. Opción E: es correcta; en la tercera intención se deja la herida abierta algunos días y después se cierra. Punto de enseñanza: Tercera intención: herida con criterios de segunda intención que se deja abierta unos días y luego se cierra quirúrgicamente.",
+  "teaching_point": "Tercera intención: herida con criterios de segunda intención que se deja abierta unos días y luego se cierra quirúrgicamente.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 26
+  },
+  "tags": [
+   "tercera intención",
+   "cierre diferido",
+   "herida contaminada"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M008",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Una mujer de 68 años, diabética, fumadora, desnutrida y en tratamiento con corticoides, desarrolla una dehiscencia de la herida tras la extirpación de una recidiva de cáncer de mama en una zona previamente irradiada. De sus factores de riesgo, ¿cuál es un factor local según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La radioterapia previa"
+   },
+   {
+    "id": "B",
+    "text": "La diabetes"
+   },
+   {
+    "id": "C",
+    "text": "El hábito tabáquico"
+   },
+   {
+    "id": "D",
+    "text": "La desnutrición"
+   },
+   {
+    "id": "E",
+    "text": "El tratamiento con corticoides"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase divide los factores que alteran la cicatrización en generales, que dependen del estado del paciente, y locales, que dependen del lecho de la herida. Opción A: es correcta; la radioterapia figura entre los factores locales, junto a isquemia, estasis venosa, presión, infección, neoplasias y cuerpos extraños. Opción B: la diabetes es un factor general, ligado al estado del paciente y no al lecho de la herida. Opción C: el hábito tabáquico es un factor general que la clase incluye en la misma columna que la diabetes. Opción D: la nutrición encabeza la lista de factores generales de la clase. Opción E: los medicamentos, como los corticoides, figuran entre los factores generales y no entre los locales. Punto de enseñanza: Factores generales: nutrición, cardiopulmonares, fármacos, tabaco, diabetes, coagulación; locales: isquemia, estasis, presión, infección, radioterapia, neoplasia, cuerpo extraño.",
+  "teaching_point": "Factores generales: nutrición, cardiopulmonares, fármacos, tabaco, diabetes, coagulación; locales: isquemia, estasis, presión, infección, radioterapia, neoplasia, cuerpo extraño.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 22
+  },
+  "tags": [
+   "factores locales",
+   "factores generales",
+   "cicatrización"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M009",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En una herida de 72 horas de evolución, el estudio del infiltrado inflamatorio muestra un cambio en la población celular respecto a las primeras horas. ¿Qué describe la clase para este momento?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Los fibroblastos fagocitan a los neutrófilos y producen colágeno tipo I"
+   },
+   {
+    "id": "B",
+    "text": "Los neutrófilos se transforman en macrófagos y persisten meses"
+   },
+   {
+    "id": "C",
+    "text": "Las plaquetas sustituyen a los neutrófilos como células predominantes"
+   },
+   {
+    "id": "D",
+    "text": "Los monocitos pasan a macrófagos, que fagocitan a los neutrófilos apoptóticos"
+   },
+   {
+    "id": "E",
+    "text": "Los linfocitos sustituyen a los macrófagos y dan por terminada la fase inflamatoria"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La fase inflamatoria sigue una secuencia celular ordenada (neutrófilos, monocitos, macrófagos y fibroblastos), y la clase sitúa el relevo de neutrófilos a macrófagos entre las 48 y las 96 horas. Opción A: los fibroblastos llegan después y producen primero colágeno tipo III; no fagocitan neutrófilos. Opción B: los neutrófilos no se transforman en macrófagos; los macrófagos derivan de los monocitos. Opción C: las plaquetas actúan en la hemostasia inicial y no son la población predominante a las 72 horas. Opción D: es correcta; entre las 48 y las 96 horas los monocitos se activan en macrófagos, los neutrófilos sufren apoptosis y son fagocitados, y los macrófagos mantienen la acción antipatogénica. Opción E: la clase no describe un relevo por linfocitos en la cicatrización normal. Punto de enseñanza: A las 48-96 horas los monocitos se activan en macrófagos, que fagocitan a los neutrófilos apoptóticos y toman el relevo.",
+  "teaching_point": "A las 48-96 horas los monocitos se activan en macrófagos, que fagocitan a los neutrófilos apoptóticos y toman el relevo.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 10
+  },
+  "tags": [
+   "fase inflamatoria",
+   "macrófagos",
+   "neutrófilos"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M010",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Una herida extensa del dorso que se deja cicatrizar abierta reduce su superficie de forma notable en pocas semanas, porque sus bordes se acercan al centro. ¿Qué célula media este proceso según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "El queratinocito, por desanclaje y migración"
+   },
+   {
+    "id": "B",
+    "text": "El miofibroblasto, derivado del fibroblasto"
+   },
+   {
+    "id": "C",
+    "text": "La célula endotelial, por proliferación y migración"
+   },
+   {
+    "id": "D",
+    "text": "El macrófago, por liberación de colagenasas"
+   },
+   {
+    "id": "E",
+    "text": "El neutrófilo, por secreción de proteasas"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La contracción es uno de los cuatro procesos de la fase proliferativa y la clase la define como una movilización centrípeta de los tejidos y bordes de la herida. Opción A: el queratinocito protagoniza la reepitelización, que cubre la herida pero no acerca sus bordes. Opción B: es correcta; los fibroblastos se transforman en miofibroblastos, que median la movilización centrípeta de los tejidos y bordes de la herida. Opción C: la proliferación y migración endotelial es la angiogénesis. Opción D: las colagenasas degradan el colágeno III en la remodelación, sin mover los bordes. Opción E: los neutrófilos secretan proteasas y limpian la herida en la fase inflamatoria. Punto de enseñanza: Contracción: movilización centrípeta de los bordes de la herida mediada por miofibroblastos.",
+  "teaching_point": "Contracción: movilización centrípeta de los bordes de la herida mediada por miofibroblastos.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 15
+  },
+  "tags": [
+   "contracción",
+   "miofibroblastos",
+   "fase proliferativa"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M011",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En la fase inflamatoria de la cicatrización aumenta la permeabilidad del lecho capilar a proteínas y plasma, lo que explica el edema perilesional. ¿Qué mediadores y de qué células lo producen según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Histamina y serotonina liberadas por plaquetas y mastocitos"
+   },
+   {
+    "id": "B",
+    "text": "Colágeno tipo III liberado por los fibroblastos activados"
+   },
+   {
+    "id": "C",
+    "text": "Metaloproteinasas de la matriz liberadas por queratinocitos"
+   },
+   {
+    "id": "D",
+    "text": "PDGF liberado por las células endoteliales del lecho"
+   },
+   {
+    "id": "E",
+    "text": "Colagenasas liberadas por miofibroblastos"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase atribuye funciones concretas a varios mediadores de la fase inflamatoria: TNFα y metaloproteinasas en la limpieza y migración, e histamina y serotonina en la permeabilidad. Opción A: es correcta; la histamina y la serotonina, liberadas por plaquetas y mastocitos, incrementan la permeabilidad vascular del lecho capilar para proteínas y plasma. Opción B: el colágeno tipo III es un componente de la matriz de la fase proliferativa, no un mediador de permeabilidad. Opción C: las metaloproteinasas eliminan productos de desecho y facilitan la migración celular, no aumentan la permeabilidad. Opción D: el PDGF es un factor de crecimiento de la fase de hemostasia, de origen plaquetario. Opción E: las colagenasas actúan en la remodelación degradando colágeno tipo III. Punto de enseñanza: Histamina y serotonina de plaquetas y mastocitos aumentan la permeabilidad capilar en la fase inflamatoria.",
+  "teaching_point": "Histamina y serotonina de plaquetas y mastocitos aumentan la permeabilidad capilar en la fase inflamatoria.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 11
+  },
+  "tags": [
+   "permeabilidad vascular",
+   "histamina",
+   "serotonina"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M012",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "La reepitelización es el último de los cuatro procesos de la fase proliferativa que enumera la clase. ¿Qué células la llevan a cabo y mediante qué secuencia?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Los fibroblastos, mediante síntesis de colágeno tipo III"
+   },
+   {
+    "id": "B",
+    "text": "Los miofibroblastos, mediante contracción centrípeta"
+   },
+   {
+    "id": "C",
+    "text": "Las células endoteliales, mediante proliferación regulada por macrófagos"
+   },
+   {
+    "id": "D",
+    "text": "Los neutrófilos, mediante fagocitosis de detritus"
+   },
+   {
+    "id": "E",
+    "text": "Los queratinocitos, mediante desanclaje, movilización y migración"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La fase proliferativa integra cuatro procesos, cada uno con su célula protagonista: angiogénesis (endotelio), fibroplasia (fibroblasto), contracción (miofibroblasto) y reepitelización (queratinocito). Opción A: la síntesis de colágeno tipo III por fibroblastos que migran al lecho es la fibroplasia, no la reepitelización. Opción B: la contracción centrípeta mediada por miofibroblastos es otro proceso, distinto de la reepitelización. Opción C: la proliferación y migración de células endoteliales, regulada por mediadores derivados de los macrófagos, es la angiogénesis. Opción D: la fagocitosis de detritus por neutrófilos pertenece a la fase inflamatoria, previa a la proliferativa. Opción E: es correcta; los queratinocitos de la epidermis reepitelizan la herida mediante desanclaje, movilización y migración. Punto de enseñanza: Fase proliferativa: angiogénesis (endotelio), fibroplasia (fibroblasto), contracción (miofibroblasto) y reepitelización (queratinocito).",
+  "teaching_point": "Fase proliferativa: angiogénesis (endotelio), fibroplasia (fibroblasto), contracción (miofibroblasto) y reepitelización (queratinocito).",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 16
+  },
+  "tags": [
+   "reepitelización",
+   "queratinocitos",
+   "fase proliferativa"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M013",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "En la fase de hemostasia, el coágulo genera señales celulares y las plaquetas activan la liberación de diversos mediadores. ¿Qué conjunto de mediadores atribuye la clase a las plaquetas en este momento?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Histamina, colagenasas, interferón gamma y colágeno III"
+   },
+   {
+    "id": "B",
+    "text": "Complemento, IL-1, TNFα, TGFβ y PF4"
+   },
+   {
+    "id": "C",
+    "text": "IL-3, IL-4, TGFβ1 y metaloproteinasas"
+   },
+   {
+    "id": "D",
+    "text": "Colágeno tipo I, elastina y fibronectina"
+   },
+   {
+    "id": "E",
+    "text": "Bradicinina, prostaciclina, óxido nítrico y heparina"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "En la diapositiva de la fase de hemostasia, el coágulo actúa como señal: las plaquetas activan la liberación de mediadores y se activan los neutrófilos, células predominantes de esa fase. Opción A: mezcla mediadores de otras fases y de otro tema (colagenasas de la remodelación, interferón gamma del imiquimod); no es la lista de la clase. Opción B: es correcta; la clase indica que las plaquetas activan la liberación de complemento, IL-1, TNFα, TGFβ y PF4. Opción C: la secreción de IL-3/4 que estimula el TGFβ1 se describe en la patogenia del queloide, no en la hemostasia normal. Opción D: son componentes de la matriz extracelular, no los mediadores plaquetarios citados. Opción E: ninguno de estos mediadores aparece en la diapositiva de la fase de hemostasia. Punto de enseñanza: Plaquetas en la hemostasia: complemento, IL-1, TNFα, TGFβ y PF4; factores de crecimiento PDGF y TGFβ.",
+  "teaching_point": "Plaquetas en la hemostasia: complemento, IL-1, TNFα, TGFβ y PF4; factores de crecimiento PDGF y TGFβ.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 8
+  },
+  "tags": [
+   "plaquetas",
+   "citocinas",
+   "fase de hemostasia"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M014",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "En la fase inflamatoria el TNFα activa unas enzimas presentes en queratinocitos, fibroblastos, monocitos y macrófagos. ¿Qué enzimas son y qué función les atribuye la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Colagenasas, que convierten el colágeno III en I durante la remodelación"
+   },
+   {
+    "id": "B",
+    "text": "Proteasas neutrofílicas, que generan el andamio de fibrina"
+   },
+   {
+    "id": "C",
+    "text": "Metaloproteinasas de la matriz, que retiran desechos y facilitan la migración celular"
+   },
+   {
+    "id": "D",
+    "text": "Metaloproteinasas de la matriz, que sintetizan colágeno tipo III en el lecho de la herida"
+   },
+   {
+    "id": "E",
+    "text": "Lisozimas, que destruyen las esporas presentes en la herida"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La clase dedica una diapositiva a los mediadores de la fase inflamatoria y asocia el TNFα a la activación de las metaloproteinasas de la matriz. Opción A: las colagenasas aparecen en la remodelación, y la clase no las vincula a la activación por TNFα. Opción B: las proteasas de los neutrófilos limpian la herida; el andamio de fibrina se forma en la hemostasia por la coagulación. Opción C: es correcta; el TNFα activa las metaloproteinasas de la matriz, que contribuyen a eliminar los productos de desecho de la inflamación y facilitan la migración celular a través de la matriz. Opción D: identifica bien la enzima, pero las metaloproteinasas degradan la matriz; no sintetizan colágeno, función de los fibroblastos. Opción E: las lisozimas no figuran en la clase y la destrucción de esporas es propia de la esterilización. Punto de enseñanza: TNFα activa las MMP de queratinocitos, fibroblastos, monocitos y macrófagos, que limpian desechos y facilitan la migración celular.",
+  "teaching_point": "TNFα activa las MMP de queratinocitos, fibroblastos, monocitos y macrófagos, que limpian desechos y facilitan la migración celular.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 11
+  },
+  "tags": [
+   "TNFα",
+   "metaloproteinasas",
+   "fase inflamatoria"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T04-M015",
+  "tema": 4,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "Sobre la evolución a largo plazo de la resistencia de una herida cutánea suturada, ¿cuál de las siguientes afirmaciones coincide con la curva que muestra la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A los tres meses recupera el 80 % y al año el 100 %"
+   },
+   {
+    "id": "B",
+    "text": "Al año recupera en torno al 50 % y a los dos años el 100 %"
+   },
+   {
+    "id": "C",
+    "text": "A las seis semanas recupera el 100 % si no hay complicaciones"
+   },
+   {
+    "id": "D",
+    "text": "Al año alcanza en torno al 80 % y nunca recupera el 100 %"
+   },
+   {
+    "id": "E",
+    "text": "A los tres meses alcanza el 30 % y al año el 50 %"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La resistencia de la herida depende de la calidad y la cantidad del colágeno, y su recuperación es lenta e incompleta aunque la cicatrización sea normal. Opción A: el 80 % corresponde al año y a los tres meses se llega en torno al 50 %; además, nunca se alcanza el 100 %. Opción B: el 50 % se alcanza a los tres meses, no al año, y no existe recuperación completa. Opción C: a las seis semanas la herida está lejos de su resistencia original; el 100 % no se alcanza nunca. Opción D: es correcta; la resistencia llega aproximadamente al 80 % al año y la cicatriz nunca recupera el 100 %. Opción E: el 30 % corresponde a la tercera semana y el 50 % a los tres meses. Punto de enseñanza: La cicatriz alcanza el 80 % de la resistencia original al año y nunca llega al 100 %.",
+  "teaching_point": "La cicatriz alcanza el 80 % de la resistencia original al año y nunca llega al 100 %.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de cicatrización de las heridas",
+  "fuente_clase": {
+   "archivo": "Tema 3. Cicatrización.pdf",
+   "pagina": 19
+  },
+  "tags": [
+   "resistencia tensil",
+   "cicatriz madura",
+   "colágeno"
+  ],
+  "tiempo_objetivo_s": 45
+ }
+]

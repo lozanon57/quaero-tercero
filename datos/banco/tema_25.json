@@ -1,0 +1,672 @@
+[
+ {
+  "id": "T25-M001",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "En el niño politraumatizado la fisiología difiere de la del adulto y el niño no es un adulto pequeño. ¿Cuál es la principal causa de parada cardíaca tras un traumatismo en la edad pediátrica según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "El shock hemorrágico por lesión esplénica"
+   },
+   {
+    "id": "B",
+    "text": "La hipotermia por exposición prolongada"
+   },
+   {
+    "id": "C",
+    "text": "La hipertensión intracraneal por TCE grave"
+   },
+   {
+    "id": "D",
+    "text": "El neumotórax a tensión por fracturas costales"
+   },
+   {
+    "id": "E",
+    "text": "La hipoxia y el compromiso respiratorio"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase destaca en mayúsculas cuál es la causa principal de parada tras un traumatismo infantil, y de ella deriva la prioridad absoluta de la vía aérea y la ventilación en el niño, que tiene más riesgo de obstrucción por el tamaño de la lengua y la desproporción entre cráneo y cara. Opción A: los niños compensan bien la pérdida de sangre y las lesiones de órganos sólidos suelen tratarse sin cirugía; no es la causa principal de parada. Opción B: es un riesgo alto en el niño, pero no la causa principal de parada que señala la clase. Opción C: es una causa importante de mortalidad, pero la parada se debe sobre todo a problemas de vía aérea y ventilación. Opción D: el tórax infantil es elástico y las fracturas costales son menos frecuentes; no es la causa principal. Opción E: es correcta; la clase lo señala expresamente como la principal causa de parada cardíaca tras un traumatismo en el niño. Punto de enseñanza: En el niño traumatizado la parada es sobre todo hipóxica: la vía aérea y la ventilación son la prioridad.",
+  "teaching_point": "En el niño traumatizado la parada es sobre todo hipóxica: la vía aérea y la ventilación son la prioridad.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de trauma pediátrico",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 3
+  },
+  "tags": [
+   "trauma pediátrico",
+   "parada cardíaca",
+   "hipoxia"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M002",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Mujer de 29 años, embarazada de 28 semanas, politraumatizada en un accidente de tráfico. Durante la evaluación y la reanimación inicial, ¿a quién debe darse prioridad y por qué, según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Al feto, porque es el paciente más vulnerable y no compensa"
+   },
+   {
+    "id": "B",
+    "text": "A ambos por igual, con cesárea inmediata en todos los casos"
+   },
+   {
+    "id": "C",
+    "text": "A la madre, porque la principal causa de muerte fetal es el shock materno"
+   },
+   {
+    "id": "D",
+    "text": "Al feto si la edad gestacional supera las 24 semanas de viabilidad"
+   },
+   {
+    "id": "E",
+    "text": "A la madre, porque el feto no tolera la monitorización precoz"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La embarazada politraumatizada supone un reto porque hay dos pacientes, pero la clase establece una prioridad clara durante la evaluación inicial basada en la causa principal de muerte fetal. Una vez estabilizada la madre siempre se monitoriza el bienestar fetal, incluso en traumatismos leves. Opción A: invierte la prioridad; el feto depende de la estabilidad materna. Opción B: la cesárea no está indicada de forma sistemática; tiene indicaciones concretas. Opción C: es correcta; la clase indica que la prioridad es el bienestar materno, porque la principal causa de muerte fetal es el shock de la madre. Opción D: la viabilidad fetal no cambia la prioridad de reanimar primero a la madre. Opción E: la monitorización fetal es obligatoria una vez estabilizada la madre; el argumento es falso. Punto de enseñanza: Embarazada traumatizada: primero la madre, porque el shock materno es la principal causa de muerte fetal.",
+  "teaching_point": "Embarazada traumatizada: primero la madre, porque el shock materno es la principal causa de muerte fetal.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de trauma en la embarazada y violencia de pareja",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 8
+  },
+  "tags": [
+   "embarazada",
+   "shock materno",
+   "muerte fetal"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M003",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "Las escalas de gravedad en politraumatismos se dividen en fisiológicas y anatómicas, con utilidades distintas en el triaje y en la evaluación de resultados. ¿Cuál de las siguientes es una escala anatómica?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Injury Severity Score (ISS)"
+   },
+   {
+    "id": "B",
+    "text": "Escala de coma de Glasgow (GCS)"
+   },
+   {
+    "id": "C",
+    "text": "Revised Trauma Score (RTS)"
+   },
+   {
+    "id": "D",
+    "text": "Escala de Glasgow modificada pediátrica"
+   },
+   {
+    "id": "E",
+    "text": "Clasificación del shock hemorrágico"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase agrupa las escalas de gravedad en dos familias: las fisiológicas, útiles para el triaje porque se obtienen al lado del paciente, y las anatómicas, que describen las lesiones y sirven para evaluar resultados y comparar centros. Opción A: es correcta; el ISS, junto con la Abbreviated Injury Scale (AIS), forma parte de las escalas anatómicas. Opción B: es una escala fisiológica que mide el nivel de conciencia. Opción C: es fisiológica, basada en la GCS, la presión arterial sistólica y la frecuencia respiratoria. Opción D: es la adaptación fisiológica de la GCS para lactantes y niños. Opción E: no es una escala de gravedad del politraumatismo en la clase y además se basa en parámetros fisiológicos. Punto de enseñanza: Fisiológicas: GCS y RTS (triaje). Anatómicas: AIS e ISS (evaluación de resultados).",
+  "teaching_point": "Fisiológicas: GCS y RTS (triaje). Anatómicas: AIS e ISS (evaluación de resultados).",
+  "guideline_ref": "Baker SP, et al. The Injury Severity Score. J Trauma 1974;14:187-196; clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 12
+  },
+  "tags": [
+   "escalas de gravedad",
+   "ISS",
+   "escalas anatómicas"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M004",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "El Injury Severity Score se correlaciona con el pronóstico y la probabilidad de supervivencia del politraumatizado. ¿A partir de qué valor de ISS se considera trauma grave según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "ISS mayor de 8"
+   },
+   {
+    "id": "B",
+    "text": "ISS mayor de 15"
+   },
+   {
+    "id": "C",
+    "text": "ISS mayor de 25"
+   },
+   {
+    "id": "D",
+    "text": "ISS mayor de 50"
+   },
+   {
+    "id": "E",
+    "text": "ISS igual a 75"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "El ISS se usa para definir el trauma grave, evaluar resultados y hacer estudios comparativos entre centros, como la comparación de mortalidad por tramos de ISS entre el HGUGM y el registro MTOS que se muestra en la diapositiva. Opción A: es el umbral de la GCS para el TCE grave (menor de 9), no del ISS. Opción B: es correcta; la clase define el trauma grave como ISS superior a 15. Opción C: es un umbral más alto que el que se da en la clase; en ese tramo la mortalidad ya es muy superior. Opción D: corresponde a lesiones extremadamente graves, no al umbral de trauma grave. Opción E: es el valor máximo de la escala, no el punto de corte de gravedad. Punto de enseñanza: Trauma grave: ISS > 15. El ISS va de 1 a 75.",
+  "teaching_point": "Trauma grave: ISS > 15. El ISS va de 1 a 75.",
+  "guideline_ref": "Baker SP, et al. The Injury Severity Score. J Trauma 1974;14:187-196; clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 15
+  },
+  "tags": [
+   "ISS",
+   "trauma grave"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M005",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Niño de 3 años traído por sus padres por una caída del sofá. Presenta hematomas en distintas fases de evolución en espalda y muslos, y el relato no explica las lesiones. Es su cuarta visita a urgencias este año. ¿Qué debe hacerse además de tratar las lesiones?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dar el alta con los padres y citar en pediatría"
+   },
+   {
+    "id": "B",
+    "text": "Solicitar un estudio de coagulación y esperar el resultado"
+   },
+   {
+    "id": "C",
+    "text": "Pedir a los padres que firmen una declaración de los hechos"
+   },
+   {
+    "id": "D",
+    "text": "Avisar a los Servicios Sociales ante la sospecha de maltrato"
+   },
+   {
+    "id": "E",
+    "text": "Esperar a una segunda consulta para confirmar el patrón"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La clase recuerda que ante determinados signos siempre se debe descartar maltrato infantil y fija una actuación obligatoria. Los datos de alarma que menciona son las lesiones en distinta fase de evolución, las visitas múltiples a urgencias y la incongruencia con el testimonio familiar. Opción A: ignora los signos de alarma y deja al niño expuesto. Opción B: descartar una coagulopatía puede ser útil, pero no sustituye la notificación ante sospecha de maltrato. Opción C: no es la actuación que establece la clase y no protege al niño. Opción D: es correcta; lesiones en distinta fase, visitas repetidas e incongruencia con el relato obligan a avisar siempre a los Servicios Sociales. Opción E: el patrón ya es sugestivo; retrasar la notificación es inaceptable. Punto de enseñanza: Lesiones en distinta fase, visitas repetidas o relato incongruente: descartar maltrato y avisar siempre a Servicios Sociales.",
+  "teaching_point": "Lesiones en distinta fase, visitas repetidas o relato incongruente: descartar maltrato y avisar siempre a Servicios Sociales.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de trauma pediátrico",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 2
+  },
+  "tags": [
+   "maltrato infantil",
+   "servicios sociales"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M006",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Niña de 5 años atropellada, con abdomen doloroso. FC 160 lpm, relleno capilar enlentecido, extremidades frías y presión arterial sistólica de 100 mmHg. El residente opina que no está en shock porque la tensión es normal. ¿Qué afirma la clase al respecto?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La TAS no refleja bien la situación hemodinámica en fases precoces"
+   },
+   {
+    "id": "B",
+    "text": "Una TAS normal para su edad descarta el shock en el niño"
+   },
+   {
+    "id": "C",
+    "text": "La taquicardia es fisiológica a esta edad y no tiene valor"
+   },
+   {
+    "id": "D",
+    "text": "En el niño el shock se manifiesta antes por hipotensión que por taquicardia"
+   },
+   {
+    "id": "E",
+    "text": "La pérdida de sangre siempre requiere laparotomía urgente"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La fisiología circulatoria del niño difiere de la del adulto y obliga a interpretar las constantes con cautela, sin fiarse de un único parámetro. Por eso la taquicardia y los signos de mala perfusión periférica tienen más valor que la presión arterial en las primeras fases. Opción A: es correcta; el niño tiene más capacidad de compensación y la TAS no es un buen reflejo de la situación hemodinámica en fases precoces. Opción B: es precisamente el error que advierte la clase. Opción C: una FC de 160 lpm con mala perfusión es un signo de shock compensado. Opción D: la hipotensión es tardía en el niño por su gran capacidad de compensación. Opción E: las lesiones de órganos sólidos en el niño suelen tratarse de forma no operatoria. Punto de enseñanza: En el niño la TAS se mantiene en pre-shock: la hipotensión es tardía; vigila taquicardia y perfusión.",
+  "teaching_point": "En el niño la TAS se mantiene en pre-shock: la hipotensión es tardía; vigila taquicardia y perfusión.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de trauma pediátrico",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 4
+  },
+  "tags": [
+   "shock pediátrico",
+   "presión arterial",
+   "niño"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M007",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Niño de 3 años tras una caída desde un columpio. Está estuporoso, con estridor inspiratorio, y la gasometría muestra hipercapnia. No llora ni responde a sus padres. ¿Qué problema indica esta combinación de signos según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hipoxia aislada con vía aérea permeable"
+   },
+   {
+    "id": "B",
+    "text": "Shock hemorrágico compensado"
+   },
+   {
+    "id": "C",
+    "text": "Taquipnea fisiológica propia de la edad"
+   },
+   {
+    "id": "D",
+    "text": "Hipertensión intracraneal por TCE"
+   },
+   {
+    "id": "E",
+    "text": "Obstrucción de la vía aérea"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase ofrece reglas sencillas para leer la situación respiratoria del niño: un niño que llora, llama a sus padres o responde con coherencia tiene la vía aérea permeable, mientras que otras combinaciones de signos orientan a problemas concretos. Opción A: la hipoxia se expresa como agitación y cianosis; el estridor con estupor indica otro problema. Opción B: no explica el estridor ni la hipercapnia. Opción C: la taquipnea fisiológica no cursa con estupor, estridor ni hipercapnia. Opción D: puede causar estupor, pero no estridor. Opción E: es correcta; la clase asocia estupor, hipercapnia y estridor a la obstrucción de la vía aérea. Punto de enseñanza: Agitación y cianosis = hipoxia; estupor, hipercapnia y estridor = obstrucción de la vía aérea.",
+  "teaching_point": "Agitación y cianosis = hipoxia; estupor, hipercapnia y estridor = obstrucción de la vía aérea.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de trauma pediátrico",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 3
+  },
+  "tags": [
+   "vía aérea pediátrica",
+   "obstrucción",
+   "estridor"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M008",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 81 años, hipertenso en tratamiento con bisoprolol, que cae por las escaleras. Tiene una fractura de pelvis con hematoma, TA 95/60 mmHg y FC 68 lpm. ¿Cómo debe interpretarse la frecuencia cardíaca?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Una FC normal descarta una hemorragia significativa"
+   },
+   {
+    "id": "B",
+    "text": "La bradicardia relativa indica un shock neurogénico"
+   },
+   {
+    "id": "C",
+    "text": "El betabloqueante puede impedir la taquicardia y enmascarar el shock"
+   },
+   {
+    "id": "D",
+    "text": "La FC normal indica buena reserva fisiológica"
+   },
+   {
+    "id": "E",
+    "text": "Debe administrarse una carga rápida de cristaloides de 3 litros"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La valoración del anciano traumatizado se complica por su menor reserva fisiológica y por la medicación crónica, que puede ocultar los signos clásicos de shock. La clase menciona expresamente los betabloqueantes, los antagonistas del calcio, los anticoagulantes y los antiagregantes. Opción A: es el error que la clase pretende evitar en el anciano medicado. Opción B: no hay lesión medular; la explicación más probable es farmacológica. Opción C: es correcta; los betabloqueantes y los antagonistas del calcio producen bradicardia y falta de vasoconstricción periférica, alterando la evaluación. Opción D: el anciano tiene menor reserva fisiológica; la FC está artefactada por el fármaco. Opción E: el anciano tolera mal la infusión rápida de fluidos por predisposición al fallo cardíaco. Punto de enseñanza: En el anciano, betabloqueantes y antagonistas del calcio pueden enmascarar la taquicardia del shock.",
+  "teaching_point": "En el anciano, betabloqueantes y antagonistas del calcio pueden enmascarar la taquicardia del shock.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de trauma geriátrico",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 6
+  },
+  "tags": [
+   "trauma geriátrico",
+   "betabloqueantes"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M009",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "complicacion",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 84 años con cuatro fracturas costales y contusión pulmonar tras una caída en casa. Hemodinámicamente estable. ¿Qué afirmación sobre su pronóstico y manejo se ajusta a la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tiene buen pronóstico y puede manejarse de forma ambulatoria"
+   },
+   {
+    "id": "B",
+    "text": "Mal pronóstico por fallo respiratorio y neumonía; suele precisar UCI"
+   },
+   {
+    "id": "C",
+    "text": "Su pronóstico es mejor que el de una fractura ortopédica aislada"
+   },
+   {
+    "id": "D",
+    "text": "Debe evitarse la analgesia para no deprimir la respiración"
+   },
+   {
+    "id": "E",
+    "text": "La edad avanzada contraindica por sí misma el ingreso en UCI"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "En el anciano no todas las lesiones tienen el mismo peso pronóstico: la clase contrapone las lesiones ortopédicas aisladas, que tienen el mejor pronóstico y deben fijarse pronto, con las lesiones torácicas, que se complican con frecuencia por la escasa reserva ventilatoria. Opción A: subestima el riesgo; en el anciano estas lesiones tienen mal pronóstico. Opción B: es correcta; las fracturas costales y la contusión pulmonar son frecuentes en el anciano, tienen mal pronóstico por hipoventilación y suelen requerir ingreso en UCI. Opción C: la clase dice lo contrario: el mejor pronóstico lo tienen las lesiones ortopédicas aisladas. Opción D: la mala analgesia empeora la hipoventilación y la neumonía. Opción E: sería caer en el edadismo que la clase advierte evitar. Punto de enseñanza: Anciano con fracturas costales o contusión pulmonar: mal pronóstico por fallo respiratorio y neumonía; suele precisar UCI.",
+  "teaching_point": "Anciano con fracturas costales o contusión pulmonar: mal pronóstico por fallo respiratorio y neumonía; suele precisar UCI.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de trauma geriátrico",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 7
+  },
+  "tags": [
+   "trauma geriátrico",
+   "fracturas costales",
+   "neumonía"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M010",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 31 años, gestante de 32 semanas, inmovilizada en decúbito supino en una tabla tras un accidente de tráfico. Presenta hipotensión de 85/50 mmHg sin sangrado visible. ¿Qué maniobra inicial está indicada?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Canalizar una vía femoral para infundir volumen"
+   },
+   {
+    "id": "B",
+    "text": "Cesárea urgente para descomprimir la vena cava inferior"
+   },
+   {
+    "id": "C",
+    "text": "Posición de Trendelenburg con elevación de las piernas"
+   },
+   {
+    "id": "D",
+    "text": "Decúbito lateral izquierdo o desplazamiento manual del útero"
+   },
+   {
+    "id": "E",
+    "text": "Vasopresores desde el inicio para mantener la tensión arterial"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "A partir de las 20 semanas el útero comprime la aorta y la cava en decúbito supino, lo que reduce el retorno venoso y puede causar hipotensión sin hemorragia. La clase recoge también otras adaptaciones, como subir uno o dos espacios el drenaje torácico y evitar la vía femoral. Opción A: la clase aconseja evitar la vía femoral por la compresión de la cava infrahepática por el útero. Opción B: no es la primera maniobra; la cesárea tiene indicaciones concretas. Opción C: no resuelve la compresión aortocava del útero grávido. Opción D: es correcta; la clase indica decúbito lateral izquierdo o desplazamiento manual del útero, inclinando la tabla si hay sospecha de lesión espinal. Opción E: no corrige la causa mecánica de la hipotensión. Punto de enseñanza: Gestante de más de 20 semanas en supino: desplazar el útero a la izquierda para liberar la compresión aortocava.",
+  "teaching_point": "Gestante de más de 20 semanas en supino: desplazar el útero a la izquierda para liberar la compresión aortocava.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de trauma en la embarazada y violencia de pareja",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 9
+  },
+  "tags": [
+   "embarazada",
+   "compresión aortocava",
+   "decúbito lateral izquierdo"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M011",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 27 años, gestante de 26 semanas, con una colisión de tráfico a baja velocidad. Está asintomática, sin dolor abdominal ni sangrado vaginal, y la exploración es normal. ¿Qué indica la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Alta inmediata al tratarse de un traumatismo leve"
+   },
+   {
+    "id": "B",
+    "text": "Ecografía y alta si el latido fetal es normal"
+   },
+   {
+    "id": "C",
+    "text": "Monitorización cardiotocográfica durante 4-24 horas"
+   },
+   {
+    "id": "D",
+    "text": "TC abdominal con contraste para descartar lesiones"
+   },
+   {
+    "id": "E",
+    "text": "Cesárea programada ante el riesgo de desprendimiento"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La mayoría de los traumatismos en la embarazada son leves, pero la clase recuerda que esos traumatismos leves causan la mayor parte de las muertes fetales por trauma, el 60-70 %, lo que justifica una vigilancia fetal sistemática. Opción A: olvida que los traumatismos leves causan la mayoría de las muertes fetales. Opción B: una ecografía aislada no sustituye la monitorización continua. Opción C: es correcta; la clase la considera obligatoria en toda gestante traumatizada, independientemente de la gravedad, durante 4-24 horas. Opción D: con una exploración normal no es la indicación prioritaria; lo obligatorio es la cardiotocografía. Opción E: no hay ninguna indicación de cesárea en una gestante estable con feto sano. Punto de enseñanza: Toda gestante traumatizada, aunque sea leve, requiere monitorización cardiotocográfica de 4 a 24 horas.",
+  "teaching_point": "Toda gestante traumatizada, aunque sea leve, requiere monitorización cardiotocográfica de 4 a 24 horas.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de trauma en la embarazada y violencia de pareja",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 10
+  },
+  "tags": [
+   "embarazada",
+   "monitorización cardiotocográfica",
+   "trauma leve"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M012",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "El Revised Trauma Score se basa en tres parámetros fácilmente obtenibles en la atención prehospitalaria y en la revisión primaria, y se correlaciona con la probabilidad de supervivencia. ¿Cuáles son esos tres parámetros?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Escala de Glasgow, presión arterial sistólica y frecuencia respiratoria"
+   },
+   {
+    "id": "B",
+    "text": "Escala de Glasgow, frecuencia cardíaca y saturación de oxígeno"
+   },
+   {
+    "id": "C",
+    "text": "Presión arterial media, lactato y diuresis horaria"
+   },
+   {
+    "id": "D",
+    "text": "Edad, mecanismo lesional y escala de Glasgow"
+   },
+   {
+    "id": "E",
+    "text": "Frecuencia cardíaca, temperatura y nivel de conciencia"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "El RTS es una escala fisiológica pensada para el triaje, de modo que usa variables que pueden medirse junto al paciente en pocos segundos. Por usar la GCS arrastra sus problemas metodológicos en el paciente intubado o sedado. Opción A: es correcta; la tabla del RTS puntúa la GCS, la presión arterial sistólica y la frecuencia respiratoria. Opción B: la frecuencia cardíaca y la saturación no forman parte del RTS. Opción C: el lactato y la diuresis no son datos prehospitalarios del RTS. Opción D: la edad y el mecanismo no son parámetros del RTS. Opción E: no corresponden a los tres parámetros de la tabla del RTS. Punto de enseñanza: RTS = GCS + presión arterial sistólica + frecuencia respiratoria; arrastra los problemas de la GCS.",
+  "teaching_point": "RTS = GCS + presión arterial sistólica + frecuencia respiratoria; arrastra los problemas de la GCS.",
+  "guideline_ref": "Champion HR, et al. A revision of the Trauma Score. J Trauma 1989;29:623-629; clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 14
+  },
+  "tags": [
+   "RTS",
+   "escalas fisiológicas"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M013",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "Politraumatizado con las siguientes puntuaciones AIS máximas por región: tórax 4, abdomen 3, extremidades 3 y cara 1. Aplicando el método de cálculo explicado en clase, ¿cuál es su Injury Severity Score?",
+  "options": [
+   {
+    "id": "A",
+    "text": "11"
+   },
+   {
+    "id": "B",
+    "text": "10"
+   },
+   {
+    "id": "C",
+    "text": "35"
+   },
+   {
+    "id": "D",
+    "text": "34"
+   },
+   {
+    "id": "E",
+    "text": "25"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "El ISS se calcula a partir de la Abbreviated Injury Scale, que gradúa de 0 a 6 la lesión de seis regiones anatómicas; el ISS suma los cuadrados de las puntuaciones de las tres regiones más afectadas y va de 1 a 75. Opción A: suma las puntuaciones sin elevarlas al cuadrado y además incluye la cara. Opción B: suma sin elevar al cuadrado las tres regiones más afectadas. Opción C: eleva al cuadrado las cuatro regiones, incluida la cara, cuando solo cuentan las tres más afectadas. Opción D: es correcta; 4² + 3² + 3² = 16 + 9 + 9 = 34, sumando solo las tres regiones más afectadas. Opción E: eleva al cuadrado la suma de dos regiones, un cálculo que no corresponde al ISS. Punto de enseñanza: ISS = suma de los cuadrados del AIS de las tres regiones más afectadas; trauma grave si > 15.",
+  "teaching_point": "ISS = suma de los cuadrados del AIS de las tres regiones más afectadas; trauma grave si > 15.",
+  "guideline_ref": "Baker SP, et al. The Injury Severity Score. J Trauma 1974;14:187-196; clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 15
+  },
+  "tags": [
+   "ISS",
+   "AIS",
+   "cálculo"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M014",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "extrema",
+  "stem": "Gestante de 34 semanas que sufre una parada cardiorrespiratoria en el box de urgencias tras un traumatismo grave, pese a una reanimación correcta. ¿Qué indica la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No hacer cesárea, porque la muerte fetal no es indicación"
+   },
+   {
+    "id": "B",
+    "text": "Esperar 20 minutos de reanimación antes de la cesárea"
+   },
+   {
+    "id": "C",
+    "text": "Cesárea solo si la madre recupera el pulso"
+   },
+   {
+    "id": "D",
+    "text": "Trasladar a quirófano y operar tras una ecografía fetal"
+   },
+   {
+    "id": "E",
+    "text": "Cesárea perimortem dentro de los primeros 5 minutos"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La cesárea perimortem tiene una indicación y un tiempo muy concretos; persigue tanto la supervivencia fetal como mejorar el gasto cardíaco materno al liberar la compresión aortocava. La clase la distingue de la cesárea urgente, que se indica por otros motivos. Opción A: se refiere a la muerte fetal en una madre viva; aquí la indicación es la parada materna con feto viable. Opción B: el retraso reduce mucho la supervivencia fetal; la clase habla de los primeros 5 minutos. Opción C: la cesárea perimortem se hace durante la parada, no tras recuperar el pulso. Opción D: añade un retraso que la regla de los 5 minutos no admite. Opción E: es correcta; con más de 24 semanas la parada materna indica cesárea perimortem, con supervivencia fetal del 70-100 % si se hace en los primeros 5 minutos. Punto de enseñanza: Parada materna con gestación de más de 24 semanas: cesárea perimortem, regla de los 5 minutos.",
+  "teaching_point": "Parada materna con gestación de más de 24 semanas: cesárea perimortem, regla de los 5 minutos.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de trauma en la embarazada y violencia de pareja",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 11
+  },
+  "tags": [
+   "cesárea perimortem",
+   "regla de los 5 minutos"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T25-M015",
+  "tema": 25,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "extrema",
+  "stem": "Mujer de 30 años, gestante de 30 semanas, con contusión torácica tras una colisión. Saturación del 95 %, frecuencia respiratoria de 24 rpm y gasometría arterial con PaCO2 de 40 mmHg. ¿Cómo debe interpretarse la PaCO2?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Es normal, porque está en el rango del adulto"
+   },
+   {
+    "id": "B",
+    "text": "Es más alta de lo esperado y sugiere hipoventilación"
+   },
+   {
+    "id": "C",
+    "text": "Indica hiperventilación excesiva por ansiedad"
+   },
+   {
+    "id": "D",
+    "text": "Es una alcalosis respiratoria fisiológica del embarazo"
+   },
+   {
+    "id": "E",
+    "text": "Carece de valor por la anemia dilucional del embarazo"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "Los cambios respiratorios del embarazo modifican los valores normales de la gasometría: el diafragma se eleva 4 cm, disminuye la capacidad residual funcional, aumenta el consumo de oxígeno y la PaCO2 normal desciende. Interpretar la gasometría con los valores del adulto no gestante puede hacer pasar por alto una insuficiencia ventilatoria. Opción A: no tiene en cuenta que en la gestante la PaCO2 normal es más baja. Opción B: es correcta; en la gestante la PaCO2 normal es de 25-30 mmHg, de modo que 40 mmHg indica retención de CO2 y posible fallo ventilatorio. Opción C: la hiperventilación bajaría la PaCO2, no la situaría en 40 mmHg. Opción D: la alcalosis fisiológica cursaría con PaCO2 de 25-30 mmHg, no de 40. Opción E: la anemia dilucional no altera la interpretación de la PaCO2. Punto de enseñanza: En el embarazo la PaCO2 normal es 25-30 mmHg: una PaCO2 «normal» de 40 mmHg es patológica.",
+  "teaching_point": "En el embarazo la PaCO2 normal es 25-30 mmHg: una PaCO2 «normal» de 40 mmHg es patológica.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018), cap. de trauma en la embarazada y violencia de pareja",
+  "fuente_clase": {
+   "archivo": "26 OCTB TRAUMA situaciones ESP.pdf",
+   "pagina": 9
+  },
+  "tags": [
+   "embarazada",
+   "gasometría",
+   "PaCO2"
+  ],
+  "tiempo_objetivo_s": 45
+ }
+]

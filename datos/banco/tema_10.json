@@ -1,0 +1,678 @@
+[
+ {
+  "id": "T10-M001",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La clase define la hemorragia como la salida de sangre del sistema vascular y recuerda que el volumen circulante del adulto es una fracción fija de su peso corporal. ¿Qué volemia aproximada corresponde a un varón de 70 kg?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Unos 3,5 litros, el 5 % del peso corporal"
+   },
+   {
+    "id": "B",
+    "text": "Unos 5 litros, el 7 % del peso corporal"
+   },
+   {
+    "id": "C",
+    "text": "Unos 6,3 litros, el 9 % del peso corporal"
+   },
+   {
+    "id": "D",
+    "text": "Unos 7 litros, el 10 % del peso corporal"
+   },
+   {
+    "id": "E",
+    "text": "Unos 8,4 litros, el 12 % del peso corporal"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "Para valorar la gravedad de cualquier hemorragia hay que saber de cuánto volumen partimos; la diapositiva lo fija en el 7 % del peso, que en un adulto de 70 kg son 4,9 litros, redondeados a 5 litros. Opción A: infravalora la volemia; el 5 % del peso daría una reserva mucho menor que la real y haría sobrestimar el porcentaje perdido en cada hemorragia. Opción B: es correcta; 70 kg por 0,07 son 4,9 litros, unos 5 litros, que es la cifra de referencia sobre la que se construyen los grados de hemorragia. Opción C: el 9 % del peso no es la proporción que da la clase y sobrestima la volemia del adulto en más de un litro. Opción D: el 10 % del peso se acerca más a la volemia de un lactante que a la del adulto; en el adulto la proporción es menor. Opción E: el 12 % no corresponde a ninguna población y daría más de 8 litros, una cifra incompatible con los grados de pérdida que se manejan en clase. Punto de enseñanza: La volemia del adulto es el 7 % del peso corporal: unos 5 litros en un varón de 70 kg.",
+  "teaching_point": "La volemia del adulto es el 7 % del peso corporal: unos 5 litros en un varón de 70 kg.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 4
+  },
+  "tags": [
+   "hemorragia",
+   "volemia",
+   "definición"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M002",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "Varón de 58 años con úlcera duodenal conocida que consulta por deposiciones negras y pastosas (melenas) desde hace dos días. Según la clasificación de la hemorragia por su lugar que se expone en clase, ¿cómo se denomina este sangrado?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Externa, porque la sangre acaba llegando al exterior"
+   },
+   {
+    "id": "B",
+    "text": "Interna, porque se origina dentro del organismo"
+   },
+   {
+    "id": "C",
+    "text": "Capilar, porque procede de la mucosa digestiva"
+   },
+   {
+    "id": "D",
+    "text": "Exteriorizada, porque sale por un orificio natural"
+   },
+   {
+    "id": "E",
+    "text": "Venosa, porque la sangre emitida es oscura"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "Por su lugar, la clase distingue tres tipos de hemorragia: externa (sale por una herida), interna (queda dentro del organismo, sin salida) y exteriorizada (se produce dentro, pero sale por un orificio natural). Opción A: la hemorragia externa es la que sale al exterior a través de una herida; aquí no hay herida, la sangre sale por el ano. Opción B: la hemorragia interna, tal y como se define en clase, no tiene salida al exterior; las melenas sí la tienen, por lo que no encaja. Opción C: capilar es una categoría de la clasificación por origen (arterial, venosa, capilar), no por lugar, y la pregunta pide esta última. Opción D: es correcta; el sangrado se origina en el duodeno y sale por un orificio natural, que es exactamente la definición de hemorragia exteriorizada. Opción E: venosa también pertenece a la clasificación por origen, y el color de las melenas se debe a la digestión de la hemoglobina, no a su procedencia venosa. Punto de enseñanza: Hemorragia exteriorizada: se produce en el interior del organismo y sale por un orificio natural (melenas, hematemesis, hematuria).",
+  "teaching_point": "Hemorragia exteriorizada: se produce en el interior del organismo y sale por un orificio natural (melenas, hematemesis, hematuria).",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 7
+  },
+  "tags": [
+   "hemorragia",
+   "clasificación",
+   "lugar",
+   "melenas"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M003",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "En la clasificación de la hemorragia según la cantidad, además de los cuatro grados por porcentaje de volemia perdida, la clase define el concepto de hemorragia masiva. ¿Qué criterio la define?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Necesidad de más de 10 concentrados de hematíes en 24 horas"
+   },
+   {
+    "id": "B",
+    "text": "Pérdida de más del 40 % de la volemia en una sola hora"
+   },
+   {
+    "id": "C",
+    "text": "Necesidad de más de 4 concentrados de hematíes en una hora"
+   },
+   {
+    "id": "D",
+    "text": "Salida de más de 1500 ml de sangre por un tubo de tórax"
+   },
+   {
+    "id": "E",
+    "text": "Hemoglobina inferior a 7 g/dl pese a la reanimación inicial"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La hemorragia masiva no se define en clase por un porcentaje de pérdida, sino por la cantidad de sangre que hay que reponer en un periodo determinado. Opción A: es correcta; la diapositiva define la hemorragia masiva como la que precisa más de 10 concentrados de hematíes en 24 horas. Opción B: una pérdida superior al 40 % de la volemia define el grado IV, no la hemorragia masiva, y la clase no añade ningún límite de una hora. Opción C: este criterio horario no figura en la clase; la definición que se da es de más de 10 concentrados en 24 horas. Opción D: 1500 ml por el tubo de tórax es un dato del caso de hemotórax que llevó a toracotomía, no la definición de hemorragia masiva. Opción E: una hemoglobina inferior a 7 g/dl es el umbral transfusional general, no un criterio de hemorragia masiva. Punto de enseñanza: Hemorragia masiva: la que precisa más de 10 concentrados de hematíes en 24 horas.",
+  "teaching_point": "Hemorragia masiva: la que precisa más de 10 concentrados de hematíes en 24 horas.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 9
+  },
+  "tags": [
+   "hemorragia masiva",
+   "transfusión",
+   "clasificación"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M004",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "basica",
+  "stem": "Respecto al umbral transfusional de concentrados de hematíes en el paciente quirúrgico, ¿qué regla general se propone en clase según la cifra de hemoglobina, antes de valorar los casos intermedios?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Transfundir siempre que la hemoglobina baje de 10 g/dl"
+   },
+   {
+    "id": "B",
+    "text": "Transfundir por debajo de 9 g/dl y no por encima de 11 g/dl"
+   },
+   {
+    "id": "C",
+    "text": "Transfundir solo por debajo de 5 g/dl, sea cual sea la clínica"
+   },
+   {
+    "id": "D",
+    "text": "Transfundir por debajo de 8 g/dl y valorar entre 8 y 10 g/dl"
+   },
+   {
+    "id": "E",
+    "text": "Transfundir por debajo de 7 g/dl y no por encima de 9 g/dl"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La transfusión no está exenta de riesgos, por lo que la clase propone una política restrictiva: dos cifras de corte claras y una zona gris en la que decide la clínica. Opción A: el umbral de 10 g/dl corresponde a una política liberal que la clase no defiende; expondría a muchos pacientes a riesgos innecesarios. Opción B: los cortes están desplazados; la clase sitúa el límite inferior en 7 g/dl y el superior, por encima del cual no se transfunde, en 9 g/dl. Opción C: es demasiado restrictivo y además ignora la clínica, que es precisamente lo que decide entre 7 y 9 g/dl. Opción D: la zona gris de la clase es entre 7 y 9 g/dl, no entre 8 y 10 g/dl. Opción E: es correcta; con hemoglobina inferior a 7 g/dl se transfunde, por encima de 9 g/dl no se transfunde y entre ambas cifras decide la valoración clínica. Punto de enseñanza: Umbral transfusional: Hb < 7 g/dl transfundir; Hb > 9 g/dl no transfundir; entre 7 y 9 decide la clínica.",
+  "teaching_point": "Umbral transfusional: Hb < 7 g/dl transfundir; Hb > 9 g/dl no transfundir; entre 7 y 9 decide la clínica.",
+  "guideline_ref": "Carson JL et al. Clinical Practice Guidelines From the AABB: Red Blood Cell Transfusion Thresholds and Storage. JAMA 2016",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 47
+  },
+  "tags": [
+   "transfusión",
+   "umbral transfusional",
+   "hemoglobina"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M005",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 20 años que llega a Urgencias con dos heridas por arma blanca en el sexto espacio intercostal izquierdo. Presenta frecuencia cardiaca de 130 lpm y presión arterial de 80/60 mmHg. Según la clasificación por cantidad, ¿qué grado de hemorragia presenta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Grado I, pérdida de hasta el 15 % de la volemia"
+   },
+   {
+    "id": "B",
+    "text": "Grado II, pérdida del 15 al 30 % de la volemia"
+   },
+   {
+    "id": "C",
+    "text": "Grado III, pérdida del 30 al 40 % de la volemia"
+   },
+   {
+    "id": "D",
+    "text": "Grado IV, pérdida superior al 40 % de la volemia"
+   },
+   {
+    "id": "E",
+    "text": "Hemorragia externa, porque sangra por las heridas"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "El grado de hemorragia se estima a partir de la clínica: la presión arterial sistólica se mantiene normal en los grados I y II y empieza a caer a partir del grado III, cuando la taquicardia supera los 120 lpm. Opción A: en el grado I la presión arterial y la frecuencia cardiaca son prácticamente normales; este paciente está francamente hipotenso. Opción B: en el grado II la taquicardia aparece, pero la presión arterial sistólica todavía se mantiene normal, lo que no ocurre aquí. Opción C: es correcta; taquicardia de 130 lpm con hipotensión (80/60 mmHg) corresponde a una pérdida del 30-40 %, y así lo resuelve la propia clase. Opción D: en la tabla de la clase el grado IV se asocia a 140 lpm o más y a un paciente confuso o letárgico; con 130 lpm y 80/60 mmHg la propia clase lo clasifica como grado III. Opción E: la pregunta pide el grado por cantidad, no el lugar; además, por un tórax penetrado gran parte del sangrado queda dentro, en la cavidad pleural. Punto de enseñanza: La hipotensión aparece a partir del grado III (pérdida del 30-40 %, unos 1500-2000 ml); en los grados I y II la PA sistólica aún se mantiene.",
+  "teaching_point": "La hipotensión aparece a partir del grado III (pérdida del 30-40 %, unos 1500-2000 ml); en los grados I y II la PA sistólica aún se mantiene.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 14
+  },
+  "tags": [
+   "hemorragia",
+   "grados",
+   "trauma penetrante"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M006",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 20 años con herida por arma blanca en el hemitórax izquierdo, taquicárdico e hipotenso. La radiografía muestra un hemotórax y, al colocar un tubo de tórax, drenan de inmediato 1500 ml de sangre. ¿Cuál es la conducta indicada?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Toracotomía anterolateral izquierda urgente"
+   },
+   {
+    "id": "B",
+    "text": "Pinzar el tubo y repetir la radiografía en una hora"
+   },
+   {
+    "id": "C",
+    "text": "Colocar un segundo tubo de tórax y observar"
+   },
+   {
+    "id": "D",
+    "text": "Toracocentesis evacuadora y antibioterapia"
+   },
+   {
+    "id": "E",
+    "text": "Tomografía computarizada antes de decidir"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La presencia de sangre en la cavidad pleural se denomina hemotórax. Cuando el drenaje inicial por el tubo es masivo, el tubo ya no es tratamiento: hay que controlar quirúrgicamente el foco, como en el caso que se presenta en clase. Opción A: es correcta; ante 1500 ml de salida inmediata en un paciente inestable, la clase muestra que se realizó una toracotomía anterolateral izquierda. Opción B: pinzar el tubo y esperar en un paciente hipotenso que sigue sangrando retrasa el control del foco y no aporta nada. Opción C: un segundo tubo no detiene la hemorragia; el problema no es el drenaje, sino el vaso o el órgano que sangra. Opción D: la toracocentesis es una punción diagnóstica o evacuadora que no tiene sentido cuando ya hay un tubo que ha drenado 1500 ml. Opción E: trasladar a un paciente inestable a la sala de tomografía con un sangrado activo es peligroso; la indicación quirúrgica ya está clara. Punto de enseñanza: Hemotórax con salida inmediata de 1500 ml por el tubo de tórax en un paciente inestable: toracotomía urgente.",
+  "teaching_point": "Hemotórax con salida inmediata de 1500 ml por el tubo de tórax en un paciente inestable: toracotomía urgente.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 18
+  },
+  "tags": [
+   "hemotórax",
+   "toracotomía",
+   "tubo de tórax"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M007",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 25 años, sano, que va a ser intervenido de forma programada de una hernia inguinal. Niega antecedentes personales y familiares de sangrado y no toma ningún fármaco. ¿Qué estudio preoperatorio de la hemostasia corresponde según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ninguno, porque es joven y la anamnesis es negativa"
+   },
+   {
+    "id": "B",
+    "text": "Solo tiempo de protrombina, por ser cirugía programada"
+   },
+   {
+    "id": "C",
+    "text": "Solo recuento de plaquetas, por ser cirugía limpia"
+   },
+   {
+    "id": "D",
+    "text": "Recuento de plaquetas, TP y TPTa"
+   },
+   {
+    "id": "E",
+    "text": "Estudio completo por hematología antes de operar"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La valoración de la hemostasia empieza por la anamnesis (antecedentes personales, familiares y fármacos) y se completa con unas pruebas de laboratorio cuyo alcance depende de la historia y del tipo de cirugía. Opción A: la clase solo prescinde de las pruebas con historia negativa y cirugía menor, como la exéresis de un quiste sebáceo; la hernioplastia no entra en ese grupo. Opción B: el tiempo de protrombina aislado no explora la vía intrínseca ni las plaquetas; la clase pide las tres pruebas juntas. Opción C: el recuento de plaquetas aislado deja sin estudiar la coagulación; la clase lo considera insuficiente en este caso. Opción D: es correcta; con historia negativa y una intervención que no es menor se solicita analítica con plaquetas, TP y TPTa, que es la respuesta que da la clase. Opción E: el estudio por hematología se reserva para la historia sospechosa de sangrado, que este paciente no tiene. Punto de enseñanza: Historia negativa y cirugía no menor: recuento de plaquetas, TP y TPTa; historia negativa y cirugía menor: ninguna prueba.",
+  "teaching_point": "Historia negativa y cirugía no menor: recuento de plaquetas, TP y TPTa; historia negativa y cirugía menor: ninguna prueba.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de hemostasia, hemorragia quirúrgica y transfusión",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 36
+  },
+  "tags": [
+   "valoración preoperatoria",
+   "pruebas de coagulación",
+   "hernia inguinal"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M008",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 38 años pendiente de colecistectomía programada. En la anamnesis refiere sangrado gingival frecuente desde la infancia y un hemartros tras una torcedura leve; su hermano presenta problemas parecidos. ¿Qué conducta preoperatoria es la correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pedir plaquetas, TP y TPTa y operar si son normales"
+   },
+   {
+    "id": "B",
+    "text": "Remitir para estudio por hematología antes de operar"
+   },
+   {
+    "id": "C",
+    "text": "Operar sin pruebas, porque la cirugía es programada"
+   },
+   {
+    "id": "D",
+    "text": "Reservar dos concentrados de hematíes y operar"
+   },
+   {
+    "id": "E",
+    "text": "Desestimar la cirugía de forma definitiva"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La anamnesis es el mejor cribado de los trastornos de la hemostasia. La clase insiste en que el sangrado gingival frecuente, el hemartros y los hematomas musculares no son normales, y en que una historia sospechosa cambia la conducta. Opción A: unas pruebas básicas normales no descartan un trastorno como la enfermedad de von Willebrand o un déficit leve de factores; ante una historia sospechosa, la clase no se conforma con ellas. Opción B: es correcta; con historia sospechosa de sangrado, personal y familiar, el algoritmo de la clase indica estudio por hematología antes de la intervención. Opción C: que la cirugía sea programada es precisamente lo que permite estudiar a la paciente con calma; operarla sin pruebas ignora la anamnesis. Opción D: reservar sangre no corrige un trastorno de la hemostasia ni identifica su causa. Opción E: no hay motivo para desestimar la cirugía; lo indicado es estudiar el trastorno y preparar a la paciente en consecuencia. Punto de enseñanza: Historia personal o familiar sospechosa de sangrado (gingivorragias, hemartros, hematomas musculares) antes de cirugía: estudio por hematología.",
+  "teaching_point": "Historia personal o familiar sospechosa de sangrado (gingivorragias, hemartros, hematomas musculares) antes de cirugía: estudio por hematología.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de hemostasia, hemorragia quirúrgica y transfusión",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 32
+  },
+  "tags": [
+   "valoración preoperatoria",
+   "anamnesis",
+   "diátesis hemorrágica"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M009",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 82 años intervenida hace 2 días de un cáncer de colon derecho. Se levanta y pasea por la planta. En la analítica de control tiene una hemoglobina de 8,2 g/dl. Al explorarla está completamente asintomática. ¿Qué actitud es la adecuada?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Transfundir 2 concentrados de hematíes por su edad"
+   },
+   {
+    "id": "B",
+    "text": "Transfundir 1 concentrado de hematíes y reevaluar"
+   },
+   {
+    "id": "C",
+    "text": "Consultar al hematólogo para que decida la conducta"
+   },
+   {
+    "id": "D",
+    "text": "Transfundir plasma fresco congelado y repetir la analítica"
+   },
+   {
+    "id": "E",
+    "text": "No transfundir y pautar hierro intravenoso"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "Con una hemoglobina entre 7 y 9 g/dl la decisión no la toma la cifra, sino la valoración clínica: dolor precordial, insuficiencia cardiaca o hipotensión ortostática inclinan a transfundir. Opción A: la edad por sí sola no es indicación de transfusión, y dar dos concentrados a una paciente asintomática multiplica los riesgos sin beneficio. Opción B: transfundir una unidad y reevaluar es la conducta de la zona gris cuando hay síntomas; esta paciente no los tiene. Opción C: la decisión transfusional en el postoperatorio corresponde al cirujano y se basa en criterios clínicos sencillos; derivarla no aporta nada. Opción D: el plasma no corrige la anemia y no hay ningún trastorno de la coagulación que lo justifique. Opción E: es correcta; con 8,2 g/dl y sin síntomas no se transfunde y se trata la anemia con hierro intravenoso, que es la respuesta que da la clase. Punto de enseñanza: Hemoglobina entre 7 y 9 g/dl en paciente asintomático: no transfundir y tratar la anemia (hierro intravenoso).",
+  "teaching_point": "Hemoglobina entre 7 y 9 g/dl en paciente asintomático: no transfundir y tratar la anemia (hierro intravenoso).",
+  "guideline_ref": "Carson JL et al. Clinical Practice Guidelines From the AABB: Red Blood Cell Transfusion Thresholds and Storage. JAMA 2016",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 50
+  },
+  "tags": [
+   "transfusión",
+   "anemia postoperatoria",
+   "hierro intravenoso"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M010",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 74 años con cardiopatía isquémica, en el tercer día tras una hemicolectomía. Tiene una hemoglobina de 7,8 g/dl y refiere dolor precordial opresivo desde hace una hora, con hipotensión ortostática al levantarse. ¿Qué indica la clase respecto a la transfusión?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No transfundir, porque la hemoglobina supera 7 g/dl"
+   },
+   {
+    "id": "B",
+    "text": "Transfundir hasta alcanzar 10 g/dl de hemoglobina"
+   },
+   {
+    "id": "C",
+    "text": "Transfundir 1 concentrado de hematíes y reevaluar"
+   },
+   {
+    "id": "D",
+    "text": "Pautar solo hierro intravenoso y vigilar"
+   },
+   {
+    "id": "E",
+    "text": "Transfundir plasma fresco congelado y plaquetas"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "Entre 7 y 9 g/dl de hemoglobina la clase manda valorar al paciente: dolor precordial, insuficiencia cardiaca o hipotensión ortostática son motivos para transfundir, pero de forma prudente. Opción A: superar 7 g/dl no excluye la transfusión; en la zona gris los síntomas de mala tolerancia la indican. Opción B: fijar un objetivo de 10 g/dl es una estrategia liberal que la clase no propone; se transfunde de unidad en unidad. Opción C: es correcta; en la zona entre 7 y 9 g/dl con dolor precordial e hipotensión ortostática se transfunde una unidad y se reevalúa. Opción D: el hierro intravenoso tarda días en actuar; no resuelve una anemia mal tolerada con dolor precordial. Opción E: el problema es el transporte de oxígeno, no la coagulación; el plasma y las plaquetas no tienen indicación aquí. Punto de enseñanza: Hemoglobina entre 7 y 9 g/dl con síntomas (dolor precordial, insuficiencia cardiaca, hipotensión ortostática): transfundir 1 unidad y reevaluar.",
+  "teaching_point": "Hemoglobina entre 7 y 9 g/dl con síntomas (dolor precordial, insuficiencia cardiaca, hipotensión ortostática): transfundir 1 unidad y reevaluar.",
+  "guideline_ref": "Carson JL et al. Clinical Practice Guidelines From the AABB: Red Blood Cell Transfusion Thresholds and Storage. JAMA 2016",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 48
+  },
+  "tags": [
+   "transfusión",
+   "umbral transfusional",
+   "cardiopatía isquémica"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M011",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Entre los trastornos hemorrágicos adquiridos más frecuentes en el paciente quirúrgico que se enumeran en clase figuran el déficit de vitamina K, los anticoagulantes, la hepatopatía y la trombocitopenia. ¿Cuál de los siguientes completa también esa lista?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hipotermia"
+   },
+   {
+    "id": "B",
+    "text": "Hemofilia A"
+   },
+   {
+    "id": "C",
+    "text": "Enfermedad de von Willebrand"
+   },
+   {
+    "id": "D",
+    "text": "Déficit congénito de factor VII"
+   },
+   {
+    "id": "E",
+    "text": "Telangiectasia hemorrágica hereditaria"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase agrupa como trastornos hemorrágicos adquiridos del paciente quirúrgico el déficit de vitamina K, los anticoagulantes, la hepatopatía, la insuficiencia renal, la trombocitopenia, la trombocitopatía y la hipotermia. Opción A: es correcta; la hipotermia altera la función plaquetaria y la actividad enzimática de la coagulación, y figura expresamente en la lista de trastornos adquiridos. Opción B: la hemofilia A es un déficit congénito de factor VIII, no un trastorno adquirido. Opción C: la enfermedad de von Willebrand es la diátesis hemorrágica hereditaria más frecuente; no pertenece al grupo de los adquiridos. Opción D: el déficit de factor VII que se pregunta es congénito; el adquirido, ligado a la vitamina K, ya está recogido en otro apartado de la lista. Opción E: la telangiectasia hemorrágica hereditaria es una alteración vascular congénita, no un trastorno adquirido de la hemostasia. Punto de enseñanza: Trastornos hemorrágicos adquiridos del paciente quirúrgico: déficit de vitamina K, anticoagulantes, hepatopatía, insuficiencia renal, trombocitopenia, trombocitopatía e hipotermia.",
+  "teaching_point": "Trastornos hemorrágicos adquiridos del paciente quirúrgico: déficit de vitamina K, anticoagulantes, hepatopatía, insuficiencia renal, trombocitopenia, trombocitopatía e hipotermia.",
+  "guideline_ref": "Sabiston. Tratado de cirugía, 21.ª ed., cap. de hemostasia, hemorragia quirúrgica y transfusión",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 29
+  },
+  "tags": [
+   "trastornos hemorrágicos adquiridos",
+   "coagulopatía",
+   "hipotermia"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M012",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 32 años, sin antecedentes, rescatado del incendio de su vivienda con quemaduras extensas. A su llegada tiene una frecuencia cardiaca de 105 lpm y una presión arterial de 80/60 mmHg, sin ninguna herida sangrante. ¿Qué mecanismo explica su situación?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Shock cardiogénico por inhalación de humo"
+   },
+   {
+    "id": "B",
+    "text": "Shock hipovolémico por hemorragia interna oculta"
+   },
+   {
+    "id": "C",
+    "text": "Hipotensión sin shock secundaria al dolor"
+   },
+   {
+    "id": "D",
+    "text": "Shock distributivo por reacción anafiláctica"
+   },
+   {
+    "id": "E",
+    "text": "Shock hipovolémico por pérdidas plasmáticas"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase divide el shock hipovolémico en hemorrágico y no hemorrágico. Entre las causas de disminución del volumen vascular sin sangrado destaca la pérdida de plasma de los grandes quemados. Opción A: nada en el caso apunta a un fallo primario de la bomba; el mecanismo es la pérdida de volumen. Opción B: sin traumatismo ni sangrado no hay base para suponer una hemorragia oculta; el quemado pierde plasma, no sangre. Opción C: un paciente taquicárdico e hipotenso tras quemaduras extensas está en shock; la clase lo presenta como ejemplo de shock. Opción D: no hay ningún dato de anafilaxia; la vasodilatación no es el mecanismo de este cuadro. Opción E: es correcta; los grandes quemados pierden plasma, lo que produce un shock hipovolémico no hemorrágico, tal como recoge la clase. Punto de enseñanza: El gran quemado sufre un shock hipovolémico no hemorrágico por pérdidas plasmáticas.",
+  "teaching_point": "El gran quemado sufre un shock hipovolémico no hemorrágico por pérdidas plasmáticas.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 71
+  },
+  "tags": [
+   "shock hipovolémico",
+   "quemados",
+   "pérdidas plasmáticas"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M013",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "extrema",
+  "stem": "Varón de 72 años, hipertenso, con cardiopatía isquémica tratada con betabloqueantes y aneurisma de aorta abdominal conocido. Presenta dolor abdominal brusco irradiado a la espalda, palidez, sudoración y abdomen distendido con defensa. FC 85 lpm; PA 75/50 mmHg. ¿Cómo debe interpretarse?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No está en shock, porque no tiene taquicardia"
+   },
+   {
+    "id": "B",
+    "text": "Hipotensión sin shock, de origen farmacológico"
+   },
+   {
+    "id": "C",
+    "text": "Hemorragia de grado I, por su frecuencia normal"
+   },
+   {
+    "id": "D",
+    "text": "Shock hemorrágico con taquicardia frenada por betabloqueo"
+   },
+   {
+    "id": "E",
+    "text": "Shock cardiogénico debido a su cardiopatía isquémica"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La taquicardia es uno de los primeros signos de hipovolemia, pero puede faltar. La clase presenta este caso precisamente para que no se descarte el shock por una frecuencia cardiaca normal. Opción A: es el error que busca la pregunta; con hipotensión, palidez, sudoración y un aneurisma conocido, la ausencia de taquicardia no excluye el shock. Opción B: los betabloqueantes no explican una presión de 75/50 con palidez, sudoración y abdomen distendido; hay signos de hipoperfusión y una causa clara de sangrado. Opción C: en el grado I la presión arterial es normal; este paciente está gravemente hipotenso, lo que no cuadra con una pérdida pequeña. Opción D: es correcta; la rotura del aneurisma produce un shock hemorrágico, y el betabloqueo impide la respuesta taquicárdica esperable. La clase concluye que este paciente está en shock. Opción E: la clínica (dolor brusco irradiado a la espalda, abdomen distendido con defensa y aneurisma conocido) apunta a un sangrado, no a un fallo de bomba. Punto de enseñanza: Los betabloqueantes pueden frenar la taquicardia: una frecuencia normal no descarta shock hemorrágico si hay hipotensión e hipoperfusión.",
+  "teaching_point": "Los betabloqueantes pueden frenar la taquicardia: una frecuencia normal no descarta shock hemorrágico si hay hipotensión e hipoperfusión.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 53
+  },
+  "tags": [
+   "shock hemorrágico",
+   "betabloqueantes",
+   "aneurisma de aorta"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M014",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "extrema",
+  "stem": "En la tabla de manifestaciones clínicas de la hemorragia de la clase, los grados I y II comparten una presión arterial sistólica normal. En un paciente con frecuencia cardiaca en torno a 100 lpm y PA sistólica normal, ¿qué hallazgo orienta al grado II?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Diuresis horaria mantenida en torno a 30 ml/h"
+   },
+   {
+    "id": "B",
+    "text": "Presión diferencial disminuida y relleno capilar alterado"
+   },
+   {
+    "id": "C",
+    "text": "Estado mental confuso y letárgico"
+   },
+   {
+    "id": "D",
+    "text": "Frecuencia respiratoria de 14 a 20 rpm"
+   },
+   {
+    "id": "E",
+    "text": "Necesidad de añadir sangre a los cristaloides"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "En la tabla, lo que separa el grado II del grado I con la presión sistólica todavía normal es el estrechamiento de la presión diferencial, junto con el relleno capilar alterado, la taquipnea de 20-30 rpm y la diuresis de 20-30 ml/h. Opción A: una diuresis de 30 ml/h corresponde al grado I; en el grado II baja a 20-30 ml/h. Opción B: es correcta; en el grado II la presión diferencial está disminuida y la prueba de relleno capilar es patológica, mientras que en el grado I la presión diferencial es normal o aumentada y el relleno capilar es normal. Opción C: la confusión con letargia es propia del grado IV; en el grado II el paciente solo está levemente ansioso. Opción D: una frecuencia respiratoria de 14-20 rpm es la del grado I; en el grado II sube a 20-30 rpm. Opción E: en la tabla, la sangre se añade a los cristaloides a partir del grado III; los grados I y II se reponen con cristaloides. Punto de enseñanza: El grado II (15-30 %) mantiene la PA sistólica normal, pero ya presenta presión diferencial disminuida, relleno capilar alterado, taquipnea y diuresis de 20-30 ml/h.",
+  "teaching_point": "El grado II (15-30 %) mantiene la PA sistólica normal, pero ya presenta presión diferencial disminuida, relleno capilar alterado, taquipnea y diuresis de 20-30 ml/h.",
+  "guideline_ref": "ATLS, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 11
+  },
+  "tags": [
+   "hemorragia",
+   "grados",
+   "presión diferencial"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T10-M015",
+  "tema": 10,
+  "bloque": "agresion",
+  "formato": "test",
+  "categoria": "complicacion",
+  "difficulty": "extrema",
+  "stem": "Varón de 66 años, asintomático, con hemoglobina de 9,5 g/dl, pendiente de resección con intención curativa de un cáncer de recto. Según la revisión Cochrane de 2006 que se cita en clase, ¿qué se sabe de la transfusión perioperatoria en estos pacientes?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Reduce la recidiva al mejorar la oxigenación del lecho"
+   },
+   {
+    "id": "B",
+    "text": "Aumenta la infección, sin relación con la dosis"
+   },
+   {
+    "id": "C",
+    "text": "Se asocia de forma moderada y dosis-dependiente a más recidiva"
+   },
+   {
+    "id": "D",
+    "text": "Solo aumenta la recidiva en los estadios avanzados"
+   },
+   {
+    "id": "E",
+    "text": "Solo influye en la recidiva si se usa sangre total"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "Entre los riesgos no infecciosos de la transfusión, la clase incluye la inmunomodulación. Para ilustrarla cita una revisión Cochrane de 26 estudios y unos 12.000 pacientes sobre transfusión perioperatoria y recidiva del cáncer colorrectal. Opción A: la revisión encuentra lo contrario: la transfusión se asocia a más recidiva, no a menos. Opción B: la conclusión destacada en la diapositiva se refiere a la recidiva tumoral, no a la infección, y subraya precisamente que el efecto es dosis-dependiente. Opción C: es correcta; los autores concluyen que hay una asociación moderada entre la transfusión perioperatoria y la recidiva, probablemente dosis-dependiente, y recomiendan restringir sus indicaciones. Opción D: la diapositiva resalta que la asociación se observa tanto en estadios precoces como avanzados. Opción E: la revisión señala que el efecto aparece con independencia del momento y del tipo de sangre transfundida. Punto de enseñanza: La transfusión perioperatoria se asocia, de forma moderada y dosis-dependiente, a mayor recidiva del cáncer colorrectal: hay que restringir sus indicaciones.",
+  "teaching_point": "La transfusión perioperatoria se asocia, de forma moderada y dosis-dependiente, a mayor recidiva del cáncer colorrectal: hay que restringir sus indicaciones.",
+  "guideline_ref": "Amato A, Pescatori M. Perioperative blood transfusions for the recurrence of colorectal cancer. Cochrane Database Syst Rev 2006",
+  "fuente_clase": {
+   "archivo": "Hemorragia 2026.pdf",
+   "pagina": 43
+  },
+  "tags": [
+   "transfusión",
+   "inmunomodulación",
+   "cáncer colorrectal"
+  ],
+  "tiempo_objetivo_s": 45
+ }
+]

@@ -1,0 +1,559 @@
+{
+ "temas": [
+  {
+   "n": 1,
+   "titulo": "Introducción y concepto de cirugía",
+   "bloque": "fundamentos",
+   "bloque_nombre": "Fundamentos de la cirugía",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 2,
+   "titulo": "Contusiones y heridas",
+   "bloque": "heridas",
+   "bloque_nombre": "Heridas, cicatrización y técnica quirúrgica",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 3,
+   "titulo": "Principios del tratamiento de las heridas",
+   "bloque": "heridas",
+   "bloque_nombre": "Heridas, cicatrización y técnica quirúrgica",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 4,
+   "titulo": "Cicatrización",
+   "bloque": "heridas",
+   "bloque_nombre": "Heridas, cicatrización y técnica quirúrgica",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 5,
+   "titulo": "Cicatriz patológica",
+   "bloque": "heridas",
+   "bloque_nombre": "Heridas, cicatrización y técnica quirúrgica",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 6,
+   "titulo": "Incisiones quirúrgicas",
+   "bloque": "heridas",
+   "bloque_nombre": "Heridas, cicatrización y técnica quirúrgica",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 7,
+   "titulo": "Técnicas quirúrgicas básicas: suturas y drenajes",
+   "bloque": "heridas",
+   "bloque_nombre": "Heridas, cicatrización y técnica quirúrgica",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 8,
+   "titulo": "Respuesta local a la agresión",
+   "bloque": "agresion",
+   "bloque_nombre": "Respuesta a la agresión, hemorragia y shock",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 9,
+   "titulo": "Respuesta general a la agresión",
+   "bloque": "agresion",
+   "bloque_nombre": "Respuesta a la agresión, hemorragia y shock",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 10,
+   "titulo": "Hemorragia",
+   "bloque": "agresion",
+   "bloque_nombre": "Respuesta a la agresión, hemorragia y shock",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 11,
+   "titulo": "Shock: generalidades",
+   "bloque": "agresion",
+   "bloque_nombre": "Respuesta a la agresión, hemorragia y shock",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 12,
+   "titulo": "Shock cardiogénico y monitorización",
+   "bloque": "agresion",
+   "bloque_nombre": "Respuesta a la agresión, hemorragia y shock",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 13,
+   "titulo": "Infección quirúrgica",
+   "bloque": "infeccion",
+   "bloque_nombre": "Infección quirúrgica",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 14,
+   "titulo": "Infecciones de piel y tejidos blandos",
+   "bloque": "infeccion",
+   "bloque_nombre": "Infección quirúrgica",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 15,
+   "titulo": "Quemaduras",
+   "bloque": "agentes_fisicos",
+   "bloque_nombre": "Lesiones por agentes físicos",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 16,
+   "titulo": "Lesiones por frío e hipotermia",
+   "bloque": "agentes_fisicos",
+   "bloque_nombre": "Lesiones por agentes físicos",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 17,
+   "titulo": "Traumatismos biológicos y radiaciones ionizantes",
+   "bloque": "agentes_fisicos",
+   "bloque_nombre": "Lesiones por agentes físicos",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 18,
+   "titulo": "Epidemiología del trauma y biomecánica",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 19,
+   "titulo": "Politraumatismo",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 20,
+   "titulo": "Trauma penetrante",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 21,
+   "titulo": "Traumatismos torácicos, abdominales y pélvicos",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 22,
+   "titulo": "Traumatismo craneoencefálico y raquimedular",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 23,
+   "titulo": "Trauma musculoesquelético",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 24,
+   "titulo": "Lesiones del nervio periférico",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 25,
+   "titulo": "Trauma en situaciones especiales",
+   "bloque": "trauma",
+   "bloque_nombre": "Traumatismos",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 26,
+   "titulo": "Fisiopatología arterial",
+   "bloque": "vascular",
+   "bloque_nombre": "Fisiopatología vascular",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 27,
+   "titulo": "Fisiopatología venosa y linfática",
+   "bloque": "vascular",
+   "bloque_nombre": "Fisiopatología vascular",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 28,
+   "titulo": "Cirugía oncológica",
+   "bloque": "oncologia",
+   "bloque_nombre": "Oncología quirúrgica",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 29,
+   "titulo": "Tumores de la piel",
+   "bloque": "oncologia",
+   "bloque_nombre": "Oncología quirúrgica",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 30,
+   "titulo": "Sarcomas de partes blandas",
+   "bloque": "oncologia",
+   "bloque_nombre": "Oncología quirúrgica",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 31,
+   "titulo": "Fisiopatología de los trasplantes",
+   "bloque": "trasplante",
+   "bloque_nombre": "Trasplante, terapia celular y tecnología",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 32,
+   "titulo": "Terapia celular",
+   "bloque": "trasplante",
+   "bloque_nombre": "Trasplante, terapia celular y tecnología",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 33,
+   "titulo": "Tecnología avanzada en cirugía",
+   "bloque": "trasplante",
+   "bloque_nombre": "Trasplante, terapia celular y tecnología",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 34,
+   "titulo": "Bloque quirúrgico y periodo perioperatorio",
+   "bloque": "proceso",
+   "bloque_nombre": "Proceso quirúrgico y seguridad del paciente",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 35,
+   "titulo": "Periodo intraoperatorio",
+   "bloque": "proceso",
+   "bloque_nombre": "Proceso quirúrgico y seguridad del paciente",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 36,
+   "titulo": "Seguridad del paciente quirúrgico",
+   "bloque": "proceso",
+   "bloque_nombre": "Proceso quirúrgico y seguridad del paciente",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  },
+  {
+   "n": 37,
+   "titulo": "Gestión y calidad del proceso quirúrgico",
+   "bloque": "proceso",
+   "bloque_nombre": "Proceso quirúrgico y seguridad del paciente",
+   "test": 15,
+   "corta": 0,
+   "larga": 0,
+   "total": 15,
+   "divergentes": {
+    "test": 0,
+    "corta": 0,
+    "larga": 0
+   }
+  }
+ ]
+}

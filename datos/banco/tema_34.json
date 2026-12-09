@@ -1,0 +1,677 @@
+[
+ {
+  "id": "T34-M001",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "El listado de verificación quirúrgica de la Organización Mundial de la Salud se aplica en todos los quirófanos del bloque. Según la clase, ¿cuál es su objetivo declarado?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Acortar el tiempo quirúrgico medio de cada intervención"
+   },
+   {
+    "id": "B",
+    "text": "Sustituir el consentimiento informado por una comprobación verbal"
+   },
+   {
+    "id": "C",
+    "text": "Reducir en un tercio las muertes y complicaciones operatorias"
+   },
+   {
+    "id": "D",
+    "text": "Registrar la actividad del bloque para la memoria anual del servicio"
+   },
+   {
+    "id": "E",
+    "text": "Garantizar la esterilidad del instrumental antes de la incisión"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La lista de verificación nació del segundo reto mundial por la seguridad del paciente, bajo el lema de que las prácticas quirúrgicas seguras salvan vidas. Opción A: la lista no persigue la eficiencia del tiempo operatorio, sino la seguridad del paciente. Opción B: la verificación del consentimiento forma parte de la lista, pero no lo reemplaza. Opción C: es correcta; la clase enuncia literalmente ese objetivo para el listado de verificación quirúrgica. Opción D: la lista es una herramienta de seguridad clínica, no un instrumento de registro de actividad. Opción E: la confirmación de la esterilidad es uno de los puntos de la lista, no su objetivo global. Punto de enseñanza: El listado de verificación quirúrgica de la OMS busca reducir en un tercio las muertes y complicaciones operatorias.",
+  "teaching_point": "El listado de verificación quirúrgica de la OMS busca reducir en un tercio las muertes y complicaciones operatorias.",
+  "guideline_ref": "Lista OMS de verificación de la seguridad de la cirugía (2009)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 15
+  },
+  "tags": [
+   "checklist",
+   "OMS",
+   "seguridad"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M002",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Antes de la inducción anestésica de una colecistectomía, la enfermera circulante va a iniciar el listado de verificación. Según la clase, ¿quiénes intervienen en el checklist quirúrgico?",
+  "options": [
+   {
+    "id": "A",
+    "text": "El paciente, la enfermera instrumentista, el anestesiólogo y el cirujano"
+   },
+   {
+    "id": "B",
+    "text": "Únicamente el cirujano y el anestesiólogo, como responsables del acto"
+   },
+   {
+    "id": "C",
+    "text": "El cirujano, el anestesiólogo y el celador de quirófano"
+   },
+   {
+    "id": "D",
+    "text": "La enfermera instrumentista y el anestesiólogo, sin presencia del cirujano"
+   },
+   {
+    "id": "E",
+    "text": "El supervisor del bloque quirúrgico y el equipo de medicina preventiva"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase enumera de forma expresa quiénes deben estar presentes para completar el listado de verificación quirúrgica, de modo que la comprobación no recae en una sola persona ni se delega en el personal auxiliar. Opción A: es correcta; son los cuatro participantes que recoge la clase para el checklist quirúrgico. Opción B: deja fuera al paciente y a la enfermera instrumentista, que la clase incluye expresamente. Opción C: el celador no figura entre los participantes que enumera la clase. Opción D: el cirujano participa en la verificación, sobre todo antes de la incisión cutánea. Opción E: no son los participantes del acto de verificación en quirófano que describe la clase. Punto de enseñanza: En el checklist quirúrgico participan el paciente, la enfermera instrumentista, el anestesiólogo y el cirujano.",
+  "teaching_point": "En el checklist quirúrgico participan el paciente, la enfermera instrumentista, el anestesiólogo y el cirujano.",
+  "guideline_ref": "Lista OMS de verificación de la seguridad de la cirugía (2009)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 16
+  },
+  "tags": [
+   "checklist",
+   "equipo quirúrgico",
+   "quirófano"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M003",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "La anestesia general se define como una reducción reversible de las funciones del sistema nervioso central inducida farmacológicamente. ¿Cuáles son sus tres componentes según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Inducción, mantenimiento y recuperación"
+   },
+   {
+    "id": "B",
+    "text": "Hipnosis, monitorización y ventilación mecánica"
+   },
+   {
+    "id": "C",
+    "text": "Analgesia, sedación consciente y bloqueo neuroaxial"
+   },
+   {
+    "id": "D",
+    "text": "Hipnosis, relajación muscular y capnografía"
+   },
+   {
+    "id": "E",
+    "text": "Hipnosis, analgesia y relajación muscular"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La anestesia general no se consigue con un solo efecto farmacológico, sino con la combinación de varios objetivos simultáneos; conviene además no confundir esos componentes con las fases temporales del acto anestésico. Opción A: son las tres fases de la anestesia general, no sus componentes. Opción B: la monitorización y la ventilación son medios de soporte, no componentes de la anestesia. Opción C: mezcla modalidades anestésicas distintas en lugar de los componentes de la general. Opción D: la capnografía es un parámetro de monitorización, el CO2 exhalado, no un componente. Opción E: es correcta; son los tres componentes de la anestesia general que enumera la clase. Punto de enseñanza: Componentes de la anestesia general: hipnosis, analgesia y relajación muscular. Fases: inducción, mantenimiento y recuperación.",
+  "teaching_point": "Componentes de la anestesia general: hipnosis, analgesia y relajación muscular. Fases: inducción, mantenimiento y recuperación.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 22
+  },
+  "tags": [
+   "anestesia general",
+   "componentes",
+   "hipnosis"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M004",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Durante una intervención bajo anestesia general se vigilan de forma continua varios parámetros. ¿Cuál de los siguientes conjuntos corresponde a la monitorización básica que enumera la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Electrocardiograma, presión venosa central, diuresis horaria y temperatura"
+   },
+   {
+    "id": "B",
+    "text": "Electrocardiograma, tensión arterial, pulsioximetría, capnografía y temperatura"
+   },
+   {
+    "id": "C",
+    "text": "Tensión arterial, pulsioximetría, gasometría arterial seriada y diuresis"
+   },
+   {
+    "id": "D",
+    "text": "Electroencefalograma, capnografía, temperatura y presión intraabdominal"
+   },
+   {
+    "id": "E",
+    "text": "Pulsioximetría, capnografía y frecuencia respiratoria como únicos parámetros"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La monitorización intraoperatoria vigila de forma continua la función cardiovascular, la ventilación, la oxigenación y la temperatura, porque bajo anestesia general el paciente no puede avisar de ningún deterioro. Opción A: la presión venosa central y la diuresis horaria no figuran en la monitorización básica de la clase. Opción B: es correcta; son los cinco parámetros que la clase enumera en la monitorización de la anestesia general. Opción C: la gasometría seriada y la diuresis no aparecen entre los parámetros básicos de la diapositiva. Opción D: ni el electroencefalograma ni la presión intraabdominal forman parte de esa monitorización básica. Opción E: omite el electrocardiograma, la tensión arterial y la temperatura, que la clase incluye. Punto de enseñanza: Monitorización en anestesia general: ECG, tensión arterial, pulsioximetría (oxigenación), capnografía (CO2 exhalado) y temperatura.",
+  "teaching_point": "Monitorización en anestesia general: ECG, tensión arterial, pulsioximetría (oxigenación), capnografía (CO2 exhalado) y temperatura.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 24
+  },
+  "tags": [
+   "monitorización",
+   "capnografía",
+   "anestesia general"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M005",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Al terminar una gastrectomía, el anestesiólogo valora la extubación. El paciente respira de forma espontánea, abre los ojos cuando se le llama y está hemodinámicamente estable. ¿Qué criterio falta por comprobar según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Que haya recuperado por completo la analgesia postoperatoria"
+   },
+   {
+    "id": "B",
+    "text": "Que la capnografía muestre un CO2 exhalado por debajo del valor basal"
+   },
+   {
+    "id": "C",
+    "text": "Que el paciente se encuentre ya en la unidad de recuperación postanestésica"
+   },
+   {
+    "id": "D",
+    "text": "Que haya recuperado los reflejos de laringe y faringe"
+   },
+   {
+    "id": "E",
+    "text": "Que se haya retirado la sonda nasogástrica y la sonda vesical"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La clase enumera cuatro criterios que deben cumplirse antes de retirar el tubo endotraqueal al final de la intervención. Opción A: en la recuperación interesa precisamente que la analgesia persista, no que desaparezca. Opción B: la clase no incluye un umbral de capnografía entre los criterios de extubación. Opción C: la extubación se realiza en quirófano, antes del traslado a la URPA. Opción D: es correcta; junto a la respiración espontánea, el contacto adecuado y la estabilidad hemodinámica, la clase exige la recuperación de los reflejos laríngeos y faríngeos. Opción E: la retirada de las sondas no forma parte de los criterios de extubación. Punto de enseñanza: Criterios de extubación: respiración espontánea, reflejos de laringe y faringe recuperados, contacto adecuado y estabilidad hemodinámica.",
+  "teaching_point": "Criterios de extubación: respiración espontánea, reflejos de laringe y faringe recuperados, contacto adecuado y estabilidad hemodinámica.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 54
+  },
+  "tags": [
+   "extubación",
+   "recuperación",
+   "criterios"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M006",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "Al final de una intervención bajo anestesia general, el paciente cumple ya los criterios de extubación y el anestesiólogo se dispone a retirar el tubo endotraqueal. ¿En qué orden describe la clase los pasos de este procedimiento?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Deshinchar el balón, retirar el tubo, aspirar secreciones y comprobar el contacto"
+   },
+   {
+    "id": "B",
+    "text": "Dar oxígeno con mascarilla, aspirar las secreciones y después retirar el tubo"
+   },
+   {
+    "id": "C",
+    "text": "Aspirar secreciones, deshinchar el balón y retirar el tubo, oxígeno y comprobar"
+   },
+   {
+    "id": "D",
+    "text": "Comprobar la respiración, retirar el tubo, aspirar secreciones y deshinchar el balón"
+   },
+   {
+    "id": "E",
+    "text": "Retirar el tubo con el balón hinchado y aspirar a continuación la orofaringe"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "El procedimiento de extubación sigue una secuencia fija destinada a evitar la aspiración de secreciones y a asegurar la ventilación una vez retirado el tubo; alterar el orden expone al paciente a complicaciones respiratorias inmediatas. Opción A: aspirar después de retirar el tubo expone al paciente a aspirar las secreciones acumuladas. Opción B: la oxigenación con mascarilla se aplica una vez retirado el tubo, no antes de aspirar. Opción C: es correcta; reproduce la secuencia exacta de la clase. Opción D: desordena por completo la secuencia e invierte la retirada y el deshinchado del balón. Opción E: retirar el tubo sin deshinchar el balón lesionaría la vía aérea. Punto de enseñanza: Extubación: aspirar secreciones, deshinchar el balón y retirar el tubo, oxígeno con mascarilla y comprobar respiración y contacto.",
+  "teaching_point": "Extubación: aspirar secreciones, deshinchar el balón y retirar el tubo, oxígeno con mascarilla y comprobar respiración y contacto.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 55
+  },
+  "tags": [
+   "extubación",
+   "procedimiento",
+   "anestesia"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M007",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "intermedia",
+  "stem": "A una paciente que va a someterse a una cesárea se le propone una anestesia intradural. Dentro de la clasificación de la anestesia regional que presenta la clase, ¿dónde se encuadra esta técnica?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Es una técnica neuroaxial, junto con la epidural"
+   },
+   {
+    "id": "B",
+    "text": "Es una técnica troncular, por bloquear un tronco nervioso"
+   },
+   {
+    "id": "C",
+    "text": "Es una modalidad de anestesia local con sedación"
+   },
+   {
+    "id": "D",
+    "text": "Es una variante de la anestesia general sin intubación"
+   },
+   {
+    "id": "E",
+    "text": "Es una técnica mixta entre la local y la troncular"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase divide la anestesia regional en dos grandes grupos: la neuroaxial, que actúa sobre el eje raquídeo y comprende dos modalidades, y la troncular, que bloquea troncos nerviosos periféricos. Opción A: es correcta; la clase sitúa la epidural y la intradural como las dos modalidades de anestesia neuroaxial. Opción B: la troncular bloquea troncos nerviosos periféricos, como en el bloqueo de los nervios digitales. Opción C: la anestesia local se limita a infiltrar la zona de la intervención, sin bloqueo neuroaxial. Opción D: la anestesia general implica abolición de la conciencia, ajena a una técnica neuroaxial. Opción E: la clase no contempla esa categoría dentro de la anestesia regional. Punto de enseñanza: Anestesia regional: neuroaxial (epidural e intradural) y troncular, como el bloqueo de los nervios digitales.",
+  "teaching_point": "Anestesia regional: neuroaxial (epidural e intradural) y troncular, como el bloqueo de los nervios digitales.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 35
+  },
+  "tags": [
+   "anestesia regional",
+   "neuroaxial",
+   "troncular"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M008",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "Respecto a los anestésicos locales y a la forma de minimizar el dolor de la punción, ¿cuál de las siguientes afirmaciones es correcta según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La lidocaína y la bupivacaína son ésteres, como la cocaína"
+   },
+   {
+    "id": "B",
+    "text": "La procaína es una amida y la mepivacaína un éster"
+   },
+   {
+    "id": "C",
+    "text": "El dolor de la punción se reduce empleando agujas de mayor calibre y más gruesas"
+   },
+   {
+    "id": "D",
+    "text": "Añadir bicarbonato aumenta el dolor de la infiltración, por lo que se evita"
+   },
+   {
+    "id": "E",
+    "text": "Mepivacaína, bupivacaína y lidocaína son amidas; aguja fina y bicarbonato alivian"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "Los anestésicos locales se dividen en dos grupos farmacológicos según su estructura química, y la clase añade dos medidas concretas, una sobre el material y otra sobre la preparación, para que la infiltración resulte menos dolorosa. Opción A: la lidocaína y la bupivacaína son amidas; los ésteres son la cocaína y la procaína. Opción B: invierte ambos grupos: la procaína es un éster y la mepivacaína una amida. Opción C: la clase recomienda aguja fina, no de mayor calibre. Opción D: el bicarbonato se emplea precisamente para minimizar el dolor de la infiltración. Opción E: es correcta; reproduce la clasificación y las dos medidas que recoge la clase. Punto de enseñanza: Anestésicos locales: ésteres (cocaína, procaína) y amidas (mepivacaína, bupivacaína, lidocaína); aguja fina y bicarbonato reducen el dolor de la punción.",
+  "teaching_point": "Anestésicos locales: ésteres (cocaína, procaína) y amidas (mepivacaína, bupivacaína, lidocaína); aguja fina y bicarbonato reducen el dolor de la punción.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 40
+  },
+  "tags": [
+   "anestesia local",
+   "ésteres",
+   "amidas"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M009",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Un paciente va a ser intervenido de una hernia inguinal y presenta abundante vello en la zona. Según la preparación del campo quirúrgico que describe la clase, ¿cómo debe procederse antes de colocar los campos estériles?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Rasurar con cuchilla la noche anterior y lavar con alcohol de 70 grados"
+   },
+   {
+    "id": "B",
+    "text": "Rasurar siempre con maquinilla eléctrica y lavar con clorhexidina"
+   },
+   {
+    "id": "C",
+    "text": "No eliminar el vello en ningún caso y lavar con povidona yodada"
+   },
+   {
+    "id": "D",
+    "text": "Depilar con cera y aplicar antiséptico una vez colocados los campos"
+   },
+   {
+    "id": "E",
+    "text": "Rasurar con maquinilla eléctrica y colocar los campos sin antiséptico previo"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La preparación del campo sigue tres pasos: la eliminación del vello, la antisepsia de la piel y la colocación de campos y sábanas estériles. Opción A: el rasurado con cuchilla la víspera y el alcohol no son la pauta que recoge la clase. Opción B: es correcta; la clase indica el rasurado con maquinillas eléctricas y el lavado con clorhexidina como antiséptico. Opción C: la clase sí contempla la eliminación del vello y señala la clorhexidina como antiséptico. Opción D: ni la depilación con cera ni la antisepsia posterior a los campos figuran en la clase. Opción E: omite el paso de lavado con antisépticos, que la clase sitúa antes de los campos. Punto de enseñanza: Preparación del campo: rasurado siempre con maquinilla eléctrica, lavado con clorhexidina y colocación de campos y sábanas estériles.",
+  "teaching_point": "Preparación del campo: rasurado siempre con maquinilla eléctrica, lavado con clorhexidina y colocación de campos y sábanas estériles.",
+  "guideline_ref": "Guía de profilaxis antibiótica quirúrgica, CDC 2017",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 48
+  },
+  "tags": [
+   "preparación del campo",
+   "clorhexidina",
+   "rasurado"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M010",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "En la fase de inducción de la anestesia general se administra un fármaco hipnótico por vía intravenosa. ¿Qué fármacos cita la clase como hipnóticos de inducción?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mepivacaína y bupivacaína"
+   },
+   {
+    "id": "B",
+    "text": "Lidocaína y procaína"
+   },
+   {
+    "id": "C",
+    "text": "Propofol y tiopental"
+   },
+   {
+    "id": "D",
+    "text": "Clorhexidina y povidona"
+   },
+   {
+    "id": "E",
+    "text": "Propofol y clorhexidina"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La inducción es la primera de las tres fases de la anestesia general y persigue alcanzar con rapidez la hipnosis, de modo que los fármacos empleados en ella no deben confundirse con los anestésicos locales ni con los antisépticos del campo. Opción A: son anestésicos locales del grupo de las amidas, no hipnóticos intravenosos. Opción B: corresponden a los anestésicos locales, amida y éster respectivamente. Opción C: es correcta; son los dos hipnóticos de inducción que menciona la clase. Opción D: son antisépticos para la preparación del campo quirúrgico, no fármacos anestésicos. Opción E: mezcla un hipnótico con un antiséptico, de modo que no puede ser la pareja correcta. Punto de enseñanza: La inducción de la anestesia general se realiza con hipnóticos intravenosos: propofol o tiopental.",
+  "teaching_point": "La inducción de la anestesia general se realiza con hipnóticos intravenosos: propofol o tiopental.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 26
+  },
+  "tags": [
+   "inducción",
+   "propofol",
+   "hipnóticos"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M011",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "intermedia",
+  "stem": "Al terminar una intervención el cirujano redacta la hoja quirúrgica. Según el esquema de ocho apartados que presenta la clase, ¿cuál de los siguientes conjuntos corresponde íntegramente a ese esquema?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Posición, acceso, hallazgos, técnica, monitorización, drenajes, cierre y analgesia"
+   },
+   {
+    "id": "B",
+    "text": "Anestesia, acceso, hallazgos, técnica, drenajes, contaje de compresas, cierre y dieta"
+   },
+   {
+    "id": "C",
+    "text": "Posición, acceso, técnica, drenajes, cierre, fisioterapia, dieta y muestras"
+   },
+   {
+    "id": "D",
+    "text": "Posición, acceso, hallazgos, técnica, drenajes, contaje, cierre y muestra a estudio"
+   },
+   {
+    "id": "E",
+    "text": "Posición, hallazgos, técnica, contaje de compresas, cierre, drenajes, sondas y alta"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La hoja quirúrgica recoge de forma ordenada todo lo sucedido en la intervención, desde la colocación del paciente hasta las muestras enviadas. Opción A: sustituye el contaje de compresas y las muestras por elementos que no figuran en el esquema. Opción B: incluye la anestesia y la dieta, ajenas al esquema de ocho apartados de la clase. Opción C: la fisioterapia y la dieta pertenecen al tratamiento en planta, no a la hoja quirúrgica. Opción D: es correcta; son los ocho apartados que enumera la clase. Opción E: sustituye el acceso y las muestras por las sondas y el alta, que no forman parte del esquema. Punto de enseñanza: La hoja quirúrgica recoge posición, acceso, hallazgos, técnica, drenajes, contaje de compresas, cierre y muestra enviada a anatomía patológica.",
+  "teaching_point": "La hoja quirúrgica recoge posición, acceso, hallazgos, técnica, drenajes, contaje de compresas, cierre y muestra enviada a anatomía patológica.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 56
+  },
+  "tags": [
+   "hoja quirúrgica",
+   "documentación",
+   "informe"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M012",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Se programa una resección anterior de recto que requiere acceso simultáneo abdominal y perineal, con el paciente en decúbito supino y las piernas elevadas y separadas en perneras. ¿Qué posición quirúrgica es y qué puntos de apoyo señala la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Litotomía, con apoyo en sacro, isquion, calcáneos, escápulas y occipucio"
+   },
+   {
+    "id": "B",
+    "text": "Decúbito supino, con apoyo exclusivo en occipucio, escápulas y sacro"
+   },
+   {
+    "id": "C",
+    "text": "Posición de navaja o Jack Knife, con apoyo en rodillas y tórax"
+   },
+   {
+    "id": "D",
+    "text": "Decúbito lateral, con apoyo en trocánter mayor y hombro"
+   },
+   {
+    "id": "E",
+    "text": "Trendelenburg forzado, con apoyo en hombros mediante topes rígidos"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase ilustra varias posiciones quirúrgicas y marca en cada una los puntos anatómicos sometidos a presión que deben protegerse. Opción A: es correcta; la diapositiva de litotomía marca esos puntos de apoyo, incluido el nervio cubital a la altura del olécranon. Opción B: el decúbito supino no incluye la elevación de las piernas en perneras que describe el caso. Opción C: la posición de navaja se realiza en decúbito prono, incompatible con el acceso abdominal descrito. Opción D: no corresponde a la posición descrita ni figura asociada a este tipo de acceso en la clase. Opción E: describe una inclinación de la mesa, no la posición con las piernas en perneras. Punto de enseñanza: Litotomía: decúbito supino con piernas en perneras; vigilar sacro, tuberosidades isquiáticas, calcáneos, escápulas, occipucio y nervio cubital.",
+  "teaching_point": "Litotomía: decúbito supino con piernas en perneras; vigilar sacro, tuberosidades isquiáticas, calcáneos, escápulas, occipucio y nervio cubital.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 58
+  },
+  "tags": [
+   "posición quirúrgica",
+   "litotomía",
+   "puntos de apoyo"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M013",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "En la planta de hospitalización se revisa el tratamiento del dolor de un paciente operado de una laparotomía. ¿Cuál de las siguientes afirmaciones sobre el dolor postoperatorio recoge la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "El dolor postoperatorio es útil porque avisa de las complicaciones"
+   },
+   {
+    "id": "B",
+    "text": "Conviene esperar a que el paciente lo refiera para no sobremedicarlo"
+   },
+   {
+    "id": "C",
+    "text": "La respuesta a los analgésicos es homogénea entre pacientes"
+   },
+   {
+    "id": "D",
+    "text": "La cirugía abdominal duele menos que la cirugía superficial"
+   },
+   {
+    "id": "E",
+    "text": "Limita la movilidad y la respiración; se trata antes de que aparezca"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase dedica una diapositiva a los principios del tratamiento del dolor postoperatorio, a su repercusión funcional y a la pauta con la que debe administrarse la analgesia en la planta de hospitalización. Opción A: la clase afirma de forma expresa que el dolor postoperatorio no es útil. Opción B: la clase recomienda justo lo contrario: administrar los analgésicos antes de que aparezca el dolor. Opción C: la clase destaca que existe una gran variabilidad individual. Opción D: las intervenciones abdominales, torácicas y traumatológicas son especialmente dolorosas. Opción E: es correcta; la clase subraya esa repercusión funcional y la pauta analgésica anticipada. Punto de enseñanza: El dolor postoperatorio no es útil, limita movilidad y respiración y tiene gran variabilidad individual: es preferible analgesia antes de que aparezca.",
+  "teaching_point": "El dolor postoperatorio no es útil, limita movilidad y respiración y tiene gran variabilidad individual: es preferible analgesia antes de que aparezca.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 66
+  },
+  "tags": [
+   "dolor postoperatorio",
+   "analgesia",
+   "planta"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M014",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Tras una colecistectomía, el paciente pasa a la unidad de recuperación postanestésica. La familia pregunta cuánto tiempo estará allí y qué se le hará. ¿Qué responde la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Permanecerá entre 6 y 12 horas, con los mismos medios que en la planta"
+   },
+   {
+    "id": "B",
+    "text": "Permanecerá un mínimo de 24 horas por protocolo de seguridad"
+   },
+   {
+    "id": "C",
+    "text": "Permanecerá hasta que se retiren los drenajes y la sonda vesical"
+   },
+   {
+    "id": "D",
+    "text": "Permanecerá entre 1 y 3 horas, con las mismas atenciones que en quirófano"
+   },
+   {
+    "id": "E",
+    "text": "Permanecerá hasta el día siguiente, cuando se reinicie la dieta oral"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La URPA es el destino inmediato del paciente tras la intervención, con objetivos y tiempos de estancia definidos. Opción A: ni el tiempo ni el nivel de atención se corresponden con lo que indica la clase. Opción B: la clase no fija una estancia mínima de 24 horas en la URPA. Opción C: la retirada de drenajes y sondas pertenece al tratamiento en planta, no a la URPA. Opción D: es correcta; la clase señala esa estancia habitual y que el paciente dispone de las mismas atenciones que en quirófano. Opción E: el reinicio de la dieta forma parte del tratamiento posterior en la planta de hospitalización. Punto de enseñanza: En la URPA el paciente tiene las mismas atenciones que en quirófano y permanece entre 1 y 3 horas, hasta recuperar todas sus funciones.",
+  "teaching_point": "En la URPA el paciente tiene las mismas atenciones que en quirófano y permanece entre 1 y 3 horas, hasta recuperar todas sus funciones.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 69
+  },
+  "tags": [
+   "URPA",
+   "postoperatorio inmediato",
+   "recuperación"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T34-M015",
+  "tema": 34,
+  "bloque": "proceso",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "extrema",
+  "stem": "La clase diferencia el equipo que utiliza todo el personal que entra en el quirófano del equipo estéril propiamente dicho. ¿Qué elementos integran el equipo estéril?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Pijama, gorro y calzas o calzado exclusivo"
+   },
+   {
+    "id": "B",
+    "text": "Bata y guantes"
+   },
+   {
+    "id": "C",
+    "text": "Mascarilla y gafas de protección"
+   },
+   {
+    "id": "D",
+    "text": "Gorro, mascarilla y bata"
+   },
+   {
+    "id": "E",
+    "text": "Calzas, guantes y gafas"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "No todo lo que se viste en quirófano es estéril: una parte es indumentaria de barrera para circular por el bloque y otra es específica del campo estéril. Opción A: corresponde al equipo general del personal de quirófano, no al equipo estéril. Opción B: es correcta; la clase define el equipo estéril como bata y guantes, frente al pijama, gorro, calzas, mascarilla y gafas del equipo general. Opción C: forman parte del equipo del personal de quirófano, destinado a la protección de barrera. Opción D: mezcla dos elementos del equipo general con uno del estéril. Opción E: solo los guantes pertenecen al equipo estéril; calzas y gafas corresponden al equipo general. Punto de enseñanza: Equipo del personal de quirófano: pijama, gorro, calzas o calzado exclusivo, mascarilla y gafas. Equipo estéril: bata y guantes.",
+  "teaching_point": "Equipo del personal de quirófano: pijama, gorro, calzas o calzado exclusivo, mascarilla y gafas. Equipo estéril: bata y guantes.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Bloque quirúrgico.pdf",
+   "pagina": 44
+  },
+  "tags": [
+   "asepsia",
+   "equipo estéril",
+   "personal de quirófano"
+  ],
+  "tiempo_objetivo_s": 45
+ }
+]

@@ -1,0 +1,677 @@
+[
+ {
+  "id": "T17-M001",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Las agresiones de otros seres vivos producen lesiones por cuatro mecanismos: trauma físico, toxicidad, reacciones inmunológicas y transmisión de enfermedades. Según la clase, ¿cuál es la principal causa de mortalidad por trauma biológico en nuestro medio?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Las reacciones inmunológicas, como la anafilaxia"
+   },
+   {
+    "id": "B",
+    "text": "La transmisión de la rabia"
+   },
+   {
+    "id": "C",
+    "text": "La toxicidad sistémica de los venenos de serpiente"
+   },
+   {
+    "id": "D",
+    "text": "La hemorragia por el trauma físico de la mordedura"
+   },
+   {
+    "id": "E",
+    "text": "La infección polimicrobiana de las mordeduras"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase resume que las agresiones al ser humano por otros seres vivos lesionan mediante el trauma físico de la mordedura o la picadura, el contacto con la saliva o la sustancia inyectada (toxicidad), las reacciones inmunológicas y la transmisión de enfermedades, y subraya que las reacciones inmunológicas son la principal causa de mortalidad en nuestro medio. Opción A: es correcta; por eso las reacciones alérgicas graves causan la mayor parte de las muertes por picaduras de himenópteros. Opción B: la rabia es mortal sin tratamiento, pero en España es excepcional. Opción C: las víboras españolas raramente producen toxicidad sistémica mortal. Opción D: el trauma físico rara vez causa la muerte en nuestro medio. Opción E: la infección es frecuente, pero no es la primera causa de mortalidad. Punto de enseñanza: En nuestro medio la principal causa de muerte por trauma biológico son las reacciones inmunológicas (anafilaxia).",
+  "teaching_point": "En nuestro medio la principal causa de muerte por trauma biológico son las reacciones inmunológicas (anafilaxia).",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 16
+  },
+  "tags": [
+   "trauma biológico",
+   "anafilaxia",
+   "mortalidad"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M002",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "En urgencias se atienden con frecuencia mordeduras de animales domésticos. Según la clase, ¿cuál es el perfil más característico de las mordeduras de perro, que son las más frecuentes?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Adultos y ancianos, con lesiones en miembros superiores"
+   },
+   {
+    "id": "B",
+    "text": "Agresiones entre adultos, con infección casi constante"
+   },
+   {
+    "id": "C",
+    "text": "Niños, con lesiones en miembros inferiores"
+   },
+   {
+    "id": "D",
+    "text": "Ancianos, con lesiones en la cara y el cuello"
+   },
+   {
+    "id": "E",
+    "text": "Adolescentes, con lesiones en el tronco"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La clase compara las mordeduras más frecuentes. Las de perro son las más frecuentes (80 %), afectan sobre todo a niños con lesiones en miembros inferiores, se infectan en el 5-25 % y dan síntomas en 24 horas. Las de gato son menos frecuentes, predominan en adultos y ancianos con lesiones en miembros superiores y se infectan en el 30-50 %, con síntomas en 12 horas. Las humanas son poco frecuentes, se producen en agresiones y se asocian a otras lesiones. Opción A: es el perfil de la mordedura de gato. Opción B: corresponde a la mordedura humana. Opción C: es correcta. Opción D: no es la localización típica descrita. Opción E: tampoco se recoge en la clase. Punto de enseñanza: Mordedura de perro: la más frecuente, en niños y en miembros inferiores; la de gato, en adultos y en miembros superiores, se infecta más.",
+  "teaching_point": "Mordedura de perro: la más frecuente, en niños y en miembros inferiores; la de gato, en adultos y en miembros superiores, se infecta más.",
+  "guideline_ref": "Stevens DL et al. Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by the IDSA (apartado de mordeduras). Clin Infect Dis. 2014",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 3
+  },
+  "tags": [
+   "mordedura de perro",
+   "epidemiología",
+   "niños"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M003",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "Trabajador de 40 años que, tras un accidente en una instalación nuclear, ingiere e inhala material radiactivo que pasa al interior de su organismo. Según la clase, ¿cómo se denomina este mecanismo lesivo?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Contaminación externa"
+   },
+   {
+    "id": "B",
+    "text": "Irradiación externa"
+   },
+   {
+    "id": "C",
+    "text": "Radiodermitis"
+   },
+   {
+    "id": "D",
+    "text": "Síndrome prodrómico"
+   },
+   {
+    "id": "E",
+    "text": "Incorporación"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase distingue tres mecanismos lesivos de las radiaciones ionizantes. En la contaminación el material radiactivo permanece en la superficie del organismo, en heridas o quemaduras. En la incorporación la sustancia radiactiva entra en el organismo por absorción intestinal o por inhalación; la piel sana puede permitir el paso de elementos muy solubles como el tritio. En la irradiación la fuente es exterior, habitualmente por partículas sin carga como neutrones o rayos X y gamma. Opción A: en la contaminación el material queda en la superficie. Opción B: en la irradiación la fuente es externa y no penetra el material. Opción C: la radiodermitis es una secuela fibrosa de la irradiación. Opción D: el síndrome prodrómico es una fase del síndrome agudo por radiación. Opción E: es correcta. Punto de enseñanza: Contaminación: material en la superficie; incorporación: material en el interior por ingesta o inhalación; irradiación: fuente externa.",
+  "teaching_point": "Contaminación: material en la superficie; incorporación: material en el interior por ingesta o inhalación; irradiación: fuente externa.",
+  "guideline_ref": "Radiation Emergency Medical Management (REMM), U.S. Department of Health and Human Services; Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 22
+  },
+  "tags": [
+   "radiaciones ionizantes",
+   "incorporación",
+   "mecanismo lesivo"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M004",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Tras una exposición accidental, la médula ósea y la mucosa intestinal se lesionan antes que otros tejidos. Según la clase, ¿de qué depende fundamentalmente la radiosensibilidad de un tejido frente a las radiaciones ionizantes?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Es inversamente proporcional a la tasa de proliferación celular"
+   },
+   {
+    "id": "B",
+    "text": "Directa con la proliferación e inversa con la diferenciación"
+   },
+   {
+    "id": "C",
+    "text": "Es directamente proporcional al grado de diferenciación celular"
+   },
+   {
+    "id": "D",
+    "text": "Depende solo del contenido de agua del tejido"
+   },
+   {
+    "id": "E",
+    "text": "Es idéntica en todas las estirpes celulares del organismo"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "Las radiaciones ionizantes dañan el ADN, el ARN mensajero y las proteínas sobre todo a través de los radicales libres formados al ionizar el agua celular. La clase define la radiosensibilidad como directamente relacionada con la tasa de proliferación celular, por ejemplo en la médula ósea y las mucosas del tubo digestivo, e inversamente relacionada con el grado de diferenciación morfológica y funcional; las estirpes más sensibles son las células epiteliales y endoteliales. Opción A: invierte la relación con la proliferación. Opción B: es correcta. Opción C: a más diferenciación, menos radiosensibilidad. Opción D: la ionización del agua es el mecanismo del daño, pero no define la radiosensibilidad. Opción E: la sensibilidad varía mucho entre estirpes. Punto de enseñanza: Radiosensibilidad: mayor cuanto más proliferan y menos diferenciadas están las células (médula ósea, mucosa digestiva).",
+  "teaching_point": "Radiosensibilidad: mayor cuanto más proliferan y menos diferenciadas están las células (médula ósea, mucosa digestiva).",
+  "guideline_ref": "Radiation Emergency Medical Management (REMM), U.S. Department of Health and Human Services; Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 21
+  },
+  "tags": [
+   "radiosensibilidad",
+   "proliferación celular",
+   "radiaciones ionizantes"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M005",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 58 años, diabético, con una mordedura profunda de su perro en el dorso de la mano, sin signos de infección a las 3 horas. Tras la limpieza y la revisión de la herida, ¿qué conducta antibiótica recoge la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No administrar antibiótico por no haber infección establecida"
+   },
+   {
+    "id": "B",
+    "text": "Cloxacilina oral durante 3 semanas"
+   },
+   {
+    "id": "C",
+    "text": "Ciprofloxacino en monoterapia durante 14 días"
+   },
+   {
+    "id": "D",
+    "text": "Profilaxis con amoxicilina-clavulánico durante 5-7 días"
+   },
+   {
+    "id": "E",
+    "text": "Esperar al cultivo de la herida antes de decidir"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La profilaxis antibiótica sistemática en las mordeduras es controvertida, pero está indicada siempre en pacientes con factores de riesgo, como diabetes, inmunosupresión o enfermedad oncológica, y en lesiones de riesgo: profundas con exposición ósea o tendinosa, con tejido desvitalizado, en manos, genitales o cuello, o que precisen reparación quirúrgica. La pauta es amoxicilina-clavulánico 5-7 días, o doxiciclina o ciprofloxacino con metronidazol en alérgicos. Opción A: la ausencia de infección no excluye la profilaxis cuando hay factores de riesgo. Opción B: la cloxacilina no cubre la flora polimicrobiana de la mordedura, y 3 semanas es una duración propia de la afectación ósea. Opción C: el ciprofloxacino solo se usa asociado a metronidazol en alérgicos. Opción D: es correcta; reúne dos criterios, diabetes y lesión en la mano. Opción E: el cultivo se toma ante infección establecida. Punto de enseñanza: Profilaxis tras mordedura si hay factores de riesgo o lesiones de riesgo (manos, profundas, desvitalizadas): amoxicilina-clavulánico 5-7 días.",
+  "teaching_point": "Profilaxis tras mordedura si hay factores de riesgo o lesiones de riesgo (manos, profundas, desvitalizadas): amoxicilina-clavulánico 5-7 días.",
+  "guideline_ref": "Stevens DL et al. Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by the IDSA (apartado de mordeduras). Clin Infect Dis. 2014",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 4
+  },
+  "tags": [
+   "mordedura",
+   "profilaxis antibiótica",
+   "amoxicilina-clavulánico"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M006",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 35 años mordida en la pierna por un zorro durante una excursión en un país endémico de rabia; el animal huye. Según la clase, ¿qué profilaxis antirrábica debe administrarse?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Solo vacuna antirrábica en dosis única"
+   },
+   {
+    "id": "B",
+    "text": "Inmunoglobulina antirrábica y cinco dosis de vacuna"
+   },
+   {
+    "id": "C",
+    "text": "Observación de la paciente durante 10 días"
+   },
+   {
+    "id": "D",
+    "text": "Solo inmunoglobulina antirrábica intramuscular"
+   },
+   {
+    "id": "E",
+    "text": "Ninguna, salvo que aparezcan síntomas de encefalitis"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "En países endémicos el animal silvestre (lobos, zorros, linces, murciélagos) se considera siempre rabioso. Se administra inmunoglobulina antirrábica humana una sola vez al comienzo, a 20 UI/kg, la mitad alrededor de la herida y la mitad por vía intramuscular, junto con la vacuna de células diploides humanas en cinco dosis: el día del contacto y a los 3, 7, 14 y 28 días. Opción A: una única dosis de vacuna es insuficiente. Opción B: es correcta. Opción C: la observación de 10 días se aplica al animal doméstico sano que puede vigilarse, no a la persona. Opción D: la inmunoglobulina sola no genera inmunidad activa. Opción E: sin tratamiento, la rabia evoluciona invariablemente a la muerte, por lo que no se espera a los síntomas. Punto de enseñanza: Mordedura por animal silvestre en zona endémica: se considera rabioso; inmunoglobulina (20 UI/kg) más cinco dosis de vacuna (días 0, 3, 7, 14 y 28).",
+  "teaching_point": "Mordedura por animal silvestre en zona endémica: se considera rabioso; inmunoglobulina (20 UI/kg) más cinco dosis de vacuna (días 0, 3, 7, 14 y 28).",
+  "guideline_ref": "WHO Expert Consultation on Rabies, third report. WHO Technical Report Series 1012 (2018); Protocolo de actuación frente a la rabia, Ministerio de Sanidad",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 7
+  },
+  "tags": [
+   "rabia",
+   "profilaxis postexposición",
+   "animal silvestre"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M007",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "Niño de 8 años mordido en la pierna por el perro doméstico de un vecino, que está sano y puede mantenerse bajo vigilancia veterinaria. Según la tabla de profilaxis antirrábica de la clase, ¿cuál es la actitud correcta respecto a la rabia?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Inmunoglobulina y vacuna inmediatas en todos los casos"
+   },
+   {
+    "id": "B",
+    "text": "Sacrificar al animal para estudiar el cerebro antes de decidir"
+   },
+   {
+    "id": "C",
+    "text": "Solo vacuna en cinco dosis sin inmunoglobulina"
+   },
+   {
+    "id": "D",
+    "text": "Inmunoglobulina perilesional sin vacuna"
+   },
+   {
+    "id": "E",
+    "text": "Ningún tratamiento, observando al animal 10 días"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "En la tabla de profilaxis antirrábica de la clase, el animal doméstico sano y bajo observación no requiere tratamiento en el humano expuesto; solo se inician la inmunoglobulina y la vacunación ante el primer signo de rabia en el animal agresor durante el periodo de observación de 10 días. Si el estado del animal doméstico es desconocido, se administran inmunoglobulina y vacuna, igual que con los silvestres. Opción A: la profilaxis inmediata se reserva para el animal silvestre o el doméstico de estado desconocido. Opción B: el sacrificio no forma parte de la actitud descrita cuando el animal puede observarse. Opción C: la vacuna sin inmunoglobulina no es la pauta de la tabla. Opción D: la inmunoglobulina sin vacuna tampoco. Opción E: es correcta. El cuidado de la herida y la valoración de la profilaxis antibiótica y antitetánica se hacen igualmente. Punto de enseñanza: Perro doméstico sano y observable: no profilaxis antirrábica; vigilar 10 días e iniciarla si aparece algún signo de rabia en el animal.",
+  "teaching_point": "Perro doméstico sano y observable: no profilaxis antirrábica; vigilar 10 días e iniciarla si aparece algún signo de rabia en el animal.",
+  "guideline_ref": "WHO Expert Consultation on Rabies, third report. WHO Technical Report Series 1012 (2018); Protocolo de actuación frente a la rabia, Ministerio de Sanidad",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 7
+  },
+  "tags": [
+   "rabia",
+   "animal doméstico",
+   "observación 10 días"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M008",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 45 años mordido en el tobillo por una serpiente en el campo. Presenta dos incisiones puntiformes de unos 2 mm separadas, edema progresivo, equimosis local, náuseas e hipotensión. Según la clase, ¿qué indicación está justificada?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Suero antiofídico y observación hospitalaria"
+   },
+   {
+    "id": "B",
+    "text": "Alta tras limpieza, ya que en España no hay serpientes venenosas"
+   },
+   {
+    "id": "C",
+    "text": "Torniquete arterial mantenido hasta la llegada al quirófano"
+   },
+   {
+    "id": "D",
+    "text": "Incisión amplia y succión de la herida con la boca"
+   },
+   {
+    "id": "E",
+    "text": "Solo antihistamínicos orales y control en atención primaria"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "Las víboras tienen dos colmillos acanalados por los que inyectan el veneno y dejan dos incisiones de unos 2 mm; su veneno es proteolítico (inflamación y necrosis), anticoagulante (hemorragia local), hemolítico y, excepcionalmente, neurotóxico. Las culebras dejan una mordedura en V con efecto neurotóxico local y efectos sistémicos muy raros. En el hospital se revisa y limpia la herida, se eleva la extremidad, se valoran las profilaxis antibiótica y antitetánica, se da soporte y se controlan coagulación y ECG; el suero antiofídico se indica en la mordedura demostrada de víbora o con sospecha y afectación sistémica, con observación por riesgo de anafilaxia. Opción A: es correcta. Opción B: hay especies venenosas en España. Opción C: la clase solo plantea un torniquete de banda ancha aflojado periódicamente y lejos del hospital. Opción D: no es lo indicado. Opción E: infravalora la afectación sistémica. Punto de enseñanza: Mordedura de víbora con afectación sistémica: suero antiofídico y observación hospitalaria por el riesgo de anafilaxia.",
+  "teaching_point": "Mordedura de víbora con afectación sistémica: suero antiofídico y observación hospitalaria por el riesgo de anafilaxia.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 11
+  },
+  "tags": [
+   "mordedura de serpiente",
+   "víbora",
+   "suero antiofídico"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M009",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 32 años que, a los pocos minutos de la picadura de una avispa en el brazo, presenta urticaria generalizada, disnea con sibilancias e hipotensión. Según la clase, ¿cuál es el tratamiento inmediato y qué se recomienda después?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Antihistamínicos tópicos y alta sin seguimiento"
+   },
+   {
+    "id": "B",
+    "text": "Hielo local y analgesia, sin otras medidas"
+   },
+   {
+    "id": "C",
+    "text": "Adrenalina y, tras la recuperación, desensibilización"
+   },
+   {
+    "id": "D",
+    "text": "Hemofiltración urgente por envenenamiento"
+   },
+   {
+    "id": "E",
+    "text": "Corticoides orales y extracción del aguijón como única medida"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "Las picaduras de himenópteros pueden causar manifestaciones locales, toxicidad sistémica por envenenamiento (letal con más de 500-1000 picaduras en el adulto), shock anafiláctico de aparición inmediata y reacciones de hipersensibilidad retardada a los 10-14 días. Las reacciones alérgicas graves causan la mayor parte de las muertes. Ante signos de anafilaxia el tratamiento es la adrenalina, y todos los sujetos con antecedentes de reacción grave a picaduras deben ser desensibilizados. Opción A: los antihistamínicos tópicos son tratamiento local de la reacción leve. Opción B: el hielo y la analgesia no tratan la anafilaxia. Opción C: es correcta. Opción D: el soporte vital con hemofiltrado se reserva para el envenenamiento sistémico por picaduras masivas, no para una sola picadura. Opción E: los corticoides no sustituyen a la adrenalina. Punto de enseñanza: Anafilaxia por picadura de himenóptero: adrenalina inmediata y, después, desensibilización de todo paciente con reacción grave.",
+  "teaching_point": "Anafilaxia por picadura de himenóptero: adrenalina inmediata y, después, desensibilización de todo paciente con reacción grave.",
+  "guideline_ref": "Guía GALAXIA de actuación en anafilaxia (SEAIC)",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 12
+  },
+  "tags": [
+   "himenópteros",
+   "anafilaxia",
+   "adrenalina"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M010",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "Tras un accidente en una central nuclear con liberación de yodo radiactivo, se plantea qué medida ha demostrado eficacia para prevenir su fijación en el tiroides de la población expuesta. Según la clase, ¿cuál es?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Lavado gástrico seriado"
+   },
+   {
+    "id": "B",
+    "text": "Laxantes osmóticos"
+   },
+   {
+    "id": "C",
+    "text": "Quelación con EDTA intravenoso"
+   },
+   {
+    "id": "D",
+    "text": "Solución de Lugol por vía oral"
+   },
+   {
+    "id": "E",
+    "text": "Rasurado del pelo y lavado nasal"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La incorporación de material radiactivo es más difícil de tratar que la contaminación superficial. El lavado gástrico y los laxantes suelen ser poco eficaces, porque la mucosa intestinal absorbe los radioisótopos a la misma velocidad que los elementos no radiactivos. En cambio, la profilaxis de la fijación del yodo radiactivo con solución de Lugol ha demostrado ser eficaz: aporta gran cantidad de yodo no radiactivo al tiroides e impide por competencia la captación del radiactivo. Opción A: el lavado gástrico tiene eficacia escasa. Opción B: los laxantes también. Opción C: el EDTA se cita como quelante ocasional en la descontaminación externa con agua y jabón, no como protector tiroideo. Opción D: es correcta. Opción E: el rasurado y el lavado nasal forman parte de la descontaminación externa. Punto de enseñanza: Contra la incorporación de yodo radiactivo, la solución de Lugol bloquea por competencia su captación tiroidea.",
+  "teaching_point": "Contra la incorporación de yodo radiactivo, la solución de Lugol bloquea por competencia su captación tiroidea.",
+  "guideline_ref": "Radiation Emergency Medical Management (REMM), U.S. Department of Health and Human Services; Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 31
+  },
+  "tags": [
+   "yodo radiactivo",
+   "solución de Lugol",
+   "incorporación"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M011",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En el cuadro hematopoyético del síndrome agudo por radiación, las distintas series sanguíneas descienden a ritmos diferentes. Según la clase, ¿cuál es el orden de descenso?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Linfocitos primero, después neutrófilos y por último plaquetas"
+   },
+   {
+    "id": "B",
+    "text": "Plaquetas primero, después neutrófilos y por último linfocitos"
+   },
+   {
+    "id": "C",
+    "text": "Neutrófilos primero, después linfocitos y por último plaquetas"
+   },
+   {
+    "id": "D",
+    "text": "Hematíes primero, después plaquetas y por último linfocitos"
+   },
+   {
+    "id": "E",
+    "text": "Las tres series descienden a la vez a las 12 horas"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "El cuadro hematopoyético es la clínica principal con exposiciones de 2-10 Gy y aparece tras una latencia de unas tres semanas, con pancitopenia que causa úlceras orales, petequias, hemorragias e infecciones. Los linfocitos sufren picnosis y apoptosis y comienzan a descender entre las 12 horas y los 2 días, a una velocidad relacionada con la intensidad de la exposición; los neutrófilos descienden más lentamente, con un máximo a las 3 semanas, y un recuento indetectable a los 4-5 días indica muy mal pronóstico; las plaquetas son las últimas en descender y en recuperarse. Opción A: es correcta. Opción B: invierte la secuencia. Opción C: los neutrófilos descienden después que los linfocitos. Opción D: la clase no describe los hematíes como la primera serie afectada. Opción E: los ritmos son distintos. Punto de enseñanza: Tras la irradiación caen primero los linfocitos (12 horas a 2 días), después los neutrófilos y por último las plaquetas.",
+  "teaching_point": "Tras la irradiación caen primero los linfocitos (12 horas a 2 días), después los neutrófilos y por último las plaquetas.",
+  "guideline_ref": "Radiation Emergency Medical Management (REMM), U.S. Department of Health and Human Services; Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 25
+  },
+  "tags": [
+   "síndrome agudo por radiación",
+   "linfopenia",
+   "cuadro hematopoyético"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M012",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 30 años expuesto a radiación en un accidente industrial, que llega con una fractura abierta de fémur con hemorragia activa e hipotensión. Aún no se ha completado la descontaminación. Según la clase, ¿qué debe priorizarse?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Completar la descontaminación antes de cualquier otra medida"
+   },
+   {
+    "id": "B",
+    "text": "Estimar la dosis recibida con el recuento de linfocitos"
+   },
+   {
+    "id": "C",
+    "text": "Administrar solución de Lugol en primer lugar"
+   },
+   {
+    "id": "D",
+    "text": "Solicitar estudio de histocompatibilidad para trasplante de médula"
+   },
+   {
+    "id": "E",
+    "text": "Tratar de inmediato la hemorragia que amenaza la vida"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "En el manejo inicial del síndrome agudo por radiación hay que evaluar el tipo de radiación, la dosis y si existe contaminación o riesgo de incorporación, pero cualquier condición que amenace la vida de forma aguda, como traumatismos, quemaduras o heridas, debe tratarse de forma prioritaria por los medios habituales. Las prioridades resumidas en la clase son triaje si hay múltiples víctimas, descontaminación, tratamiento de las lesiones con riesgo vital inminente y soporte con monitorización. Opción A: la descontaminación no debe retrasar el control de una hemorragia exanguinante. Opción B: el recuento de linfocitos ayuda a estimar la dosis, pero no es urgente frente al shock. Opción C: el Lugol solo previene la fijación tiroidea del yodo radiactivo. Opción D: la histocompatibilidad se estudia en el hospital si la dosis supera 2 Gy. Opción E: es correcta. Punto de enseñanza: En el irradiado, lo que amenaza la vida de forma inmediata (hemorragia, quemaduras, traumatismos) se trata primero por los medios habituales.",
+  "teaching_point": "En el irradiado, lo que amenaza la vida de forma inmediata (hemorragia, quemaduras, traumatismos) se trata primero por los medios habituales.",
+  "guideline_ref": "Radiation Emergency Medical Management (REMM), U.S. Department of Health and Human Services; Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 30
+  },
+  "tags": [
+   "síndrome agudo por radiación",
+   "prioridades",
+   "politraumatizado"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M013",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "complicacion",
+  "difficulty": "extrema",
+  "stem": "Trabajador de 50 años irradiado en un accidente que, tras un cuadro prodrómico precoz, permanece casi asintomático y a los 4-5 días desarrolla vómitos, diarrea profusa y hemorragia digestiva. Según la clase, ¿qué indica esta evolución?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Exposición inferior a 2 Gy con buen pronóstico"
+   },
+   {
+    "id": "B",
+    "text": "Exposición de 2-6 Gy que no precisará trasplante"
+   },
+   {
+    "id": "C",
+    "text": "Irradiación de 10 Gy o más, con muy mal pronóstico"
+   },
+   {
+    "id": "D",
+    "text": "Cuadro cerebral con muerte en uno o dos días"
+   },
+   {
+    "id": "E",
+    "text": "Reacción de hipersensibilidad retardada"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "Las exposiciones de 5-15 Gy producen un cuadro prodrómico más precoz y, tras varios días casi libres de síntomas, un síndrome gastrointestinal con vómitos, diarrea y enteritis muy grave por denudación del epitelio intestinal, con úlceras, hemorragias, pérdidas masivas de líquido y proteínas e infecciones. La clase precisa que la aparición del síndrome gastrointestinal tras una latencia de 4-5 días es de muy mal pronóstico, porque significa una irradiación de 10 Gy o más; la muerte suele ser la regla y los supervivientes precisarán trasplante de médula ósea. Opción A: con menos de 2 Gy basta observación 1-2 semanas. Opción B: con 2-6 Gy predomina el cuadro hematopoyético. Opción C: es correcta. Opción D: el cuadro cerebral aparece con más de 20-30 Gy y mata en uno o dos días. Opción E: la hipersensibilidad retardada se describe tras picaduras de himenópteros. Punto de enseñanza: Síndrome gastrointestinal tras 4-5 días de latencia: irradiación de 10 Gy o más y muy mal pronóstico.",
+  "teaching_point": "Síndrome gastrointestinal tras 4-5 días de latencia: irradiación de 10 Gy o más y muy mal pronóstico.",
+  "guideline_ref": "Radiation Emergency Medical Management (REMM), U.S. Department of Health and Human Services; Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 32
+  },
+  "tags": [
+   "síndrome gastrointestinal",
+   "síndrome agudo por radiación",
+   "pronóstico"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M014",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "extrema",
+  "stem": "En un incidente con múltiples víctimas por radiación, un paciente sin lesiones traumáticas presenta en la primera hora vómitos intensos, diarrea, fiebre y postración, compatibles con una dosis superior a 10 Gy. Según los criterios de triaje de la clase, ¿qué actitud corresponde?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Transporte prioritario al hospital para trasplante de médula urgente"
+   },
+   {
+    "id": "B",
+    "text": "Transporte prioritario a cirugía para resección intestinal"
+   },
+   {
+    "id": "C",
+    "text": "Alta tras descontaminación por remisión esperable en 1-2 días"
+   },
+   {
+    "id": "D",
+    "text": "Descontaminación y alivio sintomático, sin prioridad de transporte"
+   },
+   {
+    "id": "E",
+    "text": "Observación domiciliaria con recuento diario de linfocitos"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "En el triaje de un incidente con múltiples víctimas, los afectados por dosis elevadas, de más de 10 Gy, muestran el síndrome prodrómico en las primeras horas. La clase indica evacuarlos a la zona de descontaminación y aplicar medidas de alivio sintomático, como sedantes, analgésicos y líquidos, pero no son de transporte prioritario, porque su posibilidad de supervivencia es prácticamente nula. Opción A: el trasplante de médula se plantea en supervivientes y no justifica priorizar a quien tiene una supervivencia casi nula. Opción B: la resección intestinal no forma parte del manejo. Opción C: la remisión espontánea en uno o dos días solo ocurre con exposiciones bajas. Opción D: es correcta. Opción E: una exposición tan alta no se maneja en domicilio. Punto de enseñanza: Triaje radiológico: el prodrómico en las primeras horas indica más de 10 Gy; descontaminar y aliviar síntomas, sin prioridad de transporte.",
+  "teaching_point": "Triaje radiológico: el prodrómico en las primeras horas indica más de 10 Gy; descontaminar y aliviar síntomas, sin prioridad de transporte.",
+  "guideline_ref": "Radiation Emergency Medical Management (REMM), U.S. Department of Health and Human Services; Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 30
+  },
+  "tags": [
+   "triaje",
+   "múltiples víctimas",
+   "síndrome prodrómico"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T17-M015",
+  "tema": 17,
+  "bloque": "agentes_fisicos",
+  "formato": "test",
+  "categoria": "imagen_ap",
+  "difficulty": "extrema",
+  "stem": "En la necropsia de un paciente fallecido por una encefalitis tras la mordedura de un murciélago se observan inclusiones citoplasmáticas eosinófilas en neuronas. Según la clase, ¿qué hallazgo es característico y dónde se localiza?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cuerpos de Lewy en la sustancia negra"
+   },
+   {
+    "id": "B",
+    "text": "Cuerpos de Negri en el asta de Amón"
+   },
+   {
+    "id": "C",
+    "text": "Ovillos neurofibrilares en la corteza entorrinal"
+   },
+   {
+    "id": "D",
+    "text": "Inclusiones de Cowdry en los núcleos de la corteza temporal"
+   },
+   {
+    "id": "E",
+    "text": "Cuerpos de Hirano en las células de Purkinje del cerebelo"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La rabia es una encefalitis causada por un virus de la familia Rhabdoviridae, transmitida por la saliva de animales infectados; el virus persiste días en el punto de inoculación y progresa de forma pasiva por las estructuras nerviosas. Cursa con fase prodrómica (fiebre, malestar y disfagia por contracciones dolorosas de los músculos deglutores), fase de excitación aguda y fase paralítica, y sin tratamiento es invariablemente mortal. En la necropsia se descubren los cuerpos de inclusión de Negri en el citoplasma de las células piramidales del asta de Amón. Opción A: los cuerpos de Lewy son propios de la enfermedad de Parkinson. Opción B: es correcta. Opción C: los ovillos neurofibrilares son característicos de la enfermedad de Alzheimer. Opción D: las inclusiones de Cowdry son nucleares y típicas de la encefalitis herpética. Opción E: los cuerpos de Hirano no se relacionan con la rabia. Punto de enseñanza: Rabia: cuerpos de inclusión de Negri en el citoplasma de las células piramidales del asta de Amón.",
+  "teaching_point": "Rabia: cuerpos de inclusión de Negri en el citoplasma de las células piramidales del asta de Amón.",
+  "guideline_ref": "WHO Expert Consultation on Rabies, third report. WHO Technical Report Series 1012 (2018); Protocolo de actuación frente a la rabia, Ministerio de Sanidad",
+  "fuente_clase": {
+   "archivo": "27 OCTB TRAUMA BG y RX IONIZANTES - copia.pdf",
+   "pagina": 6
+  },
+  "tags": [
+   "rabia",
+   "cuerpos de Negri",
+   "anatomía patológica"
+  ],
+  "tiempo_objetivo_s": 45
+ }
+]

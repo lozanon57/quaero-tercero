@@ -1,0 +1,677 @@
+[
+ {
+  "id": "T03-M001",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "En el circuito del material quirúrgico reutilizable se suceden limpieza, desinfección y esterilización. ¿Qué diferencia esencial establece la clase entre la desinfección y la esterilización?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La desinfección se aplica a tejidos vivos y la esterilización a objetos inanimados"
+   },
+   {
+    "id": "B",
+    "text": "La desinfección usa métodos físicos y la esterilización solo métodos químicos"
+   },
+   {
+    "id": "C",
+    "text": "La desinfección elimina la materia orgánica y la esterilización, los patógenos"
+   },
+   {
+    "id": "D",
+    "text": "La esterilización destruye también las esporas, que la desinfección no elimina"
+   },
+   {
+    "id": "E",
+    "text": "La esterilización solo destruye bacterias y la desinfección, también virus y hongos"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La clase define tres procesos escalonados: la limpieza elimina físicamente la materia orgánica, la desinfección destruye los patógenos salvo las formas de resistencia y la esterilización destruye toda forma de vida microbiana. Opción A: la desinfección se realiza sobre objetos inanimados, no sobre tejidos vivos; lo que se aplica a tejidos vivos es la antisepsia. Opción B: ambos procesos pueden realizarse por métodos físicos o químicos según la clase. Opción C: la eliminación física de la materia orgánica es la limpieza, el primer paso, no la desinfección. Opción D: es correcta; la esterilización destruye todas las formas de vida microbiana, incluidas las esporas, mientras que la desinfección no elimina las formas de resistencia. Opción E: invierte el alcance: la esterilización es el proceso más completo y elimina toda forma de vida microbiana. Punto de enseñanza: Desinfección: patógenos excepto esporas, sobre objetos inanimados; esterilización: toda forma microbiana, incluidas las esporas.",
+  "teaching_point": "Desinfección: patógenos excepto esporas, sobre objetos inanimados; esterilización: toda forma microbiana, incluidas las esporas.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 35
+  },
+  "tags": [
+   "esterilización",
+   "desinfección",
+   "esporas"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M002",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Antes de suturar una herida en urgencias, la enfermera aplica clorhexidina sobre la piel que rodea la lesión del paciente. Según las definiciones de la clase, ¿qué es un antiséptico?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Una sustancia germicida de baja toxicidad aplicable sobre la piel y tejidos vivos"
+   },
+   {
+    "id": "B",
+    "text": "Un producto tóxico que se usa sobre superficies inanimadas e instrumental"
+   },
+   {
+    "id": "C",
+    "text": "Un procedimiento físico que destruye todas las formas microbianas, incluidas las esporas"
+   },
+   {
+    "id": "D",
+    "text": "Un detergente que arrastra la suciedad grasa que el agua no puede eliminar"
+   },
+   {
+    "id": "E",
+    "text": "Una técnica basada en el uso de instrumental y guantes estériles"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase distingue la antisepsia, que actúa sobre tejidos vivos con sustancias químicas, de la desinfección de objetos, la esterilización y la asepsia como técnica estéril. Opción A: es correcta; el antiséptico es una sustancia germicida de baja toxicidad aplicable sobre piel y tejidos vivos, con acción biocida o biostática, como yodados, clorhexidina o alcohol. Opción B: describe un desinfectante, más tóxico y reservado a objetos inanimados, superficies y ambiente. Opción C: describe la esterilización, que no puede aplicarse sobre tejidos vivos. Opción D: describe el detergente, agente básico de la limpieza. Opción E: describe la asepsia: técnica y material estériles para reducir el riesgo de contaminación. Punto de enseñanza: Antiséptico: germicida de baja toxicidad para piel y tejidos vivos; desinfectante: tóxico, solo para objetos inanimados.",
+  "teaching_point": "Antiséptico: germicida de baja toxicidad para piel y tejidos vivos; desinfectante: tóxico, solo para objetos inanimados.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 28
+  },
+  "tags": [
+   "antisepsia",
+   "asepsia",
+   "antisépticos"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M003",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "En el experimento de Friedrich se contaminaban con tierra heridas en el muslo de ratas y en algunas se extirpaba el tejido contaminado a 2 mm de la lesión. ¿Qué demostró sobre el momento de la escisión?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Que la escisión salvaba a las ratas fuera cual fuera el tiempo transcurrido"
+   },
+   {
+    "id": "B",
+    "text": "Que la escisión solo era eficaz si se asociaba a un antibiótico"
+   },
+   {
+    "id": "C",
+    "text": "Que sobrevivían las operadas en las primeras seis horas y no las operadas después"
+   },
+   {
+    "id": "D",
+    "text": "Que sobrevivían las ratas operadas dentro de las primeras 24 horas tras la contaminación"
+   },
+   {
+    "id": "E",
+    "text": "Que la escisión empeoraba la evolución respecto a no hacer nada"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "El experimento de Friedrich es la base del concepto de intervalo libre: durante unas horas los gérmenes contaminan la herida pero aún no la han infectado, y pueden extirparse con los tejidos contundidos. Opción A: las ratas operadas pasadas las seis horas morían en su mayoría, como las no intervenidas. Opción B: el experimento no incluía antibióticos; demostró el valor de la escisión precoz por sí sola. Opción C: es correcta; las ratas en las que se escindía el tejido contaminado en las seis primeras horas seguían viviendo, y las operadas después morían en su mayoría. Opción D: el plazo de 24 horas o más se aplica en la clínica a heridas muy vascularizadas como cara o cuero cabelludo, no al experimento. Opción E: la escisión precoz salvaba a las ratas; no hacer nada causaba la muerte por infección grave. Punto de enseñanza: Friedrich: escisión del tejido contaminado en las primeras 6 horas (intervalo libre) evita la infección; pasado ese plazo la herida ya está infectada.",
+  "teaching_point": "Friedrich: escisión del tejido contaminado en las primeras 6 horas (intervalo libre) evita la infección; pasado ese plazo la herida ya está infectada.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 8
+  },
+  "tags": [
+   "Friedrich",
+   "intervalo libre",
+   "escisión"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M004",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "basica",
+  "stem": "Un varón de 40 años sin alergias acude con una herida sucia con restos de tierra en la pierna. Tras la cura se decide pautar antibioterapia empírica. ¿Qué antibiótico recomienda la clase en este contexto?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cefazolina en dosis única preoperatoria"
+   },
+   {
+    "id": "B",
+    "text": "Vancomicina intravenosa durante siete días"
+   },
+   {
+    "id": "C",
+    "text": "Doxiciclina asociada a clindamicina como primera elección"
+   },
+   {
+    "id": "D",
+    "text": "Ningún antibiótico, porque la limpieza es suficiente"
+   },
+   {
+    "id": "E",
+    "text": "Amoxicilina con ácido clavulánico"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La clase indica antibiótico en heridas sucias, contaminadas, con cuerpos extraños, mordeduras o de más de seis horas de evolución, y especifica la pauta empírica de elección y su alternativa. Opción A: la cefazolina no es la pauta que propone la clase para las heridas sucias traumáticas. Opción B: la vancomicina no figura en la clase y no es la elección empírica en una herida sucia. Opción C: doxiciclina más clindamicina (o quinolonas) es la alternativa para alérgicos, no la primera elección en un paciente sin alergias. Opción D: en las heridas limpias y recientes no se usan antibióticos de entrada, pero esta herida es sucia y sí lo requiere. Opción E: es correcta; en las heridas sucias se usa de forma empírica amoxicilina con ácido clavulánico, con posible primera dosis intravenosa y paso a vía oral. Punto de enseñanza: Herida sucia: amoxicilina-clavulánico empírico (alergia: doxiciclina + clindamicina o quinolonas); herida limpia reciente: sin antibiótico.",
+  "teaching_point": "Herida sucia: amoxicilina-clavulánico empírico (alergia: doxiciclina + clindamicina o quinolonas); herida limpia reciente: sin antibiótico.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 20
+  },
+  "tags": [
+   "antibiótico",
+   "herida sucia",
+   "profilaxis"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M005",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Una mujer de 52 años acude 10 horas después de golpearse la cabeza con un armario. Presenta una herida de 4 cm en el cuero cabelludo, sin signos de infección. ¿Cuál es la actitud más adecuada según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dejarla abierta para cierre por segunda intención, porque han pasado más de seis horas"
+   },
+   {
+    "id": "B",
+    "text": "Limpiar, escindir los bordes y suturar, porque en esta región el plazo libre se alarga"
+   },
+   {
+    "id": "C",
+    "text": "Considerarla infectada y no suturarla en ningún caso"
+   },
+   {
+    "id": "D",
+    "text": "Aplicar solo un apósito compresivo sin explorar la herida"
+   },
+   {
+    "id": "E",
+    "text": "Esperar 48 horas de antibiótico antes de decidir el cierre"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "El plazo de seis horas del intervalo libre no es exacto: la clase señala regiones en las que se alarga y heridas en las que se acorta. Opción A: aplica la regla general de las seis horas sin tener en cuenta la excepción de las regiones muy vascularizadas. Opción B: es correcta; en el cuero cabelludo y la cara, muy vascularizados, el plazo libre se prolonga hasta 24 horas o más, y cabe la escisión con sutura primaria. Opción C: el acortamiento del plazo que obliga a no suturar se aplica a las heridas graves por mordedura, no a esta. Opción D: toda herida requiere exploración minuciosa de su totalidad y de los planos profundos antes de decidir el tratamiento. Opción E: la clase no propone diferir el cierre tras antibiótico en una herida limpia de una zona muy vascularizada. Punto de enseñanza: En cara y cuero cabelludo el intervalo libre se prolonga hasta 24 horas o más; en las mordeduras graves se acorta.",
+  "teaching_point": "En cara y cuero cabelludo el intervalo libre se prolonga hasta 24 horas o más; en las mordeduras graves se acorta.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 11
+  },
+  "tags": [
+   "intervalo libre",
+   "cuero cabelludo",
+   "sutura primaria"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M006",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Un varón de 30 años acude a urgencias tres horas después de que un perro le mordiera con fuerza en el antebrazo, con una herida profunda y anfractuosa. ¿Cuál es la actitud correcta según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Considerarla infectada pese a las pocas horas, no suturarla y pautar antibiótico"
+   },
+   {
+    "id": "B",
+    "text": "Suturarla de forma primaria, porque aún se encuentra dentro de las seis horas"
+   },
+   {
+    "id": "C",
+    "text": "Suturarla sin antibiótico tras lavado con agua oxigenada abundante"
+   },
+   {
+    "id": "D",
+    "text": "Escindir los bordes y cerrar, ya que el plazo libre se prolonga a 24 horas"
+   },
+   {
+    "id": "E",
+    "text": "Cerrarla con adhesivo cutáneo y revisar a la semana"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La mordedura es la gran excepción al intervalo libre de seis horas: la carga bacteriana y el mecanismo hacen que se comporte como una herida infectada desde el principio. Opción A: es correcta; las heridas graves por mordedura pueden considerarse infectadas ya antes de las seis horas y no deben suturarse, y las mordeduras son indicación de antibiótico. Opción B: aplica el plazo de seis horas, que precisamente no protege a las mordeduras graves. Opción C: no se debe suturar, la mordedura sí requiere antibiótico y la clase desaconseja el agua oxigenada. Opción D: la prolongación a 24 horas se aplica a regiones muy vascularizadas como cara y cuero cabelludo, no a las mordeduras. Opción E: cerrar la herida, aunque sea con adhesivo, contradice la indicación de no suturar las mordeduras graves. Punto de enseñanza: Mordedura grave: se considera infectada aunque tenga menos de 6 horas; no se sutura y se indica antibiótico.",
+  "teaching_point": "Mordedura grave: se considera infectada aunque tenga menos de 6 horas; no se sutura y se indica antibiótico.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 11
+  },
+  "tags": [
+   "mordedura",
+   "intervalo libre",
+   "antibiótico"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M007",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Un varón de 25 años se corta con un cuchillo en el pulpejo del segundo dedo de la mano. Se va a suturar con anestesia local troncular. ¿Qué elección es la adecuada según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mepivacaína con adrenalina, para reducir el sangrado del campo"
+   },
+   {
+    "id": "B",
+    "text": "Bupivacaína con adrenalina, para prolongar la anestesia"
+   },
+   {
+    "id": "C",
+    "text": "Procaína con adrenalina, para aumentar la dosis máxima"
+   },
+   {
+    "id": "D",
+    "text": "Cualquier anestésico con adrenalina, inyectado sin esperar su efecto"
+   },
+   {
+    "id": "E",
+    "text": "Mepivacaína sin vasoconstrictor, por tratarse de una parte acra"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "El vasoconstrictor añadido al anestésico local tiene ventajas, pero la clase marca contraindicaciones claras en las que su efecto isquémico es peligroso. Opción A: la adrenalina reduce el sangrado, pero está contraindicada en partes acras como los dedos. Opción B: prolongar la anestesia no justifica añadir adrenalina en un dedo; además, la bupivacaína ya es de acción prolongada. Opción C: aumentar la dosis máxima es una ventaja de la adrenalina que no compensa el riesgo isquémico en un dedo. Opción D: añade la contraindicación y además ignora el consejo de la clase de «dejar trabajar al fármaco». Opción E: es correcta; en partes acras como los dedos no se usa adrenalina, así que se emplea el anestésico sin vasoconstrictor. Punto de enseñanza: Adrenalina con anestésico local: reduce sangrado y permite más dosis, pero no en partes acras ni en cardiopatía isquémica.",
+  "teaching_point": "Adrenalina con anestésico local: reduce sangrado y permite más dosis, pero no en partes acras ni en cardiopatía isquémica.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 24
+  },
+  "tags": [
+   "anestesia local",
+   "adrenalina",
+   "partes acras"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M008",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Un agricultor de 60 años acude 14 horas después de cortarse con una hoz en la pierna. La herida tiene restos de tierra, sin infección clínica en superficie aún. Siguiendo el esquema clásico de la clase sobre la actitud según el horario, ¿qué se debe hacer?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Maniobra de Friedrich y sutura primaria inmediata sin antibiótico"
+   },
+   {
+    "id": "B",
+    "text": "Sutura primaria inmediata y control en 24 horas"
+   },
+   {
+    "id": "C",
+    "text": "Cierre con apósito compresivo y antibiótico tópico sobre la herida"
+   },
+   {
+    "id": "D",
+    "text": "Dejarla abierta para cierre por segunda intención y pautar antibiótico"
+   },
+   {
+    "id": "E",
+    "text": "Amputar el segmento afectado por el riesgo de gangrena gaseosa y tétanos"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La actitud clásica del cirujano depende de si recibe la herida antes o después de las seis horas: antes está contaminada y se puede escindir y suturar; después se considera infectada. Opción A: la maniobra de Friedrich con sutura corresponde a heridas de menos de seis horas. Opción B: cerrar una herida considerada infectada favorece la infección cerrada; no es la actitud de la clase. Opción C: un apósito compresivo con antibiótico tópico no es la pauta para una herida infectada con cuerpos extraños. Opción D: es correcta; pasadas las seis horas la herida se considera infectada, se deja abierta para que cicatrice por segunda intención y se administra antibiótico. Opción E: la amputación no es una medida del tratamiento de las heridas que plantea la clase en este contexto. Punto de enseñanza: Antes de 6 horas (contaminada): Friedrich, sutura y primera intención; después (infectada): herida abierta, segunda intención y antibiótico.",
+  "teaching_point": "Antes de 6 horas (contaminada): Friedrich, sutura y primera intención; después (infectada): herida abierta, segunda intención y antibiótico.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 10
+  },
+  "tags": [
+   "herida infectada",
+   "segunda intención",
+   "intervalo libre"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M009",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Una mujer de 63 años operada de una hernia inguinal presenta al quinto día postoperatorio dolor, enrojecimiento y exudado en la herida, que está suturada. ¿Cuál es la conducta indicada según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mantener la sutura y añadir un antiséptico tópico"
+   },
+   {
+    "id": "B",
+    "text": "Pautar antibiótico empírico sin abrir la herida"
+   },
+   {
+    "id": "C",
+    "text": "Retirar suturas, drenar, cultivar y desbridar con cierre diferido"
+   },
+   {
+    "id": "D",
+    "text": "Reintervenir para recolocar la malla y volver a cerrar la herida"
+   },
+   {
+    "id": "E",
+    "text": "Aplicar frío local y observar la evolución otras 72 horas"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La infección de la herida aparece típicamente a partir del cuarto día, con dolor, enrojecimiento y exudado, y su tratamiento es ante todo local y quirúrgico. Opción A: mantener la herida cerrada sobre una colección infectada no la resuelve; hay que abrirla y drenar. Opción B: la antibioterapia se individualiza tras cultivos y no sustituye a la apertura y el drenaje. Opción C: es correcta; la clase indica retirar las suturas y drenar, desbridar con cierre diferido, tomar cultivos y ajustar una antibioterapia individualizada. Opción D: nada en el cuadro indica afectación de la malla; la clase no plantea la reintervención como primer paso. Opción E: esperar con frío local retrasa el drenaje que la clase propone ante la tríada de dolor, enrojecimiento y exudado. Punto de enseñanza: Infección de herida (a partir del 4.º día): retirar suturas, drenar, cultivar, desbridar con cierre diferido y antibiótico individualizado.",
+  "teaching_point": "Infección de herida (a partir del 4.º día): retirar suturas, drenar, cultivar, desbridar con cierre diferido y antibiótico individualizado.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 6
+  },
+  "tags": [
+   "infección de herida",
+   "drenaje",
+   "cultivos"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M010",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En la sala de curas se pretende desinfectar unas pinzas reutilizables que no pueden esterilizarse en autoclave. Según la clase, ¿qué producto y qué condición previa son los adecuados?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Clorhexidina, aplicada directamente sobre el instrumental manchado"
+   },
+   {
+    "id": "B",
+    "text": "Glutaraldehído, tras limpiar antes la materia orgánica del instrumental"
+   },
+   {
+    "id": "C",
+    "text": "Alcohol etílico, ya que todo antiséptico sirve para instrumental"
+   },
+   {
+    "id": "D",
+    "text": "Povidona yodada, aplicada antes de retirar los restos de sangre"
+   },
+   {
+    "id": "E",
+    "text": "Agua oxigenada, por ser el desinfectante de elección del material"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La clase insiste en que antisépticos y desinfectantes no son intercambiables y en que la materia orgánica inactiva la desinfección, de ahí que la limpieza sea el primer paso imprescindible. Opción A: la clorhexidina es un antiséptico; la clase dice expresamente que no se usen antisépticos para desinfectar instrumental. Opción B: es correcta; los aldehídos como el glutaraldehído son desinfectantes para objetos inanimados, y su actividad se inhibe por materia orgánica, por lo que antes hay que limpiar. Opción C: el alcohol etílico es un antiséptico, y la clase excluye los antisépticos para el instrumental. Opción D: la povidona es un antiséptico yodado y, además, la sangre presente inhibiría la desinfección. Opción E: la clase recomienda evitar el agua oxigenada, que reserva para pequeñas heridas. Punto de enseñanza: Instrumental: limpieza primero y después desinfectante (cloro, aldehídos, fenoles); nunca antisépticos.",
+  "teaching_point": "Instrumental: limpieza primero y después desinfectante (cloro, aldehídos, fenoles); nunca antisépticos.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 27
+  },
+  "tags": [
+   "desinfectantes",
+   "glutaraldehído",
+   "instrumental"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M011",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "Un varón de 55 años va a ser operado mañana de una hernia umbilical y tiene abundante vello abdominal. ¿Cómo debe prepararse la piel de la zona de incisión según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Rasurar con cuchilla la noche anterior para ganar tiempo al día siguiente en quirófano"
+   },
+   {
+    "id": "B",
+    "text": "Rasurar toda la pared abdominal de forma rutinaria con cuchilla"
+   },
+   {
+    "id": "C",
+    "text": "No retirar el vello y aplicar agua oxigenada sobre la piel"
+   },
+   {
+    "id": "D",
+    "text": "Rasurar con cuchilla en quirófano y aplicar después un desinfectante"
+   },
+   {
+    "id": "E",
+    "text": "No rasurar de rutina; si hace falta, maquinilla eléctrica en las 6 horas previas"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La preparación del campo forma parte de la antisepsia; la clase da indicaciones concretas sobre el rasurado y sobre qué productos evitar. Opción A: rasurar la víspera con cuchilla incumple tanto el plazo de seis horas como la recomendación de maquinilla eléctrica. Opción B: la clase dice expresamente que no se rasure por rutina el campo quirúrgico. Opción C: la clase recomienda evitar el agua oxigenada, útil solo en pequeñas heridas, y no es una forma de preparar el campo. Opción D: la clase recomienda maquinilla eléctrica, y sobre la piel se aplica un antiséptico, no un desinfectante. Opción E: es correcta; no se rasura por rutina y, si hace falta, se elimina el vello de la zona de incisión en las 6 horas previas con maquinilla eléctrica. Punto de enseñanza: Campo quirúrgico: no rasurar de rutina; si es necesario, maquinilla eléctrica en las 6 horas previas.",
+  "teaching_point": "Campo quirúrgico: no rasurar de rutina; si es necesario, maquinilla eléctrica en las 6 horas previas.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 39
+  },
+  "tags": [
+   "preparación del campo",
+   "rasurado",
+   "antisepsia"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M012",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "Una mujer de 74 años en tratamiento con Sintrom por fibrilación auricular necesita la extirpación programada de una lesión cutánea con sutura. Según el esquema de la clase, ¿cómo se maneja su anticoagulación?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mantener el Sintrom sin cambios porque se trata de una cirugía menor cutánea"
+   },
+   {
+    "id": "B",
+    "text": "Suspender el Sintrom una semana antes de la intervención, sin ninguna terapia puente"
+   },
+   {
+    "id": "C",
+    "text": "Suspenderlo 2 días antes con puente de HBPM, solapando al reiniciar hasta el 3.er día"
+   },
+   {
+    "id": "D",
+    "text": "Suspender el Sintrom el mismo día de la intervención y reiniciarlo a la semana"
+   },
+   {
+    "id": "E",
+    "text": "Sustituir el Sintrom por un antiagregante durante la semana previa a la cirugía"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La anamnesis previa al tratamiento de una herida incluye la medicación, y la clase detalla cómo manejar antiagregantes y anticoagulantes orales. Opción A: la clase propone suspender el Sintrom y hacer terapia puente, no mantenerlo. Opción B: la suspensión de una semana es la pauta de la clase para los antiagregantes, no para el Sintrom. Opción C: es correcta; se suspende el Sintrom 2 días antes, se sustituye por HBPM y, el día de la intervención, se reinicia solapándolo con la HBPM hasta el tercer día postoperatorio. Opción D: suspenderlo el mismo día no permite que desaparezca su efecto, y la clase lo reinicia el día de la intervención. Opción E: un antiagregante no sustituye a la anticoagulación y la clase no propone ese cambio. Punto de enseñanza: Sintrom: suspender 2 días antes con puente de HBPM y reiniciar el día de la intervención solapando hasta el 3.er día; antiagregantes: suspender una semana.",
+  "teaching_point": "Sintrom: suspender 2 días antes con puente de HBPM y reiniciar el día de la intervención solapando hasta el 3.er día; antiagregantes: suspender una semana.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 47
+  },
+  "tags": [
+   "anticoagulación",
+   "acenocumarol",
+   "HBPM"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M013",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "Se prevé una reparación prolongada de una herida compleja con anestesia local y se busca el agente de acción más larga de los que menciona la clase. ¿Qué emparejamiento entre anestésico y duración aproximada es correcto?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bupivacaína, 4-5 horas"
+   },
+   {
+    "id": "B",
+    "text": "Procaína, 4-5 horas"
+   },
+   {
+    "id": "C",
+    "text": "Mepivacaína, 45-60 minutos"
+   },
+   {
+    "id": "D",
+    "text": "Bupivacaína, 45-60 minutos"
+   },
+   {
+    "id": "E",
+    "text": "Procaína, 1-3 horas"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "La clase clasifica los anestésicos locales en de acción corta o prolongada y da duraciones aproximadas para tres de ellos: procaína, mepivacaína y bupivacaína. Opción A: es correcta; la bupivacaína es la de acción más prolongada, con unas 4-5 horas según la clase. Opción B: la procaína es la de acción más corta de las tres, con unos 45-60 minutos, poco útil para una reparación prolongada. Opción C: la mepivacaína dura 1-3 horas; los 45-60 minutos corresponden a la procaína. Opción D: asigna a la bupivacaína la duración de la procaína, cuando en realidad es el agente de acción más larga de la lista. Opción E: la duración de 1-3 horas es la de la mepivacaína, de acción intermedia, no la de la procaína, que dura menos de una hora. Punto de enseñanza: Duración aproximada: procaína 45-60 min, mepivacaína 1-3 h, bupivacaína 4-5 h.",
+  "teaching_point": "Duración aproximada: procaína 45-60 min, mepivacaína 1-3 h, bupivacaína 4-5 h.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 24
+  },
+  "tags": [
+   "anestésicos locales",
+   "duración",
+   "bupivacaína"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M014",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "complicacion",
+  "difficulty": "extrema",
+  "stem": "Un varón de 66 años en tratamiento con betabloqueantes va a recibir anestesia local para suturar una herida extensa. Según la clase, ¿por qué debe tenerse en cuenta este fármaco?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Porque contraindica de forma absoluta cualquier anestésico local"
+   },
+   {
+    "id": "B",
+    "text": "Porque inactiva el anestésico y obliga a duplicar la dosis"
+   },
+   {
+    "id": "C",
+    "text": "Porque potencia el efecto vasoconstrictor de la adrenalina en el lecho de la herida"
+   },
+   {
+    "id": "D",
+    "text": "Porque puede aumentar la toxicidad del anestésico al reducir el flujo hepático"
+   },
+   {
+    "id": "E",
+    "text": "Porque aumenta el riesgo de infección y obliga a pautar antibiótico"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La anamnesis farmacológica antes de tratar una herida busca interacciones concretas: la clase menciona antiagregantes, anticoagulantes, betabloqueantes, inmunosupresores y psicofármacos. Opción A: la clase no contraindica la anestesia local; advierte de una interacción que obliga a vigilar la dosis. Opción B: el efecto es el contrario: el anestésico se acumula y aumenta su toxicidad, no se inactiva. Opción C: la interacción con la adrenalina que recoge la clase es la de los IMAO, tricíclicos y fenotiacinas, no la de los betabloqueantes. Opción D: es correcta; los betabloqueantes pueden potenciar la toxicidad de los anestésicos locales al reducir el flujo hepático. Opción E: lo que la clase asocia a pautar antibiótico es la toma de inmunosupresores, no de betabloqueantes. Punto de enseñanza: Betabloqueantes: más toxicidad de los anestésicos locales por menor flujo hepático; IMAO, tricíclicos o fenotiacinas: evitar adrenalina.",
+  "teaching_point": "Betabloqueantes: más toxicidad de los anestésicos locales por menor flujo hepático; IMAO, tricíclicos o fenotiacinas: evitar adrenalina.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 47
+  },
+  "tags": [
+   "betabloqueantes",
+   "toxicidad",
+   "anestésicos locales"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T03-M015",
+  "tema": 3,
+  "bloque": "heridas",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "En el recorrido histórico de la asepsia y la antisepsia de esta clase, ¿a quién se atribuye la introducción en 1880 del autoclave, que garantiza por calor la esterilidad del instrumental?",
+  "options": [
+   {
+    "id": "A",
+    "text": "A Joseph Lister"
+   },
+   {
+    "id": "B",
+    "text": "A Ernst von Bergmann"
+   },
+   {
+    "id": "C",
+    "text": "A Ignaz Semmelweis"
+   },
+   {
+    "id": "D",
+    "text": "A Louis Pasteur"
+   },
+   {
+    "id": "E",
+    "text": "A Paul Leopold Friedrich"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "La clase encadena tres hitos: Semmelweis (1847, lavado de manos con cal clorada), Lister (1865, fenol o ácido carbólico) y Von Bergmann (1880, autoclave y cirugía aséptica). Opción A: Lister introdujo en 1865 el fenol para manos, instrumental y herida, y redujo la mortalidad de casi el 50 % al 15 %, pero no el autoclave. Opción B: es correcta; Ernst von Bergmann, pionero de la cirugía aséptica, introdujo en 1880 el autoclave, que esteriliza mediante vapor a alta presión y temperatura. Opción C: Semmelweis implantó en 1847 el lavado de manos con cal clorada antes de los partos. Opción D: Pasteur inspiró a Lister al señalar a los gérmenes como causa de la infección, pero no introdujo el autoclave. Opción E: Friedrich es el autor del experimento del intervalo libre en ratas. Punto de enseñanza: Semmelweis 1847 (cal clorada), Lister 1865 (fenol), Von Bergmann 1880 (autoclave, cirugía aséptica).",
+  "teaching_point": "Semmelweis 1847 (cal clorada), Lister 1865 (fenol), Von Bergmann 1880 (autoclave, cirugía aséptica).",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "2- PPIO. TRATAMIENTO HERIDAS  DUJOVNE 2026-2027.pptx",
+   "pagina": 34
+  },
+  "tags": [
+   "autoclave",
+   "Von Bergmann",
+   "historia de la asepsia"
+  ],
+  "tiempo_objetivo_s": 45
+ }
+]

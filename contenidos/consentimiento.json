@@ -1,0 +1,80 @@
+{
+  "version": "5.0",
+  "fecha": "2026-09-16",
+  "titulo": "Antes de empezar",
+  "estudio": "QUAERO-A — Validación psicométrica de un banco de preguntas generado con inteligencia artificial",
+  "investigadores": "Pablo Lozano Lominchar (investigador principal) y Luis González Bayón",
+  "decision_forzada": true,
+  "secciones": [
+    {
+      "titulo": "Qué es esto",
+      "parrafos": [
+        "Preguntas de los treinta temas de Patología Quirúrgica I, cada una con su explicación de por qué esa opción y por qué no las otras.",
+        "Es tuya para estudiar, participes o no en el estudio."
+      ]
+    },
+    {
+      "titulo": "Qué estudiamos",
+      "parrafos": [
+        "Las preguntas, no a ti. Queremos saber cuáles funcionan: cuáles salen demasiado fáciles, cuáles no distinguen a quien sabe de quien no, y si de verdad se contestan en cuarenta y cinco segundos.",
+        "Para eso miramos cómo responde mucha gente a cada una. Tu nota del examen no entra en el estudio."
+      ]
+    },
+    {
+      "titulo": "Qué se guarda",
+      "parrafos": [
+        "Qué contestas en cada pregunta y cuánto tardas, siempre bajo un código. Los resultados se publican por pregunta, nunca por persona.",
+        "Puedes dejarlo cuando quieras desde «Mi participación», sin dar explicaciones y sin perder el acceso."
+      ]
+    },
+    {
+      "titulo": "Dos cosas que preferimos decirte",
+      "parrafos": [
+        "Somos profesores tuyos. Por eso: ninguna pregunta de aquí aparecerá en el examen, lo comprueba alguien ajeno al estudio, y no podemos ver quién ha participado hasta que se cierren las actas. No es una promesa, está puesto en el servidor.",
+        "Las preguntas las escribió un modelo de inteligencia artificial y las hemos revisado nosotros. Aun así se nos escapará alguna: si algo te chirría, avísanos con el botón de cada pregunta. Nos ayudas."
+      ]
+    }
+  ],
+  "obligatorios": [],
+  "opcionales": [
+    {
+      "clave": "telemetria",
+      "texto": "Que mis respuestas cuenten para estudiar <strong>la calidad de las preguntas</strong>."
+    },
+    {
+      "clave": "cuestionarios",
+      "texto": "Responder algún <strong>cuestionario breve</strong> sobre cómo me ha ido con la plataforma. <em>Puedo saltarme lo que quiera.</em>"
+    },
+    {
+      "clave": "datos_abiertos",
+      "texto": "Que las estadísticas <strong>por pregunta</strong>, ya anónimas, se publiquen con el artículo."
+    }
+  ],
+  "contactos": [
+    {
+      "quien": "Investigador principal",
+      "dato": "Pablo Lozano Lominchar · [correo institucional UCM]"
+    },
+    {
+      "quien": "Comité de Ética de la Investigación",
+      "dato": "[pendiente de asignar al aprobar el estudio]"
+    },
+    {
+      "quien": "Delegado de protección de datos",
+      "dato": "[datos de contacto de la UCM]"
+    },
+    {
+      "quien": "Reclamaciones",
+      "dato": "Agencia Española de Protección de Datos · www.aepd.es"
+    }
+  ],
+  "detalles": {
+    "titulo": "Los detalles: tus datos, tus derechos y a quién escribir",
+    "parrafos": [
+      "Responsable del tratamiento: los investigadores del estudio, cuyos datos de contacto figuran abajo. La base jurídica es tu consentimiento, y los datos se tratan conforme al Reglamento (UE) 2016/679 de protección de datos y a la Ley Orgánica 3/2018.",
+      "Los datos se guardan seudonimizados, bajo un código que no permite identificarte en los ficheros de análisis, y se conservan cinco años desde la publicación de los resultados. No se ceden a terceros ni se transfieren fuera del Espacio Económico Europeo.",
+      "Puedes ejercer los derechos de acceso, rectificación, supresión, limitación, portabilidad y oposición, y retirar tu consentimiento en cualquier momento sin que eso afecte a la licitud del tratamiento anterior. Para pedir además el borrado de lo ya registrado, escribe al delegado de protección de datos y no al investigador: ejercer un derecho no puede obligarte a decírselo al profesor que te evalúa.",
+      "Si no estás conforme con cómo se tratan tus datos, puedes reclamar ante la Agencia Española de Protección de Datos."
+    ]
+  }
+}

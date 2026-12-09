@@ -1,0 +1,677 @@
+[
+ {
+  "id": "T21-M001",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Al planificar los recursos de una unidad de trauma se revisa el peso de las lesiones torácicas en el paciente politraumatizado. Según los datos de la clase, ¿qué afirmación es correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Aparecen en un tercio y causan el 25 % de las muertes por trauma"
+   },
+   {
+    "id": "B",
+    "text": "Aparecen en menos del 5 % y rara vez son mortales"
+   },
+   {
+    "id": "C",
+    "text": "Casi todas sus muertes ocurren antes de llegar al hospital"
+   },
+   {
+    "id": "D",
+    "text": "Causan el 75 % de todas las muertes por traumatismo"
+   },
+   {
+    "id": "E",
+    "text": "Predominan en niños y son excepcionales en el adulto"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "El traumatismo torácico es muy frecuente en el politraumatizado y una parte importante de sus muertes ocurre en el hospital, lo que significa que hay margen para evitarlas con un manejo inicial correcto. Opción A: es correcta; la clase indica que aparece en un tercio de los politraumatizados y origina el 25 % de las muertes por trauma. Opción B: infravalora claramente su frecuencia y su gravedad. Opción C: la clase señala que más del 50 % de las muertes por trauma torácico son intrahospitalarias, lo que deja margen para tratarlas. Opción D: sobrestima la cifra; la proporción de muertes por trauma que se atribuye al tórax es del 25 %. Opción E: la clase no lo restringe a la edad pediátrica; afecta a un tercio de todos los politraumatizados. Punto de enseñanza: El trauma torácico aparece en un tercio de los politraumatizados, causa el 25 % de las muertes por trauma y más de la mitad de esas muertes son intrahospitalarias.",
+  "teaching_point": "El trauma torácico aparece en un tercio de los politraumatizados, causa el 25 % de las muertes por trauma y más de la mitad de esas muertes son intrahospitalarias.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 4
+  },
+  "tags": [
+   "trauma torácico",
+   "epidemiología",
+   "mortalidad"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M002",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "clasificacion",
+  "difficulty": "basica",
+  "stem": "La clase identifica cinco lesiones torácicas que comprometen de forma inmediata la supervivencia del traumatizado y que deben reconocerse en el reconocimiento primario. ¿Cuál de las siguientes figura entre ellas?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Fractura costal aislada"
+   },
+   {
+    "id": "B",
+    "text": "Contusión pulmonar leve"
+   },
+   {
+    "id": "C",
+    "text": "Tórax inestable o volet costal"
+   },
+   {
+    "id": "D",
+    "text": "Neumotórax simple de pequeño tamaño"
+   },
+   {
+    "id": "E",
+    "text": "Fractura de clavícula desplazada"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "Las cinco lesiones torácicas de riesgo vital inmediato son el neumotórax a tensión, el neumotórax abierto, el hemotórax masivo, el tórax inestable o volet costal y el taponamiento cardíaco; todas se diagnostican y tratan en el reconocimiento primario. Opción A: una fractura costal aislada duele y puede complicarse, pero no compromete la vida de forma inmediata. Opción B: la contusión pulmonar acompaña con frecuencia al volet, pero aislada y leve no figura entre las cinco lesiones. Opción C: es correcta; el tórax inestable o volet costal, con fracturas múltiples en más de un foco y movimiento paradójico, es una de las cinco lesiones de riesgo vital inmediato. Opción D: el neumotórax simple pequeño no tiene repercusión inmediata; el que figura en la lista es el neumotórax a tensión o el abierto. Opción E: la fractura de clavícula es frecuente en el impacto lateral, pero no compromete la vida de forma inmediata. Punto de enseñanza: Cinco lesiones torácicas de riesgo vital inmediato: neumotórax a tensión, neumotórax abierto, hemotórax masivo, volet costal y taponamiento cardíaco.",
+  "teaching_point": "Cinco lesiones torácicas de riesgo vital inmediato: neumotórax a tensión, neumotórax abierto, hemotórax masivo, volet costal y taponamiento cardíaco.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 5
+  },
+  "tags": [
+   "trauma torácico",
+   "lesiones de riesgo vital",
+   "volet"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M003",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 35 años tras una colisión frontal. Presenta disnea intensa, FR 36 rpm, TA 80/50 mmHg, ingurgitación yugular, ausencia de movimiento y de murmullo vesicular en el hemitórax derecho, con hiperresonancia a la percusión. ¿Cuál es la actuación inmediata?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Radiografía de tórax urgente para confirmar el diagnóstico"
+   },
+   {
+    "id": "B",
+    "text": "Descompresión inmediata con aguja o dedo y tubo endotorácico"
+   },
+   {
+    "id": "C",
+    "text": "Pericardiocentesis por sospecha de taponamiento"
+   },
+   {
+    "id": "D",
+    "text": "Intubación orotraqueal y ventilación con presión positiva"
+   },
+   {
+    "id": "E",
+    "text": "Drenaje torácico de grueso calibre por hemotórax masivo"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "El neumotórax a tensión se produce por un mecanismo valvular: el aire entra en la pleura y no sale, colapsa el pulmón, desplaza el mediastino y dificulta el retorno venoso. Opción A: la clase subraya que es un diagnóstico clínico, no radiológico; esperar la radiografía retrasa un tratamiento que salva la vida. Opción B: es correcta; la clase indica la descompresión inmediata con aguja o con el dedo, seguida de tubo endotorácico. Opción C: el taponamiento también da hipotensión e ingurgitación yugular, pero el murmullo está conservado y no hay hiperresonancia unilateral. Opción D: la ventilación con presión positiva sin descomprimir antes empeora el neumotórax a tensión. Opción E: el hemotórax masivo cursa con matidez, no con hiperresonancia, y no da ingurgitación yugular. Punto de enseñanza: El neumotórax a tensión es un diagnóstico clínico: hipotensión, ingurgitación yugular, ausencia de murmullo e hiperresonancia; se descomprime de inmediato sin esperar a la radiografía.",
+  "teaching_point": "El neumotórax a tensión es un diagnóstico clínico: hipotensión, ingurgitación yugular, ausencia de murmullo e hiperresonancia; se descomprime de inmediato sin esperar a la radiografía.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 6
+  },
+  "tags": [
+   "neumotórax a tensión",
+   "descompresión",
+   "diagnóstico clínico"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M004",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 29 años con una herida por arma blanca de 4 cm en la pared torácica izquierda, por la que se oye entrar y salir aire con cada respiración. Está taquipneico y con SatO2 del 86 %. ¿Cuál es la medida inicial sobre el orificio según la clase?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dejar la herida abierta para evitar un neumotórax a tensión"
+   },
+   {
+    "id": "B",
+    "text": "Taponar el orificio con un apósito oclusivo sellado por los cuatro lados"
+   },
+   {
+    "id": "C",
+    "text": "Suturar la herida de inmediato en la sala de urgencias"
+   },
+   {
+    "id": "D",
+    "text": "Explorar la herida con el dedo para valorar su profundidad"
+   },
+   {
+    "id": "E",
+    "text": "Cerrar el orificio permitiendo la salida del aire en la espiración"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "En el neumotórax abierto, una herida torácica mayor de 2 cm no sellada hace que el aire entre preferentemente por el orificio en lugar de por la tráquea, lo que produce hipoventilación e hipoxemia. Opción A: dejar el orificio abierto mantiene la hipoventilación y la hipoxemia; la clase indica cerrarlo. Opción B: un sellado completo puede convertir la lesión en un neumotórax a tensión, porque el aire no tiene salida. Opción C: la sutura inmediata en urgencias, sin drenaje, tiene el mismo riesgo de neumotórax a tensión y no es la medida inicial. Opción D: la exploración de las heridas torácicas no está indicada y puede agravar la lesión. Opción E: es correcta; la clase indica cerrar el orificio permitiendo la salida del aire en la espiración, lo que se consigue con un apósito que actúa como válvula. Punto de enseñanza: Neumotórax abierto (herida > 2 cm no sellada): cerrar el orificio con un apósito que deje salir el aire en la espiración, para evitar convertirlo en un neumotórax a tensión.",
+  "teaching_point": "Neumotórax abierto (herida > 2 cm no sellada): cerrar el orificio con un apósito que deje salir el aire en la espiración, para evitar convertirlo en un neumotórax a tensión.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 7
+  },
+  "tags": [
+   "neumotórax abierto",
+   "apósito",
+   "herida torácica"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M005",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 40 años con una herida por arma de fuego en el hemitórax derecho. TA 82/48 mmHg, FC 130 lpm, taquipnea, ausencia de murmullo vesicular y matidez a la percusión en todo el hemitórax derecho, sin ingurgitación yugular. ¿Cuál es el diagnóstico y el tratamiento inicial?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Neumotórax a tensión; descompresión con aguja"
+   },
+   {
+    "id": "B",
+    "text": "Taponamiento cardíaco; pericardiocentesis"
+   },
+   {
+    "id": "C",
+    "text": "Contusión pulmonar; ventilación con presión positiva"
+   },
+   {
+    "id": "D",
+    "text": "Hemotórax masivo; drenaje de 28-32 F ± toracotomía"
+   },
+   {
+    "id": "E",
+    "text": "Volet costal; analgesia y observación"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "El hemotórax masivo es el acúmulo rápido de más de 1.500 mL de sangre en la pleura; en el trauma penetrante suele deberse a lesión de grandes vasos, corazón o parénquima pulmonar, y en el cerrado, a vasos intercostales o a la mamaria interna. Opción A: el neumotórax a tensión daría hiperresonancia e ingurgitación yugular, no matidez. Opción B: el taponamiento no produce ausencia de murmullo ni matidez pulmonar; cursa con ingurgitación yugular y tonos apagados. Opción C: la contusión pulmonar no explica un shock con matidez completa del hemitórax. Opción D: es correcta; hipotensión, taquicardia, ausencia de murmullo y matidez definen el hemotórax masivo, que se trata con drenaje torácico de 28-32 F y, si es preciso, toracotomía para controlar el foco. Opción E: el volet se caracteriza por movimiento paradójico de la pared, no por matidez y shock. Punto de enseñanza: Hemotórax masivo (> 1.500 mL): shock, ausencia de murmullo y matidez; drenaje torácico de 28-32 F ± toracotomía.",
+  "teaching_point": "Hemotórax masivo (> 1.500 mL): shock, ausencia de murmullo y matidez; drenaje torácico de 28-32 F ± toracotomía.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 8
+  },
+  "tags": [
+   "hemotórax masivo",
+   "drenaje torácico",
+   "toracotomía"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M006",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 23 años con una herida por arma blanca paraesternal izquierda, dentro de la «caja cardíaca». TA 78/50 mmHg, FC 128 lpm, venas yugulares ingurgitadas, tonos cardíacos apagados y murmullo vesicular conservado y simétrico. ¿Qué diagnóstico y tratamiento corresponden?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Neumotórax a tensión; descompresión con aguja"
+   },
+   {
+    "id": "B",
+    "text": "Taponamiento cardíaco; pericardiocentesis o ventana pericárdica"
+   },
+   {
+    "id": "C",
+    "text": "Hemotórax masivo; drenaje torácico de grueso calibre"
+   },
+   {
+    "id": "D",
+    "text": "Contusión miocárdica; monitorización y observación"
+   },
+   {
+    "id": "E",
+    "text": "Neumotórax abierto; apósito que permita la salida de aire"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "El taponamiento cardíaco aparece típicamente en el trauma penetrante precordial; puede ser de difícil diagnóstico clínico, por lo que el ecocardiograma ayuda a confirmarlo. Opción A: el neumotórax a tensión también produce hipotensión e ingurgitación yugular, pero con ausencia de murmullo e hiperresonancia; aquí la auscultación pulmonar es normal. Opción B: es correcta; hipotensión, tonos apagados e ingurgitación yugular forman la tríada de Beck, y la clase indica pericardiocentesis o ventana pericárdica. Opción C: el hemotórax masivo no da ingurgitación yugular y suprime el murmullo con matidez. Opción D: la contusión miocárdica es propia del trauma cerrado por compresión y no explica la tríada de Beck en una herida penetrante. Opción E: no hay orificio soplante ni alteración de la ventilación que sugiera un neumotórax abierto. Punto de enseñanza: Herida en la caja cardíaca con tríada de Beck (hipotensión, tonos apagados, ingurgitación yugular): taponamiento; pericardiocentesis o ventana pericárdica.",
+  "teaching_point": "Herida en la caja cardíaca con tríada de Beck (hipotensión, tonos apagados, ingurgitación yugular): taponamiento; pericardiocentesis o ventana pericárdica.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 11
+  },
+  "tags": [
+   "taponamiento",
+   "tríada de Beck",
+   "caja cardíaca"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M007",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "indicacion",
+  "difficulty": "intermedia",
+  "stem": "Mujer de 26 años, estable tras un accidente de tráfico, con una laceración esplénica moderada en la TC. Se plantea el manejo no operatorio. Según la clase, ¿qué condición del centro es imprescindible para indicarlo?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Resonancia magnética disponible durante las 24 horas"
+   },
+   {
+    "id": "B",
+    "text": "Unidad propia de cirugía mayor ambulatoria y hospital de día"
+   },
+   {
+    "id": "C",
+    "text": "Eco FAST negativa en la valoración inicial del ingreso"
+   },
+   {
+    "id": "D",
+    "text": "UCI, banco de sangre, radiología intervencionista y quirófano 24/7"
+   },
+   {
+    "id": "E",
+    "text": "Laboratorio de hemostasia de referencia en el propio centro"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La mayoría de las lesiones leves y moderadas de vísceras sólidas pueden tratarse sin cirugía, siempre que el paciente esté estable y el centro tenga capacidad de observación y respuesta inmediata ante un fracaso del tratamiento. Opción A: la resonancia no es necesaria para el manejo no operatorio del trauma esplénico ni figura entre los requisitos. Opción B: la cirugía ambulatoria no tiene relación con la vigilancia que exige este tratamiento. Opción C: una lesión esplénica suele acompañarse de líquido libre; una eco FAST positiva no contraindica el manejo no operatorio en un paciente estable. Opción D: es correcta; la clase exige UCI, banco de sangre, radiología vascular intervencionista (arteriografía y angioembolización) y quirófano de urgencias disponible las 24 horas. Opción E: un laboratorio de referencia no sustituye la capacidad de respuesta inmediata que exige la clase. Punto de enseñanza: Manejo no operatorio de vísceras sólidas: paciente estable y centro con UCI, banco de sangre, radiología intervencionista y quirófano 24/7.",
+  "teaching_point": "Manejo no operatorio de vísceras sólidas: paciente estable y centro con UCI, banco de sangre, radiología intervencionista y quirófano 24/7.",
+  "guideline_ref": "Coccolini F, et al. Splenic trauma: WSES classification and guidelines. World J Emerg Surg 2017;12:40",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 20
+  },
+  "tags": [
+   "manejo no operatorio",
+   "bazo",
+   "víscera sólida"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M008",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "Varón de 45 años tras una colisión frontal con cinturón, con intoxicación etílica y una fractura de fémur muy dolorosa. La exploración abdominal inicial no muestra dolor a la palpación. Según la clase, ¿qué afirmación sobre la valoración abdominal es correcta?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hasta un 40 % con hemoperitoneo agudo tiene una exploración inicial normal"
+   },
+   {
+    "id": "B",
+    "text": "Una exploración abdominal normal descarta lesiones intraabdominales en el trauma cerrado"
+   },
+   {
+    "id": "C",
+    "text": "En el trauma cerrado los órganos más afectados son el intestino delgado y el colon"
+   },
+   {
+    "id": "D",
+    "text": "La exploración física es menos fiable en el trauma penetrante que en el cerrado"
+   },
+   {
+    "id": "E",
+    "text": "El signo del cinturón tiene escaso valor para sospechar lesiones abdominales"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "Los signos abdominales se enmascaran a menudo por el dolor de lesiones extraabdominales, el TCE, el alcohol, las drogas o los cambios emocionales, por lo que una exploración normal no tranquiliza. Opción A: es correcta; la clase indica que hasta un 40 % de los pacientes con hemoperitoneo agudo por trauma cerrado tiene una exploración abdominal inicial normal. Opción B: es el error que la clase advierte: el dolor de la fractura y el alcohol pueden enmascarar la exploración. Opción C: en el trauma cerrado los órganos más afectados son el hígado y el bazo; el intestino es el más afectado en el penetrante. Opción D: es lo contrario; la clase afirma que en el trauma penetrante la exploración física es más fiable. Opción E: la clase indica alta sospecha de lesión abdominal si existe el signo del cinturón. Punto de enseñanza: En el trauma cerrado la exploración abdominal es poco fiable (hasta un 40 % de los hemoperitoneos la tienen normal): sospechar ante el signo del cinturón; hígado y bazo son los más lesionados.",
+  "teaching_point": "En el trauma cerrado la exploración abdominal es poco fiable (hasta un 40 % de los hemoperitoneos la tienen normal): sospechar ante el signo del cinturón; hígado y bazo son los más lesionados.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 14
+  },
+  "tags": [
+   "trauma abdominal",
+   "exploración física",
+   "signo del cinturón"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M009",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Ante un politraumatizado con sospecha de traumatismo abdominal, la clase señala un factor como el principal determinante del manejo, por encima del mecanismo, de otras lesiones o de los medios del centro. ¿Cuál es?",
+  "options": [
+   {
+    "id": "A",
+    "text": "La edad del paciente"
+   },
+   {
+    "id": "B",
+    "text": "El tipo de arma o de vehículo implicado"
+   },
+   {
+    "id": "C",
+    "text": "El resultado de la TC corporal"
+   },
+   {
+    "id": "D",
+    "text": "La puntuación de la escala de Glasgow"
+   },
+   {
+    "id": "E",
+    "text": "La estabilidad hemodinámica"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "El algoritmo del trauma abdominal se divide en dos ramas según la situación hemodinámica: en el inestable se busca el foco de sangrado y en el estable se decide si hay una lesión que precise cirugía urgente. Opción A: la edad modifica la reserva fisiológica, pero no es el factor principal que señala la clase. Opción B: el mecanismo del trauma es un factor determinante secundario, no el principal. Opción C: la TC solo puede hacerse si el paciente está estable, de modo que depende del factor principal. Opción D: el Glasgow condiciona la vía aérea y la fiabilidad de la exploración, pero no es el eje del manejo abdominal. Opción E: es correcta; la clase señala la estabilidad hemodinámica como el principal factor, y como factores secundarios el mecanismo, la sospecha de otras lesiones y la experiencia y medios del centro. Punto de enseñanza: La estabilidad hemodinámica es el principal factor que decide el manejo del trauma abdominal.",
+  "teaching_point": "La estabilidad hemodinámica es el principal factor que decide el manejo del trauma abdominal.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 15
+  },
+  "tags": [
+   "trauma abdominal",
+   "estabilidad hemodinámica",
+   "algoritmo"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M010",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "intermedia",
+  "stem": "En la revisión primaria de un paciente inestable se realiza una eco E-FAST para localizar el origen del sangrado. Según la clase, ¿qué limitación tiene esta técnica?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Necesita al menos 500 mL de líquido libre para ser positiva"
+   },
+   {
+    "id": "B",
+    "text": "No explora el pericardio ni los recesos costofrénicos"
+   },
+   {
+    "id": "C",
+    "text": "No puede valorar el retroperitoneo"
+   },
+   {
+    "id": "D",
+    "text": "Exige trasladar al paciente a la sala de radiología"
+   },
+   {
+    "id": "E",
+    "text": "Mejora su rendimiento en obesos y con enfisema subcutáneo"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La E-FAST busca líquido libre en el pericardio, los espacios perihepático y periesplénico, la pelvis y los recesos costofrénicos, como herramienta rápida a pie de cama junto con el mecanismo, la exploración y las radiografías de tórax y pelvis. Opción A: la clase indica que detecta líquido libre a partir de unos 70 mL, una cantidad mucho menor. Opción B: el pericardio y los recesos costofrénicos son precisamente dos de sus ventanas. Opción C: es correcta; la E-FAST no puede valorar el retroperitoneo, por eso el sangrado de una fractura de pelvis puede dar una E-FAST negativa. Opción D: se realiza a pie de cama en la sala de reanimación; su ventaja es precisamente no mover al paciente. Opción E: es al revés; la obesidad y el enfisema subcutáneo limitan la técnica. Punto de enseñanza: E-FAST: detecta más de 70 mL de líquido libre en cinco ventanas, pero no valora el retroperitoneo y se limita en obesos y con enfisema subcutáneo.",
+  "teaching_point": "E-FAST: detecta más de 70 mL de líquido libre en cinco ventanas, pero no valora el retroperitoneo y se limita en obesos y con enfisema subcutáneo.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 17
+  },
+  "tags": [
+   "E-FAST",
+   "ecografía",
+   "retroperitoneo"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M011",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "intermedia",
+  "stem": "Varón de 52 años atropellado. TA 75/40 mmHg, FC 140 lpm. Radiografía de tórax normal, E-FAST negativa, sin hemorragia externa ni fracturas de huesos largos. La radiografía de pelvis muestra una diástasis amplia de la sínfisis púbica («libro abierto»). ¿Cuál es la primera medida?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Laparotomía exploradora urgente"
+   },
+   {
+    "id": "B",
+    "text": "TC corporal con contraste antes de actuar"
+   },
+   {
+    "id": "C",
+    "text": "Colocar un cinturón pélvico para cerrar el anillo"
+   },
+   {
+    "id": "D",
+    "text": "Toracotomía de reanimación"
+   },
+   {
+    "id": "E",
+    "text": "Sondaje vesical para medir la diuresis"
+   }
+  ],
+  "correct_answer": "C",
+  "explanation": "La pelvis es un anillo óseo muy vascularizado de tejido esponjoso; su sangrado difunde por el retroperitoneo, por lo que la E-FAST puede ser negativa, y una pelvis abierta puede alojar más de 3 litros de sangre. Opción A: con E-FAST negativa el sangrado no está en la cavidad peritoneal; una laparotomía no controla el sangrado pélvico retroperitoneal. Opción B: la TC requiere estabilidad hemodinámica, y este paciente está en shock. Opción C: es correcta; la primera opción de manejo agudo es cerrar el anillo pélvico con un cinturón pélvico o un fijador externo, y controlar el sangrado activo con angioembolización o packing pélvico. Opción D: no hay datos de lesión torácica que justifiquen una toracotomía. Opción E: el sondaje no controla el sangrado y, en una fractura de pelvis, puede estar contraindicado si hay signos de lesión uretral. Punto de enseñanza: Shock con E-FAST negativa y pelvis en libro abierto: sangrado retroperitoneal; cerrar el anillo con cinturón pélvico o fijador externo y controlar el sangrado con angioembolización o packing.",
+  "teaching_point": "Shock con E-FAST negativa y pelvis en libro abierto: sangrado retroperitoneal; cerrar el anillo con cinturón pélvico o fijador externo y controlar el sangrado con angioembolización o packing.",
+  "guideline_ref": "ATLS. Advanced Trauma Life Support, 10.ª ed. (American College of Surgeons, 2018)",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 24
+  },
+  "tags": [
+   "fractura de pelvis",
+   "cinturón pélvico",
+   "retroperitoneo"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M012",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "La TC con contraste intravenoso es el patrón de referencia para el diagnóstico de lesiones intraabdominales en el paciente estable. Según la clase, ¿cuál es una de sus limitaciones?",
+  "options": [
+   {
+    "id": "A",
+    "text": "No permite distinguir las lesiones que requieren cirugía"
+   },
+   {
+    "id": "B",
+    "text": "No puede hacerse en traumatismos de alta energía"
+   },
+   {
+    "id": "C",
+    "text": "Expone a una dosis de radiación despreciable"
+   },
+   {
+    "id": "D",
+    "text": "Se realiza en menos de un minuto y no consume recursos"
+   },
+   {
+    "id": "E",
+    "text": "Puede no detectar lesiones de víscera hueca o del diafragma"
+   }
+  ],
+  "correct_answer": "E",
+  "explanation": "La TC con contraste discrimina las lesiones que precisan cirugía, y el body-TC o pan-TC permite diagnosticar todas las lesiones en el trauma de alta energía, pero tiene inconvenientes que hay que conocer. Opción A: al contrario, la clase destaca que discrimina las lesiones que van a precisar tratamiento quirúrgico. Opción B: en el trauma de alta energía la clase propone precisamente el pan-TC para diagnosticar todas las lesiones. Opción C: la clase cifra la exposición en unos 20 mSv, una dosis nada despreciable. Opción D: la clase indica que consume tiempo (10-50 minutos) y recursos. Opción E: es correcta; las lesiones de víscera hueca o diafragmáticas pueden pasar desapercibidas en la TC, y en ese caso la laparoscopia exploradora es útil. Punto de enseñanza: La TC es el patrón de referencia, pero consume tiempo y recursos, irradia (unos 20 mSv) y puede pasar por alto lesiones de víscera hueca y del diafragma.",
+  "teaching_point": "La TC es el patrón de referencia, pero consume tiempo y recursos, irradia (unos 20 mSv) y puede pasar por alto lesiones de víscera hueca y del diafragma.",
+  "guideline_ref": "Clase de la asignatura (UCM-HGUGM 2026-27)",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 19
+  },
+  "tags": [
+   "TC",
+   "víscera hueca",
+   "diafragma"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M013",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "basica",
+  "stem": "Paciente politraumatizado con hipotermia, acidosis y coagulopatía, en el que se indica una cirugía de control de daños. Según la clase, ¿qué define esta estrategia?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Laparotomía abreviada y tratamiento en etapas antes de agotar la reserva"
+   },
+   {
+    "id": "B",
+    "text": "La reparación anatómica completa de todas las lesiones en una única intervención"
+   },
+   {
+    "id": "C",
+    "text": "El tratamiento no operatorio con angioembolización de todas las lesiones"
+   },
+   {
+    "id": "D",
+    "text": "La cirugía diferida hasta que el paciente se estabiliza en la UCI"
+   },
+   {
+    "id": "E",
+    "text": "La resección amplia de los órganos lesionados para evitar reintervenciones"
+   }
+  ],
+  "correct_answer": "A",
+  "explanation": "El concepto de control de daños parte de que el traumatizado grave muere más por la duración e intensidad de sus alteraciones fisiológicas que por no reparar todas las lesiones de inmediato; la cirugía inicial es un gesto de reanimación. Opción A: es correcta; la clase la define como una laparotomía abreviada antes de que se agote la reserva fisiológica, dentro de un tratamiento en etapas que prioriza restaurar la fisiología. Opción B: es lo opuesto; la reparación completa inmediata es lo que el control de daños evita en el paciente extremo. Opción C: la angioembolización puede complementar la estrategia, pero el control de daños es una intervención quirúrgica. Opción D: el control de daños no difiere la cirugía inicial; la hace breve y deja la reparación definitiva para después. Opción E: la estrategia usa técnicas incompletas o no convencionales y planifica reintervenciones, no resecciones amplias. Punto de enseñanza: Cirugía de control de daños: laparotomía abreviada y tratamiento en etapas, priorizando la fisiología sobre la reparación anatómica.",
+  "teaching_point": "Cirugía de control de daños: laparotomía abreviada y tratamiento en etapas, priorizando la fisiología sobre la reparación anatómica.",
+  "guideline_ref": "Rotondo MF, et al. Damage control: an approach for improved survival in exsanguinating penetrating abdominal injury. J Trauma 1993;35:375-382",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 27
+  },
+  "tags": [
+   "control de daños",
+   "laparotomía abreviada",
+   "reanimación"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M014",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "caso_clinico",
+  "difficulty": "extrema",
+  "stem": "Varón de 38 años en la UCI tras una laparotomía de control de daños y transfusión masiva. Tiene una presión arterial media de 70 mmHg, una presión intraabdominal de 24 mmHg mantenida y una diuresis que ha caído a 10 mL/h en las últimas horas. ¿Cómo se interpreta la situación?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Presión intraabdominal normal para un politraumatizado"
+   },
+   {
+    "id": "B",
+    "text": "Hipertensión intraabdominal sin síndrome compartimental"
+   },
+   {
+    "id": "C",
+    "text": "Presión de perfusión abdominal de 94 mmHg, adecuada"
+   },
+   {
+    "id": "D",
+    "text": "Síndrome compartimental abdominal; PPA de 46 mmHg"
+   },
+   {
+    "id": "E",
+    "text": "Oliguria prerrenal sin relación con la presión abdominal"
+   }
+  ],
+  "correct_answer": "D",
+  "explanation": "La presión intraabdominal normal es de 5-7 mmHg; la hipertensión intraabdominal es una presión mantenida de 12 mmHg o más; el síndrome compartimental abdominal exige 20 mmHg o más, o una presión de perfusión abdominal menor de 60 mmHg, junto con una nueva disfunción orgánica. Opción A: 24 mmHg está muy por encima de la presión normal de 5-7 mmHg. Opción B: hay hipertensión intraabdominal, pero la nueva disfunción orgánica (oliguria) completa el criterio de síndrome compartimental. Opción C: es un error de cálculo; la presión de perfusión abdominal es PAM menos PIA, es decir, 70 − 24 = 46 mmHg, no la suma. Opción D: es correcta; PIA de 20 mmHg o más, presión de perfusión de 46 mmHg (menor de 60) y oliguria como nueva disfunción orgánica cumplen la definición de síndrome compartimental abdominal. Opción E: la compresión renal y la caída del flujo renal por la hipertensión abdominal explican la oliguria; atribuirla a otra causa retrasa el tratamiento. Punto de enseñanza: PPA = PAM − PIA (objetivo > 60 mmHg). Síndrome compartimental abdominal: PIA ≥ 20 mmHg y/o PPA < 60 mmHg con nueva disfunción orgánica.",
+  "teaching_point": "PPA = PAM − PIA (objetivo > 60 mmHg). Síndrome compartimental abdominal: PIA ≥ 20 mmHg y/o PPA < 60 mmHg con nueva disfunción orgánica.",
+  "guideline_ref": "Kirkpatrick AW, et al. Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions (WSACS). Intensive Care Med 2013;39:1190-1206",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 32
+  },
+  "tags": [
+   "síndrome compartimental",
+   "presión intraabdominal",
+   "presión de perfusión"
+  ],
+  "tiempo_objetivo_s": 45
+ },
+ {
+  "id": "T21-M015",
+  "tema": 21,
+  "bloque": "trauma",
+  "formato": "test",
+  "categoria": "concepto",
+  "difficulty": "extrema",
+  "stem": "Una paciente politraumatizada con fractura de pelvis y lesión vascular extraperitoneal, sin lesiones abdominales, recibe grandes volúmenes de fluidos y transfusiones. Días después desarrolla un síndrome compartimental abdominal. Según la clase, ¿cómo se clasifica y qué implica?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Primario; obliga a buscar una lesión abdominal que haya pasado inadvertida"
+   },
+   {
+    "id": "B",
+    "text": "Secundario; edema visceral por la reposición, con monitorización de PIA"
+   },
+   {
+    "id": "C",
+    "text": "Primario; causado por la fractura de pelvis, sin necesidad de monitorizar"
+   },
+   {
+    "id": "D",
+    "text": "Secundario; es excepcional, con menos del 1 % de los ingresados en UCI"
+   },
+   {
+    "id": "E",
+    "text": "Terciario; aparece únicamente tras una cirugía de control de daños"
+   }
+  ],
+  "correct_answer": "B",
+  "explanation": "El síndrome compartimental abdominal se clasifica en primario, cuando hay lesiones abdominales graves, y secundario, cuando no las hay y se debe a fracturas de pelvis, lesiones vasculares extraperitoneales o al edema visceral y la ascitis por fluidos y transfusiones. Opción A: el primario se asocia a lesiones abdominales graves, que esta paciente no tiene. Opción B: es correcta; sin lesiones abdominales, la causa es el edema visceral y la ascitis por la reposición, y la clase recuerda que más del 10 % de los politraumatizados en UCI lo desarrolla, por lo que hay que monitorizar la presión intraabdominal. Opción C: la fractura de pelvis sin lesión abdominal es causa de forma secundaria, no primaria, y la monitorización sí es necesaria. Opción D: la clase indica una frecuencia mayor del 10 % en los politraumatizados ingresados en UCI, no excepcional. Opción E: la clase no describe una forma terciaria; distingue primario y secundario. Punto de enseñanza: Síndrome compartimental abdominal secundario: sin lesión abdominal, por pelvis, vasos extraperitoneales o reposición masiva; afecta a más del 10 % de los politraumatizados en UCI, así que hay que medir la PIA.",
+  "teaching_point": "Síndrome compartimental abdominal secundario: sin lesión abdominal, por pelvis, vasos extraperitoneales o reposición masiva; afecta a más del 10 % de los politraumatizados en UCI, así que hay que medir la PIA.",
+  "guideline_ref": "Kirkpatrick AW, et al. Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions (WSACS). Intensive Care Med 2013;39:1190-1206",
+  "fuente_clase": {
+   "archivo": "Traumatismos tx-abd-pelvis.pptx",
+   "pagina": 34
+  },
+  "tags": [
+   "síndrome compartimental",
+   "secundario",
+   "fluidoterapia"
+  ],
+  "tiempo_objetivo_s": 45
+ }
+]
